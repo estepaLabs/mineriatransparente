@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minería Transparente | En construcción</title>
+<meta name="description" content="Minería Transparente: directorio de datos abiertos y públicos para el monitoreo de la minería en Chile. Sitio en construcción.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><polygon points='16,3 29,27 3,27' fill='%23c8763a'/></svg>">
+<style>
+  :root {
+    --fondo: #14110f;
+    --fondo2: #1f1a16;
+    --cobre: #c8763a;
+    --cobre-claro: #e8a46a;
+    --texto: #ece6df;
+    --suave: #a39a90;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: radial-gradient(ellipse at top, var(--fondo2) 0%, var(--fondo) 70%);
+    color: var(--texto);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 3rem 1.5rem 2rem;
+    position: relative;
+    z-index: 1;
+  }
+  .logo {
+    width: 84px;
+    height: 84px;
+    margin-bottom: 1.75rem;
+  }
+  .logo .capa { animation: brillo 4s ease-in-out infinite; }
+  .logo .capa:nth-child(2) { animation-delay: .4s; }
+  .logo .capa:nth-child(3) { animation-delay: .8s; }
+  @keyframes brillo {
+    0%, 100% { opacity: .55; }
+    50% { opacity: 1; }
+  }
+  .etiqueta {
+    display: inline-block;
+    font-size: .8rem;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--cobre-claro);
+    border: 1px solid rgba(200, 118, 58, .45);
+    padding: .4rem .9rem;
+    border-radius: 999px;
+    margin-bottom: 1.5rem;
+  }
+  h1 {
+    font-size: clamp(2.2rem, 6vw, 3.8rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -.02em;
+    margin-bottom: 1rem;
+  }
+  h1 span { color: var(--cobre); }
+  p.lema {
+    max-width: 560px;
+    font-size: clamp(1rem, 2.2vw, 1.15rem);
+    line-height: 1.6;
+    color: var(--suave);
+    margin-bottom: 2.5rem;
+  }
+  .barra {
+    width: min(320px, 80vw);
+    height: 6px;
+    background: rgba(255, 255, 255, .08);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: .75rem;
+  }
+  .barra div {
+    width: 35%;
+    height: 100%;
+    background: linear-gradient(90deg, var(--cobre), var(--cobre-claro));
+    border-radius: 999px;
+    animation: avance 2.6s ease-in-out infinite;
+  }
+  @keyframes avance {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(300%); }
+  }
+  .estado {
+    font-size: .9rem;
+    color: var(--suave);
+  }
+  .temas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    justify-content: center;
+    margin-top: 2.5rem;
+    max-width: 620px;
+  }
+  .temas span {
+    font-size: .85rem;
+    background: rgba(255, 255, 255, .05);
+    border: 1px solid rgba(255, 255, 255, .08);
+    padding: .45rem .85rem;
+    border-radius: 8px;
+    color: var(--texto);
+  }
+  .montanas {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 32vh;
+    z-index: 0;
+    pointer-events: none;
+  }
+  footer {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 1.25rem 1rem 1.5rem;
+    font-size: .8rem;
+    color: var(--suave);
+    line-height: 1.6;
+  }
+  footer a { color: var(--cobre-claro); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  @media (prefers-reduced-motion: reduce) {
+    .logo .capa, .barra div { animation: none; }
+  }
+</style>
+</head>
+<body>
+
+<svg class="montanas" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0,320 L0,210 L160,120 L300,190 L460,80 L620,180 L760,110 L900,200 L1060,90 L1220,170 L1340,120 L1440,160 L1440,320 Z" fill="#1c1714"/>
+  <path d="M0,320 L0,250 L200,190 L380,240 L560,170 L740,235 L920,180 L1100,240 L1280,195 L1440,230 L1440,320 Z" fill="#241d18"/>
+  <path d="M0,320 L0,285 L240,260 L520,290 L800,255 L1080,285 L1440,265 L1440,320 Z" fill="#2c231d"/>
+</svg>
+
+<main>
+  <svg class="logo" viewBox="0 0 84 84" aria-hidden="true">
+    <polygon class="capa" points="42,8 78,74 6,74" fill="none" stroke="#c8763a" stroke-width="3" stroke-linejoin="round"/>
+    <polygon class="capa" points="42,28 64,68 20,68" fill="#c8763a" opacity=".7"/>
+    <polygon class="capa" points="42,46 52,64 32,64" fill="#e8a46a"/>
+  </svg>
+
+  <div class="etiqueta">Sitio en construcción</div>
+
+  <h1>Minería <span>Transparente</span></h1>
+
+  <p class="lema">
+    Directorio de datos abiertos y públicos para el monitoreo de la minería en Chile.
+  </p>
+
+  <div class="barra"><div></div></div>
+  <div class="estado">Estamos preparando el lanzamiento. Vuelve pronto.</div>
+</main>
+
+<footer>
+  Sitio de carácter solo informativo.<br>
+  Sitio independiente, sin relación con Chile Transparente ni con otras organizaciones.<br>
+  &copy; <span id="anio">2026</span> mineriatransparente.cl
+</footer>
+
+<script>
+  document.getElementById("anio").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
