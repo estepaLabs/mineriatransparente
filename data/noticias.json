@@ -1,1 +1,3281 @@
-{"actualizado": null, "total": 0, "noticias": []}
+{
+ "actualizado": "2026-12-14T23:47:19.965389+00:00",
+ "total": 218,
+ "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
+ "noticias": [
+  {
+   "titulo": "A 20 días del derrame en faena Los Bronces: Aguas Andinas revela persistencia de altos niveles de manganeso en el Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOX3liNU11bWlGT1JBNzJpTE1YMUpuN2lXT3U2YjJoM2JGc25SYjJMYm1fSUI0eERnWUF4VVF5RXZvcTlfUUVGRkdPRlBXRmEzeWRHN1NxMzNhTWFsYWFNTFU5bE5JVERrQ3FTcUpBQmhDRW9yd0RzOWNBdTdIa0xKcWVPSW5FQXBFOFFGdndGMExLVDFXVXZ4VFNVclFwR3BYY0tFNFRkbGtDcmVQRXY2U3p0NVVJRW1mdGtrZjNRc0tSbzlnWG81V2I1d3JndHE1dFY2aFJ4aFhEcHBPcDhwQ2ZHVzk4TG92dFNha9IBgAJBVV95cUxQTnlDdHdXdEVKN2xaaGRiR2dyTkRnZFhFY0RwS1YxMlI1NWFLbVlrSmlSb0xfVXFCSkVORHdNNzNKSXhocjlrQ2szV0RyVjVTcWlpT2xZUU8tYTB3bHpWdENHNTlYSlBPdFFVVmt0ZDBGWnBRdWJ6MkFhRzQ5c3YyWFpuY01LaUdNamg1dWI3dzViNFl0bG1KdDlkMnM4LXBLNEt5Z1dxNW5xWlByd1V5U2k2YlIxTWFDbkhLUy0wNUV1X2tESHZJM29BQjUya3JESlFDRUJ0NGlBb3duS0cwTTQ4U2Y4X200aDVyM1dfanh4Rm9ZNXQ5T0FXdkJ6OTEx?oc=5",
+   "fecha": "2026-12-14T22:54:34+00:00",
+   "medio": "ADN Radio",
+   "id": "278bc068f3db2adf",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Las otras causas ambientales que complican a Anglo American en medio de crisis por Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUTE3RlRVbFMyeVhGQmpWNjByMVAxS2lZS1NSWXduajdvMEo1X09qWmhCWDhiOGkwbXVKNjBWck1BLWE2el9mYU1uZEhQOW1ER2VyNm9veHVPcjRNZTlJb2RxY09VSWFBWF9sbEZTTVA2SnFzNVdVYURpS3JCelZMODlJZV9iSFg2UE5sM0ozZnpRTkNVbWMzUkNlcEpYUndlYTJXYXd6RXBQOHIxRmt2V2J2N3ZzY1RFS3pfdDI1T0lqV0JQcHEyeUdHeFE?oc=5",
+   "fecha": "2026-12-14T22:34:00+00:00",
+   "medio": "El Desconcierto",
+   "id": "46ffe3396e3b5126",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "\"Una grave amenaza\": Comisión del Senado aborda descargas de Los Bronces al Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZjhRaTJkQWJZSkJnV2x1d25vOUliaDJsLTk0dFdoOVBIQUtrRklGOEtJakNYZndZWkFmODI0b0V3cUwxYVhaLTNIbEFDZ3I4UFM2Sl9kS0Zibkl3Q3VSdVFRRmdBbkVKeXBRUk1EZFIxSWhUc3ZubVZCSC1MMjR6TUdwUm1senYwN3lRaUgzUjl1WkNSc1JFbTdtNkdaSGxqNEtfcm44a0hvMUpGbWRBWEJ2ZUV0OXJpaTVTVV9PVlN3ZXR1aGlnNE9LN285TW5wdnlpZ2lVRmx0YVJnNVo3aEVZdnRGc0p6XzF3MdIBjAFBVV95cUxPTDZXaUwybl9HOEM0NVplUld3VjZMWGlSakw3RVF5N01zbkd2N19NU24wNlU3ZzRNcTlWTVd4ejloTHFHaTk2cGhWQ3p5MEFqeEJmS05BdVdCQmc4YzVVYVlyclp6U0tkdmhxYWttSllQdTlOS0M0anduMkcydzlaWDF0bGp1V0p2bjNNSQ?oc=5",
+   "fecha": "2026-12-14T22:30:00+00:00",
+   "medio": "Cooperativa",
+   "id": "86993f2fc5beaefe",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Crisis en Los Bronces: Anglo American da explicaciones al Senado de Chile por descargas al Río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVlc1S1dBc3lVRm9DRHhramlCSElGX29hTS1wZjYzMlNHVENQenJSalMtUW5hN1hGZkppa1pzVlJxQ0tON2dZeDBHaXI0eDFEY2E4eUhtRWxRTTY4RGZFLXFMTDJiZFlxX2liRS1qUGE4ejRHSWJhR05IQ2xZdFBZMTltY3UwTnRtQVk5a29EWHJhNUtfMUpqdG1STE9nNWl3NFpmcWFWMDJVS1NSNVRiUmo3a3dOY0ljdDlyZGpfZDczOVdjRWJvajNobzIySkF4TGhWNmNfbw?oc=5",
+   "fecha": "2026-12-14T21:48:37+00:00",
+   "medio": "BNamericas",
+   "id": "d0b3a68a13a585d7",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American: SMA revela nueva descarga en Los Bronces y confirma arista penal en Fiscalía",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaEt5d05PMC1yWENuUmVSamc3UDVuQmNWVDdoZ3NDdDkxSDBnNFVKdVhfVGdPTnBFQ1FuXzh5UWIyNHFKcnRqTktjWUJadGRsUnE4OGxuUmJXeU4yR1QxR1pyb19VcmxGUkYxTFNfOEdYTTB4MW9EXzNYaGxJa2ZxSEZkaUdONGdLaFJ5QV9rRUN5R3hZZndlMzNhMENiRTkwdy1kUXV4emVVT1pETFFBTDNJQmY4TzUtTDItQWFVNlBUM21yVXVjN3dtS1NDSkFO?oc=5",
+   "fecha": "2026-12-14T21:42:34+00:00",
+   "medio": "El Desconcierto",
+   "id": "30106f1b9c204763",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Gerente de Los Bronces aseguró que contaminación del río Mapocho se debió a evento climático \"sin precedente\"",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRjUzN2RNZ3R0NkxiajZvNHBVRU5vOEV1Q0hYdWdia0hRbmJCRDVfNHN1bXhudWZhVjkxbnhITk1EcmxEZ3NrVlV0My1ubkpTZDZqWTBMUy1CTmpHNGJIZHpFNTlGek42WkVrSFVGVXpFT3MwZXNocXZhSGFmVXB0YmhzUHMyQUxfbXNvV1pURzJlLVh2?oc=5",
+   "fecha": "2026-12-14T21:35:23+00:00",
+   "medio": "SoyChile.cl",
+   "id": "4e1c7664a8274869",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces: Anglo American expone ante el Senado",
+   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1hKMXEyZlNGclBGSGV5dW9FOTRLdl9CalpBelZ1T2daNDcyd0dMYzFrWmFhWGVWSVVjVUVvWXVtd2tDd09BdUFMWWJRd0VBeDJfMkZqanhBQkJ1RU5VRWt6TTd4MWE1WkFJTnI5OC1ZVmx1bDBCb2lwQmQ0Vm5lbkgxS04?oc=5",
+   "fecha": "2026-12-14T21:21:53+00:00",
+   "medio": "Portal Innova",
+   "id": "a1ac6c3015414e6e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "“La mayor ocurrida en los 46 años que tenemos registro”: Anglo American explica emergencia ambiental de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPY2g1clk5ZklySzVvV00tV0NIR1BDQ3FfT1ZpZ3NjbFY2NHFRYnlCWUtlcXhaWGFfZTEtcWdGOXkwa2c1OGxjd0NaOTBlYk10aWZxVW5XYnBudHZJeTJzdDczTzg3b3ZoajNwOHVuQnJBVVBJQTJQM2o2X1ZrSk1lN0hCU1JZOThTc2QzdUJQOE83b2h3dThDSGk0R2VzVHpPNkszU1ZSQmhrNmlWdjlWekFpdVQ1U2EzLTFPbjF1M3JkU1dsU0RqT1ozdTlVOGRfQXg3aEY1aXNKeHdUcFlyZ1BwbnROWGk4Z2RIRjIxMFJYQjhYS2tjUlh6MkRUUlpRYmc?oc=5",
+   "fecha": "2026-12-14T21:08:52+00:00",
+   "medio": "Radio Agricultura",
+   "id": "a45f8a137ae94979",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American expone ante el Senado medidas y acciones para resolver contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaHhjc25RblU4MmxuRWNLeThwdjh1Q3pza05lelNKSXVGSlExQTBNb3M4TGFFSGdDMi1nZVdRRlIxeDloaE9oaXhkVGR5YVBQTnBEaXVIdzlEZXZPbjJiSHVYOHVLTktlTEZxOWwyQUdWV0htZmlDTkM1U19KSG9xclVrRkEzYWdtQWVqZ21kcE1GdVgtMnlKTFgzRkVVN0FRaTZybktkaFhKYWJiRGhxUldTeVJ6Mm5XbTF3?oc=5",
+   "fecha": "2026-12-14T21:06:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "26fe1e02fe38edf8",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American explica ante el Senado emergencia en Los Bronces y medidas para contener descargas",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV0RzUC1XUm5tUmJJdHJtb2FaSXpSZ0VwNDk5ODVhRUNxaXE5ZERsUTc5Unk0U19aN3ZvTVRxUzJ2Sm1tdDFYd1NiNUFDU0EtSlJvMGxlNG9CSTZ4ZFM4VTJhUUstVkJrR0FHNWNmS2ZidnJpM3RSeHZOcldMWTRRMVU5YWhrUFJu?oc=5",
+   "fecha": "2026-12-14T20:51:40+00:00",
+   "medio": "Electrominería",
+   "id": "311c15370db72929",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA afirma que “no hay riesgo” para el suministro de agua en la RM tras nueva descarga de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTnpfdERWTERRT09WMTRqMHFHZDllRWdnWFltbVI0NzZ2eFcyTk90VkNhSzkxZnFqbGtRRGFrR01pdkRxOGxLSzRkZnRmcF9aU1ZFZGM0ZmdQM1pqd3JoNEsyd0hrYmlGNnFXU3lvUnZCdHJCcHY3YmQ0elpWRGl4bHE4akhmcWpTUVBDVUNrQURLVWZfd3k5anRoZVBpVXZOd1k2V3VnSWROeWhSb1hMWkFBRmxwY3pNcmF5Q1NBeWtYS1g4ODZ2N2tkQldzVHIxSkdZUUNtNnNXQQ?oc=5",
+   "fecha": "2026-12-14T20:09:29+00:00",
+   "medio": "Atacama Noticias",
+   "id": "b9350a76b51ed302",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American expone ante el Senado medidas adoptadas en contingencia de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQXQ1alB6SG9UUXotVV9wcVhfUUhxRHlMdDdqdGtFTW94SGM2OTZHeVdFeWZ4NzNkbHdSZDNHd1RkaEFRYjh0TDA3MGN2Z05JQ0o3cW9uTXdZMXJ5X3V3N2pjUDFic1ZHdE1fMGhXeDQzelh3YXJlcTNYeVM3OTVZUm9NaVJYNjRQLVlMdDM2aUlkcEZueExtY1RPTmQwek1fMFE?oc=5",
+   "fecha": "2026-12-14T19:12:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "fc5ea02600ceb1fb",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA anunciará la próxima semana decisión sobre responsabilidad de Los Bronces por contaminación del Río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNempZM1ZsdEZtdlo1SHhRa0JJc0VQVmRaaWw3NWJRUG1WWnVMR0gwTGNHR1JhcnE0dkI4UkZCRDZOd2l3bTBLMGdMWk44ZWdyM09rbldOaUxBRXNIeF9ZbkgxbUh4SENPcjNXdV9oX3ZRQkJuUU5DOW42aUFzRmJyRjV1b3FpSWFhZmcwNTZ5MmNqMTlVYThna3JsemUtTDBMS25yZGRMU1lyall6QVJQQlJzVWx4M1hoNXNscHdRQUNZRnJINWVPeVdYTl9ZeExuN1M1enlUalZweXF1VkVQaHFaeFlEQQ?oc=5",
+   "fecha": "2026-12-14T18:48:18+00:00",
+   "medio": "La Tercera",
+   "id": "3e6cc318cf0e62cd",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Chile: Anglo American incorpora expertos externos y refuerza plan de contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd0tISXF0aURWN1ZXYVZWNFY0TG52NXNUZjgtWURhQnd4UG05Y2pzNXVwRElUY0NCUXVsU1pGaTFxd25pWHBoTHkxRTJRYUV1b0otZUd5ZzlOMVpMQXZoQ0hPT3AxUEVfTlpIa2l5alRsSVRQTmRyQ2JNem56OWM3U0J1RXYySkF4c2xCR0xXOFBud2hO?oc=5",
+   "fecha": "2026-12-14T16:40:05+00:00",
+   "medio": "Rumbo Minero",
+   "id": "05b22dcd35751891",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces: SMA detecta nueva descarga y revela que ofició al Ministerio Público por contingencia de Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTdWN1RHMUtXWllDcGNjX0wyRlZleEV6SWktNk9PWnM4c2VWbEpXdDhubGdnc2w2RURRLTNnWThFeDRkckFTMmk2Skp4S3ZMenZDZER1bDZNeDV2dWhYRnRZNGNJa0d1WFVOOHIzZWpyQ0JuOEdYYmtqbzdyZU9DSEVzelJZZmV4bWtoc21jVDR1U3dCbS11LXJFQ2FlXzFiZUNuVk1RRXZUa1B6dmVyOA?oc=5",
+   "fecha": "2026-12-14T16:02:00+00:00",
+   "medio": "Diario Financiero",
+   "id": "e6bce44b7a6c0f2f",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces: SMA detecta nueva descarga y Fiscalía abre investigación penal por contingencia de Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWEstcEZYd19PUFAybGVGVHFPZWx5ZDMteHp1T3NWUW9uc0UtYmJTNkpUTncwZF9lUWp1M0dxMkdLOGNLQnRNTXd4U042eG81NHU1M3Uwd2tKWWlkNWZERU1hTUtoSE1GT2JvYWFvalYtQVJEVXpTZ0RyYm1CLUowcExiaHlEVk4wNW1ISUlDVHN0LV9pd3lPQS1kUE1xQ1kzR2lrNXRhT1JJUmMyWU00VWhR?oc=5",
+   "fecha": "2026-12-14T16:02:00+00:00",
+   "medio": "Diario Financiero",
+   "id": "9f90b11f3abfeb05",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "\"A puertas cerradas\": El desconocido acuerdo entre Anglo American y Codelco para aumentar la explotación en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN1djcTJZbF9MbHYtSlpUTU9ISnMxSjNncDcyNGxzUzVZT0RWbE9oVzgtWWNianp1WVprNDRZUlFJSm8xLVVmelBURFhqdGJDWk5hLTdaNGRDeTQ5Q3dTaEdUd19UUWFReDdPdjBDdFNOeU54b0l3TjJKMVEtMXR1Q3BWQkgzVjhDajd0ZWxYR2dBdTdxTjY4MWJyNHFHdS1vWEJqa0pUbDVfR0RlR0J5ZVR4R21YdVJWRnE4T1d0N2lfS1MzX2pTc0JpX2lXX3ZSaDQ0bk1rdVp2OXhsWUE?oc=5",
+   "fecha": "2026-12-14T15:51:34+00:00",
+   "medio": "Contrapoder Chile",
+   "id": "626b0bb2820f88f5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces: qué sustancia llegó al río Mapocho y por qué se utiliza para extraer cobre",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY3Y4ZjlMckN0QzRQcXJ6d0xfS1VlSkpVcmNnSW5PZGZGaURGMnNkaXFDb0k2ajFvckp3Q0xLNExlaTBZMjZlYWsyNFRQV0s1d3FlcWtoVjZLX000NFNTYWVfWm5vQU1XOG53VmxNRDFXWmFRdFQ5dUxwMC1jZzhwZDBnaW5Lc0hSRWNpb2hSclNORU54UEtUaWZ4TFRUN1hMX08wb1p0X2xGbXQ5UkE?oc=5",
+   "fecha": "2026-12-14T15:45:27+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "3650e8ee9b1e2776",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American activa nuevo plan para contener crisis hídrica en mina de cobre Los Bronces en Chile",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd3dxTDhBV3k1WmJfZjNBdEhJYV9sMlZ5dl9jMVN6MmQyb2dISzZMY2pZcTZtM0x3NVJHeTNoTHdzTldhMjVBV0hGU1JUMFR6Z2lqUGZ3aF9mY2hLb1NrcEJJdmgyRmJDZzZ3Z2pYQjloc0NkWU9yNFdRN3JUU21RbUY2eDJjbno3elN4VXNBUjhjWFJwWHZlSlVtcTBuMTR2REE2a1pEbzlVcEdBZGZVWTJ3VDgyMk9XTnhMYzNUUlFJWGtYZ0xSQ3V2Ti01M1NXdEhaZXp1WQ?oc=5",
+   "fecha": "2026-12-14T15:00:00+00:00",
+   "medio": "BNamericas",
+   "id": "47fca0b96b18f8c9",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "[Interferencia] Los Bronces y el Mapocho: Anglo American suma denuncias por la contaminación del río, un año después de la alerta de la DGA – Fundación Terram",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdHAtOUpGZEgtWDVldUNrUk9pd1BSMmpVU1I1WGRVVXFmb25fX1M3V19obTlFYXplX1hKM2R5LXVVaktpYmhBeVRvNDNCdWlJYzJtRS1ORGNYR3VRQUNFYmhBWkNWZzBqQjBfOXRLS191Q3RRa0pJXzRRQlFtZ3pJTzRnemxmZFZFa24xckk1MFN4bUlVVEZtX1E1TGpUUzFpZHI2VGc4YnNtRFBBNlNKQ3VwdXZwT1c4eGRjUEdMS0kzeGQwY1JjY0l4ZWhPa3RNaDJmNnRfMnUtUlhxSWdMaHlaU3pQTTFROS1wOURtSQ?oc=5",
+   "fecha": "2026-12-14T14:03:04+00:00",
+   "medio": "Fundación Terram",
+   "id": "a8ec41d5b395a9e3",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American conforma grupo asesor externo y refuerza plan de contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYW1ZZFk1bEVucjlNa3FpY1ZNUlF2dDJNclNPWmxKRm5PSS1sM25fYjd4OUwzSmhGRDZzanBnN3VTR0VxN0lSMDlyZzc1OEFvNC1sT2lnZ1paV2J6NG9JMlRIUGN5WlpMZWFUTVMtcEtQTmV4X19UV1lpM0E1SVBHeEx3bllmX1FVWjU4WGpQcXY4dXNvNENhRUtBM0JzVjZyRGV3QWllRDhZYVRSWjF5MkQzdXNnRzFNSnBvQQ?oc=5",
+   "fecha": "2026-12-14T14:02:53+00:00",
+   "medio": "Portal Minero",
+   "id": "29b7e912c6409af3",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American refuerza plan de contingencia en Los Bronces con diques, monitoreo y comité asesor externo",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOEZULV9IaFNMRlZBTlNmcUZkNkRQQ2JHelJ2V2RoTlJLSmpFRHNMTlFSenhRMU5ybGs0LXladDItZ2NPQzdORG82R1BVenBDbEwyTkM3Vlp0WEc3eXlPaGM1RUpBLVVqTlA0LUkxa2padTQ4ZjlSalU5TjJhNTl1X1k2WUUxaFVUWEo4cEJLY1kzdkJxVTNGTG5CUVNaRWRLNXU3MTZR0gGrAUFVX3lxTE1vVXRjWU9aMHUxQXRtQTNtYkJDaGltQXBJVXQtOElyT1RBOGJiSjBLSXFSVmRuVHBXT3JZZnpONGgtb2R0dE55RXlkcGdQOWNQam42bW1iT1RuNk52OXQxS043SkVKUUVsUFctcmltem11TEJxVjVLbTZ4VnlBWUZpZEhsRm5aRERnaU9lYmxTSFJfTTNRRW9YUDlRYXZiX2tGa2hOUEhNQkE5bw?oc=5",
+   "fecha": "2026-12-14T12:55:00+00:00",
+   "medio": "24horas",
+   "id": "d0a4957a5eacb1e5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces: experta advierte sobre responsabilidad ambiental en descargas mineras al Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLVphUXE4dEdyVEUzY05Ubm9DMXpsRl9NdUJZVWllcGZPaUlQbWFqU05EbnZUaXNMTTc0LWMyeHFYbEhER0pQM1g4Rzg5MEx6b0RaaHg5QUJRWTRHWVZRcmlVVmMwSE83anAzOXdNd3dPaF80T0FpZVowenFxWWIxcnFGZXJUTDFTd3JDTnRlS05UZG9NcHBkcGNXMmMxTlJZbld3UDE4eFAwM3ZhWjJIclJwdjJQVnVR?oc=5",
+   "fecha": "2026-12-14T11:37:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "a59927fc112bd408",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American refuerza medidas de contingencia ambiental en Los Bronces con especialistas y nuevos diques",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdkx2T1VodTRreWlYTW5NS1J2dmJQUlZJS1dvQUZmU2dZeXZsRi1sZUR2NUhGME1zN09zY0hKQS1zSlhmeFhJQmxNSmdndXk5MDRiXzVJNmt1RWRBWTJHYm93Wk1IZVlVS2RtNjBYRVVFOUExczd4MmphSVlwdFJucE92dnVIWVZyVm9pZ1RCd3NRMnY2c1I2ZE5rRzRWaFZ5MTNPY0dRQjJZZXhaVUd3V3JkY09PdFdrWEdwNjNIOHE5LXo2bFdBUw?oc=5",
+   "fecha": "2026-12-14T11:00:20+00:00",
+   "medio": "Publimicro",
+   "id": "b8447db7dd0cf766",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American anuncia construcción de cuatro diques y conforma grupo de expertos ante contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRkpISGc0WXlvZ0tXdHBGckMtNlpRVFk5YnZnMWE1LUZFS21QSUNiSktMVXJEaU9IZjAwcDBfRThBRXoxNkJ0MkpxcXBvUGdxNFM4VFJOX0FDT2gxUHM2SGZSUGQ0di1yM3VXOHd0S1NWX18wR2ZjZmQ1RlR1cDZuMkFmWHo1d0FJeGQ1b3Yta3FOMXBMOGVMSGNYNFBCdnRSRlNjNmdPVkVIbXJDRm9tMmkyVUNxcVQtd2RkQklkSHMzaEtRYXNDUjNrNU9vU29uM0g4RmNYVkMyalRWeW5FVkM5N1h5MXM?oc=5",
+   "fecha": "2026-12-14T10:30:47+00:00",
+   "medio": "Revista Nueva Minería",
+   "id": "d89fb17c036ba909",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Río Mapocho: medidas de la SMA a Los Bronces por las descargas",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSmI1cGU0dllOd1poM21XUG1wZGIzSHVEMVZLa1NIV1ZJekRhcURNT1FLakd2WUUxMllFc0ZOLVRLWkkteUc1dEkwcWpMTDJINk5oZDA2QzFEeVNOVFlvcUcxS3FoVS1ZMGlPdmo1dGFmTDBGYzVpNmJqcWxNMERIMGRGNW9LZFV2aWU4SmM3NTFreldGNjV3b1ZNTmRjck1mRHE1M21PckVNdFZiekQycWlyZmFNSjhj?oc=5",
+   "fecha": "2026-12-14T10:03:00+00:00",
+   "medio": "DUPLOS.CL",
+   "id": "1eb709cc6d6f4a43",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Resumen semanal: Retraso de la UE en la venta del negocio de níquel y controles de agua en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4TU1tTDlPN1EzLUhOcGtiNk9zR1JxdlowcFZVVEJEUFBIZTRNZ0xNUWZDcFRpMVdOQ1lmRFZsaHFHTzZiSVFmNXNjLV8tT3c3eHlDbWdqTmtVUlRhSVp1bGdOX3NMdWVvV2F4V3ZB?oc=5",
+   "fecha": "2026-12-14T05:00:00+00:00",
+   "medio": "TradingView",
+   "id": "f57198aed6a586dc",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces: Congreso, ONG y municipios cuestionan gestión de Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSjZhcTVrSU5IV2JfNXlDam9keGUtc3lsMmEyNjk2a1FjQmhYOVBYbDZRejgxSi1GdFNKMm5fcXRqdWRCUExvZGtQZEJTRXZNU0tsWl83dWFCN3NIa294UWNzOU5scHNvLUFMc29vSFdveXY5dkZQd0w0amN1cWdrLUQzMmtYZ05GT1NBYlN1WjVkNTlwcHJkc1B2QXhqVTdVWjd2cVFKblotN29Nb1ZLcmp0Y1dwR3VMcTB3SXVTaGNyRmNwbXB4VXVVaC1LQ3M0S1lNZ215RC1oQXUyd19xZkNiUXBSV2vSAYwBQVVfeXFMTnJYTkdVR0k5UXdwMzg3NmVhSDdZSnhheHZOY3Y3NE9iOVNKVHgtazh3MmlQaG5nbDFtbENvQ0FyVk9RbVdoREdxa3dVaG1xS08xc1JQWmJvRjU5ZFJpMGg1ZjNDX0ppRWJ0MS1TTWlqTkQzV3l6YVVBMnA0ZTNxV0FJMGF6YWFYLXBLQjc?oc=5",
+   "fecha": "2026-12-14T03:52:00+00:00",
+   "medio": "Cooperativa",
+   "id": "3fe3c1769b4f0209",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "\"Es una tragedia anunciada\": Organizaciones exigen sanciones contra Anglo American tras descargas de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNHE4SEF0Z1h5LXJJU3B6QlRnWXA2VHpkTXRFREI5ZGpzT0lkbDRFczI1TnhNbEVkVlp6eUtFOWhYdVNrR00zRmg5WUlma3N5NWw4eG84eVhRUHFTWlQ2ZE4zN1BDUUhNakp4VUNVY2dQc1BPYTlwS3hSdDZGR0pNUGVxOTQwLTlPTVBQRkdUVmdza0Nkc1NtMmhmUWRXaFlkTzN5TGRhTzZHelNBeUhfY2RjeWVzanhzbm15WjZ5R01MeEY4X3BPellnVG9SNkp6Sm1ZSk94QWlTQWFobXc?oc=5",
+   "fecha": "2026-12-13T21:03:18+00:00",
+   "medio": "Universidad de Chile",
+   "id": "2847e3b8b42ebc26",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Contaminación del Mapocho: las preguntas pendientes sobre la emergencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQXVJNnQ3UmhYVDFmaHpFenFRcXFSWTByaVVDcWtwLVJVdG8wdTBXdXAwYTEyOUJxSWNmVGFYY014Y2N5b1ZnbDFOTldKQ1NTejJsQV84WV9lQVJvT000eWN5NVp1b3dhU2R6RWFKU2xnYVN2NGU2U1NpMGRocDlxbTY4S0NHbWxPc05oZDhPUHdsUlU?oc=5",
+   "fecha": "2026-12-13T16:18:22+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "4219441839e1cef5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American anuncia cuatro diques y suma expertos para afrontar la crisis en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd0kwNDlCa1d5d1dxS1V6VFNTeUE2bzN0dm9vbFVfa29pdWM5ejU2c3VnZkdyY3V2MWU1MGdTS3ZCU2xTLTc5ZHU1YU9iVTQ0R3Rpb2V3QldLUmlVbTNDQ29Jekt2MVdKMjduT3AzRDBLNnRJR3JybUkyQ2pUWVpZazRraG9OekhjNFJpdE85b0J1Q0sxSlltM3A4T05QQlhOaXQ3bWR2d2dRQVdEdmJwOV9tUDdHN2tISi13NFlkcXBia2stdUNR?oc=5",
+   "fecha": "2026-12-13T15:58:35+00:00",
+   "medio": "El Periodista",
+   "id": "3b21ce98cf30e7b5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American conforma grupo asesor externo y presenta plan reforzado para abordar contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOUVtRHloMUZQMXdBNlpPZktyQzU2Y1pCUll6ZlJhZmd2Yi04cTJSN0RicDA3YnlwNW5VRzdBcXBNaFVrWkFLcGFjODNsYU04eVY5eUlmalFhOXBJcUo3ay1SaHFaNXNUQmt5TUtTNUE0NkdCclFhNGdQdGxMeGE5UU5NcGh3TW5SYzBrUGpYRzdZSWpDQjVOR1FaTVBXcWhvbkdoODFQWlI2LWllb2w5bnAzWTNYZ2U2eUdYWkR6SWZ6UGIyWWl6c3hQaw?oc=5",
+   "fecha": "2026-12-13T15:20:33+00:00",
+   "medio": "Minería Chilena",
+   "id": "d99a6d1a68c73f93",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American conforma grupo asesor externo y refuerza plan para contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVnhUSHpad0NkaktHbWRHTFpWejZxMWYwelY5QUtPTzNZYW80VHlHdHh5YmprZzRadG92d3dOWXZkYnJoM2VEVWc5c2ZrOEl6T053OGRVTW0zZWZWZlgxNFMzZGM4RDNscUdPV3RpRGJNNEZRVzhCS0NUQVZiQzFZalJ4dTM3STJoYmlkSEktVXluX0tYMnlFa1p4X0ttY1cxbTd1c1JnYW9NN1o4UGtQTHNtREVnQUdmRHpQMXYtOA?oc=5",
+   "fecha": "2026-12-13T15:00:00+00:00",
+   "medio": "Infogate.cl",
+   "id": "bc4beef1f41e5003",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces tenía sus estanques sobrepasados y sin espacio para emergencias: lo que detectó Sernageomin tras derrame",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSnI3Sk9Md1NVZFZFMzRPdzk2bGlsUmpjai1SeHVYb2hOUjFpYS1kdWhCYjRtTFhRcERFRXVfNWZvUC15N2xjaGFzRkdjc0MwZG1CR1YtT05LeUlGTnBpeV9TbmxWQXJ1LWduS3FxUlB3SlBvRnp2SWtPSmZWbnh2WFZyOFozSEdZSGRIZm5JTHRBQXc5MmxPcHZ0NDFHZERaYjNFbHdNWGhFd0c0cHR6QWFvMnZGV1R3NmV3T2ZRNVFaUmhWa3NtSGc3OHJvSUYwd3h2TV9HRVM2azZmc29FTQ?oc=5",
+   "fecha": "2026-12-13T13:00:00+00:00",
+   "medio": "El Desconcierto",
+   "id": "0448552ea24aae2c",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOXdoNXBOWXBXNC1pbE9tekg2eGxrNUdDWHQ3RFliQjd6WlE5SjlZbHRNb0txdUJrdnp2TDV2ZzN5bHBydUhQc2ZTZFVWN2dPZ1lab2xNY0tOTmNjeDdhM0UzTHhqZGdsSlRfM3liQm85RTBOaUdSNnQta1p0X1Y4MFdUMFpuNTZocGdZQlVhRGczVmtsN3lSRnpnQWdwVy0zVHNxSG5PNmJRXzF0M3R6cnNR?oc=5",
+   "fecha": "2026-12-13T10:00:00+00:00",
+   "medio": "La Tercera",
+   "id": "1b8a6a706866de1a",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Gobernador Claudio Orrego respalda acciones legales de alcaldes contra Anglo American y exige al Gobierno revisar permisos ambientales de minera Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMingJBVV95cUxNUGFEZFNXWHFQa3NtRmwzTDNIMjJ1ZkFZN2Y4UHNsSGRBaGNfLWNPa1UtaEplWUFHZUs5Um8yS0JPai14eW8zZG8tNjRFU1hhT2hfUEFmczVwNmx6WmZPZk1IX1N3V084N0xXSDdJZ0tyQlZpNlJNRW1tNkgtd29RdTdFNVVzemNFbENtaGljSkRacUtZTTZIUFFfNFdKdFVvQ1ZrLXNVa1RKQnBsV1dNdVNDNHF5dzRfRnVWRi1vajhFR2tuUlg1UndSRHFTTUstOHpvVXFwODdlTzN2cmNuLVAxbW9IZGVRQTFHRGRnRHhjMGhxeDM0X1FOMXk4bEQ2N0Y3akVjZEk0cW5wQ0VhZmpBcGdQRjNaVy05ajdR?oc=5",
+   "fecha": "2026-12-13T09:45:04+00:00",
+   "medio": "https://tropicalisima.cl/",
+   "id": "265703a098a2401c",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces y el Mapocho: Anglo American suma denuncias por la contaminación del río, un año después de la alerta de la DGA",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON2J1OWtWWlJjb01zV0o0SVRiTkQ3bjBlTzN1UmZvdFF0NjVCNENWbnpMNWdFb2o1ZEJnMDQxTTJrcnVmVEFNb2ZNYVhiNkUtWmhPQmNQYVZBT2hWZFJ2eHBjc1BUb2dheTM5enpOeFhiWlNsbGI5LThiYWNXaTJDSEVxNS1EODk4Y0Z4Q0x5aUNiNDJ2TU9fMERacElyV3U3MGdIX24wcjZXemhpNE1odDhHVWc1ZkIweXloamdZbWhUWlE?oc=5",
+   "fecha": "2026-12-13T09:00:00+00:00",
+   "medio": "Interferencia |",
+   "id": "e57746593096ce6f",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American anunció plan reforzado y grupo asesor para abordar contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWGFYRWJtTzBsOHN0Q0VZcGxTOUU4YXdMQW82MkdTZ0MzbTZEY24xQjVwSU0tNENzZ2Y3VUdKa0lqZ1ZLbmhsYzZTM2g0dVpTNGJtR2pHcG5ZODJKeE5ycU15UTFxUjlQMWxHYTlja2hqaWZqeFZfU1NNY01hV1RCQ2ZKMHByM3lVX01aY3VlOXFPQlc5QTNjMkNoMW0tOUlnNDMtMW5Sck44TkNUWmdxdUFhU2pGeFpXUkxrb2dUUkpDQUZOMTJEOVo0WWdfN3lrVEpBcFFDUE1pT0xPOW9SU1ViZjlOOE3SAYwBQVVfeXFMUHR5VTBhSVoxeGNtcHJwYXJ4TTlaSlc1VTgwaHEtb2QtQmhoY0txR1hqc3FMX3RuZmQxdzhKZTBIVzF3bzI2NHZtZnpHNDhkVUlFZzNVbVh1ZHBMVEFUX2RmdHh2SHY0YWduVEdOcl9oY1ByRjEtRW5hXzBmanAtTXd2dlgtM1Q3S29uM2s?oc=5",
+   "fecha": "2026-12-13T03:35:00+00:00",
+   "medio": "Cooperativa",
+   "id": "b65db3e7f03538b5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American activa plan de contingencia con diques y expertos externos en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeE9nZVZqV2l3OFN3Y0ZlVS0xUF9STWZmLWMwM2pHMFdoay1QdDlvU0pNMW1aSzhyVGZGT0NEb1MwWHpSUGJRR0tmUnlpVzlfSVQ4NmNRZFVmZW1feWplTmwxTmN3NjliUFo2T2o4SWd6YTIzdk1VV3FRaWd1b1pnaFVaRlBod1ppdWJZZ2t0WE9xS1lZZjFmd1RpZm14aWgtd1l4UnZwMzFmMlVkQUt6eGdJUkczUQ?oc=5",
+   "fecha": "2026-12-13T03:24:04+00:00",
+   "medio": "Enfoque Digital TV",
+   "id": "0c9146a6697bc4d0",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Contaminación del río Mapocho: Anglo American anuncia nuevas medidas por derrame de Los Bronces en medio críticas transversales",
+   "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQczJNOHlTUW0wZmZpSm5hSDlSSERhOGNoUlFNaVZkdDh5RGxjMl82Qjg3UGQ3N0Z3akJiaklmVlUxMnZ3NnRJbUZfcTVCcTBWM0FaWHdkTFNTX0FJZ2VjV2txRVhpVVRPd05rakFLR05rdjlaYnkxaEFvZEF4SEJWMGYzRXJCc0FBOGhWRmJRMXUtTkh5T1F2ZXpqYWpKZHB6d2NNOHctQkk5RHh2bC0yTU1nU1l2Zy0tVThPeWZZM1FEQTd2MEJLQURKZDRZRkxORlRGUGNtZzhNeU1saFY3Z1dWR0lxVTJLUG84ZjdMLXk2U3dX0gGIAkFVX3lxTE1zakRJWVA2cVlwOXVYNi1rNzRRWFJQUHZ6Tks3S0N4ZDJhczdVRUNoZXRYZkFZVkVlTWszYjVVb1lUZE01Y3VFb0ZaUnBnMkVUU25jTFRnVmtVaHhTS21qNDQ5SXVFRjJwWDFYMFotTDlLU1pYOUw2Y1l3RERpQk5wSXN4Y21nc0pIaG9xOS1tSE5XN1JmS1RxTW0tYlY5cUx0T2M3SlRXaEYzWnluWW1iXzE1VHFLc2xXOTV2Q1JBOVNSQjhteWdLWHZud1N4VHI4SEJMc0ZxcnRHQ3FJSnN0NUNKSWtES29ZV2FqbDBJV0Jud18wNDhyMkRMV21MS01XX2hPWTJkRQ?oc=5",
+   "fecha": "2026-12-13T02:14:38+00:00",
+   "medio": "ADN Radio",
+   "id": "bd82dd97402cb981",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Orrego propone suspender descargas de Los Bronces al río Molina y revisar permisos ambientales",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN3JyRXZSRldNbURLclJPODM0UDYzdGtBT1pTeVo0VXF1SlN5WTl3RWRNbFNreDBRbzVqUGRfVzlhaHI1VkxaODdGTnZwWUJaRkMwbHVXSDYtWERXOUdyZ2VPSUg4N0dGSl8zMjh4N2ZfR0hDVmJId1A5SnJ1anNNWXlRMm1QWXppenNKbk90ajJRLUdOek5FMXJ2c2FkMkhBOVgwLWpMV3hybUE5ajJJckJGZzBKTEVUTzBIVGRKV2kzeFFBemRZNmxkMU1CUHJnUWpn?oc=5",
+   "fecha": "2026-12-13T02:13:41+00:00",
+   "medio": "Atacama Noticias",
+   "id": "38f65cda233fe17f",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American refuerza plan en Los Bronces y suma asesores externos por contaminación del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWGNiLTBteXFQUVNCOEJYYmVNZl8zU09CV0x5QWNpLWdNSi0zRFZ1cVFCUnU3OXl5d1o0eF96NzI5Vy1lRGdRcDFKTlZDRE94YnNfV1Z0SEpoWks0RmFmQUItdjZxX2h3cnFsaHJoRlpicEFHN3JyUnVNMGprYkZLcWZyTkJNbkVFNXhOM0MxSDEyYlp6c294SU01aTA3aHdSZ3RKTVlxZEVpWnB4YTBrcjlhelBtVm10WkRua0Y5YTNLeHRrS2RVZ0s5TGp0eFBYalFWbHdqYVdzR3V6WHR1T2wwZjZ0TUhnbzM3a2RQUVR2VWdiMm1kYkVwbTZNekE?oc=5",
+   "fecha": "2026-12-13T01:35:26+00:00",
+   "medio": "BioBioChile",
+   "id": "4f403a2df31d671a",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American conforma grupo asesor externo y presenta plan reforzado para abordar contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNi1BelFlY3BYQkxvQ0VOWVpRdTVQMmpGNHdpNHdqVTBocHY3a3JENFFUVllyRktzLVFHbUNMQ1pJdHdOM0hzNzFOUjFBSTNhZjdSLWpIZnhuTFpYNzhOazlZWU9BckIyelN6a01YZmp5VUIyVnEwSjkzYkVHb0lxUzRLT1VMSmREcmxuVGs5RVI1NGFqaFpCdlltR09RMjV0SnE4VHFqOGRSMXVCLUJrVmNWa0xtU0xQOGRNbw?oc=5",
+   "fecha": "2026-12-12T23:43:02+00:00",
+   "medio": "Radio Agricultura",
+   "id": "e9f4e880f987dd7b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American anuncia nueva gestión en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnJtdjBhU0phMmE3U0hCRmdzMVlIcko2TEZFS3VsRklaWU02THFzXzcxMjM3QWdacFNWLWVvc3RYc1FXRkh3M1dVN2VYZFljNlc3VUtUei0wd0g1RldNbzY2MWE2SmRkOTNpMnpNMi1oMVFnS3FqMmJRdnRSa2JjZ1RjUTFNZ2xpOGpORVlTWHYzMlJWRVFIbWZseklPYTkySUlocGtCRG5RYzRKMmZ6QlhkVDRoZmRVZ0Jv?oc=5",
+   "fecha": "2026-12-12T23:35:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "45a338a42c0b282a",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Contaminación del río Mapocho: Claudio Orrego pide revisar permisos de Los Bronces y respalda acciones legales",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUUY4YjNlazFrM2tnSTB4bEhlUTZ0MEt2aWNkYV9saFVMb0JwdVJ5OGUzd1pnWkcxRklHYU80NFR3VTd5X0VfNXFLUFRaeldhWjFMSkdKWFc0TExVbk9jN1N3emxGLS1MSEJTOElDZ2VZM3VWS3BwajllT1hJc2syYjBEd1RQV3NlTU1ZaU43UG9yd21IUzVJV2xzS0hmNTFCY2l1YWh3QU9lZm11WjAzenZhc2lIeDBHaTZKSDZTenJTZEFzQThQNG5wSzdNNmhoUjJMX1gwS3c2T05UN2fSAfIBQVVfeXFMTzlwQzg5YWg0MVpXazU4SVlVUkQ5X1ZsRHpxX25aTXNJa1RaQWE0cmM2WTQ4ckRxVGpWd3V5LTRSS3NaREswSExZZ0RSSjdJbGFGUmhiaVNBbEZDMXpsYVh6aWVjbkZSTXQtTm8zdmFoVEwwTl8tTlRsTjMxdHlZWTAzZ2Y0Z3lCWkF2bWQ4clBxV2VrTDg1dUZpTEVkcVI1S2tpalV2NGY2a3RNcUFpQVZpaFhDbWZJV3NXUzdmTXdIbHBQd2VsWVA5SGk2cFBEcE5SU04zV0xKSTQzUGZRTDJDdDE0Xzg0akpDYjN6dnZDRmc?oc=5",
+   "fecha": "2026-12-12T23:11:34+00:00",
+   "medio": "ADN Radio",
+   "id": "952f9d07905fdd69",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Contaminación del Mapocho: Orrego respalda acciones legales contra Anglo American y pide revisar permisos de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEhHNUVHTnlxZ1J1RzA0ZUtHZzlnQmtTd0NGOUhWZUlTV3lBYUk2bXUwYllnLWE0a3dYYTZUSGpmcFhKRUl2Qk1YLVVUVGhHRXB1MmRTT3ZDT25xTDdGbG9Wcy1heHdFZGZiN0RKWk1lSGxZRU9fSlNIMTB1Zkg1V1p3V2xGOGhFOW9seGVQblNVaGhiMWRNZzVCajBvV2JzUTYtSDVUdXZBTTV5R0k4MXQxbDJnRG1FTXBReDQ1Mm5PbnZYX3JMLUVBWTlld2xvTzBZdnlQX1oyc3FZVGhqZ0lreTY3RUQxR3RZVzF2Y3dCa3I1TnfSAZcCQVVfeXFMTmV3QnJXMDVpai1GR1RPTGhSbnh5M19CNWZpclpDa0RqU2NtT3FHc0FfSDdEMlpndDQ2bUZDRFlXdmpYVXQxN2N6WHVCd2RRemlEZnAweWNiQ3Nkd0gwajdMeTQ5MHUyWEJ2aXo4UnR5OFE0UjVMekJJdzREOVBDUElPbXBKTHFJa1gwVVRiUkk3V25fQ0lYV1NNRmZPWUNqRTV4TG5RY2xDbTVsYnREaTJmcmpKcC1CTkR0czdzX1IzMTFHdlJsYUYwbEtZNmNNaHI4RlRrZnVaMGh2RTZNZWZVWGhYUlpTcjVxU2tLbE9KVGh2b3BrWjRhUFRHT2swWS01QnNWVDRBR21hZWpjVUdWOGZmN1N3?oc=5",
+   "fecha": "2026-12-12T21:45:38+00:00",
+   "medio": "La Tercera",
+   "id": "f3fbb72f29b285cd",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Contaminación del Mapocho: Orrego respalda acciones legales contra Anglo American y pide revisar permisos de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOekx5NW41N2tHUlZFUlRNdmpicXVnUzY1TndDNDJNUWVKWkVyX1hQT1RTSWd1YVpFdkpqa1h3ZVdWeTVtSW56VTdIN1FtU3ROYkdDMFExWVpleENWUnRMVnUyWjdWaW5VU3pPSUFIQzkyMHVlQ2J6TEtnVG0ybXBzUGFOclRBVmhsZjd3ZUZ0cjdZa05jY1o3NExZLU5oT25fTGE5NE5yOHVRWng2RnFBTFFKelA?oc=5",
+   "fecha": "2026-12-12T21:35:26+00:00",
+   "medio": "El Conquistador FM",
+   "id": "67bde1fbb136d5b9",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Gobernador Claudio Orrego exige revisar permisos ambientales de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdkRBNnlaVmtFZUw2eU1kVllxRVNpWVZiU1loVHlLZ3hkUWxjZXVhODdPMWpNNWNJZkNMZlkyM3I5Mkc3TlRUR0plelF1VlZ4RUpfRTE3Q2dDV3lpUXA2N3RQU0hLaDBwWlhiWGJKcGRTZUUtNUM1N0d2UnY1a0k1MUNXa0lTTUdVQUFuNUdqbFQ4WWdWWkpmZUtuRmdERWxWNUdKMEFSc3N6NjZ6?oc=5",
+   "fecha": "2026-12-12T20:50:21+00:00",
+   "medio": "https://estapasando.cl/",
+   "id": "bc48bdb0bcb0602e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Orrego respalda acciones legales contra Anglo American y exige al Gobierno revisar permisos ambientales de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTHpoT2JqOXlCUGY5WFJYNkthdXNBOHh0QS1ab2NBdER2UjJab0h5UkczS2g4STBmM2lhLVVIblNzVzF6NURGYmVJeXJzQ1dyVUJEbGpNcmdvbl9jQXc2U294VUhneXJGMlZvd2NHYjdGbDQ2RnFhR2xxTVFvTGRnU2ttMlpvS1Y3RHBPTVN6dGlBNS1zM3RuOW44YzBUT3JPVHFmcDFUOGV2dk9XZkx4WVRtOE5tSk82Qnp6bGRTNWEyWE41TnZTZGR0NGZ2TnQtOXRzZlE3OXEwM2J0TEQ4aUo5VlhVa3UtS1dDN0VTQnFHM0JsblhySW9Rbm5DOTIwQkFaT2J4RDAxQQ?oc=5",
+   "fecha": "2026-12-12T20:26:15+00:00",
+   "medio": "Radio Agricultura",
+   "id": "610a4facbe027ace",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces: SMA avanza hacia el cierre de la investigación sobre las responsabilidades de Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjBObjFZSmk0WDNMajc0RXJNRmI0ZW1ickxVZzd0QlNjZ0xqNHAwRmx6MVhyVHRLLWtUYlpYVUJ1R09hbVZsX08xZ0p0R3ZoeDYxOUEzbDZrVGVXUnVKbzd4MEVycjU2NVhKR3l2cHJzQlhHZzZ3S0MyYlFtM2tOVmp2TFRBTDRKbWNwdUR3d242Q3BNX0xhdVJqTjlkdmlvTGNTR2Y4Q05HTzd0dkVlc19fWkNSZkRDLXloa19ma0xVaFJaSXc?oc=5",
+   "fecha": "2026-12-12T19:42:23+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "22d471846e76c69f",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces: Fiscalía abre investigación penal por la contaminación del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHZYYnNHNnpfdk9CVGhQbXlGVl80OGZjdDJvWF9lOEIta09YOU1HR2taMlhueFc0aDVfWWlsTE9ySXNPaXBFaHYtUzNiOGU0U3VBckF3RGF2QWxvM2l4d0hNaUtqdDdfUm9laUg0ajhZUnJHYzRXQ1ZpRUtWR2tZUUFSR1JrWUlEUGJKcGhmekFsSWNKbURHcTlLallYZ084ZFUwSHVySF83bkpQTDROeHIzT0pvRHRyQVE?oc=5",
+   "fecha": "2026-12-12T18:07:34+00:00",
+   "medio": "El Clarin de Chile",
+   "id": "73fcec30418dc969",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA citó a Anglo American para que entregue antecedentes de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWVV5dkZJMngtNjl2cVJWUkEwNkFjZFJyNUpXVlFwNjBsQ251enRNazlEazVndlEwZkRILU5lVERqYnMwR0o5enF3QVhCMFAtS2VWSlk5YTNoRGRkNS1rdTdQSDl5R1FVa3Mybkpxb2pZMDg4S2Y0dlNRNmMtRkExbzBNOU11VGJwNS1tSExnbEFOYklsemlSZEZJWDFMclR0V2NRSXZVOXBfMEZHNTVuQUJkcGVpM3VrV092am5YdGlCbi0zVzV6WmZiamJhQWxKY1RxS3VZbU9vQWpWcjNqQzd3SmU4dkk4SUtBcDdyWdIBjAFBVV95cUxOMkU4R3Z6ZDZYeVNSaU9pb0lzVUlyb2huYjRsRnR5T2FEN05UU1dJai1qT1pZcjJVcGM3QmwxX0RYcHlkYUlMMUlNOVdROEw1VXNubXAzbkptRzZNNWtRbk1lT2Z0VExoWDduQkdaX3JtdG4wdlRZNHh2a0RyUzA0NXFLTnFlNXNIcnA2bA?oc=5",
+   "fecha": "2026-12-12T17:17:00+00:00",
+   "medio": "Cooperativa",
+   "id": "79cef9ae660ffc1e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Por contaminación a la cuenca del Mapocho: Vitacura, Las Condes y Lo Barnechea evalúan acciones legales contra Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYzViNE1ncGtwNmdYaGU1cGFqX25DcVdVZ1pfaXVYbzFrZEhKeGtpQlg4dWlIMURoSnlBUGtaNm1aRW9McWZYNzR5WndiYzFQTkpVbUpPLTgxTTdOaGpKNHQ4Nm9GMXBUNFJHUDFSRzZ2WW92SzJ4cUdrMm10S3FFaWNwNHM4YjV6WEk2TnRXTkdETzFsdzRfNU04ZmsyTFozanQ3M2VqYVk5YUg5M3Z1U3FnZjFZdnRrZ0RnbUk0dDlLV3VBRTlzckdocFhJR1XSAdQBQVVfeXFMT1owU003TVdUelZwRnBOeUhfY0VjZ2s2cXhEeDFoU0IwRjJqN3ctLThSNjdfUGNadl9DbHJvYlZSZTBRVEdxU0dkTmQ5SVFmQnlkbnhnaGZwaEg2VEZraTlvTnh0UkREamh3TzA4NWpkakdBUmxRVWRLSEFiXzhCX2FsQ05RczBpODJpVGNjc1YzZ3Jxdjg5aGNOZjlLemFfa1R4ZjdDcEJMbmFDSDVpaHlfWUZZMHlxa21YR3ZUN1Q2R3AzRkk2d1Q5UGlKOERpNE1Ya2w?oc=5",
+   "fecha": "2026-12-12T16:59:16+00:00",
+   "medio": "24horas",
+   "id": "008ba517582123c6",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Contingencia en Los Bronces: SMA tomó declaración a tres ejecutivos de Anglo American y refuerza monitoreo en terreno por lluvias",
+   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONHJSSnc0Q042Y29CM2VCSGw3YnNkaXVJM0h3UXFrQWdSQmVmNkxSb3RLdEQzU01kOThPRWNCQS1ySlJIZEZma0Z1R0hqMEdRVjJLLWlvOXU1M0dJSVVRbmtVcDl3QW1qemlJLXluSmFIV2JYOF81bXJoX0FGbGt6eGxtQnBIVmNwR09sYi0wemk3YjVpQVRYYWRVTWFsN2piUjhhZHdZSGI3aWFaM0FpOTR6b3UxV2ZXWnE5UjEyTk1NV0NNS1VsdFd2R1ptcTk3N3BFZkRTcWZmNDNVSTJBT0l4Y3BCd053Wm9YUEdOYlo?oc=5",
+   "fecha": "2026-12-12T16:07:39+00:00",
+   "medio": "CNN Chile",
+   "id": "adcaa3c2251ee76c",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Contaminación del río Mapocho: vecinos de la cuenca denuncian a Anglo American ante la SMA y solicitan suspender instalaciones de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNR1I0YS1OSkpwal9FWG1jWnZxOVg4eEs5bjF5X3JiOUtvUTZRXzdhV0ZicmJ3X1FRTW5oWHlXWGVhTEU3M2NXaFpRM2Y1QnpiT3hwZkZicjhMYkFGUzZrd2p1MWJRY2FTcUFGZ3YyblJUUy1TQ29hWXcxQWJ1UHgzZ2lhNnV5cC1JWlRxcXF5c21IUUk1RmVBczdGZ3BDZXRVNXpyZjAya3BMS0ZUY0xGSG5WOUxFVTc4emNwa0NFUEZaTzRpQm1ZYmFQdWdtdEN3NTZaMXNwWThJTW9vdlhtWjh0bkZwM2d0ckRJdXdOejg0a2JlMlZmS3JTdDZnN0JEbHNSdw?oc=5",
+   "fecha": "2026-12-12T15:10:07+00:00",
+   "medio": "G5noticias",
+   "id": "f55b841d8a673e64",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Contaminación del río Mapocho: SMA vuelve a citar a declarar a tres ejecutivos de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazF5aUhZMEFJWnh2Vmw0VkR1SVpuZnI3ZWkwSjZhaUNSM0xncFhldktTb0RQT0tMRi1HR2NOeWNTTGp0N3M2V2VEQThOQ2xBQU84a1lJam4wc0hONUtJOG5tUkhFeTYxYlAwc2pJVW1oT1U2YlpseHhkdjVNTzhybTc1MXVMeTI4?oc=5",
+   "fecha": "2026-12-12T12:43:45+00:00",
+   "medio": "El Diario Santiago",
+   "id": "ebe56e94fbea3812",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces: denuncian a Anglo American ante la SMA por vertimientos en el río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM3JWUno3b09aVGxQel9pVENvY2ttVzhELV9fWlIwV2NJSlB6STdsV1ZhUEMzeGFDa0pIdlZRdkxZS1ZHWjhabE1sWnVvYllta2VpSkFCdUZfOE5FcVZ2VC0xdEZnWWRlcXJLWWwwSEtGSm5BUUlNVERlem1MT201WTV4OA?oc=5",
+   "fecha": "2026-12-12T03:16:32+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "c87a974892a7fa90",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Diputada Schonhaut exige a Anglo American transparentar protocolos en Los Bronces ante nuevo sistema frontal y eleva a seis los organismos oficiados",
+   "enlace": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNTU05SjBDUld3Y095VkV0SkQzWlVpcXdpSFRVOXkwQTdEd3VoSDVmai0yWVZHbUFublVLaXFMNDZZaFVNSnZJUlQtYXh6NzNCa2N0eGlVS2lZeFlVQzhFTXVZVDFuUFFsa3cwTFhpeExsOEdyT3o0U0xhSWpQVDJsZzRBR3FYUGNPbXd0QUxqc3FDWGljZ0c3WFFZX3dUWHAyRHllallwSERxZWoyZUxpOWdZbl9kOWNJWGVfRnpTQ19vMDRvbjFYb2NVczlwNU9jVVpwM3ViYURLb1BhV21vb1E4NzRETU5nUTMwVjNtTjFaQnNqYTdRNjNDcFgzaTR5YzRMVVFhUkN1b2UtSWNJ?oc=5",
+   "fecha": "2026-12-12T01:04:35+00:00",
+   "medio": "G5noticias",
+   "id": "68a4ed84995f678f",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Denuncian a Anglo American por vertimientos en Los Bronces; enfrenta fiscalización y posible pena de cárcel",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZksxOXA1b01HUmt5ci1UazBPLTdUd1lVUTU4b1BBUHA5bXh5TWw4LXN5dFlobl9MS3ZWdVlSZ1lRS1lZS1ByN2RGRHlEanpTTWkxcEtldWZwWGhSbE9EVVFvYm1vM3U3QlNKTS10S3FnYzFmaDRnOEctTkZqcEZObExpRHp1ZHNmWDBZSnhUZ0VoMTVENXNOZHhCT09ZZFl6Y29YNmYzZXR1anV2TnRzUnpGQXZnX0xHemNWd3VKajhfc0VOaUt2RVRKY24tSW0xaHU1cw?oc=5",
+   "fecha": "2026-12-12T00:17:11+00:00",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "id": "b22f2b46abac2717",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American enfrenta denuncia, fiscalización y posible cárcel por vertimientos en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORm5yVG5OVVEwT1phNmdVUkZDaE1IQ3dzQ1Q1WkNMSC1LdXBuVk4xMjNSbjZIZFMtNUV1OFl1Y2VhWkgyV2FvMHJ0cDBGbFE1QzA2M19heEZ6bFhXQ24tLU4xYjZJWDdMMzZSNEkzbXZZZzdDU28xUnRpY3RpM1pZY0xOYV9YWkxBQ0t3YTVUWGJwN3ZNSXFyLUNVLU90SEs4SUx2TVd0RHk2blF3aHlfeG5hMXFUSVAwQUFtM3pUbk93bDZYVHRzUllxc3hhOG90ZHRUck42Ny1TOFpRZkhaTV9laEJCUDJMSTJwUmlNZVhhVXE1bk80RV9JeDRwTmp5TUNvVGV3cjhkZw?oc=5",
+   "fecha": "2026-12-11T23:39:51+00:00",
+   "medio": "BioBioChile",
+   "id": "b52d642d8a68c6e5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Nuevos antecedentes por derrame en Los Bronces: SMA cita a declarar nuevamente a tres ejecutivos de Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcVlSNVJMX0dWWHozQ1AwSEx0Y25mQ1VJMjBTLThEbXNXOGt0bFdpN0pJZC01bjNZVThLWFRaWHliTmhHWDBxV0huRHpqQzgwUmZkU0l4dFVQSGFEQlFXYktzY1RkaFE4RFRHNV9BUGZEdjVyYU1ZZmwzNDJqTUhtbndrMXVqamYwcFprSUlrVG8xeVMzZjdmUFRBYzhsSUxWSXJHVm1TVFRfTG9BXy1tZ0ExWUQwUWRJNE1XRTlockdUOWVsMUVRZC1sMmJUSmpzaE52UDF1YnNKVjBBQjZBV0pLb9IB9wFBVV95cUxQR1lpYm5SMUxMU21IZ2xSQk5URmQwWl9GbVB3VGpHWVNLVEdxVk1FRk1BSUVZb1lJaHNuNWVQVWVpUlV2elNEVklVZjgtcEx0cDhmWlhXYmhsQVhFR19Db0U2UTBvNXRFNnl4b1RpRnoyaE85eUR6a1NERzZRU0lyak5keFZfbmdtS3BSam5QVHVJMFdWNEVmSV95VVc4dnp4cm5YZVlJdE9ENkRZWGk3bG04SWtGTUx0bFI3c1Z1eE45WDZmOXo5YXFmUnR2X010R01vdUwtY21XVXNpZjlMaTJHZkxpN2l4SVAta2V1VVFLcGladURj?oc=5",
+   "fecha": "2026-12-11T22:33:58+00:00",
+   "medio": "ADN Radio",
+   "id": "6e168b9082fb8b94",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Contaminación del Mapocho: SMA cita nuevamente a declarar a tres ejecutivos de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdWRIREZQR1lCN2tvY0FPM1F0ek1LTjh4SVVFVVMxY09jMXR4bF9YTkdyTWxEejFEXzJjWnBZTU5Oa0tlQkdGV1Vqbnh3dVVGS0lObmdhYWVQcXVJclJpVV94d1E3QXFBb1MwV2RPR042eDByMTJiWTBxWWZTbnl4SEt6ZnN1V2lDRmpyc1hEVjFyRXQydmI0UnJSVE8tRFN3UDE1Nkl5aFVxREQ1ZzZacXJ4TS1PUU1ESG5HYUgyZXh0Vk9zdVU4RjNya0p3WlBGZWVCZmI1TXFUZw?oc=5",
+   "fecha": "2026-12-11T22:21:52+00:00",
+   "medio": "El Mostrador",
+   "id": "1b5350a4ddefc5ee",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Investigación a Anglo American por Los Bronces sigue abierta",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX04tZ3J1QjYtQjAyc012TThHbGZCNnZhdWpBSTZ1dlkzQTk5Vmllc2pJa21Db2J1aDBkaVNvVVRvOWZRLTZOeW0zcDBxeDJhTVpadkZ0MHlxem5CaVdGVmNrS1F1QWZoSUFtVVJlOW44SzRwYlMwWjZKQkFMZUtWZElGLWI5eHAxZV9F?oc=5",
+   "fecha": "2026-12-11T22:20:30+00:00",
+   "medio": "veredictum.cl",
+   "id": "275d895d652d6c07",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Contaminación en el río Mapocho: organizaciones y vecinos piden suspender instalaciones de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUVlYLTEyOHVxa2tjRDFQSHJMQTU4ZjJKTlV0SkpnRktzalZuMEkwXy1icWM5ZF91amdfMDdObkxReDB6Vzl0Vm1zS2dyckhRTnFOZTcxSFdoa1lOLUlYbk1tNmNpMVE2QTZVa1N1dWhBdFJ2Ujd1YzZJRm1nbXU1bW5MSDFORFItTlB0LXhiOVlpd1g2RlpBY2NITkdUY0VYLUpsWFFPTkprQkZxenFZVnRqTlFweTRSOVM0VVVmME9EN1RVaGlzT2lpRXg0aWVldU9z?oc=5",
+   "fecha": "2026-12-11T21:42:18+00:00",
+   "medio": "Universidad de Chile",
+   "id": "323a3f4234a99985",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Contaminación del río Mapocho: vecinos denuncian a Anglo American ante la SMA y solicitan suspender instalaciones de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQl9vc1ljVDl2TzltY0JGWVI2YXJJRFZ6Um51RWxUWFZnbDlVMnEyRGktc0R5ZE9qVzdZb0NZYzZ1dDQtMDBQWW5RRldaQThWMUVnR0xUdXRJSjZsTGNreGhBS05SZXIzc1EzLUNNUUs3akxzZy1uMVFneS1lR1VZZWtfNUZpTENMS2lmOWtoYkgzb1lRVFBORWV1U29UMm5yTGlHVUppY1ptd2o1SE81SERSOTMybm9MRUZ4ZHYwbzlTVFVWc1l3LTEyMTN1dkRRbUM5QkV2OXVSUm1jTHE2REhOeklLT3paT2lwY1drQ0sxV2FvaFpj?oc=5",
+   "fecha": "2026-12-11T18:32:51+00:00",
+   "medio": "The Clinic",
+   "id": "c63cc63dd4873670",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces enfrenta un nuevo riesgo por las lluvias y el deshielo: SMA intensifica fiscalización y Anglo American construye cuatro diques",
+   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZWxWMEx1TEJpVGRsOVZHUFFlam5HM2VwX3JWZDNacFJWLXJmWU1BdkEzMXpMaWFKeW9sVklSSUN1b1c4YjVEZWVIcDBuMzR4YnVfNGl0Y2tGRUVrWmc2T0E0XzUyb3l1T01KVXZOeE5kajcwYWRwYnRITkxMekdTTVdIdVRhQWtnQkgydkliTFJkVHd6SXpBNC1IS005Z3oyMFh4b29oaXU2akZYR21IeGYxN3ZfRGE4bFVvd3A5NzJkcjE4NEtSbGRFYlE5VmNvZHh0N3FybDJyS0dTSl9UbWdWUmhTbVV4SWZGd2ZtWktTdw?oc=5",
+   "fecha": "2026-12-11T16:23:49+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "135a87cabf6e782e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces implementa medidas adicionales ante condiciones meteorológicas previstas para este fin de semana",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZEFVTnUxWHhrSzJPYmlPR0ppQndOY1RNa1UxRmg4ZlRSbktBRWpYYUhMWnhBRGxnTXhvMXBjRnp6RnhWSWY5dlB2OGZiM3RENlNQcmZVeGwteENZU2JleW5pY05MSlBlc0oyMERYV0JiZm5seGxjT0o1d1JyYUlCcUkxcnMtT01rS21WS2Y0dnk1akR2cWVPV2EyNkVJRzAzTVA2bEMxWmhUWGEycVYyRWNPUFJNMTI4T0t4MlZkNFN3Xzg2R0xsWVo3MGpyUQ?oc=5",
+   "fecha": "2026-12-10T23:30:51+00:00",
+   "medio": "Portal Innova",
+   "id": "fd3a76ddb24aa963",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Contaminación del Mapocho con metales en 2025 quedó sin investigar: Informe de DGA apuntaba a Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQURCSWZOYjNsZFdKNF9pVUt5RUNTZlY3THl0dFlQZGZMN0RhNVR0TmllQlBQbnljWGdZa0VMLTdRdkVFV3hxaXdYclo4RXFXbHdGR3BURnRkWTlJZUEweEh5NGhCeEYzTFFmTVpjUWUxWUhXekNEVzVTRU5vR2lpNDJ0Z3Zjb1VyU3NrdEVENEZoc0RYS0lqbE15Vk5lQ241cjREY0tXS29QZlF5RWJZUTNpd3FGUElXMHhQQzdlSHFjRnFDYUdMSDBYOFozZmFrbGRQNQ?oc=5",
+   "fecha": "2026-12-10T08:20:00+00:00",
+   "medio": "El Desconcierto",
+   "id": "18b6c3b4fc2e6515",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Descargas de Los Bronces en el Mapocho: SMA confirma el fin de los vertimientos, pero seis plantas de agua potable de Santiago siguen detenidas",
+   "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWpyM2U0eElZMExnd1ZxMkJPRnJ0RGNLWFJQSF9JM1BSR1lCMmFaNTB0VzlRWjUtOHhCcFpjaUFPRTZqYWMwUUJsM0Rrb2FmRUxUbzJnYzlKTUtNM2dZSVg2UEVhR1MtNjNyejdOWDF4SnpGOUpUaFZ0VzMxM0pYeFZIVTdscmdfMkxzTDNycW8?oc=5",
+   "fecha": "2026-12-09T22:10:00+00:00",
+   "medio": "Austerra Society",
+   "id": "024f58a27c462e2c",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "DF al Cierre | SMA dicta medidas urgentes a Anglo American por Los Bronces y Microsoft llama a regular la IA",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXVFMTM0NHJwblRBMXlxM3gxM0VMUFh4Nm5NSVZHSi1xaHhoNzM3eWFPSnFuY2JxWFc4LTJ3U1g4TzNtWmMtVGdNajZhOUxEOFpYSU1TWGRNcC14MTZiNEVmeFlMUjlCOW5MZVFDWnFMelpQZjgwNFBaZ0M4SUxsS2FjZnJIakJJVFBIY1pER3hvNWFkWFczc1ZoY0wyY1ROSXVGREk2QnFGOVdj?oc=5",
+   "fecha": "2026-12-09T20:00:00+00:00",
+   "medio": "Diario Financiero",
+   "id": "495b4581ef9baefb",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Qué pasó con las descargas de la mina Los Bronces en el afluente del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMkI1Z1ZnWDNXMWR2LVUzekNsWlV3RFRGa0lsWDVOQXJWS3JlR1VKekhvdWRZR3VOUVI4eEFvcmFySHAtdjdIN1dfQVlKZVVQcHRhNGZuLS1HTDcyOVJfQUpUT0lBUmtIVVNfejQ0M1ZCazBEVkdQOTJTTlY2UGRkbFlkdERMUEU0a0dJcWM3ZUo5NVM1NEZWWF95eTIzVnVaVnZVMnVPY3B3bXFBN0VVRUFPMEYtMnRLOGhTQVRKczU0QkxEcGF3?oc=5",
+   "fecha": "2026-12-09T15:42:54+00:00",
+   "medio": "Mala Espina",
+   "id": "57ed81052e529df7",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Refuerzan fiscalización sobre operación Los Bronces tras detección de manganeso en el río Mapocho; suministro de agua potable se mantiene garantizado",
+   "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUkpKTksxaFExa19keER5UDFXaUhGWmJ1SDE3T0trdlV2Y1FpMlZPSzJ1WnF3MXRFb2ZhVGY4ZXN3T1JnQzBuNC01Z21QbkF1LVZGaTJfcnBYRDMyVVhJVXNaOG5pajV2SVJBdVgyR3NHaVRUYmYya1FJVkV0YXpNSnRVaW9HSi00NE5LdGh4aUFzd2tlY0VQSTRnX3o2ZlNsQUZzVllmZkQ5X0JmaVdNRUE3LWs5a21TZC1sU2c5ZUNEY1ZEQi1yQmY3UG5jYjNXVGtDTVpHTEtzZGJibHBtYm9ra2l3ZkxYbkhDX1JXamF3WFl2RXJESFVEYVhTZzNo?oc=5",
+   "fecha": "2026-12-09T12:47:56+00:00",
+   "medio": "laconexion.cl",
+   "id": "d6d972613be9364e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Contingencia en Los Bronces: SMA confirma el cese de las descargas",
+   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ01iTkQ5YThKSXllUTNsUlVoTzROMEJYWmxLVUZiVUVZVTBoSlI4Wm90bThFaWlvelNMam94V3Ywel9jRnBxaE9hWFNBSHpkTVAzeVFJaFhYYURiaVJVMTNVWm9Xdnh5YnoxNzN1WmhDRlNaTFpCTnlyMlZjclVrVkZLZVB6V21WMTB3cFRpNmZNQ00?oc=5",
+   "fecha": "2026-12-09T11:25:21+00:00",
+   "medio": "La Discusión",
+   "id": "28c709aa10a83d67",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American reporta mejoras en los indicadores de calidad del agua del río Mapocho tras contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOblJmSmVCNmxQeGRjOUpxWmRad0tVRGZERC1qRDBrb0ZOWGdWVUp4enRSZENDWC1IU3JnS1VDRGgwUllNQnJ6UTZmYllxT1UzNmZoV3BlSEtkWkdpSThOMzkwaWNSaUFUNEcxaVJVcWg5M0IzZjJDM3JJX0R0TlhocUEzY0FsTTM1Nk9ibTlSeF9qRFRUUkljb2dJMDgzMTVERlZ5cjRMak9JRHV2MXJtbXlGak5LLWwwVWpQX3JTWEF3WVFkWHVfZUlyQnNhbGVxejVFOVFRRTZOY1p0ZnNULUtOb3Rmd1dQYkJneS13?oc=5",
+   "fecha": "2026-12-09T11:21:42+00:00",
+   "medio": "Portal Minero",
+   "id": "c03c6012c0f9e531",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces llega a descarga cero y SMA le exige dos planes",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYjJmY2NXVHRCUGdWdzVZcVJlLXNqSGtBMTA1WWk4bXZURHRWOFY2dnJ6Vk5YODU4aHJCZUhRTHpYU3V0VjZZTFpTX01qcjhfcnB1MzE2cVBwNW1CU3J5cHlTV0RmcFE3dC1TcEFPd3JCckdyYVNXM0hwOXBWRzE5YXNYVFNFQkRVeDUwdG5SYm9Zdw?oc=5",
+   "fecha": "2026-12-09T03:54:03+00:00",
+   "medio": "Chile País Minero",
+   "id": "06b757c85174a107",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces: Gobierno afirmó que cesaron las descargas en estero y asegura que no habrá cortes de agua",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONkJLSmttX29fU2UtdTRxcDN0VTlnZVFLeks5MUxBUlRFZ1g3a3pWS2pFT3pGMnM2cS1QUWltZHE4VkZ2WUxFSG9IZ0wtYS1SMG5qRlN1a0xQTWZrSWVISUxHQl9DU3RvVGpTSkJvY0QzMTRDM1RzTjhQcFFRMEFUZFBKdjhDUDVBcUJBLWNzYkxlUEszak5OSlhvWGdFSEVyY0lJS2NLSnQxRGdVNjVYTUpQZ01lRXJkWFE?oc=5",
+   "fecha": "2026-12-09T00:51:44+00:00",
+   "medio": "SoyChile.cl",
+   "id": "9f7967e4b9164136",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American reporta mejora en calidad del agua del río Mapocho tras contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdkRUYlRBdE9USlhTaVB1dG9tcXpOUDBULVROcEw2S1hZVjRPNXVIYW1ETmlmRkxRRVhWRHEzSENWNUZuUHhqR1FNNXpXaXExLUpYUGlrMzNBeGFmamV1enJ3dVpsYWU3UzZJdTJreUhxM2lPR3paUlFJek5zRjhlbDdSV3hhbUNrU3k2RWRMeXktYTJPUWp4VmVwcXRFQlA2aXhLdG5ibS1fYzNGcWpTVnU3dHdqU2w0UkE?oc=5",
+   "fecha": "2026-12-08T23:44:01+00:00",
+   "medio": "Radio Agricultura",
+   "id": "506f66b542a146f8",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Alerta ambiental y de agua en Chile: cómo un rebalse ácido en la mina Los Bronces puso en jaque el abastecimiento del este de Santiago",
+   "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zdXJYQlRxeUF2NlgyVzVsTXBpd09sZG41NW5WeEhXeTB4TFdlYjF6RnFxdVZnMFVxY2hDSGlSRmt2MHFrb3JidW1yN0lCZFJxaUpFVE5R?oc=5",
+   "fecha": "2026-12-08T22:15:22+00:00",
+   "medio": "olca.cl",
+   "id": "16e327c034a07408",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Superintendencia del Medio Ambiente confirma cese total de descargas de Los Bronces al río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1Q0Rl96S3lRb1drNDdYQldSVzh0SV9rRnRyOHNhRmFXUGVrSE94eDlBNzA0cDJoM0NrNWM1RFpoRERfdGxLQVJFYk5fak1UMWdQOUh6NkJtcUNrU1VadXo1R2pXbjRaVDZxV2NLUzFVWXh5ek9kOWQwcElMN0xxOUpoSFFaTm9NckYwWFJ1VDdPN0xZUFU4LXAxcWJYUHdQc2RQNExxTmYzQzlac2ZSOA?oc=5",
+   "fecha": "2026-12-08T22:10:00+00:00",
+   "medio": "Puranoticia.cl",
+   "id": "7d639cc4311fc7cd",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA confirma el fin de las descargas de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNDYwZFg4V255bGhLVUlPLV9OdW9iMlZsQUE4VWc3Z3Yta1VEUXVkdmQ3X090THgwb2Vfb3g5NUg1bS1FTVdtWGw0WWN0ZDVZWjItaENZNUlUVGtMYVdvQ1RjSXJUMkFiVE9SXzI3NHRUdjdOb2JLRENmd2FEeWEyM2FLbmdPWlFVZ3lqeFhKSDlRUQ?oc=5",
+   "fecha": "2026-12-08T21:41:37+00:00",
+   "medio": "El Periodista",
+   "id": "af26b930791510d6",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA confirma el fin de las descargas de Los Bronces al estero San Francisco",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa2l0LUN2NnhScUt0b3BSV08waTBhNU4zUHY4VlF4WHlSdW83VE9YbUMyamlhZnVfT3FtZFFBZ201dGVTZWliQTk0OEpQSlk4Rm1QRndMblJxc3NQWG5oY1VMOE1NNHBhcnRYVFRsRnRWZ0swOG9TT1dDdXg3YzA5NG11ck5JM0JIWkpleUt5WkpLSzNu?oc=5",
+   "fecha": "2026-12-08T21:13:05+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "f5a063ea54e8af60",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces: SMA confirma cese de descarga en río San Francisco y Codina descarta “riesgo de racionamiento”",
+   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZEpPZHRsMEdNZzJTSnlmbkpuTC1JeVhnaWwtNDRnRnNCeDNiM2JPdmVFM3BHeTg4ZTBKbnlXWjhRY1k3SllaS2x2a2hWVTUtcU5DMDRkQzR2SDBGd1JDV3M2MjlaZy1mT1ZTdExmZERrcHNhbGpkdWV5OVo4V0RQbWRYc3hiU0d2MmhRSk5QTEZyVEdwcENrenZXSGcxLWhBVWVGRzBlZ3VIeDVvLUNaSFZEaVBNMmlRQXNHcUFiRXRoTVdfS1pGS0ljMExINmI3Wi10MXIwRjE2ZUN6SmdYbGE4TGRUZ05sU1pSN0dGdS1BR3MzbjlZ?oc=5",
+   "fecha": "2026-12-08T20:53:36+00:00",
+   "medio": "El Dínamo",
+   "id": "307f3816413133d9",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces: Delegado presidencial descarta racionamiento de agua tras contaminación del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSS1PTlpVcFRaVnFCd092SjlOb1o5MTZydVc4RXJsN2hzVnZrdFlMemY3bEd2YVB0YmtONzdpZUJqQWJzTnZOUU5NMUdpTWNkTXRVZ0syYzVlaHYtYk1sRmhaOWJzNkYxc0JMM1JMZkxlNUplcFFzMVRaOVI5bm5LTDJWajhWdXM5di1JcEZEOEZEcUVWU21oem9XbXFsUDlDQVNhX1Bua1RCamFNWHE1MmlleWtsVGRYNWprQ0d0Y0FnRFZQMVFqc2lIYnNBLTZY0gHkAUFVX3lxTE9XYlJ3OV9idTJQemUwRWtRYl82YXB2clpIOVAzS3EtcU9VeHNNSnM0ai1VZGsxeGVNaElIbEZJdjFwdm4xdFBCNHB4ZmRDMmd6cmtvb1ItcE1TVnpuOVR2LTZBc0k5N0xvVVJCNXBlbUxqa3QwaGZvRTRBVlZHdGxQcFpPUWREeW9BcVk3aUNnYkVUSU9aNHp0bEE4LUxkODg5N1VzRm1QX1RKMDZBWWNac2RFOUJSVFA2bFVZX0pwRlpubTNwRW8zVmppSi00V2x5aXdUNHU5YXZJSzVqMFBLd29rOQ?oc=5",
+   "fecha": "2026-12-08T20:28:36+00:00",
+   "medio": "ADN Radio",
+   "id": "b18376c34c329426",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Contingencia en Los Bronces: SMA dicta nuevas medidas a Anglo American y mantiene investigación",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdzB3TW83aFUwUVBuV3JGV25UcTRWV3lRbE01OFE2UzZFOTRuZmhPWGt1dE1LeWNFQXFKbG5UYnZjdUhRMk94RVpfay1tOFpvcDZSZGtBTmNIR0V3LXpmUWZxY2lWUzFtLWFMRzhJNERWZWh3bGkxcW1XYXBLTTdPbGZ5VnpsdDYxSEN0cVZ5NVZZNTFfTmFuQmotWGpTZ3Rob1BZUVViRzlWVWx3cWN3ZXB3LTdsMHJjaHFqN0dCdzkwMzBh0gHKAUFVX3lxTE9saW9razUwNDhPcDZ6WFRzT29BWGFGMlQ2WW1jUkZRUkVQVVAzaV92RmhHZUhpU1dmZEJkcjF4eVBINm9RZkJlQWVOOXctY05lbHZ6ZUJ1X05SdGdOTWszOWRzX1BSTUVsTmJSMTFHS0NScXNfRjBkbnEwaWdVSEkzbmN6LTliQmlNZkZNdkZIUTI2N1hqMHhyRklJbG04OTJZMnA2UVlIeG5yTUFXUzFfV2NTWlVxaGFCeHR1bWpuamVVR29BVDZLUlE?oc=5",
+   "fecha": "2026-12-08T19:20:00+00:00",
+   "medio": "24horas",
+   "id": "aa8a4bbdd8141358",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Emergencia en Los Bronces: SMA confirma detención de descargas y mejoras en niveles de manganeso",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPempGczlEY3RWSU1vZGJmM3FFNUt5b21GYUwxQkJyM1RrUGYtTWtxZ0RENkFEeFN4T0xWbkhBal91Wm5SN3o3TGFvbXFYdlhoZDF0allDbGNDTFpWYjhkNTNFVHIxSWd4ekt3OU9LZXhjVzJ0TUZsVEIxWENCajVDZzdKeDZDU1k1Q3pycldPeUpFTXVIWC00dTViN2M1VVJ1VFBrbnRBa0lndGl0TUI1M0g1aXBKaG5RQUhvZGN0bTBlN0VfQk5sclRCelFSWWtvdVpmaFF4anU?oc=5",
+   "fecha": "2026-12-08T18:31:07+00:00",
+   "medio": "Chilevisión",
+   "id": "f87527d270fbd0c6",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA constató cese de descargas de Los Bronces a estero San Francisco",
+   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY2dsTlhadjhMclQwWGdlcHoyX21VeFVsZmZYenhXaW5RZ1hqOGdDTU9PSFVVdUhGcFd5RHNxdHgzUVBXaXNtNmtLejNudHdVbi15WDFpSmVoVW9oX2JwaFRoWURUd2VZVWM0eDlDdnRjd282ODZtWG01SjFyM3hmc3AzaGpteVEyTFpHMFgtOU1QZHpEUzBNaGVnR09VRDl0OE13cnJ6MWIyWUF1RF8yMDBWSG41UXE2SkktX205NlhPSEJvcWNMeXhQS2d6dmJYVEtRLVZZVmEyWGdOc3pJMl8yaHpWM0hIcm9B0gGMAUFVX3lxTE5Wc1lxMExzN2Q2Zjl0VTRPdkxha2xPMjN1ZGcyVmkwNUZFaUVfX2pkZkNMOXgtQ3FwMGpMazdINkJFTEpLZTl2Z1ZhOEpucWVuam43dnJzS2pCcE43eVZ4R0ZrSW1MX21LUWZkV1hDQ0pEXzJBbGpvaDJ0dEFIempMd1BaM2lQOGhpaHlU?oc=5",
+   "fecha": "2026-12-08T18:23:00+00:00",
+   "medio": "Cooperativa",
+   "id": "acc7672d78e2cafb",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Mina de cobre Los Bronces detiene descargas al Río Mapocho, pero regulador ve \"posible incumplimiento\"",
+   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZlhEczJKYlFCMXoySzdQTzA5RWpHNTJTVmgxUzNDUDlMaGRhR1dKMmh4RG03TFFRVkNmakxQTmh0V0RWZ0RNeGVIVmJMRENxVl96THV4a3d0cmpGaHBRUkUwbDBpZXFNVXVkYmpWX25DTlR5cU5GLTN1bGdaZ0ROeUN6YjFuMXdKTnJ4M2tCT1BYYVFzM2ZqamlfY2JDbFF6QjQ5ZElRUVNLUDVza053TWlxanZrVlNfMENwTzJlUU8tSDlNYmttanpmSVVBdURYdzFHRTF0MU81eUE?oc=5",
+   "fecha": "2026-12-08T17:59:25+00:00",
+   "medio": "BNamericas",
+   "id": "719c7b78892d6dae",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA confirma cese de descargas de Los Bronces al San Fco.: captación del Mapocho suspendida",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSEc4MzE4Zk1yazF6aVJVbzljM3d2VVAwamNqdU92bHAzZ0xPeGxHY1hXSGRreHVtNVhMOGdoRmNxRHZhMlhwbUdaRUJjMi1zY3RQX3ktR3hDMDhWVXctdDZPakhqTWhHdmk3SDBvZVd0djdjQW92SUlKRXFtSy1lWUxKR2RpRTZyXzFXNk1qMm5iVHU0cS03VHVXbnIzM2U2LVgxY1JHVHQ1c1hWR3FfT0tybXJpNHM?oc=5",
+   "fecha": "2026-12-08T17:31:00+00:00",
+   "medio": "Nuevo Poder",
+   "id": "502e4c7dffec00bc",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA confirma que cesó descarga en río San Francisco y mantiene fiscalizaciones en Los Bronces “por si existe alguna eventualidad”",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcHplX2hURm5jalgxUENIQTh5S1NBMlNkdU1GeVNob3FtQmI0cHFGc1Fmd21ad1dsUkVhWnluTmk3T3ZxSDVPWS1sdUw0ZllBckdSeTlxQ0JDSlMyLXc4aFA2eEl2OWNBN21Pa1Y1MThraTJoaUw0eHZHeTRHR1Z2dU9lR3VoUVQ5WWY0RV9QUzg5YVg3WUlMRXQ2Q281V0ZNU1NNWWM5WDhfRVpJWFpKaHUxQTRlaDR1WnJnemR4dWYtNlo2X1JNUWhrS1FUaGFpZTZ6bEpqZXhyTW5waGZsaTVLeDZUY0hoNTJvT0pGMA?oc=5",
+   "fecha": "2026-12-08T16:26:10+00:00",
+   "medio": "CNN Chile",
+   "id": "0de1a8bb7fde68c2",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Superintendencia del Medio Ambiente asegura que Los Bronces detuvo su descarga de aguas contaminadas al río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZmx5MDVnQUY0VjNVckNFb0pUZ2MzOERnbDFxcThpRHl6QXVOdjdyZWhRN0VhV2RKYVBhd05NdE5ZNHlyZVdzUldkX0F1UW9fSlBYZWZqYzlIVjc3WmJjNEJVRDBMeGtUaFZIWng2cEg2YnZneFRMZF9oS1FSSG5mZGFUdkZONU4wdk9XX29EZE1EaVoyUGdzQUFSRTJhcHBDXzJSNHpUTTdsSXdZS1JRaVZ0N2lMMTZfVWVySmpZYVE0SG81djlQbjBhTThFUUpraTREVDJCclBSVkVvYnpsYUFHMlEtbUk?oc=5",
+   "fecha": "2026-12-08T16:08:49+00:00",
+   "medio": "The Clinic",
+   "id": "e10559289d312e11",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American detiene las descargas de Los Bronces al río San Francisco, pero continúa la investigación ambiental",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVnpYVGpXX1lJR1hfUU9BMHBrUG1NTFNLQkVmdmFzWmNGZU91aG1MLThDS1F1SmF4WjJySG4xOW5FVGl4ekRJdlpuc0JnWXRfVGtxYWJEc3JKZjJzT1RBcnRDQUFKdkpKV1l1TVdEbENDOHp3Y1JjdS1sa2xpajN0ZmY3cDExaWpQeHM5dEl1M1VlYlZST2lYOUJpcHdaMlpkYlFaT0pJMjYtT1dTQzJ3bDJQdGxtMkVCbEtqeE9vWVF0bWhrS2JONDB3ZU9XazRRSUE?oc=5",
+   "fecha": "2026-12-08T15:11:05+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "52a92eb1abada91b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Diputado Jaime Mulet exige al Estado intervenir por emergencia ambiental en minera Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORW1QMExiMHBRdG9iay1NVGEteHAwTkttdm1UaFR2RGwySWJmQzFDdVM2RERGYk9FdUs1MU13T2FKY3FRRllLZ2N5enpxVV9fSlRpcDA1ZzNfSVdCa3U5RUJoanFNZjhHNGpHQmF0UnlYdGw0ajZfcHdrakxqek5IVnVVMlFQRHRrQ1NrT0dNMFY3c3B3VXh3RUZqWGVEcHNuWjVKQzdsRHdGZGc?oc=5",
+   "fecha": "2026-12-08T13:36:00+00:00",
+   "medio": "Puranoticia.cl",
+   "id": "8cf27a2298df9786",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces: Mapocho superó 12 veces el manganeso tratable",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSGp6R0lVVG4xcWdKQ2JLSGlnUmZFQ09VZjljcGliellhVVJBdnk5REJhQ3JxZnk3Wng0dFpabG1QSFpPRU5GWDMtaDRsSENDUUo4M1plMmlNemtxM1ZXMEpRdmg4cHpVWnFPem1POV9LZlQ2T1M3bHFfWGsxSFlXLXp2SGlDZElqTDF0eURRZw?oc=5",
+   "fecha": "2026-12-08T12:32:04+00:00",
+   "medio": "Chile País Minero",
+   "id": "27fa9ecfa6162f9f",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Descargas de Los Bronces dejaron manganeso en el Mapocho por sobre capacidad de tratamiento",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdnR0WTJram9zVmVjVHBvcmV6dFU1R1RRREVaOFlMR2NXMC1YNVdsVDJoRTU2ZjBweUFzcDQ4X0hMYmVyd3o1NEI3blkwcVR3MEtMbDM1UXJRVWpTN3pYbTBYbnhPM3pZVzFQU0xiNUNQRUVrZnFTdE8tU0RtLVgzOExMMUNubjlReFVTX0pmY0dBUkpUWktpcDFuWm1CT3Z4SWVuVEcwajJHbWZVc2xiR1lYRUQxTHNNRDFQTm1KOFVJNVRmVUY0?oc=5",
+   "fecha": "2026-12-08T11:18:16+00:00",
+   "medio": "El Periodista",
+   "id": "4a3d4bbfa22539db",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Qué pasa con el agua en Santiago de Chile tras la emergencia en la mina Los Bronces de Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZUdZY2ItOVhqYkVGQWhTRnI4eXpRWVd4YW5oQ0hRd2VMdG44c0lST01PRDdOanJQazROSWRrTG1MQ3Bsdkt4RFJacEI0ZnZUZGJOVlBiWC1nLUhNbGotTkpnVFlHYzFjLTU2d3F5YjJzOHNkMG84RHhUYnRGMnlEdF8yZ213SGFPd1BNQnUwbjkzb2ZtNWlkcktmaE9TR2dWV05zdkZMb3RrTWI4eHBJcHZVcG12aTNPUlpfaGdIM3NYa0xnUWlBU1pWOVRpMHRwM2xkakFBeUdYd9IB7gFBVV95cUxOYlZfeWpKRVpnZGhveHNCTjhEdFBERUQ1QmJJdmZnNm1Ud2pZcWpsT3JFcTh0czEwOVh4c1dPajhXZ1JGN3lmaDBnUG9PSG1kc3hReVpFdms1YTVUS1VidHI2Qm0weUViekMyb050X0FoekZ4V0lfT2RNTnlYQ2FsTmRtYW40YzJjOG9Kc2d2c2hDOVBsZnYxZ2ZnMlQzRFFCbkJvRWNhRTVrdFBudHZ3VDMtUk0wUVpxTjFyX2RIci1HUWhlZzl3WG5NZkVBQTZ1dEVCNVA0UjZ5cmQ4Z1R1N3hRc3VIeU1pemNrUEtB?oc=5",
+   "fecha": "2026-12-08T09:30:00+00:00",
+   "medio": "EL PAÍS",
+   "id": "846ffd9526a6c4d4",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Chile ordena nuevas medidas sobre el agua en la mina Los Bronces de Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWW1Ed2E2aUpmNXBPc01yblNuTWktUTE3VkFsZFQ5SnZMRjJuWHdJYXdwOXRqSVdaM1k1QjlwU3RLTFhDR2ZKYVlTcjhmV0ljRXBfa2VtVWp5M3RmTW1ET2duQWFEUl9UY0xWLW5naW1VQ1ZyNmgxRklFd0x6R1FOdXJYMF9CMHItQ3l4cFlZSjY?oc=5",
+   "fecha": "2026-12-08T07:18:00+00:00",
+   "medio": "Yahoo Finanzas",
+   "id": "e373f5094ebae4ba",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA ordena \"medidas urgentes\" a Anglo American tras contingencia ambiental en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUXY2VHpLbVZpQ3ZBbjI0VUNoWHh2ZjNiVURJZW1YUHhiRk1ybzRjbG92dlNnLU0tcS05UkF2RDJWTmdtX2gyQUh4YW1meUh3MDFQTVJTTEZ3enNqM3BuZnVqRDh1RXNzemxveFVCaHc3OXNCcnUzVUMyYlJpSFZBTHhNQ2haRjlzSVRrRkhCX3FPOHA0Q0F2T0ZtLTR1U1JBckFQTlZEcEZtM3lwT0tBNEI0RjN2STJJVndqdUdORDl6TVhN?oc=5",
+   "fecha": "2026-12-08T06:24:52+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "840af7c6bb670691",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Tras descargas al río San Francisco: SMA dicta nuevas medidas urgentes y transitorias a Anglo American en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOblVtM1Q2MlpkcmswdWl1c194c2twUHRoT0dESFVfcGRaRXlycHVuM0FmVHZZSVJoU2FsQmJXRXI3RjFsQ0hhNHI3Q3cwNWZrNHFNaHY1OWo4OVJTTFFJNklYa2hvUUdieVpKN1hSbWN0MU1tLXN3WEszTlY0U3kyYXZVWW1mTndrNWFlSk56bGN0d3ZKOEt5dDRJaXdJYjQtTjcwUHZGQ2tkeVpwN1YtZjJ6eVU2alJlR2xzd3V1bFJGbmRJ?oc=5",
+   "fecha": "2026-12-08T00:08:53+00:00",
+   "medio": "CNN Chile",
+   "id": "21e90476f0e48be5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA dicta medidas urgentes a Anglo American por contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeGFrTjFVWGpXMUwyUy1pRl9HSjRmWTFBbGhJUXUzN2lqWUpjaG1BWmhFazg2cUtUcnRoREdoWHcxblQ5WDU4ZnZOM2lGLThUN2dnQUVGUk8wTWExVGdsaGduS1VvS29nak9KMzJocUdmUlN3Z3d1ZWFaWE0xcFlKNmJJa0QwbW14OF94UjMzTDFBVnBXWUN4Vm8yVlU4aHkyQ3Yw?oc=5",
+   "fecha": "2026-12-07T23:42:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "83895a0eb6759a1e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA dicta nuevas medidas urgentes a Anglo American por contingencia en Los Bronces y minera informa avances",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUVk4R1lsY25tSFpkRlM4MWlUNWNPUWhMQkU2d2lIbUdRaVh2cG11dGNvamVabVNVMkhFb190WFEtR182WVhYR0g1bE5TWDl6UDhxTWlaS1dzMTVOU3JBVDExLXRMNXZyVjB5UzdVYThDeFhScVF0eUIzQXFnNXFTdUVxX2h4RDd5bTllOU1RbDhOV0dQbXlWbXVDOGJISFBLU1VOSzA5RlBuQ1Fpemc?oc=5",
+   "fecha": "2026-12-07T23:24:00+00:00",
+   "medio": "Diario Financiero",
+   "id": "718b9a9e8fb2b723",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Derrame de Los Bronces: SMA ordena planes preventivos a Anglo American y cita a declarar a tres directivos",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRVoyWXItcWVqU2dBSGcyYmpCZWNaaGlOdjlnTzNkOWJMeml1bHFJajNjVlI4ZkJhS2I1ZmNtbnFKRHQybDJTdEhRZ29WODhmanN4VUFxT2xuSV85OUNPc3RETl92SmJENXpsOXdaV3B2ZGhaOXE4Y3ZxVmJsQmNzclo1bmI2VmJiVHlKVTdVdkRVQUxsaGtadW5pMWdxMzNLRmJyN0E5ZVNTVHJETWcyYnY1X3RiODl3bjFNWkxwQ3VBR0FpOEw2OVJkWWNVNkVyb3F3TDM1bTLSAewBQVVfeXFMTjJhdGNQQmpvZmR0cXYtaGY5TVpXaTlLUjBTMFVCelh0LXROWXNSRjVBN2FFQ2FyY1RJY2FYcDJPZ2ZJelJTWEplaWFDUUNOU1YxaWpwei11aVpqaW0xbFdKaFo0QVdHT0FvMlRiWWZoeWZzY3RGVzVHdUFfT1Y5RnFTaXZyRENxNXAwd0tWQno5UWhTU3NtNUJkUnB1eHIxdWY1Smdxc1JUc3pPSkZoQ2FUMlBsSzlkdlVCSS1HUHRuODdydkhDTGVuMjdvMGlnTFdqa1NES1RxdElkTm01b2lIN3I0Y1Q0NWg1amQ?oc=5",
+   "fecha": "2026-12-07T23:10:33+00:00",
+   "medio": "ADN Radio",
+   "id": "932e860383e4b8d7",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American proyecta mejora en calidad del agua del río Mapocho tras medidas por deshielos en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPalEyYloydjQycUR5LU1vQk1LakR1Mm5raDN5eUp2YXFhS0x1dGZmbmlkcUhMZlpjRnU5TGc0UFhhNmRmZGFlSXJMc2RpYUE3UGtCY0xVUS0yUmxySTRfc19yREhrd1RLMmc4cW9tdFNneTFLbnZpd0g5MnBjNXdUSnlxNjNCUHdJWkxHUU1NRFlTTGpYTGNvWUhNb1p4OHd6cW1xMXRUSzJfaTJVdm0tMmh0bWF0dGh1STZtZ2RCc0pxVG45eDBkdjdIUkhybngyVWVURnpRekhuQV9P0gHwAUFVX3lxTE82LXplZmxoNGpTZGNBclVuWThhR1dLTUs0Mk0tZDZ2SVJhM3lQdUZpRTQwZUh2b2txZUttLTNVdWRhOUdSQ2ZreWNZdW1mTkdOelk5TTNZMHg4eUo4WnhYYUZaeVdQZWgwUGx5aGNYM1hid3k3V1NsWlZiMVJ6VWlncVpMYXNOVU1RLUVVUWlweVBMa2JvOWhnX1hyTkluV2xtbjQwSkQ1S1cxTzlBang3UERzQk51akk3TmFaMlIxcGlSSnQwWkxIdlRqMTBHSjNVbG4yODRuQjY3MVJZNEVBTU5BLXE2U3BUbVcyc3o3VA?oc=5",
+   "fecha": "2026-12-07T22:45:52+00:00",
+   "medio": "ADN Radio",
+   "id": "ce98609db39b569d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA dicta nuevas medidas urgentes a Anglo American por contingencia en Los Bronces y avanza con expediente de investigación – Superintendencia Del Medio Ambiente",
+   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZlJtbGFpcXBkXzNxcWl2NmZTMDlHM3ZBNEFKdEFNTHNXNjYycWRRWnV0cmFzZ3g1R1BGS3RqS0Fsb05KdWZmd09lejdmR3dtMGN5bXZUQnZaa2NpOEwwODBUS2dCdjJVSFJDLUdINEllQ0FqR0YyektMaURoV1htbDRGdFhkYzU3QWVOdnJua2wxTGpwbVdXaHhPUWZiX2VnY0lfY3QweEdINXNoNHlsSHBMd2prUTRLZWdVdW9EM0JRcWx3RGhMMExMelo1OUNQaEh2blF3NFo5dGZCRkhpVkV2c2RPcllyMTFIeUV1QkdNdw?oc=5",
+   "fecha": "2026-12-07T22:35:53+00:00",
+   "medio": "Superintendencia Del Medio Ambiente",
+   "id": "a9de057b134e3213",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA impone medidas urgentes y transitorias a Anglo American por descargas en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYnA4MC00a2RFQUxkRk5xd20yNEwyVlRyalFzQkU5ZEFFSEYxVlcxMS1EX1BFS3RiQlc4SFNtSEFyQzU2YkttSmE3SnJXOEt4VnB3Yk4xbVRNOHR2VDBObWZjbDhteE4wVkJzeU1FMXRPbVlLSkt3MjVUNHJCUTJXNjlsQUx1WWJ5eFUxRzB1NmNKbEtpTGRWY2V2RnpkMkxVSEhLVjF1NWVzSXZlY21Xc002eXdTbU5ia1lfZDR4RF9Lc0tSZ1V3Z2lvOWwwZUktVFptUGV2UGM3eENT?oc=5",
+   "fecha": "2026-12-07T22:28:48+00:00",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "id": "7efa3bb1ebfab1a8",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Descargas de Los Bronces: Delegado RM coordina respuesta ante eventual impacto en el suministro de agua",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQVNYcGlYaWFHSXl0Z25ORDJxUjd4T09KYnd6VVpucEZDWUN2eDZrOXNRTXljM0x1cGVMNUNTdW93RXNGMTk0YjhZanRvM0RlTmVKY254Rk1weEx2TWVuQmNjUHpyZEpQTEY5NzJlWVlJb1ZITVNRRlh6UjkyNUoxNDYtZDUybHdnTjZWQnpSOGpHTExkWnZIODQ5Vjc1WWRwUHBjcjlTOWtUU2FkMk9iQ2QwZWptMkhfNUhINmRtNzE0eXFnUi1KQ0dUSENGLTdwMmVrZ0hYOHE?oc=5",
+   "fecha": "2026-12-07T21:14:43+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "07f7189ef506970b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Un rechazo ambiental que fue ignorado: las advertencias sobre Los Bronces que vuelven a cobrar fuerza tras la emergencia hídrica del Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPcjBnNGZfTWMzazEzRS1TMTd6d05tX3AwMmcyU1ZmMUFSbW1lVFlrZGdZUTg1c2ZUUW9pTGkydDZDN2ZNRk9sd0l5anE4bjVtWmVTdkkwLW5BaEU0bENDU191cFh6Q2dPdFJCRHo1SHc0SFpZMDFSWEh5SWRXX0wtSUVpdlVxYkh3bTB2dTA3RHNVaGwtREhhVWd1QzN1OTJSMmhfektPRTdyWjVObHl4YmVVcjdLTXh4bjhpWmtLVGItQ0cyaTA5TFlfbUJ6eE5sYUZXaTBLRW42ZWROa3lrVGstTXhxc0xXYmhRTDZvaXJ4SUdYUjJNdmljb2FBeHVJanJad0x4TQ?oc=5",
+   "fecha": "2026-12-07T21:03:47+00:00",
+   "medio": "The Clinic",
+   "id": "d3c974fd833e02f8",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Vitacura cierra los accesos al río Mapocho por \"alteración de sus aguas\" tras descargas en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOLXo5T2lGb1VWYTZIaVlGSlZKQUdRalFYMi0tNnVyNFM4RmpFWUZycGk4em9KVDBsUVpCMnRrM2h5QWNNUnktekJCY0Fwbmo4U2NoRGtkcFBvS3NOVDlBMFpDbWw2ZmZDd3E4WjRhaGlLYnd4SlRnRHZpd3FFRGFrZEU1ZzdqMk52QmZYQUdTM3JQSmlLTW8ydUxnc2ZBYUlFclN6WTBuTnB1YXRuZmZvc1phaGZLVFBMVngyVG1QZUJqbVh3eC1pN0VObHV6cDFWQWQxU19qeHZFMnBmTmVodEl0Ml93UHlJN2JQUF92a2VQWnVzWE4yVldrTFFpUERmTkR5eUZjeVZQUVlsUzdCTQ?oc=5",
+   "fecha": "2026-12-07T16:29:16+00:00",
+   "medio": "BioBioChile",
+   "id": "5642bf5de6442aa5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces: Anglo American reporta avances en la contención de descargas tras contingencia ambiental",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUnkyMlM5QWVSeUZqSWVlOTUzREdrQmJ6bXZuZWFnZEk4ZGd0eDNfZzBMa2lZdC1nbXpwc0R4UHJmN2ZPM0JpM2YyRS0yREltQ2pwbFdHZk1WZU5veWh1VExOTzdpUFFsX0RRX0lxTHdXbk9talh2TG1iVVVWdV9NSlcxYkY0ZS1NVktHZFBqWHNMY3NXMEFGUklNZVpoVWpCSnQ3SmRkd2RycjFuQkV2c3hTVXZZV2oxaVlIdWdzbw?oc=5",
+   "fecha": "2026-12-07T14:33:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "4447406cb361403a",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American reporta avances en contención de deshielos en Los Bronces y reducción de descargas al estero San Francisco",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdy1HM3g2VUpBdHNPWm44UHhuSUZuMHMwbjlvcXhibW5pNFg2V3c1SkVXYUJaMWwyME4tb1diY0JzTm90cHZpZjl1S2JiWjI2SzYxa1dwMHhwbXgzSXAzd1AzVkdMMF9oREZMdXFXSG5nQ3FSR2MzcFpVU25Ya0psMlJTMjFFdjhQRjFCOEVDc2dyeVVfV01ZeDhGRXkxOFRRSUx0XzN6d2FyX0RzWi02eF9zRHc5RHM0NG9PNHlrZHFRMTdmX29nWms5UWY3WngyLURiY0VlLU9tczlQR01LY2U0cXB3UEFiaVR0a2ZQVQ?oc=5",
+   "fecha": "2026-12-07T13:13:25+00:00",
+   "medio": "El Periodista",
+   "id": "bc7d8e358917d4f7",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American reporta avances en la estabilización del sistema de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPejZpN2ZpZV8yTVJMdDZ1c2hYSTFzaXc5VlJfaU5DclRqZUlicE4tUV9TVFlVZ1h2Wmk4ZVhrZ1dtakl4NFhUVG95RlQ4aXU0emhPWFVaWkF3T0VoaDNzcjZVWWtLLUlNcnFyMVFhNGtDd3ZzR0JEUE1QX3FsT2pqeHBlRE1VdEZwVXBiUC1waHViWFc2NlBBTk9IS2hJeDZCZXJEZnUwb2picFk?oc=5",
+   "fecha": "2026-12-07T12:06:20+00:00",
+   "medio": "Portal Minero",
+   "id": "a8499944a2510905",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American reporta avances en Los Bronces y monitorea calidad del agua en 20 puntos del estero San Francisco y del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM1lRLUtYc2VwdzcxVVFOX0VKQ0xmTWRSb2p3bThEYVFqTXJ5LXhXbFdyZFBzTjRGWVZhRk5rN1JwcGh2c2FaODEtT2ZtQW01dV85Y0x6eHpmTmd3M1YtaDNxNTJzSDBZZVc2TzhCMDhtclVpT3RLVy1zbEJwcDl5aEx5QUtHU2tiQXpLTVFBWGRWZGY1RVBhc1Q4d2RkVHhUaExlS0R6TkQxTUhhdmNrNC1Ed1JaanRkT0NHczNpOVIwSXR6NEVOY2pIN2JkRVlLRU5mYWJNSVZ0akNzZHdTd0lnNWhiMXhUa3pWUFBYSjJvUVk?oc=5",
+   "fecha": "2026-12-07T11:34:19+00:00",
+   "medio": "CNN Chile",
+   "id": "c2fe267f15918012",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA fiscaliza a Anglo American por contaminación del río San Francisco tras contingencia en proyecto Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeG1xU05CYXRIc3Voc21UOU56aEZnUGMxZVZydmxRNEcyQS14cGxhLUZrNm0tN1R4ckIxZ0pEMWtETHVDZXVuVmdwNHVmQVpzUkdaczRvMjRHYWJZazhtU1d5RW5iZWxfWVNMcFhxaEtJNUMxVURMV3RvblFUb3lrMWVsbGNhOUpzbFFSRUpGRDRZUGpfdFZFVTI0X1JyZUxUVDRsS0hZYTdkRUhQWGZWQw?oc=5",
+   "fecha": "2026-12-07T10:43:00+00:00",
+   "medio": "Puranoticia.cl",
+   "id": "61347f97db2ef9c0",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American avanza en contención de emergencia en Los Bronces tras reducir descargas al Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbnVzeEpMT0FYbGM5MXkxWEZ1RmlOX1QwakpaNTg2UEw5bGV0Wk1JVHVKcVo1VTFnYW1UMnhnZFVWQTBCd29zT2xWN2tvZlRlX1VrRTM2R09oX3RoRUFDZUxYM3dPT0s3M01ieTBVSmFCUzVBeVJ6OUYwZnc4eXVtTnViYVFRR3NONWxnNm5XaHg3X1ZHaEU5SmlTdXNGTUpHQzNYZnEtWmtDZ0x3UmlMQU1mSFlCZUpBMHBBZlR3cTd0UTQ?oc=5",
+   "fecha": "2026-12-07T04:04:30+00:00",
+   "medio": "Enfoque Digital TV",
+   "id": "84d813e85f4053a0",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American aseguró avances en contención de deshielos en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTENGUUU4aUJOU1R2eXZrQlNXMHcxdG5pVm5lQ0U0RnROMklzS2NRSGdjMUtiLUpuMzhOT3lmR19uSlpPVzZsbGtLRmNuSkxQNndhR0VIZWhpa1ZWWURhZmhISGZvRWtkV0J4LUJoVDlHdFRhYy1KOXRvc2hUMTVuLW1NLXcwM3NBd0thel9yWm5XcUlmZkRFZWcyekVSTXpLQU9SZTBodzFQSGNFdFl4Rl9saWlVT2NVSkUyLURkTURPV096cUtsNzhfWlpsaTFWc2hFRVpCRGYtZU9waUVXZC1vMTJvekxRWEctNGt4U2nSAYwBQVVfeXFMTzJmOVZoajA0UFMxSjJEbUxCVzkxQjZwZmNicDdKLTNZTmYzeDI0ZkJtdkF5NUpVU184NTdPR1lCeWVPTktnQVJhU1JJbVBSYlFHWHVESGY1dldrd0l0RzZTV2V2cnpKclgxbUxLS255eG0yMFF1WUlDOHdnV0t2b2FKdzVudjBSOHM3QU4?oc=5",
+   "fecha": "2026-12-07T00:52:00+00:00",
+   "medio": "Cooperativa",
+   "id": "da277763f1aae7a0",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American reporta avances en contención de emergencia en Los Bronces y reducción de descargas al estero San Francisco",
+   "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQlRrRG5DU0VRLWM2bG1FVG1QRWZvT3ZRMlZZUS1ucmpqYUszUDBfNTJoZnQxR0RVdy1DbTNkak4xQ2ZyU2JEUFc1eE02YWNlZlEtTWVNNkRZT0w0d1JBZGc5V29XRDVRb1FMOFZFMUlRRGV4S19WNVQ4YTdHcktDZ0ViOFVKX3hEa3lDcW9vVm9MNWVlOXFJdm9jTEVJbTFSM0x2STJETnRSLXAzbGVnZ25JRjVtRHIyNWIwNllFTkdLaUtBX0hGQmhjamNmN3RHTTNkNDVnTFVpVEJIdDhQNjR1c1FfbDhndEt0a1lTdFh6TXc1MmFEalhB0gGbAkFVX3lxTE84NTduNFh6NERxN0tpV2V0Z0ZwRWNQLVZaMEVvZktSNm5WZjUwUU9VUGdHdXlkU1JkMTJSRjByR1gxRGdEZm1CSlVQSzdlVS1vZ3BlZDlOaVRRaEx4bmtDVzFSSTlUdjNvV2p5blcxTHNqN2hpTE9ZZnJ5WTk1TDhreHRuNFhQUTcxU0NRYnVJQVpxRXhGR2FWZlMwTkVubjdUWm5Qb0R3d01SVFpvNnVvVDUwbngtNGlhOUtFTXI0S1JoMUJjTU5JX0kyUUlHbWhQU0ttTHZXOWxwSWxWeHB0ak1ka2JER1IyeGZ3WXZhVENGOFRfLUJnLUhuSk9TSlZUN0ZiYjhTT2twVXZ1N1FDNzhUSU1yTThsWEU?oc=5",
+   "fecha": "2026-12-07T00:28:55+00:00",
+   "medio": "La Tercera",
+   "id": "56b2a357aebfdce3",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American reporta avances en Los Bronces y anticipa mejoras en la calidad del agua del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR2xQNlp2NkFkZU1BZ29nSF9RUjEwaEtVczlDQTYwUXYxcTE0SFFYVWk3cFRBNVhCdzI2TW5fbDMwRGlRVl9kX003NWNXM0RhbmRNVXdMR0ZCcTJMamtRdUd1THlBUEczaThfTzg5TF82T2I3SllSODFpZlpGbzQ1V0ZWUDcyMTFXQ3ppZy1BZ3ZFNVRnOW1zeVQ0cEdHWmRsNFMzWHBTSll3NnRRczBmOWR1UDhnU0RlVnFiYkRGT0lma0E?oc=5",
+   "fecha": "2026-12-06T23:05:52+00:00",
+   "medio": "Teletrece",
+   "id": "bf49f8910e0bcb10",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American reporta avances en Los Bronces y refuerza monitoreo de la calidad del agua del Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOYzkzX3Y0dGo4bDVrOVFqc1BHdUo5azZMR0FlcmhOM0VGbE82TFJKTnhkelFwbmpwX2RNUldHMXJXYTZaWlVBUmxkdm1EZEQ0MGdwaEYzWWhacU9kVjdvRDdueFFPZTFTc1N3RWJiQklVVjk3LTJOMV94R0RQcENJUUhrRUdqZXdYN1B4bDhQdnJkLWVwUTdHMEo2eVhaS1ctaUxzMTRmOGN2Ml9LeE5obTlwNVlJVWlFOXNXNTBGcnRIUk5LRUwwSVl5cllFOTA2SDlMbXdhQ1B5dzQ0SExSU0dPbjRaNjVnOV9VNGw4YU1XMWw3c2lGUnFucWdCc0V2TmFvYjAwbUxPZE45aTdYQVlR?oc=5",
+   "fecha": "2026-12-06T08:00:00+00:00",
+   "medio": "BioBioChile",
+   "id": "c5854a6be3a240cc",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Delegación Presidencial asegura que no habrá racionamiento de agua potable tras contaminación del río Mapocho desde faena Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeEVvZGVXWmJlRjdyNW9qUE1HV0M4ODY5UWlwWUNrbEpvWEtmSUc0NDlEZXZYVkFVandTT2U5allXSGJxQmhxcENCSWthNjRGbzJOZWpPUFBqVGwxOG40YmFSVFFJWG9pUUZFLWI2cG4zRE5ZTldwZElDWTNudy16OURaN0h5NU0tQWpJVlo1Z2FUcFJlM1RZQ3VrbV9XTzlCUEgwdFBQb2JwUUxBZTFPckZscHJwc21RNWcxaTdXNEtpZGpSVWk0ZHVoTFNINTAxRWVfRm5VcHJfSmhYYlRDVW8zSTBzT0tqdFZoeEs4dS13bGlVcDV4Z3FhMDNOUdIBkgJBVV95cUxPclgxdDRaRGtYU3hOcDNNNVBLRnVZVjk3dGdOVUM1eU50dlBVT0diWGVYVkxWWHUyZE1RdDhBSzBvLXFQTmFTdmRWazJwb25wTE1nWHJvcDFacGlxOGZ6dFFWVW9Sckd6cmh1eTdTUDkzMnRMLVpvTUpZajYtcVB0QU5XVF9CNC1uZWVseHlCYm9RVmEwNkEwM0JZclNxbjdsS0VrZUpabVhhUzhDQ0VDT0ZCNkpJNDdES1RtWUM4TTQxMnhiR1hDNGYyanBCSXM5dzdZaDZjd21zTnhJaTFuLWtxbGctdThMaXZ3VmtDOEUzdWxCdEpjWmthUEhxNHhqWHhFbTVmcmRFZWwwWUd1OU1B?oc=5",
+   "fecha": "2026-12-05T23:35:44+00:00",
+   "medio": "ADN Radio",
+   "id": "80e150a3ea19cad4",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Gobierno de Santiago y municipios exigen respuestas por descargas de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObW00WTdCT1Ffa2Q5ZUtpSmFReWZlcUJManhXdWluMHgxd212UHo2QnM0WWxWbmpWTUxaY2hqSk0wRlJXdExEaVZmaDZERmFkeWpBWjQ3M19ZY1gtS3dPYzZ1QzZHYWd6RVVPVTFGMFF0VTlLdldhUUpid0tpVng3Q1IzUWtENFMybVg0R09ZR1NjWDBfamhuVmN3?oc=5",
+   "fecha": "2026-12-05T18:41:24+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "559bde3e0811c03a",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Gobierno de Santiago oficia a cinco organismos fiscalizadores para investigar contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT0p2LUY4TEt1OFhhTE5FTW8tQy1yaUR3OVJsZ2dyb3JoRnhZam1leWhFYTRBalZrM0oxZzZ4NExsLU9GNkI2X2VCbXNGN0gwQWtURkxjWTJCclRvS0I4T2lzWkcxSHpvV19OWGdzVkNvLWJqZzY4MHpYbHB2RUpDN3l5V3NWUE1aUkxsWktycUhJVnFYOV90RWZ0VTVpZkJKRzNqN1lrMkZGOGpVVEJIY0JrUXNEWFYwQTZlU1BHQXpkNnVOSkxLendUTjFkOFNUVE1pZlM1bUM?oc=5",
+   "fecha": "2026-12-05T14:05:38+00:00",
+   "medio": "Universidad de Chile",
+   "id": "eff849a4bf3007bc",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American detalla medidas para enfrentar contingencia en Los Bronces y reducir descargas al río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRE1OVjA4YjNYVFBKTGRCMUdNbC1RM0hvRlNlY1JfZ0VSWnVqNnZmTk5UNHRITUFQMnFYTGoxMDFpVmVEcXdYbzlpdV82WVJGWWZUZ0dwSU5CQjdkYkw3emp0b0U0UzRCLXg4cW14bFVxSjlnWHBsVkpPVWxSS2dMLXBVLW4yZGZ5WHV1Q1g3ZWZJMVlVV1VwREQzRkJycGRVVFJwSjRDNHVRRlVWVFpRVjBfWXBOeUdJbEZJWHlUUlFyS1o1aTQtRXhCRU5MYUVkSGhiel9XQ3dlM2Y5MUY2eHhwTHM5dDTSAYgCQVVfeXFMTjE4VG9iMmk4SDhKNExSVDFPTnY2bkJ2Vlgza0Fsd192WXF6LWdWYVkwbG4yazh5MV96ZEFjcEFCZWViMy1OaW9ucHZseHFDSDc0bDRXODRNR1JQZGhlYjNyVFZDbndJNlVSX1JJSkFESmJwbERCanJ1NzFDN1hmNHJtc01sd2R1T1I1Z0o3alZJYnhCTG1aaVhJVWJMcXhtcHQ3QzFuS214T25JSm84ajNLUzlBajZ1Z1Y4TkRRejRyZHpTTXdKUlhWSFBhR2toVW1MZVpROFEyLWc3cWlPMlhGcTlOcmJ6MjE5UTdyUVc5alJIZDBGYXA3dnpQSUlRa2VXdDBneEgt?oc=5",
+   "fecha": "2026-12-04T08:00:00+00:00",
+   "medio": "La Tercera",
+   "id": "8c4a3eddb76bea7b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces bajo la lupa ambiental: qué arriesga el cobre de Anglo American en Chile",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZWoxNUFsY3lLZEwxcjJCZTRpWEJqbDgzU3RaOUJQR0d0bU51U01SZTN0SGpudVpVSkdnaEJPN3pTRGRNYVFzX3ZiSVFUOERNRnQ2SUlGYUNoZldpMm05SzJ2d2p5ZTBJYmhiLXk2VFEySzA5RDk1Rm5Hci0yNFgxUzhmWkpDcGE4Z3BCZDJzbnZXUVJfMGZUb094cGE5T2lwZDNjRFQwVTRJU1VBVXlzQ3dZMnZ5SWNDbF9uNnFVUDQ?oc=5",
+   "fecha": "2026-12-03T21:28:57+00:00",
+   "medio": "BNamericas",
+   "id": "4694a048a23ae04f",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Aguas Andinas reitera que el episodio con mina Los Bronces no afectó la calidad del suministro de agua potable",
+   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQckMyMEdva0VIS0gtWHFhUG94blprVmVyNWJXNC1qalpMUVFSaGhIY08tdUl0RnN4LU95OVhBcHhZd0RnM043dEZkM3NoWkh0Yjc0Y3R6YXhpOHJaMDRpdEZuUkdGNGprYkpWeE1OaEh4ekVRaG5vQkpoNUFVZFhjNkU3Q0RlRDVmWVFWVmVoQi1weHVGdHJDUlZnR1F6bTRZeVU0TGVCZXFuRFoweUV0amFYSTlnRDhWUzU3MzF0RXFtUlMzanFUcGNjR2lKajdya2NyQW1USS1TTzFocTlYTGZlM1FkZ1JL?oc=5",
+   "fecha": "2026-12-03T20:36:22+00:00",
+   "medio": "La Tercera",
+   "id": "d3aec182292f41a8",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces deberá reducir sus descargas al estero San Francisco",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWElxUVEyNE9FTHRYcmlOa3ZEUXMxRlU2MFFvZzZxQmpMa3RkSEJRc1EyOWRSMERXZ3lrWHd6bWExcnB4MExxVTh1VmJlYkU2NkdmRFdsSGt5d3JnZkRGUEYwa2d5RUJ3b0Y4UDVlZzRxb3NrZ1NTRzE1b1FuRzJiRHBQYllkSnhLencxUjdhOHN2M05aZjJhQTZBM01UR09vMmRDMmdRaGdQcUVNMWxSODNQeGNYNVFzZVc1cWlsR2Y?oc=5",
+   "fecha": "2026-12-03T13:31:47+00:00",
+   "medio": "Rumbo Minero",
+   "id": "30191d081f8b0ec8",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los Bronces: Orrego exige investigar a Anglo American tras paralización de seis plantas de agua potable",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRFpJSzFkQldKYlIzeWpNdkpLUGR5QldDMWpLOWhmaWJDVUZCb2JuUkhjd3pUTW1CU0FqRFppcE8yV0tpbk1hbXZNTTFmenV2RURpbHBmVVN0TVBHMkEyMUY2MzEyb0VCdF9BdjRYWERDc2JYR1loRUdFejJiR3pTWWc0SHkxOXlyM0FrR0Zjc1lJeXNIRkx6Q1ROMDhnTmZlSVd6ckV2OVBIYThzajQ0VWNRQ203SHhWNk5reFdsMXdvczZIREZtSEdZeXNDbXNPTE1kSA?oc=5",
+   "fecha": "2026-12-03T08:00:00+00:00",
+   "medio": "Universidad de Chile",
+   "id": "95670398a37863c7",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA dicta medidas urgentes a Anglo American por contingencia en Los Bronces y cita a declarar a tres ejecutivos de la minera",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWXRNeGxjcm1KelluQktESWJmZG9Bb1FWU3FBY0YtS2NPTkw4VVBKLURJTC1UanJZckplRHM0b1pEN2xkTktNXzhfYWVXT2YwRDBnTHhHU3RqYWl4MWpoRFZQOHlGcnptYTVtUkpNaTNBRFZORlg1NG9vcXZHcEdlSmFoS1NyS1AxMmVOZFRIV1VoSXdfaWREeW9HUng3WG9NX0xQMzMxQVp5UDhSd0Y2bll4eERrSHQz?oc=5",
+   "fecha": "2026-12-02T22:48:00+00:00",
+   "medio": "Diario Financiero",
+   "id": "c3aae4a309dd76dc",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "La SMA cita a tres ejecutivos de Anglo American y exige reducir las descargas de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMnAwSElPVjZLM1FBODBHTkhoT2x4XzkwTmdNN2RWMmJSYnUxMGFxVVVmdTNEUHpvOGhPUkEzSmJEcXB6a041a3pqaVJzUWlUMElJZkhCcEF0OVczMTdBMzhpTm9zeWxHN1ZZMFBMYjdLaVhpRW5JVkNqckFzTjVVS1ZRWE5JM3liQ2Fjd0dnT0h0YzRCWFdCSm5iNHU5OEM5eG9sa18tRnVuWDcwQUE1aGd5dGxOR21RbnNMWmtHOHJjblJvTDJEVkhSWmFTMmZENm5TcWVaRjRLM0RD?oc=5",
+   "fecha": "2026-12-02T22:41:29+00:00",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "id": "edd4bd4747e4dc4e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA ordena reducir descargas de Los Bronces tras paralización de seis plantas de agua potable",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbU5FUFZueFVESkZSX2VaSXo2V3p3bGRFRU5jcXp5WUZWakJLX2xNU1ZPUjMydFRQRndBX3NEMmVuQm40QjR4RlJZNXo3YVQyaWo2MWVhb2xFbXh2ano4UURmam1fMDViWDZJbjR1WHRJdzdzWE1XT3N6MDVsWFRHTlhVNnRaQ3Vnd04zbVQ2QnhHQmJiMVhGU0xZZzZ0NWs2YzFMcjg3UkQtWkFfUkVYWHRXcGh6VWtoUEhlVEpNQS1QOWFKbERIODNNWkhTZHdQR2tmWmZHY2ZZR3d6WmhJ?oc=5",
+   "fecha": "2026-12-02T21:56:14+00:00",
+   "medio": "El Mostrador",
+   "id": "4a93507787db68dc",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA ordena a Anglo American reducir descargas de Los Bronces: paran 6 plantas de agua potable",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQUhtM2Q1XzAxa2Z6SEVaWWFMd2hHVzlwQ1BzMFR0aUZJalNKSjZGZDVhNUVFUXdKd2dXcnlYLXd2U1ozMXlTeGJMZXZTSzRHQ3VMQ3QxZnc4YV9xSFhuNWt1SWg3aVY5dG1RZEYtMnYyX2QtWmU0RzF4QUVHY2gtMVFoc25JUE5ZTlZLLW5LdEJ4TThWX2FoSU1Hd256LTBNRGlrVjNqQ3FLTzh3M1NzbnYyR3RJVTBnR3dN?oc=5",
+   "fecha": "2026-12-02T21:24:00+00:00",
+   "medio": "Nuevo Poder",
+   "id": "38605c5f57cf8850",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Gobernador Orrego exige investigar a Los Bronces tras paralización de seis plantas de agua potable",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNkhPVkRyRHY3eVRBVy1MTzNHenpWRmlXV25qUGZiUGx3UHIzS3JUWk9Gblc0dnYwdFRqNWpjVFU4NlZ6WGIzcFdNYWpjUEdkbTlMajcyYmN2dTNZQXpYZlZsY2QwS2lmWmxaamZJVGJsczFwb2ZWbjhPRXpnalFzX0tVWTUteDc2Y2dVRWZHVXp0alJfV09RYTFlRWRTVG90WGF5cFZraWJnLU5rVnQ2MWZ1Z0JYVllTcmJ5bjY2a0ZXREgydlNnZ0Y5TGY4amlBLXJ5cmQ0Ul9KZw?oc=5",
+   "fecha": "2026-12-02T21:06:28+00:00",
+   "medio": "Gobierno de Santiago",
+   "id": "bc6f25766f5223f9",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA ordena medidas urgentes a Anglo American por descargas en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMllDZ2p4M2ZxMldrcmVhTGdDOWF2aFBxNHlSbVEwYVdpQ2pZSGxudFFTbjRwQ1BsaDNfdDNJdUJGZ19hakZrc0FvVjIwUXZpRUt2S1JubkdfbzZFbm5DX04tUVUyRHREdFVlOVp6QkRFWjN1ZnlCRXZSQks5LTVaT09iNllxaVJQU01YYnRZNUg5d19OSWpQWlJZWGxRSmpGXzF6UFBPZjBPRERCcUE?oc=5",
+   "fecha": "2026-12-02T19:37:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "3dfbbc5863845571",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American atribuye a deshielos históricos contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZTdaZjAzWVRoR2J3OGdkQjhHR2NSdnpSQ21kNDRuRjRFV0lVdHQ2VTdwekpaRDNZNWlCSFZIeTFZdWNhLXBzc0MwUnM0d3FvbE81anpmYWk5X2tvWXozT2g2cWllLWNfTDFBcUZXRFcyMXVTQkU0RUdTVk4tLXdJaUFFUVpZTi1FYmk4eFoyeEplb1JfYTZENjFxSHI5ZFlaMU1J?oc=5",
+   "fecha": "2026-12-02T10:04:13+00:00",
+   "medio": "Enfoque Digital TV",
+   "id": "59fc38521bc9231e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA dicta medidas urgentes a Anglo American por contingencia en Los Bronces y cita a declarar a representantes de la empresa",
+   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYi01RzBmLU1xSFhEZW1VMXlGZDgyT25PWTNidThtdjdXYUNDS0VuVlN0N1pxU2d6eWFZYjZEcV8xZ0tFQl9rcFhOMDRIaEhVTV8wYUxIWmRhOXozeExtbGhaWUxKTk50cjgteVNGaXk5VE5KZVRsSW1Zdl9iRU9NcUpWZDVtRlNtNW42TnpYX21Eb3ZqYW1ZTmN2a3habjdXOXVhZWtIajF4c0ZEWUNJTHhPR1MyTFRMSWMyVlFGMTR4UXI2emg1LUVlNGh0VEI2WnVTMm54dmdPam0tLXlnSGNMVmxNanRHcUx2ZWVGazYtcDA?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "medio": "Superintendencia Del Medio Ambiente",
+   "id": "ddf177209ce925cc",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SMA golpea la mesa: cita a tres ejecutivos de Anglo American y ordena reducir descargas en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNmE2Sjk2QUY2bEJTZ1g5VGpFSUFvTE9rUXZzTk1LVWpVcWZYVnBrNFp3RG12RWRPY3dtQWRXamFCVXgwTVZocmhrWnktY1Y3bTBTamRqR2x5R3JWZG03bEZBN0JMNUtkb3gyZFJyZENjX2RiYnRmMGQ0ZzkxRnZlckFZODJrTlh0bkI0bWZIdXNWUmloRmt5T3FxNUhEQkZ2Sk84aUhCaHVjOHV0LXFZdnMzLW4yWktqbTk5ZUsya3Nib0VMNVFPT3FtWE5fUFNKTlU2SEk3ekhna2o2cjZvUmRBSmE2TkJ5Y0J5Ym0yTlVOb1NjUnJTZGl2MXB4R3o3dl9FQzBfWkg5MXZ2eHY3ekdB?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "medio": "BioBioChile",
+   "id": "fac942aee28e2072",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Superintendencia de Medio Ambiente ordena a Anglo American reducir descargas de Los Bronces y cita a declarar a tres ejecutivos",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOXRjbGZXYWJEYVppblBKS0RqYmNIekxXTkpjMGltVVdpX2hNSDQ2ZUlzVXdYc2N2ekJ6YXI1X3pUN1VfX0xDZ3hNVDJJYy1NRVYtdHY1WDFTZXpjNmgtbTZrU29GbnotWVVlOGxiX2JjbElWcHR3enNNdk1FTmQxbWdGcENlYXdMMGtzam5iZXpWT1dzRlFUSDk4YXBPVEVzbHFsalpEVHQ3ZWJrUkgwY0NGTlhLX2RQdmNzYnVld2NvYndtbmRKcjlTQWcwbkxudXQ1MTBhQWpEdnlDNm9VYldvdTXSAYYCQVVfeXFMTklxc2dNUG13aWhrVGtVUlk1VTJtNEVGQWc2VVcwelZzUkdyRFBVVk02cVJnMWkwOHVGa05Ta083SGpQeldRQlBwY1FPLU9oNXhwM1B2akEzTlFMeG94dm1wSFRYQXN0Smh3dHZ0SVNXN2FUVExsLTZCYW9nVVZPNlJsT3o2bXNBeEVURmtXaFhoMkotZzdHam1tT0ZIWWVUaWliU3V4WmpqdVpONjBlZEY5eUtQY0RJcXdwcFREQVRfSjdad0pwQUpGV0lYVkpTQmtlMzl2RHpoZmM2d3ZvdGF0UGloRDFRendWNDZ1RS1WYXNFWVYteUw3YzExanBqT0dTMjJpQQ?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "medio": "La Tercera",
+   "id": "89201c0a674324a8",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Minera Los Bronces admite contingencia por agua potable y asegura que está trabajando “con la máxima prioridad”",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc01XbkU4T2tUdC02d1ZIR0w0Sjhub0FCNC1ReGtZSldYQkVENE8tQkc5WlB2TGxOUTJlYTlzaXBtb2Z2ZndIV1JLVmhIR1pmX0huUThaaG9LV2N6OGhreXZNdFRFLVp1X1V4RHdpTnA5aF9jdEVrUC1uNGhKbGQ2ekxNbi1yaW8tMlQ5Vldmam5LWE9uOU8tdUFjeW42bmhEaXNGUFdwc0VieDhtRnZWRW93MVRjeE1UcFhrMUs1U3Z3cGJqd09hZUJBT242V2RIbVU3MEdWR2pucFBSNlhz?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "medio": "The Clinic",
+   "id": "1c9c6452efed29eb",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Declaración Pública de Anglo American sobre situación en mina Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ySVRubHdnaHJ6SUJVcUJna0FJYjNrY3VwbXR0NHVJUWs4bGpGTUR1SFdzcEtmekZIaVpxcndMLURHTnk2ZWVQX0RoanJoeXdXRkVCZDFxREQwNnpGVUY2MnpnOW1UVWRNbkJkX0RB?oc=5",
+   "fecha": "2026-12-02T01:08:44+00:00",
+   "medio": "Portal Innova",
+   "id": "8334130a13d21c35",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American atribuye emergencia en Los Bronces a deshielos y descarta riesgo ambiental",
+   "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWFhxLWRha19QTTN1bE9YQ3ZGNWp0R05ROE9hb2Z4TElmU0hPTHJsZldUeWdXdXlXWHhvLVF0cm9ManNzeWdpaGs0YnpvdnRzQnpZdlh6Sjk2MFh0cDZuQXVNaXdfdlltcWVhY2RLaTBId3Y0Q0Z2WkJPMnVnLWx0cXczTTJJMHV6N3JHQVpiTUEzc1dQWUVhNjFIejNKTW53MVp5TjZiT2IzWnhKZWFYc3BIQTJEZi1mdzZXVDhIeWZjQS02dFQwR1hXOWM2WUEyM1hQb1lPR3F6c1lfRXFwa2pnTXJBRFJYVUZndFVyVEdBc3VPd3I2SkxPUE9KWTkwbnc?oc=5",
+   "fecha": "2026-12-01T08:00:00+00:00",
+   "medio": "BioBioChile",
+   "id": "941bec9ae3384887",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American activa plan de emergencia tras incidente operacional en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObGlFLXM5c3p5UXpVRHdGRTFwNzUyVG9KOTAzcTQzZGtMS1J4ZlRndnZ4RlNvMHBiSEU0TkQxamVQRWVRUGdTVnZVR2FrTXNyVW4zSzJrS0xrQ0dYTDhONUF4RGNiYXpWbTlNZTNiLVdvR2w5cWlQVDExRkZITDFuNGdWd1FJdVNiQWxJLTE2U0dNLTNzNFRFRmFqMEx0SVJ0dk5FQg?oc=5",
+   "fecha": "2026-11-27T14:04:33+00:00",
+   "medio": "Minería Chilena",
+   "id": "6981b23fc6da318d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American informa rebalse hacia estero en mina Los Bronces: apunta a deshielo y \"El Niño\"",
+   "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdTExTUMta1pFcmxqT3BWT1VlY3lQOG1IT0RIM0Fzc3pNSUVBMWVPb2RWT3lOXzlmaVA5U3dOQVJtaXpwYXhKX2xkT3pUaTBxMFZ1WFRvalFFbXBsa3oyT2FtcFEyZVp2MVVQeWxRZDFkSk5PS3NuYzJpZy1rbkRvQ3phN2ZRNTdMRkVSc0p1M0hoa085Y2luVWptenFBMF96UTJSXzV1Z0w1VU9qbmFNd1M0MWR6ZUFoMXNmcVVrbnAtc2lkZ0RMTjBreDBpZlN3NkgwOFd0cTFJLXJEN0ZmQUNnSUZ6X3pSNHhTdnNLZmpkYlFfbW04YUhUZXRRZTZ1QlJ6NA?oc=5",
+   "fecha": "2026-11-27T08:00:00+00:00",
+   "medio": "BioBioChile",
+   "id": "4acfe4255d908a0a",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Incidente en Los Bronces provocó descarga de solución de proceso al estero San Francisco",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaDFjSEFZT2syM29PZ2Q5c25fY2VpOTdTeVZZYUp5SE5EVFpueEF1TzJ0RDZDT0FlT2V6TWhNVlZqQW81akxSQk5TMVk3aFhDRDJUZ2xfQkhHTm00d1BZVnh0b1FTWjl0ZjV6dTZyZW5XNzQtOG85a1dfLTRZaU9ZRlBYU1RaUmktUlRVU050YzN1TjhubEJzMHI3MXo4OGFLaDN0TlFqc3ZRQS14NTJWUjByQV9Od3pHY0pLbVM5VGZIZDN5WUE?oc=5",
+   "fecha": "2026-11-26T08:00:00+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "76978f3d3f1e3181",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Agua desalinizada para comunidades de Colina y Tiltil: el proyecto de Anglo American que genera apoyo y cuestionamientos",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdEp1VVduYWsydExmVjJGajVXUTlCLVJsT0lsVFE4eThPZFVjS0VUTWhYQ21NMXhUV2ZvMWhXRk9Rck9QbUU0clRDbmdsZVpVb2JSYlJBUzBYSldsWW81WTI2TnNSeTU4ZTh5Z1VhdUIza2VFNTlDekdNLWRLVmR3S1ZlZXdydGg5bi1URWZDamxxLUplaVoxVFV5YUtobG5hVWNJMTJNUUhyMFpxYVJpc1poNUpzYW11bHViOERmZTJYbmViblVXRDhNQjJubWVzaFdhbTNyT19Jdmo4ME1lNjV2WUNJcVVibzlYRk1HVQ?oc=5",
+   "fecha": "2026-10-15T07:00:00+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "81b8b112e04b6144",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Til Til: residuos, contaminación y nuevos data centers presionan al territorio",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdl9aMG5BbE96UkRUb3dHVUJGTmUwY0pTQUtLZWpKVjhGUFNweno2NEZTQ0RiSlpXMmRnTmQwcW9uUkMzb0JuaE5BODZ0UHV2Q0Q4cHJwT1ZUOGhmSWIxY1ZkVjRBOHgwRmlkU1FtWGRBcERQSkxWWTJwU1ZUYXh5Sks0bmtVVEc4cVctNUNTN3ZEUHZyRGU3SE4xSm4zSnFqb1E?oc=5",
+   "fecha": "2026-10-02T07:00:00+00:00",
+   "medio": "El Clarin de Chile",
+   "id": "9b9a4761e9ffc3ff",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American avanza hacia una minería con agua desalada, aportando con el recurso para Tiltil y Colina",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ01hbU9aNHQyNXc3YnBzenFkYUdFbXBrZmw0NVFVS0lzVVh3YUtnTGc1WVExSW5BbWhoWHM1MFpZcnNraURIV1VWeUN2czcxRnZ4VTJBZjcwakFtcnZzZTh5QXFxTEtEYzY4UklRR0txZGF5SzRLbHdPc05iZk5HeW9DSmo1VTh0MWxZNll3YnIwTDFRTUluRVEyd3ROX0s5dGdveWxDdmIxVWNNa2xVbTY0SGVfeFR0bkNHRkZ2ZFYwaEhPREkyN3FkcERRQXPSAfABQVVfeXFMTXpFODRMN3lodHJPSWZLVWh3Vms1bHlnNGhwZFc4UHdGbjExNU5WWXBMQjkxTzdjaTZYemRJbWJOa1U0dndXTnFER01Qa01EdG9NRjlYWUk1U25hamdZcEVZd3RoN3VZam4tVU5MS2xHVW5ZTGhHYjB0dUV2WV9qMlh1cFloNnIyNVhISkhDeVJOSlJZVUl0YXJFM3NGWHVwVXhPVGZlN2publpDZkNVSjdwZHdFNmhwcHhxSmQ0Y04yRXF1N0R2OTZUTUVxNkhZS3FXSnFXVEFJb3hScjM0am9lR0lRTmhQWmNLMFY0dU5J?oc=5",
+   "fecha": "2026-09-28T07:00:00+00:00",
+   "medio": "La Tercera",
+   "id": "d06a743147fb40df",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "\"Había un paisaje verde y hoy es gris, inerte\": Vecinas de Til Til cuentan cómo conviven con 50 industrias",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNR08xeEVrQVRwMkYtZ3p1cjV4YWo1eHZXWHF0V1VDMEZYWktyTWc3MGZ3Qlp5VkM0NzFxMUF0ZVRHODBFX3pOUWNzdDlfYlJ5Vl9fQk0xajI4MG5iQm1JRGJ0TWJLYXVlOG5XcWFtWnpNMFcyZTBQdGFGTUQ4WklzYW5Idzh1OTgyMC1ReTYxcGM0ejJ5Uks1Q200eWxzQVBaZ3dVQjlHVnlwdUhGeFF4SXZ0QlhYWlpSSkdsOFBkMFV3Ukc0bGYxVVA4VXFITVdHMTI5dUZ1VTFkOHhiNVE?oc=5",
+   "fecha": "2026-09-23T07:00:00+00:00",
+   "medio": "El Desconcierto",
+   "id": "f65a146f4c316805",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Pueblo de Til Til que convive con 5° vertedero más sucio del mundo se opone a planta de residuos tóxicos",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeU9WdDg4MGw0RzRmVGQtTTdvS0dHT29IVkZheHhCbDRkOTZEczMzbGRzeDBSX29HT2M5YUxzZVMyVzViQnV2dzFZQ28yT0FPbEIxVnNlNm94Ymx6OHVMV25YVUVtNzB1cjRQWEhpSjhvRUc4VjdGb242RHNfVDVXRGFhZGw3R2Vzbjdtd1BiSGZDeFN2cTRXYXlTRC1LMmhQNjZXZjJHMktVVS1tTkREOXFWZkQtb0ZqTnlRcGs5VXhqUHkt?oc=5",
+   "fecha": "2026-08-24T07:00:00+00:00",
+   "medio": "Fundación Terram",
+   "id": "d32f5a937030c3da",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "La vecina de TilTil que impulsó el Comité Ambiental Comunal para enfrentar relaves y proteger el agua",
+   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRVNMdUhIamdRUWxLamtrNTZSaDZ1cGF6V2huM0pubmNESGRYX3EtWjMtcS0zSmd6a1NmVlJYOEVEZXFUQmVFTGs1Y2lXWk5NYldvbmx6eURvMk1sOHJTdU5na1AzVUplUnlJT1RUNkM4VVJHTWhMU2pQQ3k1dFRsWEhmWG5iVmtDUlhyZkZRemp6dnYyb0h2U1hyN2QwNUlaVmlmQmRtVExhWGExUHNubXJLd2JGc0pxY3FncUJ6MkVXc0J6M3lOaER2Ql9QaWVFdnNQaVVuSzRFOTg?oc=5",
+   "fecha": "2026-08-13T07:00:00+00:00",
+   "medio": "El Desconcierto",
+   "id": "be5553c479375a42",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Cierre 17 de julio: Anglo American ofrece turno 5x2 en Las Tórtolas y empleos en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUVNGMG9LTmNGZVFuUjg0ZUtBaDBfOGtwSFRfNEcycXVxZnlYRnkwZTd1enRtZ1FhM3J3ZGVudmdtQVNRWDlHRXJfdDdpdFNTUG5EQ1VGYWk0M3M5YTlUSkdla3RydGEwbG1yMWxOSmRJYWRQUy0zN21LcFhQbmJFQ21GeEJpSjVsczhuQzE1OHdZcWRKY1E5aHB4YkNVczBWVXJNaUw1REZKVURubk9uS21oc3ViN0c2OW1wSnhtU0JOdUtOaXgwa0RqNXQ?oc=5",
+   "fecha": "2026-07-13T07:00:00+00:00",
+   "medio": "El Quehaydecierto",
+   "id": "5464f791c95664be",
+   "tipo": "prensa",
+   "faenas": [
+    "las-tortolas"
+   ],
+   "subcuencas": [
+    "Estero Colina (Mapocho bajo)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Denunció extracción de áridos cerca de su casa, recibió amenazas y ahora vive con cámaras de vigilancia",
+   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdU9Id1psQjFQUktQcmdleEFQbVU0c2c5STVSdkxRUlUzblV0RU44NmhLbmE5ZExhUzNYdzkyV3RURXJ3OXRoTGQ4bnNnUWJNSWVnQ3BUWHBjMnFteWRxa0VyR19mZWZhSzQ2UmRtZU92TTdrX3dXWThKVG91a0V4eG5wREw1bFBnQWxHQ2hzTEVoclpkb3JsbGpScllXYnBpMXZZbjJ1MnFpbFZVbjJIaXRLRmNjcFI5V2QzZXg5Wk9GUUtkWEhLOFVIM0ZHV2JtRkZFbndR?oc=5",
+   "fecha": "2026-07-11T07:00:00+00:00",
+   "medio": "El Desconcierto",
+   "id": "45fef263c8f9c5c2",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Tiltil y el basural que emite más metano en el mundo",
+   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMVN2R192cHh4UnlubmxfMkI2M0R6Z290VnRFeExvbmJmd2Y3Q0pNT3ZHejBWV2tHSG9Yb0U5LWVqNl9rd21hX0JMTFpsZUFma2lLT3d3LXRSX1k5eC11ZlQxMDNOQnZSZGlLcmpGYUVSaGNOQWJvRnFVeVVXN3NvZElYcUtITWFvWnBfY1RGVkJSRk1RZ3RCdm9R?oc=5",
+   "fecha": "2026-05-14T07:00:00+00:00",
+   "medio": "Pontificia Universidad Católica de Chile",
+   "id": "ebcca85c79f9ece7",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Pacific Hydro obtiene aprobación ambiental para el Parque Solar Don Patricio en Tiltil",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWVRrMDRrMlV1RXJONjYxaDktOXFCX0Rra0txRXVKTER2SEZyYjNQVEI3T0hRM1VLLTIydnp6bDV0UlpFQlE1ZjIzVVdGNlJoQkg3MTZzYThIU1FlUTU5ZVBGUXl2a0hMT0g1WUk4V05RNmlUa2k2cFdZRnVvb3VkZ3lxVE4zOVdFOGdYd2pBLW1sQ1JIaXFTaDE4U3FGM3FuYzZlRU92U2UxQXNVV1RCektoT2dIYUNqX3ZpNmZtSEU5b2VOc1hmOXJKeTI?oc=5",
+   "fecha": "2026-02-06T08:00:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "6036d83f81d6c835",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Incendio en Tiltil consume más de 800 ha: llaman a crianceros y ganaderos a coordinar evacuación",
+   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmZwdXNGZkZIeW5zbFcwengyYy1fbFFQcC1aYjFWSkIzRFFaQU9Cd2phS3JGMWl4Vk9RVDJ3amVsM2FQaGIzODdYV0s5RjRNMzZzRlBfWGk1RWFDS2M0UzlEQXNpVFhaY0xQb2NTN1F1WWZ5bHlYSXZabC1WazhoR2VJTWhGTFF1RjhrT1phNm5aVXJWUk82c3BsR1FNX2tCalJqdFdrNWpBVFl1aU1sdVFfR0FYejNpLVFyTHVRb05GYXk2YllLc1hEZEVMZlZWYko1UXBjbU9obzA?oc=5",
+   "fecha": "2026-01-17T08:00:00+00:00",
+   "medio": "El Mostrador",
+   "id": "c34b5c7d19879d8b",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Humo ya llegó a Santiago: Combaten incendio forestal de gran magnitud en Tiltil",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0hQdUpVVVVoYkpJMWlMNHh2TUdfXy1XVUtieml5Z05yNDExME1ENk1sQUp3MXlVTk1qTzNFUTFuYThERWlHSDRBaHNIVVVrbENYZWhNNmxLX01lM3pjX0YtTlN3ZjRFQ054WWZ5RDRleEF5QnBUTUFFQUhLNUJ4bVF2Y1VHRk1lSTFscHN4UWFMcXhzLTNpSWt4MnFMRFBremp1Z3VRanNvZ0g2azZZbzAxdGdOcW8?oc=5",
+   "fecha": "2026-01-17T08:00:00+00:00",
+   "medio": "Teletrece",
+   "id": "6ad1ac71e7e7f33e",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Incendio en Tiltil activa cuarta alarma y ha consumido más de 800 hectáreas",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTXBGSWhDZHNPRF9ndnlrV1pMZ211S3U1dUZBbVhVVW4xaWV3M3l6Vk1FNXNhUVZCNVFDZ1pEZzZWb1p5SXhpYUlTczZwRm9YNndURjhxbDF0ZGpjVFhZTXo2QktzU19aYklqM0xFNTNsc2tTUE1aMzE1SXJTSHZQUkhuSEdVaUw0SDRNdkZwYm1BamVUZHd2d3FhSWpvc1YwQjZZZVBFQ0hDel80SXhWdTV6REdXNGhobEloQzZCQWpMSWoyai1SVHdiby1KR0UyeDNtRnh6Q2UtQm02dU52ekhHUnJuVTZYbmdtUWgyaw?oc=5",
+   "fecha": "2026-01-17T08:00:00+00:00",
+   "medio": "BioBioChile",
+   "id": "139fff6a05a10d2d",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Aprueban ley que regula la extracción de áridos y establece un marco unificado para su fiscalización",
+   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY2lGVG11NnBnX0JlLTYtdXo4WU1aV211Sm84RXZhVzdzeTBxbUphYlJMa1RlcUNPV1pOc1UxMDVRNVhjNHkwSnhLMnVjcjV1WEgyd1ZzcXhlQ1pxMThGd29EQkNLc0ZfRWFYQVhRWUN6MXExU3JFMDFITW5XTG9teXRubElIcjg0T3pNS1lNSmY0VmNoMlBKbHBkYjdycXVOeFpRVFhGbHllUGFVR2p6NzhvQzVPS1ZnSnNFTVJzTnRCbzFFQU96bEhNeFkyNUwyYjZhSTVfZy1faDlQSndibDVkeWREQUd4UXJqZDVJLXl5ZHM?oc=5",
+   "fecha": "2026-01-07T08:00:00+00:00",
+   "medio": "Portal Pirque",
+   "id": "c1a3419dc760650e",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Simulacro de emergencia en tranque de relaves Las Tórtolas movilizó a cientos de personas en Colina y Tiltil",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWU0wUTZHSTI2Z1A3Vi1Tak9YWE92U1dTSElQTHJPdEJfQUVwa0t6TTVyMDZpdWtTbFlKTGlVZWJsWlhkSzY5a1JfNjM4MmRIUlRpakpFeldWQ0dWZ1NTU3NuS2xUcHpSMGtVclBqYkZDRmVjd1daXzdMc2FuU01faEFreVdjV2swS3FDUGZZR1ZiOVZjMjNDcmVyb3B3QUZyXzdITHRGS3B6YS1UWGtF?oc=5",
+   "fecha": "2025-11-01T07:00:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "371abd1aa5b66435",
+   "tipo": "prensa",
+   "faenas": [
+    "las-tortolas",
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Colina (Mapocho bajo)",
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American refuerza cultura preventiva con simulacro de emergencia en tranque Las Tórtolas",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeDlqRlZ1YTFPS29NWUVnaHgzQXh5NktJSnd0RFNZcHJOOHRrR0NXTFZxOW1ZdW5RMHhTb3hQMWdrbWZIM2FpZW5LbVZhYy1xaXJIbU85R1ZSRU0wUXhLQjJ0YU84MXVzcW9QU0h2SnpwVmFkQnlTX3pqTXN0QUU3OS05cW5DeFZfUWRxUy00N0x0cDBXMDdXNTE0MmJLcUh3bkhXb0NkTVkwS0dsQWhycTdZUTRLWWhTSWJuelZR?oc=5",
+   "fecha": "2025-10-24T07:00:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "385a6f5a911358ec",
+   "tipo": "prensa",
+   "faenas": [
+    "las-tortolas"
+   ],
+   "subcuencas": [
+    "Estero Colina (Mapocho bajo)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Piloto con camiones eléctricos reduce emisiones en faena en Til Til.",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbEdQVm9wSEhfbWJ5bjBBZTlHSG5WU1ZsQksybGVoVWZCXzU4bEJOYVp4S0FNWTE2bzRFNHVoaXZyd0pQbFlDSmN3UFAwb0ZLMURjaTBuOThSUVJyVGxYSHJhMGFFdWRUSHJ0VVNIa1p2R0g5VEx2YXpDRXZMeGRrRWc1ek1wNzk2Q1dvRVNmZElEazYyZXBZYUZoel9zSUl4Vi1ncGxEVU9hUQ?oc=5",
+   "fecha": "2025-07-31T07:00:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "37a0dad6cf0fa5b4",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Aprueban 4 proyectos de explotación de áridos en Pirque en medio de opiniones divididas",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNajdITzZYNHBkQl9SWE1lSFVzZ01PTEJIYkZUSGNlZjl1ZUtNTFl4RUZIU3pmWFJRdTVhX2ViYlRzbEl2YmRtbTZseUY2VUItdTF0bHBzYVphNHRRUWhhSzJNTmNzVkFXLUY4U19PWTI3ZEs2ZVl4ZllJSjRwUnh5ejdud0RoLWhWWlFnZ09kN2NFRWYzaEdsY0M0RWVDZkJqNm9zLWFPZy1iSzQ2S0pyRjdQSVR3bVRvWjhMRmxTVmdYM2lhYVhMNV9vT2haR1JiYzZ0dWZQeVZjSW5FQ0hjVzhR?oc=5",
+   "fecha": "2025-04-01T07:00:00+00:00",
+   "medio": "Portal Pirque",
+   "id": "a794091d7684fb42",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Contaminación por metales llega a la RM: Estudio suma a Tiltil entre las comunas expuestas",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaXNIRnlCdXpmVUp0MWJaa3FmOFEzSVdzWm5aN3ZEWXdOUzJjbGpONW9aYUtwY0FJbmlwTGpRRnRjTU9lYnFHRFpSLXJST2hWemVqVVNqMUNfQmN1dVc0RFRQZFRDemN3Qm9wd1lyUkZEaTNYeEJMU3Z2aGNlNDllT2hGUmtlQmxHYnVfRE1iU0V5Z1piQ3F0b3Jid21iYzhNTldGdWtaU3RTdklBUjM0ckNnSTdsa1ZrZE5CZmUzSTVYWmZB0gHKAUFVX3lxTE1TTTFYVDBDaGV2cE9fUTdtRzUzMWVrZ3lXTFFVUW1ycEdyUE5QM3UyY3dRRGxYU0tMRUZWU3pVMEZORFJFaWp3LWstdzRDRmpPZEd0Tjl1XzBHbnZmQ3diNmRTYkozaFJOZmFHbEo3dlBXVmIwZFF4b0YtUFdlVVI1UHBlUFpyNGJ1MHc0Q3JyamRjODV2ZERVUHdUOHNDUnFHZ2xUZlU2YUl0VmhCbk9WaE5MQ1hMUjJXOS1jQ2FnWnVVVGZaRTdwYnc?oc=5",
+   "fecha": "2025-03-21T07:00:00+00:00",
+   "medio": "El Desconcierto",
+   "id": "685874916bbb002a",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Vecinos de Pirque abandonaron casas por erosión del río Maipo y demandan a empresas de extracción de áridos",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQODNRVncwZGRKU1ZpZHdTTUZYZ0lNcDVfQ2I2LVlWZE81R0xOSENWWHhiSFpzclBCSEdsNWxZWDBCSDFZeHIwQjA4UmRoS1Y5Y0VZOU5rajN4OTJrT193VVBIZ1NYZFNNMzBvTjRmNjlnNnhycGhsUHNWZFZaZnI0MC1TT2h0MTJhd1lGT0drc1Z0NS1CNV8wZVFOeVlKM2o1T0hBX0sybkNNM2lISmxBNjdPNUlMbjdZUVIzVHhHRjdwMV9pUms2SXV3?oc=5",
+   "fecha": "2025-01-02T08:00:00+00:00",
+   "medio": "Fundación Terram",
+   "id": "c75524329b4d482a",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Accidente aéreo en Tiltil: confirman fallecimiento de piloto",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX2syN1kydVJDNnV3RDBPSVhycFRacG5wbDI2Z01ON1dRdlk5dDFUenFSQ0kzYjBBZmtmQXU0SkJkczFfQXRUSml1Z3V2a1huQXRtU2xUY3NaUFp2MmdwRHJ1dWJDYUk0ZGgzTUFISHJNM0VkakpTekc2UU80Nk80dmNka0kxMDVQRVpOMlhUWURvNUl5MjlXOVdYQk9pU3c4T0pFdzdZOA?oc=5",
+   "fecha": "2024-12-13T08:00:00+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "82695c5e0cfd2a40",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Investigan a Empresas de Áridos y Municipios de Puente Alto, Pirque y San José de Maipo por Daños Ambientales",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLWhGNXdES1c1T3MtMWRhZTM2cXlDaFZRRzZEczNoUnBtVDd4ekJ5V0xCNFRXZkxfbmpCR1lSSjVPN2RlYTViLWM2S2ZzMGpPRFA3X0g3ckFvSUZMam1Vd0U4bXBLNFRGUTVOS3RFeVJkRHd3Z3F6clE0QjM3Y2FMQUZySXZDV2ZoS1Q5RXhlV01xWVNiM2JoNjAzRExwVERidWJJal9LelVTN1BzcG04Uk5oTDBvaGNReXkyeXNLUndXbDhhUUFHakpXQQ?oc=5",
+   "fecha": "2024-12-04T08:00:00+00:00",
+   "medio": "Fundación Terram",
+   "id": "1ec8c3932f7f5927",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Innovador simulacro en tranque de relaves Las Tórtolas deja positivo balance",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUEZyeVlNUGZnSGdCUkhacXZKamxMV3RGbXBzN0hzVGNXZEpyNnZUSF9hS180STdLTmhWbmxhdzk1ZkNJd3RFMEJrUmhHNzlLS1RsaTRoeGpnSVVkMmNLWG5GYnlLdElLMHhicGFGOE5fMEJTVHVHVlJaQ1l5MjhNVlZZZzFSUEVzM09BcDh2SGtPSGhiaS1QVmpjdF94OE03RVFNbjFpY0l2Y3VHRG5qRkt1WHA2Zw?oc=5",
+   "fecha": "2024-11-21T08:00:00+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "0c45632fc089716a",
+   "tipo": "prensa",
+   "faenas": [
+    "las-tortolas"
+   ],
+   "subcuencas": [
+    "Estero Colina (Mapocho bajo)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Con éxito resulta el simulacro de terremoto y desborde relave Las Tórtolas en Quilapilún",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOXZtc3lLbUJrRnJYZFYxZmJhWjhKaUhDWWFlQTlWazZqOGR4eG9JRkh1c2ZpcGl4RjJFS3QzMTZkM2VRSG5xZFI2Q0tuNDRIRGFXZUt4LVNiZ2twYkZ6RVM4NE50dkJ2TXRUSWVIcGN3MlNQdnVIc29hekhQYUtjeV9GajVjeHducEpZMU1BWXh0LWsyMDRlNndFclNwWFl5VEt5bUZXc0NYZm9xcmNFbTUzUFNKVk43bVBUUFdDYw?oc=5",
+   "fecha": "2024-11-21T08:00:00+00:00",
+   "medio": "Municipalidad De Colina",
+   "id": "eb3ae76bc0475ef8",
+   "tipo": "prensa",
+   "faenas": [
+    "las-tortolas"
+   ],
+   "subcuencas": [
+    "Estero Colina (Mapocho bajo)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "[COLINA] Inédito simulacro de emergencia se llevará a cabo en tranque de relaves Las Tórtolas",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOVhQU0tadWM3N2lkX0x1REhjSW5fS2QyT1RNMTRMOU5RdWNzaS1QYnhVZXFEWlFFRDJIT2FObVp6QS1WSkJoYXFJbFdRdjJiajloOEdld3N5ZWdWV1JFdTZfVGFIcTBoY1daVFVjYkFYVmFlWU5OS2pRcU9QYlQ0WW9yNlF3M2lyZTlsS1kxYXdUczMwWkRaSVl4T0N3Uk1sVDFYdkRVUm8zUHd0MW1KbVE0SWR6Tk5tdjJQaWVWLWRPZTNqUGlmRS1R?oc=5",
+   "fecha": "2024-11-20T08:00:00+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "79c0657eb655a68d",
+   "tipo": "prensa",
+   "faenas": [
+    "las-tortolas"
+   ],
+   "subcuencas": [
+    "Estero Colina (Mapocho bajo)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Seguridad y sostenibilidad en depósitos de relaves mineros: el caso de Las Tórtolas",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbHc1VEE0bFRybjlpSGpSRG11dG9ERDE1dzZQRWwwWVJhbkZZYnB2d0VSWEdwOVdpejZiTi04Z2FsVnplNHotdV92QmlQTTVnVl9vUmpkVkJXVXRROVpqcXJNNW5ncnhoMTRxZVo4bXQzZmVFNGZ5d3EtQXByX0pUNzBBUmp6ZE40bU0tc1BBcmJGSGtjbDVOQ29wTFdmVmhrejhpSUsza191SktTX3h0YWZJUDVTVTJfUkVwTGVoOWF3ZGFGdnpaRDZLVEhFSGFMNUUzYkg0c0pjNUMtbDZLQnpLUFg?oc=5",
+   "fecha": "2024-09-28T07:00:00+00:00",
+   "medio": "La Tercera",
+   "id": "69d802cf25e4e98b",
+   "tipo": "prensa",
+   "faenas": [
+    "las-tortolas"
+   ],
+   "subcuencas": [
+    "Estero Colina (Mapocho bajo)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Conoce de qué se trata Ciclo, el resistido relleno sanitario que se establecería en Til Til",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnVhU3lJLXNGZDduMUpuZjhPNkdLUXFNSkZxV2VraTdpdFM4VmlZcGZtb0ZMUmlTWS1BMUhBSnVlbTVZYTJuQVI4cWJpOXpqV0RuVXZ2aTJIUVNwa24yWERhNkxHdGxoS0xVcjhXTkFXeHk3UFd3NXZQaFRkR202Vk5LMmtpeWhiRGNOejJ0cmVQSXFqMGVMcGpRTGhZeWgyUG5uZXNWVHNxaXVmRHNqQy1B?oc=5",
+   "fecha": "2024-07-27T17:32:15+00:00",
+   "medio": "Fundación Terram",
+   "id": "1f308b6beba353e4",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Municipalidad de Tiltil recurrirá a Tribunal Ambiental para evitar instalación de relleno industrial",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOWpxbzJhRXdudzhRUHFTTUdwNHFCZFhjVTNON1RRTGV0QUd2dUkxZmkwS0RBcTVMN25LSVluWXF0MzJrUjFSM2FxSU1lbnZKTUlpM281NERrSUtONFlLMmdvS19wUm5WbGwzdTNWa3REeHdrSVNWTnJfQmg2cXFJazRxVnZucjRrMDI3LXJvSnNDVjk1N0ZpeVlqVnZ6T0RqRE9EZ2NPaE9Td1Z5ZFUxZFJwcUxTNHQyRmM5cnZITGI?oc=5",
+   "fecha": "2024-07-27T17:30:27+00:00",
+   "medio": "Fundación Terram",
+   "id": "9d77f4999a4ece65",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Pese a advertencias 30 proyectos de extracción de áridos en el río Maipo están modificando peligrosamente su cauce",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMmVReHFMN2toUWVMb04tOVFHbDJJamZpX1NoVWJ2R0RhMVJTV2N5azg1OVRoUjlUd1dXb01mWEd4TkhjZXlnbFZmanNXYWZ3NmpsZHYzalg4ZnF6OEwydm92cHdEUnVYdFJOQjY3cHhxVlBRSlFoS2wwWmxNNkRocFhIQWozemwyMTlSdTdEcEc3a1NRbld4ZG14T2c5ZHJLMWp4UzdLMWFaWGpTNmtOSXBHbFloN3VIaWtyQlNxUzRacmhfR1lXZFdEam42YlAzclpR?oc=5",
+   "fecha": "2024-07-25T11:14:45+00:00",
+   "medio": "Fundación Terram",
+   "id": "d032950490f1fcef",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "El sacrificio de Til Til",
+   "enlace": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tTlp0V1V3TWlNd0xrLU5zRjRaM3pvRVRjU0w3eVNhNHBBandkTF9GSUM1S1d4Mll5OGIxWWdkdTN4UWdJOHNiSEV3aldrMlR3T3FKRy01Tm1XeXc?oc=5",
+   "fecha": "2024-07-25T04:18:59+00:00",
+   "medio": "Fundación Terram",
+   "id": "7683fae0690be5f5",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Un proyecto para regular la extracción de áridos insuficiente que no garantiza la sostenibilidad",
+   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaG1rTHRfTnNHV09LQlFFTXlCdXlfdGZiYlRqb0d4c3pFS01sMW9iSndBeXBKTlM2QnppYTVkWjdoUVkxX1U5RTJ0VHdtMlp6LXBORGNpQ3RjOVpBNllaa1NVTWlaMGF4ajJ6VVFKUmhEMV9zYmNPRG5BQkxUU0EwRXdseWFFQUIyUmxLSjdidkstZXJ0NHgzNjVoSmtqUzVMaWdUMF9ncDR3TmxjMmcwSXlLNVN3QXJ1VTJVaERsbk8wSkVTZUx2eU53Y1AxYlJ5cDRYRVFmMzVTcWg1dnpybmhzQThqelk?oc=5",
+   "fecha": "2024-07-06T07:00:00+00:00",
+   "medio": "El Mostrador",
+   "id": "f945346a6189e1fc",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Minería y extracción de áridos en Maipú: un negocio contaminante que no paga patente ni se somete a evaluación ambiental",
+   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUlBpa21rUkhrcFhhQktybW9FMjJWN3g4SXFOSlo4ZkJmcy1uekNuNndaV2x4RXExcnNDdWVBMThXQk9keVZIVHZ6UFptRS1fWUZLR1hYYTUtS3JWQ1lWUmZ6NTFYV1ZVMWJ2MVBFZXNValAyWko3YWxDSWtid1BPRHBtWkEtYW9mRG1WNTJTWldST3VRU21pYkNfOW1VYlhjNS1YNmZiZ3BtdGZLeWxlY3JOS082R3Z5UUQ0MDRmTGFfZEs2RW5FSER0RXBlZHpXQmZRQUpyb20xczllS0hBaWpnc3o2bW5Tc2xYdkVR?oc=5",
+   "fecha": "2024-05-17T07:00:00+00:00",
+   "medio": "- CIPER Chile",
+   "id": "b0a959ff7fa9371d",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Alcalde de Tiltil: \"Ya somos una zona de sacrificio y la planta de relleno sanitario lo perpetúa”",
+   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQM0huQzhIbzRCU3hqSjBTUzMtMHgtZ3pzak1ScEt2LVlVRGR3d0l3dzVjbEpqQWUwdlBzekliR3hlcGNtbDNqSXduWjJ5TDkzVVFDZXhMQV9TbkRhcHctZGhpdWEyUUY3Y29Ja19GNXdiV3FqWTV1WEpnLWZRUjZzRmtIUzVXMnJUX1dsMmQ5TlRQYXZtbTd5TEpGcHZTeW1pUVYtQUhqSGtOSFh3YmxLM3FsRzVDUlRHMlZoMFRvakNSTHZWV0g5ZHZSY291M0JJbHBuSkxpUUJQclktcWV2TG83R1RwR21HeFQyX9IBjAFBVV95cUxPejZ2UjZqOGR1TWJERkRVbFRrYlRVeXloT3BZU0NVOEtVMHdkcUZJX3puN1JNTEVMYVFCTzhVeVVqNDJoUF9oQ1ZtNVN1Sm9yWEI3a3dKOTFhN3pINHBxN1lvWVBrVHp3NXhHTW0wdWhmTklqN1dVSEZUX0dST1RSRm5QUmNTYm1YNTdiQg?oc=5",
+   "fecha": "2024-04-20T07:00:00+00:00",
+   "medio": "Cooperativa",
+   "id": "2aec3204e6a95f24",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Corte de Rancagua ordena paralizar extracción y procesamiento de áridos en Navidad",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU3JJSHM1TnppcnFvRWVsN3Q4UzRWV09YbmdacHIwU2RpMllYblFwQkNmWTVvRjIzTGxuRzAzT1BCZDhXVmJHZEZMZFIweVROcGp4ZWsxeUNSQ1dBajlxOXo2UDVqUlc0U1VNTzVuWDh1SzgxNUhiN2dCcXA1SEhlNWRsblpLWXliZ0k2QUxEUjN4M0dmZFR6QUtyU3NfUzJ0U19kSTlaQVEzcExaSEhGbmdPZnhfcG5PNHdR?oc=5",
+   "fecha": "2024-03-25T19:14:36+00:00",
+   "medio": "hora de noticias",
+   "id": "00164f62e7443433",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Comité de Ministros retrotrae proyecto minero en Cabildo y posterga decisión sobre una planta de residuos en Tiltil",
+   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSzVrY1BMOFYtam9tRU9GMnlrc1RYenhWRi12eXhJS2IzQWZlVlRMbVltZW5neUhyMlFJVEJROG1majBHcGg3ZzJSVldfX0t5eGNEc2ZuUHNsNThkRThQd19SLWZpVWlnM0FhZW9XZ3I0c21QN29HYTRvaUk0akJVYS1lZDY1V1VnY3hRc2c1VWJtWm1wRm9MRk1MdFYtTWNINlNNVFJqZ1RJeG4zWU03eEg5aUF0Z2p6TEpIeUlpZ0xYcmVuODVRMTdrSmxKSFlxXy1jVG1ZalpWYlU5elhPajdnZmZJS01DTHROTXo3TDhQYlhEZVJ3RXN0ODJUUXpvVV90S2RaZ0RSQUVUZVQyRg?oc=5",
+   "fecha": "2024-03-18T07:00:00+00:00",
+   "medio": "La Tercera",
+   "id": "01efbaf38fe2b958",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Lo Barnechea emite observaciones al proyecto de Remoción del Tranque Pérez Caldera",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOakNFazRndmJNZGRnMHNQQXRSa3JpQTk4ZElVY182RS1qOWxjNEczbkw0bk1HYUwxTDMyTDRydElKUTNVczZzVlVBNU5EeVlTa1NUcmdHMkpVNjBoVFJRN2FzRkFEWThtUGxwU040SWtabUs1dUs0ZUQ5U0lqSHJpaDBhdnVrVjIwRDZYZFFNMVQ5ajRDY2JpWUlRVzBKMGd5bjlGaWI4cGFLbWJWTzJYODlUNWRWQQ?oc=5",
+   "fecha": "2024-02-12T08:00:00+00:00",
+   "medio": "Lo Barnechea",
+   "id": "d98598a6b28b52e6",
+   "tipo": "prensa",
+   "faenas": [
+    "perez-caldera"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Vecinos conocieron impacto de nuevo proyecto de extracción de áridos en Río Maipo",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckxDR25ocFBsenloT0dkTlByelk3S3p4S1o5dXVoLTB6Ny1HcXhXWVlsTTJzdDNqSzhQdkZLRTRZSkFZUlNxcUxDbXlGYW52aGxHdDBIaUJfT2JRSm1hdXkyTVBvdG14dEl2Wk1lZUFhMEZiaDNRYVpxcHM4OXdsb1RKVDVyck9lRDZVWWlLVWNzMzJiNkh1S2V6Y2JMN1pKRm9hcHFHSHF5WENzQXc?oc=5",
+   "fecha": "2023-11-22T08:00:00+00:00",
+   "medio": "El Amanecer de lo Herrera",
+   "id": "615d583cfc65e073",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Rinconada de Maipú: En zona aledaña a Población Joaquín Olivares cierran faena ilegal de extracción de áridos. Un cuento de nunca acabar",
+   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZHR3VC1udktqX09NWlZDeThaZlpGVG16ZWJDZ3gzenlvZTRPZVQ5OTNsaEZrcHdLM0tCQjZ1a0w1Ymd5UWR0emI3WkZMQldyOFlRUXNVSjVYTk5tdW5aeHhUMjRObWZNSXJRX0V5cUk3U3AxYVdxN2V6dW93d09jdUxGdVQ1aDAyUUk1S29CVmRuSGVWTWtfLVBuQWRiWm1EY0lldEtYYXJvX2o0c05wMV9lTE90Q2V2X2NBU1V2RW1PcUxlb2lLVkZQSE1nVEVrYkdDQnpxQk9haXQwZi0zS1dVWElWRjdma1ZibUotNl9mdw?oc=5",
+   "fecha": "2023-10-22T21:23:50+00:00",
+   "medio": "Diario La Batalla de Maipú",
+   "id": "c7d221641c665f30",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Codelco Andina realiza simulacro en tranque de relaves Ovejería con inédita participación de la comunidad de Huechún",
+   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPY2g3Nkt6SFJmbmRiS241WjJFYXVGeFBvZXVDSEY4ak5ZMXNCcmg0Tm1GYlc2YUllY2NCUjBZd0lwX2dBdzBkQW50RlFJMXJZNy1mdU9IakZvNGk5LU5MUC0tcXY4M29aOXotcUQxTGgwdHFlSFRjTU5YNjM4eDQ3cVhIV2F4RXBWZkk1Ujdueld5bHV3YU9HLURLTUVudFN1cU1OVVRWLUZxbzE3dEVtQlVLdWZvbEdrRWRNSmtUWEdvR1RGd25VSDVPR0tpRkp4azQ3NXpyYnU0c19KMUUwWGk3RFRVckc0MTVJ?oc=5",
+   "fecha": "2023-10-11T07:00:00+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "ea03dceefc9531e0",
+   "tipo": "prensa",
+   "faenas": [
+    "ovejeria"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Vecinos de Tiltil se preparan para simulacro de emergencia en Depósito de Relaves Ovejería de Codelco Andina",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY0VGTkVUNHlUUmN6UWN4ZnpweDhCS21aMlZvc0YzanliV01wSVFVbzFXSlllMXJiYUs4MGczTURwcExFOEs1cnZzQ2ZISmZCNUR5WUcyZzFkR2VnS0lKWDBtZ1I2SXhGVzROaEJ6RGFSM0pJQ2ZKb1lZeTdjUktDME9hVXFmNkd2N0xKbGU3MzR3U3pxa0tzSGVGYTNJQTdsSTlpVWphamx0VlNVcEZvUWxWdE1EN2cxc0hNZUNHM1VmX0s0ZTctUHl0UkZkNzd5bkVz?oc=5",
+   "fecha": "2023-10-05T07:00:00+00:00",
+   "medio": "Portal Minero",
+   "id": "3a9031fc08a67c49",
+   "tipo": "prensa",
+   "faenas": [
+    "ovejeria",
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Diputada Camila Musante denuncia extracción desmedida de áridos en Río Maipo",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeE1tcXBJeXEyV2FPcDNGd3p3LVJNb0E2WEdoQmJMMTZFSl9WeVBmR2F3TU5BdkhWWi03UzU1cFBYMXdLTkZtVVFUaE02WDdwVWZWQnU5M3RnUFJrX1NPbVNLWlVRQldlT2EwbnBjR0NfZmFUZWJQS2lzOGk4SG05UVlmM2xXS2xCZktrOTh5Ul9OLWdqbGNLWTVHMUpraURIaGliS25NRQ?oc=5",
+   "fecha": "2023-10-02T07:00:00+00:00",
+   "medio": "El Amanecer de lo Herrera",
+   "id": "e4f799dd009e32f6",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Pese a crisis hídrica: Denuncian a premiada Minera San Pedro por verter residuos al cauce del río Til Til",
+   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQS1VKTk5yWkliRUNXREZYSWdYbl9oSVBhZ19VNkw0bm9acDVoSTdCYmZ1aWhaZk5IVDhGaTI4SHJVd0E3S0VhX2dlenByanNzVjh2V0V3Q19zT1VfaXE4T2lta0pMSnRENjNSUEllSWQyU0ljRno3MndSWHpGVlU4SXMwVTRHRTNoQXFCbW9RalNKWlZiWTlmbFpqallNd2ZoTFhiVHQwQnJMZGxuOHF1elA2RTZ2dXNIVDVDa2xhRmFGZzBOQ0Z0d0RlbnUzd21SY2puYXd0LTd1RkxNUXYzcTBVOFZGZTduYU5KY1BGTHVsWEMxY1E?oc=5",
+   "fecha": "2023-09-28T07:00:00+00:00",
+   "medio": "elciudadano.com",
+   "id": "0c57b45b92fa16fb",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Preparan simulacro de emergencia en Depósito de Relaves Ovejería de Codelco Andina",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZTdkajZaMkJya2tjOTlwUXd4YUtlcmFtdGh1Ynh4SGViRFBuVkVyS29taGlNemRVYmlFMHEtX1NmTlNRYUpJS2JKWHliTXRveEN2d2R5TlJVZFVoWE01Z2E0S0RuMXRjcHJpRWIwWUVVWTZyVEhVNzZOSndxNS1mdjJUWTNvekRRYlFyNjRZVE5TMlJFZFF6aHBVX3l4UGdiWXZEYVB5blEtc3ZoZmFRTlFDWlRUT3FvdHc?oc=5",
+   "fecha": "2023-09-27T07:00:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "0a4d8e60e0550d2e",
+   "tipo": "prensa",
+   "faenas": [
+    "ovejeria"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Crecen amenazas para Río Maipo con nuevo proyecto de extracción de áridos",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0VWdG1aVmJUS1RyS2o2MEJMOVpSNE5KQ1E3RlZpU3VxQUFIZV90ZU8tYXhZOHpBMzBqenBsRXdhOExKWWp3WFVLTEtrWUNOdWE1Q1pjZURfOWRzR0dPNWR6NkRwQzVtMm5IZ0RrTUw4YllnbHRmRExoMVBFek1tM1Q5cnpxR29BMHdNWDBCOUdDZy0xSUtjb2lGTElRS2xvRENj?oc=5",
+   "fecha": "2023-09-25T07:00:00+00:00",
+   "medio": "El Amanecer de lo Herrera",
+   "id": "25765a84e8e8cbde",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Fiscalizan Minera San Pedro en Tiltil por denuncia de presunto escurrimiento de relave",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS1FBa3ZGeU9QRWUyckxnVkNTUmxSVTUzc0RicmpJVHIyNUtvRkpkRWdVdkZRMmZsTjNDeG9KUFQ5ZHR2ME9ENFlvTTJMajFJRWNTQzRhMWt1bmFEVHM1MmxMY0w3d010WU5ZWVEyempTeGZ0VVpiWFNDRGE0VjNJWVJVdDRUODFIeXFaSk5fZXQ3SG5KTS0zdGV3UTVxT1E0Ry13N3BwSXpZMVgwOER1UkVZQVRUazNYcXAteG52c0tmY28?oc=5",
+   "fecha": "2023-08-24T07:00:00+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "3e5322c51753029c",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Despejan vertedero ilegal en Maipú: operaban mafias dedicadas a la extracción de áridos y al retiro ilegal de escombros",
+   "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOVWJTbmJ4ckFMdEpjNnpremdYbndJVW5LVFQ3UEFnRzY2V0RpU2JrS2RSUzdaOVFVS0N0cDN6VHIwNWtEMzlZSXNELXkyeUJoVUZpbnhFYjNJZDBVU0E2VWxvY0o3MGJiZUhSTHR5WjQxcklaRTlQYkFoelJTdTlzbXhmcDliR1MzNGgxaWZmQXdWWXY1NUExTFdVVmF4V1FRR09MbHZxcWRsMDhOdFpJblhwNkV3aTlNc012QXM1ZGdGS2J2R1BCQ1p4QXJTN0kxR2cxNzlhSmViblljejdxMzBodEVlcHE4VzNvaGlmczB4ME9xZE45V2MyUDlManRYUWREMW5tbXNBUGp6cUxhbnlYcnNzQk540gG6AkFVX3lxTFBZMnM1SE5FS2dDSkN6ZDgwODZHTVRCV0N5Q2NDSWhoMDBDb3FVRXNybHVfaU14dVZEV0YwbTlXUVZycDhwWUJOaUJrQUllTTVLNkNqXzQxano0WV9GR3M0RUVHWnNZNEtCRFRmNUxwbHNsSm9IR1pRdV8weGNqbS1HWFB0Zkg2d0haaTAyVUNPY2NkNUdZMmFLNWdCNVo1T1Nlc2RsdlNjUTYyWWdGeVpTZFY0UjVjR2F2TWhJNlpxUjFzNGhMUkVRc25jRTJQQ2wtMkZ6UFU2ZE9mMnZaMHEyNXFjeEEzaVlfbWgxc1REWVA5ZV9vQWtnWGNaenAtZUs3b25ILVRnOTRLYjNhOGRTenFYRzdKYXNvTU12Z2t1MFhlakxjUTFSQTZabHd6eXNwZ2xjTGJXMGhR?oc=5",
+   "fecha": "2023-07-10T07:00:00+00:00",
+   "medio": "La Tercera",
+   "id": "ef1cbc7793d69eb8",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Comunidad de Huertos Familiares conoció en detalle la operación del Depósito de Relaves Ovejería de Codelco Andina",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYngwM1JTNTNpMUZscDhDRnpMeEVZRmU1Vm0zZTF3djlMeVFhX1A2MXBlZHg5QlhaX2E3U0JXdXIzQ2oxdUFhZmNjbVlCb1k4YUhESnNJTWx4Zi1KT2ZvQnJuZTVONm1KSi0wNTIyS0s5MGdDSkp5dUF3NzhFS0FteERKcS1sSnJEMWM4cDhWZG1hdlhhSF9scUh0WlZkZjUxcS11RWJWR3FRanhnRzdJaXg0MWFhTVdyeGZlb1otTlBHYnhmUFpj?oc=5",
+   "fecha": "2023-07-04T07:00:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "bb5b00c50368bf54",
+   "tipo": "prensa",
+   "faenas": [
+    "ovejeria"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Río Maipo, otra vez bajo amenaza por nuevo proyecto de extracción de áridos",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX0tZcUtobktoaUVFeG90cnlyaWRzckpNUlVvVFdHTzdLMkFBTUs0WnVsVldzRkhLellOSWRVWjJaUWJzREMwcUotRWU1d3BER3pfUTFyZl9jaV9MR1Vnb1VMNndZa3pJSGxiSU9adDhOUjV1bUZxRk9VTGFnTlU2NjNOTU5JUTdpYjRZSGlvaS1qTnk5bExDYVlCWldUQTFZcllvcw?oc=5",
+   "fecha": "2023-06-20T07:00:00+00:00",
+   "medio": "El Amanecer de lo Herrera",
+   "id": "35c86ae46ff0c082",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Tranque Ovejería de Codelco Andina potenciará empleabilidad en la comuna de Tiltil",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbl9DdDJGakszclBjSDRsRjd1UGNBTENJS2wyM3NTck8xeVNuZlVzM3I4OUU0RWtfRGprNGRnSFhQUVFzRVhnanh5RHJmM0RpeTVUNmc3NmtBUkM0dmNadXVkWm42UndHV09LYV8tcEp6SDltcUdEMFBESko2MFJ5dkNOY2pTUTkxb2Q2SmtLVVZLS2NCallSbEFjaW02OE1fckZDRWE0eDVHRm9rLUxWVQ?oc=5",
+   "fecha": "2023-05-24T07:00:00+00:00",
+   "medio": "Portal Minero",
+   "id": "08830db80286fc57",
+   "tipo": "prensa",
+   "faenas": [
+    "ovejeria",
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Extracción de áridos: Denuncian que degradación de orillas del río Maipo amenaza consumo de agua de Santiago",
+   "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSnRHeUVZTGdWQ0NXQjhLWTBrSHduY3h1LWVZM1g1OXl1dHR1WU9ZTXg5Q3pkclJJYWZ1UlRiX0VQN0NsNjdVRjJNVDZoQ3Y2S003U1h1bVctcGJvNnp2Wi1FcEVaWk1neThQTERXV1NRX3U5aENQRVZ4QzhKbzRJUE14Mk9RdDZ0d3FjemVMQzZMcG1BNEFZelRXOUswdGxTbW94N0tfWXBJOGZDLVNoNVZSQ1BmempWOUllMTJfekVEM3RoRjdZem1oeHZTYzBjYTJrTDdiV043X2doOE9UN0hSX0hkaGY2UUJ0cmlZUFhVMVRtOWZsV2FjOWFSYXdvdmlmUlBVWHFBZ9IBqwJBVV95cUxPcjFXdFk2bnU1c3F5NUFjOEV2U1pJUHhpUlR5VXcxaDZQbm51ZDMzRzRfYnFJd0NDa18yck1uQnZpRTBPUHdoQzhFR2NGVUloelpNU28zc3ZUdzRTenpVTDNZTHZUZnN4ZG9PUktXVXp2XzNmSGR4SE45cFNldGwzWDFhRDFDMW9peUJRaUNPZTF6c1JjVXNYN3JZX0JDUnl4QWROY1ZVRWZyWDd3WWNKNlo1eUVmWWp0REQ4Q1NXVU9CTlRBaEtzbkhaS24yMmlFY1FHd0VDNzRDT3gxdzFrZG5SRmktOXlPN1J6MXhxRmF3bGN2QkxoaFNRWVBFeEloZzRFTFBiUzJqTGpZN2xJTnlfWEVXVlZweEg1c1BJRFpZVk16Ym41QUNMMA?oc=5",
+   "fecha": "2023-03-22T07:00:00+00:00",
+   "medio": "La Tercera",
+   "id": "e24959393de7062f",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Decretan Alerta Roja en Tiltil por incendio forestal",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXRQSVA1ZjF1akRXVm9GWnRvUEFCY3RPcGFmMzV3TDhhcW9KMXkzX09DSlpHTmpWbTVtbzBDd3llNnFyQ0Y3c0FqalVlQ3IteTRwdzBzSi1qUXkwOXpNWk1yaEtFeFlYbXl3ejkxdXZLcWYzQUVjd0pfZ0dOQnVDNE9GQWdOM1RCYlcwNnJCZVV2ZnF6UnlMRjRvOA?oc=5",
+   "fecha": "2023-01-05T08:00:00+00:00",
+   "medio": "El Mostrador",
+   "id": "2f98e7567bc55073",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "La invisibilizada extracción de áridos: mirada de un abuso a los ecosistemas fluviales",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOODU4Ujc2dmhmUjloeFRsT1ltcFVsQzlqUjVVUmNTNTZkOFdSOUFmN2pRdzk0YVBNMU1NOVNsNHU5cllPVlZDdXpGSXZwR1RoRGZIQWprOVpYcmhTR1RrazZ5cjVNVmhvWm9PMERlS1B5RXNGbnc3eGpIbkhFQmY0LXhYclNIQUljYnY3eDQ1YWtpWDBiZDJ4RkkwdmNMZUxuZHg1dm40LXdvbi1TR3ZzVVhyVDdSUlExZ01MUnBHNW5lTEJVYnNqVXVvb3pVd0k?oc=5",
+   "fecha": "2022-12-01T08:00:00+00:00",
+   "medio": "El Mostrador",
+   "id": "6afe1dc99af28f7e",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Estudiantes del Liceo Polivalente de Til Til adquieren nuevos conocimientos sobre tranques de relaves",
+   "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3BWVzFKY1JCUkxlcTJPeGk3SWJmRVNBVy05NVJiVmpkMTlGY0ZXamlac0h0d0x6X2NONklKM3BDbWJpNV8zdUs0X2lWdWZUQUJmTWZzeERYOURoNGo2LVFiMjFNOERTZ3VENkx1d2xEdnpyX2xNZk42Q1B0d2N5RVpacXlHekVlMFBqb0ZLMFVpcXI3OFZ3?oc=5",
+   "fecha": "2022-12-01T01:42:39+00:00",
+   "medio": "Codelco",
+   "id": "941ddd198d26c77a",
+   "tipo": "comunicado",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SEC autoriza construcción de planta piloto de hidrógeno verde en Til Til",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU1pRHNpRDlPUVFMdWU4WHFDVWJER0lFNHY0djlVMjlWNUljell3VEhSTFJqR24tVXcwN1JTQXZ3ZWtfS180QUUtN0tMWFltazlVWTZPMlFuME1ReEVQTzRUWW5kejJjOU1RM1N2azBsOEJXSzdmbERURlhVTktxTEFsSk40ZGp0ZTJNQXJiWUJvRF91NWNyN1g4TC1ESVJMSDJVQ1ZNSUhBR1BQSTBn?oc=5",
+   "fecha": "2022-11-25T08:00:00+00:00",
+   "medio": "Revista Nueva Minería",
+   "id": "7e0a4b4a72c561c4",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Alcalde de Tiltil y equipo municipal conocieron controles operacionales y de seguridad de Tranque Ovejería",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNek9DNnc1V3hsOEUwX29YU0liQlBRVmZSb3NGQTB3XzdTWGVGVTZuOU5RY1diWTJFSE50eWY1UjZtdHViYmV6X3BNMC1ZcHZySEhRNWFRRUdLWXhGN19jdzlWcko3QlBnNmxEOG4zUWhud250NUlJTENxaWx1Z2FmckQtV2VYQVlveU9GU3B5WWg1ZkpnRHo3TWhtcWFyazFjMTJYcjFpWmJPbjFwY2FmOG1Wc1lBSEJ6a0ZYSzlLVndzaWttazlVSi01eGJqdHQt?oc=5",
+   "fecha": "2022-10-26T07:00:00+00:00",
+   "medio": "Portal Minero",
+   "id": "5e62b1489d9a5c1f",
+   "tipo": "prensa",
+   "faenas": [
+    "ovejeria"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Corte ordena paralizar faena de extracción de áridos en Navidad",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSTlnRVdrSTV2dWFXM2U3UjBwWEpwUGw2S1ZiUm4zOUhnaFRpVVFQMmpLT3pUald0RlVDQnlub2ZVTVktMU1OZHdXeTdLaTZlNmRpWTNOQ2ltSzFUQ2FfWWdwY1kwWmJIeXlyN2xnN0twbU1HeTFHc2NfUi03UUtkTExCN0N2aGpDMVpVbExxcEZQSk5WSVBzNV9oSWNNMW9pYlhBaG55VXpROVZwekRRdTZKaFZhVTR4MVZMN3JLUGs0VEV4QWpjYUtYYUFpb0JtRFV3bEViWnRPOW92cVQw0gGMAUFVX3lxTE1kei05WHJGQ1ZMRTZOZGpPUGxYcnlOcE55NGdzVGthak1vUTFGMGFQWWZqSm5vSzBPQ28tTzRJVWs0S1VqTDlsSkQ2ZWxKTzZDZU5Fb0E4UUt4UlJ6S3NiTzJYZUVmMGJxemJhMnE4bWFhanN1YWt2aEdsY2R5YXQ1WkF0RWlaMVh5eTJ6?oc=5",
+   "fecha": "2021-08-03T07:00:00+00:00",
+   "medio": "Cooperativa",
+   "id": "1df46c70477e40d0",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Isla de Maipo Sigue exigiendo NO MÁS EXTRACCIÓN DE ÁRIDOS",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRzByQjNLUVJzN2RtU2NfdTlpRFlYdkxoZ19rMnpiN0VFMU1RSnlCNVkwcW9vcVRkdFgyR19iWFBFZHIzcC15VWhZNlg2SXAyVXd6a3l6bWFQVTZtSXhLSVVHUmpIQldGUWNoOEhZWlNwS2hIUERWaFFaT2NyY1dzQkRfOWs1eXdyM0NweHJVTkc0dFZUNDNuVUxxZDVaQTZvOG9EYVR0RQ?oc=5",
+   "fecha": "2021-07-11T07:06:21+00:00",
+   "medio": "Change.org",
+   "id": "e1bfb018492477c1",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Vivir bajo una nube de polvo: Vecinos de Tiltil acusan a dos faenas mineras por enfermedades respiratorias",
+   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdDRGcHQ5ZlM1eUdkelFlcFl3RVlQS2pEUG1ESHhibk5KZkFiNm83RDlVdkJzekVld01GWjA1WHNvcUIzMVIwYUU4UXU4WVg1dk50UzlDanFfTjZUel9wRmFuemtRSmRpTGxkMjYyNU9sQ1dGYXdoVVBrRVBYaWlGdndKb1VNMVJFa3M3NFRtOHBOZlFUdFo2UjRoYzBVcWd2WU9OZlJZLU5Kd2RfVUZxeGpuN0FSalVxTkptbEJEemp3YURXMVpiUmxmejVTc3l4ZDBXVUtVazVoblpTVXA0cjJwUGxfWWpxWHlra2ZHTkR0blE?oc=5",
+   "fecha": "2021-04-20T07:00:00+00:00",
+   "medio": "Chilevisión",
+   "id": "56d8a4f3102059a3",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "El Monte: Denuncian extracción ilegal de aguas y áridos en ribera del Maipo",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2dhWVdIZVBOUEJvQUQ5cG42c0FEVlFjZVplTWx1WFBYMFhta2pBQW5fLXAzMGlST2t0cGtKVXBOck9la2tHWC1QXzlmT2FkRFYwLU53dk1XUlh0OXQyQ1JXNUNYdko5M3VvdmQzNUxlRXRELWROWTlwWHJ3WVI2SVdXYzdwVW05QjB4UkxRN0NqZE5zeGhFYUJ4SDZzN2JsRV83Yw?oc=5",
+   "fecha": "2021-03-24T07:00:00+00:00",
+   "medio": "El Amanecer de lo Herrera",
+   "id": "2e0a049991cc7be7",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Rechazan reclamación contra cambios en RCA del tranque de relaves Ovejería de Codelco",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNazRkZUdtS09EWW40TXV3UUpCYnJUN0std2V5RHlzeUpiNC1iakR3NXhYQjdPYXpiRVREaGl3N0FzRFdqelpldGFKQ0NxY2U0ejBVYUszUlhPLVVXWVZLTU1FLWE0bDlYdWcwTE9IZ2JYN05zN0RrVkx1MmtvSVRjT0hULW5GZ2Itc1hUNUZhcnJmaHBJSldGNmtuMENDQndHOEFuMGNYdkszeGdYOTdtd3o2V1hLMnlEREZYeTUwQ0J3RUd6TWxSbWFpTkhDbXc?oc=5",
+   "fecha": "2021-01-28T08:00:00+00:00",
+   "medio": "Induambiente",
+   "id": "da467ab2559f555a",
+   "tipo": "prensa",
+   "faenas": [
+    "ovejeria"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Anglo American descuida relaves mineros del Tranque Las Tórtolas en Colina",
+   "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91T2lPWmplbjZEempwdUZ1TXY5SGJsUFkyb3dlTzlqYjZtQkhXWFAtdHNOMXh1MF9qUGc0WlFNMEV0YWhWMGlENElEM1FGYzdmVWFqcFB3?oc=5",
+   "fecha": "2020-08-21T07:00:00+00:00",
+   "medio": "Observatorio Latinoamericano de Conflictos Ambientales (OLCA)",
+   "id": "2140813602be9a67",
+   "tipo": "prensa",
+   "faenas": [
+    "las-tortolas"
+   ],
+   "subcuencas": [
+    "Estero Colina (Mapocho bajo)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Millonario negocio ilegal de extracción de áridos en Maipú: empresario deja en ridículo a municipio y autoridades de gobierno",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc0xvY1ZaZGlkVTRTbzZPOEp4dHhidmc0Y2p3MmQ3ZFJSTlVDZUtGQWQ4NlJFNF9qQjA1YW9kOTdLRHVxdmwyMjVtUzBmTEsyT01oSElNZUU4SDB3Yk9xSmhtTEhyTmVnLU1QdmhZSTE4ZzhTV25ySzlna3I5QldlWDNlN2pzOU9wNFdFYmhOY0I3MHozN0p6Z0NQdTJad0ZsS1k1RVZXLWlzVUc5eGlxRnVVbDQxaF9ENWpRRHZiMTdNSVA3VVRtWTJQSWZHOFA1VFlCQl8wVDM0ZEw0WWtBNHM4SQ?oc=5",
+   "fecha": "2020-07-03T07:00:00+00:00",
+   "medio": "La Voz de Maipú",
+   "id": "feb3353a1cea994b",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Codelco Andina implementa nuevo plan integral de control de polución en Tranque de relaves Ovejería",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWRUQWwzZHBiZEItQnloM2pfb2pNOW9rT2FOdDY3Q1luT2ZMdEh5Z2dLOFhySEY4XzBwQWk3eTlGV1BoaXRjVnN5MzNzYzdDa0ZuVHZyZE5FV0J3aUNoNE1tbXNQWHd3ckpKWFZXQ29EVkRaQ0xOVzRhcjBBQjFnckU2cTdCbXFNLTJyZ2E4OExvclBGeE5VWUxLSQ?oc=5",
+   "fecha": "2017-11-15T08:00:00+00:00",
+   "medio": "Codelco",
+   "id": "0c4e7fb3a74bc807",
+   "tipo": "comunicado",
+   "faenas": [
+    "ovejeria"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Colegio Médico: Vertedero de Til Til representa graves riesgos ambientales y sanitarios",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbHhwTi13NzJuS3BGNE5tU0ZyenQwMGtCOWVQR0FMYUl1U1RTN2d5bHRoVEpzUVk5YURfVnNWMWJWSTBibUJzUTd5aVdxd3Z4bVRwdXk2anoxNl9XT1BSUjYtMkV0OVhEOEdfNi0zdndoekNfWE9aeS1ucGVvZGdDeVNKb2Z3aWw3U3E2ZUtCeEFpYmx5TkZocHRCVWIxX3h4SjRzbHBJeGs2NlVPWHFacHk3RUNGNnFIaW1Z0gHDAUFVX3lxTFBWY1B4cElkck5NT3VIWmt6dTE1bEFQSnRvNUlGNWVKbjVlWHdMRXo0RVZhRHF4bzlOdlhPVTlMM0JZd0pkdFRWaEZSb3dQeE8wWi0wakR5T1hFT2FRUVV6ZWUyM3RUVkVLU01hS3c3cHYxNTB0NFRKQ3dmRHBDUENFWkJUSUJiRmZzNGxlT29HNG1MUlkzX1YyMHpsNnkwczk3WElCVjlIeDJfbEU1Y1lRZF9Jc2Y1UENSU3lKTkxndEV2NA?oc=5",
+   "fecha": "2017-07-29T07:00:00+00:00",
+   "medio": "laizquierdadiario.cl",
+   "id": "a22f25e4acb6ee90",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Til Til: Resistencia y emplazamiento al Gobierno ante aprobación de relleno sanitario",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU28tcEhUWnlYblJkZ19tWG03Qkg1eUFmNHBvMy1pSVhXRjhtcXZYWXlvblp1OFNxWDVEMHpySzBTVjl1OUlUT3Q5eEpEVkZvQzhUbkRWQzI4VDlId2cwNDM0WW9lNnRjQ1Z0M2x2VkNoSTFSNHU1VHR3U3RaRDcwVktQOXJpb3phUUFDN1lmX0FQb1I2bGhieUhjQ2JYWGQ3ZUtqTWtDZDc5NnE3U3ZSRkN1ckVoVG1j0gHAAUFVX3lxTFBDVXc2ZzR3UEpEUVIzcFFtUjRISzRjWGZLYXNYbEpYNTN0VlROSm0xYnZJaWd1RXhqeVBtSHB2bTNjSjd0a3pDMUFUd3VRRkhIOWl0VFZubnBDX2Z0S2hlbE9rMjVvUTJvbFkwdGVncDhjYXN2czY2UnBGaXdlUVU4OG8yNkRSdldvQThJNnhsY0dLX0poSWF5aUR3ZnVJTk9Eb3RibDJCcTExTTRwbmd2U2RCRzU5SENKeGhiS1NZdw?oc=5",
+   "fecha": "2017-07-27T07:00:00+00:00",
+   "medio": "laizquierdadiario.cl",
+   "id": "01396f06e3b9c8b4",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Chile, un vertedero solivianta a Til Til",
+   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbzhRcE9ZdTRpdXpmU0VDVEY0bER0WFZmTUlZWV9ZNU55cFQxbTZlU1loSElVZ3VzR0N6SFZOUU1MZHlaZWlURmE1S0tmZG1WYldfeV9tZlpONldVcm82b0pFTE02S3BoNHZFTzBDMUt6SEEyRUloY2VnaV81d1VCclFDZmZBZlhoQ0VFZQ?oc=5",
+   "fecha": "2017-07-27T07:00:00+00:00",
+   "medio": "EFE Verde",
+   "id": "70eae5d793c439c0",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "El sacrificio de Til Til",
+   "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTTBTREZrUTBhUFplXzJZMFRDVXg4TTJYMmhQMFFtOWstNDdwcm55bmNRTTNKM0dIRkQ5UTdoQm1YUkJRRXFvWHRKbHZZY3FtUFVkX3V4MWpSTzBTdzJCdjFOcEZULXI5bzVsMFZPdmc2dUlXTWhhV0ZlUHpnc19hNjB5aDdXLXc?oc=5",
+   "fecha": "2017-07-26T07:00:00+00:00",
+   "medio": "El Mostrador",
+   "id": "9e508a172a108b3f",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Vecinos de Til Til por aprobación de relleno sanitario: «Se olvidaron de nosotros, para los políticos no existimos»",
+   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZGE0T2VjYUI4NjctZFU1YzM1bkZidXRyNEtKZ0w5ZnVSWExvV3FZdHlSblc2eFFNV3FJbGs0SG0teVV0emFiSnlpSDN6Q0R0YTJ0dEJLZGp5cnRBbjdWZ0RlaVpSdmtYUFUxME02eUVWZVo1ZkVQNWdYamQySS13XzNWUm5MbkVHbXBGaWtKRGRvTTZqYzB0MVhvTnV0UmNhUGV2NFE0ZXZwd1o0TzNxbTV5NldxeV9pNVdHY2psb2lWMXhVc3BJZmpvSFFfLS1xeHpBUzc3WGx0TEFvX3loanVuZ1NDMS1zSUJUVDF6REtHN2pLS0hF?oc=5",
+   "fecha": "2017-07-26T07:00:00+00:00",
+   "medio": "El Mostrador",
+   "id": "0c49b979335802e8",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Qué es el proyecto Ciclo, el polémico relleno sanitario que será construido en Til Til",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXBGUS1DREFGV09FRlhyUk5sY1ZBaFNJb0dhU2xsaEp0UUpsU1Y2ZVY1MmRxMzJ2Q1ZMcjQ2RDdHLU41SnYxa3N4ZEhiQlpxdnBvdzBLTkJ1eTFrbmtBSWo4VW9fVkJVcW5KUE1tLVJVcFhnMm03b1ZNVmJnZ0RMc25Ca3RHQVlWV0FmVTYzRnItOHZfY1hOcEJqOXVFb2hxSlHSAcMBQVVfeXFMT2p0V1B6UFR1bXZSVFpiUzlHUHVJc3Z0MVZQdGFZV3F6TTcxVmVCVWNYMnZTTUJYX3NVcGlvUFNEY3gyNFRFN1daMDY5STlPM1A4cVVLY3ZNc1kzdDFSa1dYUWh2d1ctUno5UE9wY0pDUFRLc3VFY0R3UFpLcF9Oc2xpTUI4TFZ3Ul9NcEFLYWpnOXBRNzdwY2J4SURxNVJfR0lpMmlIRThBd3k1NXZzMHE0S2laNDZLcEo1LVJpOExsTUlr?oc=5",
+   "fecha": "2017-07-25T07:00:00+00:00",
+   "medio": "La Tercera",
+   "id": "027fb66f04290aec",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "SML entrega identificación de víctima de la dictadura encontrada en Fundo Las Tórtolas",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONUp0dWhZbS1Ib21pQ1lGS3V3N2VhREJGa1BWYndORld3UWNBMTJrcHpHVExSTVZTVTdPZ1ZGMFFOUnVoQUVDWE1FUmNPVTh6Y3VzQzN2Y0pyMkg1NzZIbG5OUFFjeGJmNUs5M3BVY1ZEeVZ0NjNlMlJOQXZ5cFkyQmlIel9XZi1MTkIzaEY3dnBydXFSS1VOaXNtUHlDZFZ2eFFyUV9hcGJTeWc?oc=5",
+   "fecha": "2017-06-21T03:36:50+00:00",
+   "medio": "Instituto Nacional de Derechos Humanos",
+   "id": "b15b4e19858b30b4",
+   "tipo": "prensa",
+   "faenas": [
+    "las-tortolas"
+   ],
+   "subcuencas": [
+    "Estero Colina (Mapocho bajo)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Funcionarios del Sename protestaron tras riña en centro de Til Til",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSG83NV9lNFkxRllLeDI2Qmt3UnZaVWxtbDROQVJEVU9iTXVjR1gtUUgtbE9URklWbHBhV2RDcF9MQmkxSUhvMFFJVkJZZU1MR3J3ZnFrUWFGQXNtdmtJTkhhZmpIQjAwU3RlTTVmbmNLdGM4clFNc05BWTlBTUZ0MFh3ZGdkazdsMWJWd1IxUWo0bmRBSnVJYTNablVtbUlpQ3hYU3pCQzBxRHlKVmhuTVBXOHFvbUlOM2dXWVhQaVkwcUhCMWY0OGxCYw?oc=5",
+   "fecha": "2017-03-22T07:00:00+00:00",
+   "medio": "SoyChile.cl",
+   "id": "180b98de3bb74c5f",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Vecinos de Tiltil protestan en contra de nueva planta de tratamiento de residuos",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObFc1bTd4YVVIMW1jbXpSQlg4OWdzNk04MXNmcVpkWGNGT0RmUW9Oc0xSTXJ6bzh0V2RXLVg0Wm9iTHVGaDNVZHNDVXA4aTVqb24xdTVpZnNtNUszWllneEZtUUtiRHJyd2lCWW8zU0dIWVJBWllFTFVWLWtOSVUzQXVLV1RyTldBRUlmZnh4dXVDd29wQXN3SNIBugFBVV95cUxNaUZEUWlzTS1DRDMzaVRJMmoweFlBNHBGRkNHLTRpcFk4N0xUMmdOQjBNT19USzNqTHlHOVp2YjRvUGZlMUhHUG43NjdFYW9ITVBVS21qZkxxUkliNlFwSEpYbXdwcmFRdk1VYlNCSEplM1FNS3NaWjNKSC1PUUtOY01aWEVXU0ZCdnA5Nl9zOXFDdEZrNjhrZ182b2NpYVBPenVkb2RSYjVPc2pzdV9JMUVxYVRqWGN1M1E?oc=5",
+   "fecha": "2017-03-05T08:00:00+00:00",
+   "medio": "La Tercera",
+   "id": "f3f0ac1de82e8063",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "La pesadilla de Til Til",
+   "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54MDFyWHQ5c0xWUElPOU9Ga1g3M3dCMHZMa2ZrRUdHbnVuZlhFdEpqYlc3OHFrRzBJRGtCMTNia1JvdmtUUDdBcjFsYlM4eWEtdElZQnZkOFIxaXk5Wm5fT3FGbjJVd9IBhwFBVV95cUxQdmpoTnphX0t3RmZZS2xsNm5oTzh5ZEFZZ1N6QjJWRXlLSWZ3MkljeG51RXRQWWRlUzk5YjZ3czN4T2RpeFhTQlkwOGhCNF9TblVfQV9QRjhHVDY5aXpTaXdoWWVINzl0ZmZ4LUNKVm1lVDFGVmRIVGdKQTktRWRGekc5Y1dtMXc?oc=5",
+   "fecha": "2017-02-15T08:00:00+00:00",
+   "medio": "La Tercera",
+   "id": "2a63aaa3217562c0",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Brigada de División Andina evita incendio mayor en sector aledaño al Tranque Ovejería",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkpBMkFvQzFHX293YlNuWnpVNFpfREdCd2FCaE41dWdkSUVrNnBFRGktOGJaMHNYRVFKaHVtT1BYakxoSEFmLTZKS3daN3lQWlVjUmlzbE5HRml0Y0x5ZXIyeWRDUjBFSUlFM1VlaDVlaGVzT0puWU5yNFA0ZjVkZGMwaHVQY3hBdkdZN0Z6b0NBb3hveGZGZFY4cV81QW5D?oc=5",
+   "fecha": "2016-10-27T07:00:00+00:00",
+   "medio": "Codelco",
+   "id": "f82b3ce5d8bee0af",
+   "tipo": "comunicado",
+   "faenas": [
+    "ovejeria"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Los principales peligros de la extracción masiva de áridos",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkN3a2dscUlFdkxHRzNCNldxMkpISjZpWC1OcmJtMjhkejhtdDlnSmdpejVoSzhGUU93Qm84TzZLVWFqSi1Benhla1Q1TWxkODBPc2lEYlhKendXdFd2aHZrUllScTJZN09nYnU0ak0yYnVaZ3Uxdk5ob1JFLXBvS3ExaHVQUEpKOWpYV2NkZWRMNVN5SEdTRXRMMEVtajhZbXFfVTVyZw?oc=5",
+   "fecha": "2015-02-08T08:00:00+00:00",
+   "medio": "www.elobservatodo.cl",
+   "id": "ba79c26ab1d5831b",
+   "tipo": "prensa",
+   "faenas": [
+    "aridos-maipo"
+   ],
+   "subcuencas": [
+    "Maipo y Mapocho (cauces)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Codelco Andina y comunidad de Huechún fortalecen diálogo con visita a Tranque Ovejería",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM3JmdWlsS3YyekVrcEc2Tm9seTFobEN1b1RlQ09kMHZnajFlOU1pYkY0alRxODZCc3ZPOXdISG41RG0yWTN6VG1XUENNV2ZPWnRhYXFSS2ZMM1BwMlhxcFI3U05UWXB5eVQyd1dlbGt4bFM0Q1IyNWtsaVg3OEtEZHVBQ1g3bjBDOGM0aVZVdVRfdGlOTW5qejMwUm9PXzFTSU9KYmZZSWM3Y3YyR003ZnVPdV9SWkFrcnJIWHdRZWQwVWhqQmtIQ3cyQ2xNZHBQ?oc=5",
+   "fecha": "2013-05-28T07:00:00+00:00",
+   "medio": "Andes on line",
+   "id": "ebc6c7156d1bee8f",
+   "tipo": "prensa",
+   "faenas": [
+    "ovejeria"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  },
+  {
+   "titulo": "Vecinos de Tiltil protestan por relave de Codelco",
+   "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fVkkzanhIRks1ZFhjTi11ejNlYjJMWTR1eGZXS3hELXk1WUFPczlsRnJFeC1mZGJENmJtbkFhQ0pidTYwTXhrS0x3bjJtSVQzN0E0LUh3?oc=5",
+   "fecha": "2012-12-26T08:00:00+00:00",
+   "medio": "Observatorio Latinoamericano de Conflictos Ambientales (OLCA)",
+   "id": "94f49fe7fd7d5517",
+   "tipo": "prensa",
+   "faenas": [
+    "til-til-relaves"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-14T23:47:19.965389+00:00"
+  }
+ ]
+}
