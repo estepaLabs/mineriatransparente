@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Directorio (beta) | Minería Transparente</title>
+<meta name="description" content="Directorio de datos abiertos y públicos sobre la minería en la cuenca del río Maipo. Versión beta.">
+<style>
+  :root { --fondo:#14110f; --texto:#ece6df; --suave:#a39a90; --cobre:#c8763a; --cobre-claro:#e8a46a; --linea:rgba(255,255,255,.09); --verde:#7fb77e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fondo); color:var(--texto); font-family:system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height:1.5; }
+  .marco { max-width:860px; margin:auto; padding:28px 20px 40px; }
+  a { color:var(--cobre-claro); }
+  .volver { font-size:.9rem; text-decoration:none; }
+  h1 { font-size:1.6rem; margin:8px 0 2px; font-weight:600; }
+  .beta { font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; border:1px solid rgba(200,118,58,.5); color:var(--cobre-claro); border-radius:999px; padding:2px 8px; vertical-align:middle; margin-left:6px; }
+  .sub { color:var(--suave); margin:0 0 18px; }
+  .controles { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:10px; }
+  .controles input[type=search] { flex:1; min-width:200px; padding:8px 10px; border-radius:6px; border:1px solid var(--linea); background:#1f1a16; color:var(--texto); font:inherit; }
+  .controles label { font-size:.9rem; color:var(--suave); display:flex; gap:6px; align-items:center; cursor:pointer; }
+  .leyenda { font-size:.85rem; color:var(--suave); margin-bottom:18px; display:flex; gap:16px; flex-wrap:wrap; }
+  h2 { font-size:1rem; font-weight:600; color:var(--suave); text-transform:uppercase; letter-spacing:.08em; border-bottom:1px solid var(--linea); padding-bottom:6px; margin:26px 0 6px; }
+  .fuente { padding:12px 0; border-bottom:1px solid var(--linea); }
+  .fuente:last-child { border-bottom:none; }
+  .fila { display:flex; gap:10px; align-items:baseline; justify-content:space-between; flex-wrap:wrap; }
+  .fuente a.nombre { color:var(--texto); font-weight:500; text-decoration:none; }
+  .fuente a.nombre:hover { color:var(--cobre-claro); text-decoration:underline; }
+  .inst { font-size:.85rem; color:var(--suave); }
+  .desc { font-size:.92rem; margin:4px 0 0; color:#d6cfc7; }
+  .marca { font-size:.78rem; white-space:nowrap; border-radius:4px; padding:1px 7px; }
+  .si { color:var(--verde); border:1px solid rgba(127,183,126,.5); }
+  .no { color:var(--suave); border:1px solid var(--linea); }
+  .formato { font-size:.8rem; color:var(--suave); margin-top:4px; }
+  .vacio { color:var(--suave); padding:20px 0; }
+  footer { font-size:.8rem; color:var(--suave); margin-top:34px; border-top:1px solid var(--linea); padding-top:14px; }
+</style>
+</head>
+<body>
+<div class="marco">
+  <a class="volver" href="./">&larr; Minería Transparente</a>
+  <h1>Directorio <span class="beta">Versión beta</span></h1>
+  <p class="sub">Fuentes públicas sobre la minería en la cuenca del río Maipo y sus subcuencas.</p>
+
+  <div class="controles">
+    <input id="texto" type="search" placeholder="Buscar fuente, institución o tema">
+    <label><input id="solo" type="checkbox"> Solo bases de datos descargables</label>
+  </div>
+  <div class="leyenda">
+    <span><span class="marca si">Base de datos descargable</span> se pueden bajar los datos</span>
+    <span><span class="marca no">Consulta</span> solo se consulta en línea o en documentos</span>
+  </div>
+
+  <div id="lista"></div>
+
+  <footer>
+    Sitio de carácter solo informativo. No reemplaza a las fuentes oficiales; cada fuente mantiene sus propios términos de uso.
+    ¿Conoces una fuente que falte? Escríbenos.
+  </footer>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const norm = s => (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const esc = s => (s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+let datos = { categorias: [], fuentes: [] };
+
+function pintar() {
+  const t = norm($("texto").value), solo = $("solo").checked;
+  const visibles = datos.fuentes.filter(f =>
+    (!solo || f.descargable) &&
+    (!t || norm([f.nombre, f.institucion, f.descripcion, f.categoria].join(" ")).includes(t)));
+  const html = datos.categorias.map(cat => {
+    const fs = visibles.filter(f => f.categoria === cat);
+    if (!fs.length) return "";
+    return `<h2>${esc(cat)}</h2>` + fs.map(f => `
+      <div class="fuente">
+        <div class="fila">
+          <a class="nombre" href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.nombre)}</a>
+          ${f.descargable ? '<span class="marca si">Base de datos descargable</span>' : '<span class="marca no">Consulta</span>'}
+        </div>
+        <div class="inst">${esc(f.institucion)}</div>
+        <p class="desc">${esc(f.descripcion)}</p>
+        <div class="formato">${esc(f.formato || "")}${f.descarga ? ` · <a href="${esc(f.descarga)}">descargar</a>` : ""}</div>
+      </div>`).join("");
+  }).join("");
+  $("lista").innerHTML = html || '<p class="vacio">No hay fuentes con ese filtro.</p>';
+}
+
+fetch("data/directorio.json", { cache: "no-store" })
+  .then(r => r.json())
+  .then(d => { datos = d; ["texto", "solo"].forEach(id => $(id).addEventListener("input", pintar)); pintar(); })
+  .catch(() => { $("lista").innerHTML = '<p class="vacio">No se pudo cargar el directorio.</p>'; });
+</script>
+</body>
+</html>

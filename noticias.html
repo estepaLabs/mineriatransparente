@@ -23,6 +23,11 @@
   .meta { font-size:.85rem; color:var(--suave); margin-top:4px; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
   .etq { background:rgba(232,164,106,.12); color:var(--acento); border-radius:4px; padding:1px 6px; font-size:.78rem; }
   .etq.comunicado { background:rgba(200,118,58,.22); color:var(--emp); }
+  details { margin-top:8px; font-size:.88rem; }
+  summary { cursor:pointer; color:var(--acento); }
+  ul.otras { margin-top:6px; }
+  ul.otras li { background:transparent; border:none; border-left:2px solid var(--linea); border-radius:0; padding:6px 10px; margin:0; }
+  ul.otras li a { font-weight:400; }
   footer { max-width:960px; margin:auto; padding:0 20px 30px; font-size:.82rem; color:var(--suave); }
 </style>
 </head>
@@ -62,6 +67,15 @@ function opciones(sel, valores) {
   [...valores].sort().forEach(([v, t]) => sel.insertAdjacentHTML("beforeend", `<option value="${esc(v)}">${esc(t)}</option>`));
 }
 
+function nota(n) {
+  return `<a href="${esc(n.enlace)}" target="_blank" rel="noopener">${esc(n.titulo)}</a>
+      <div class="meta">
+        <span>${esc(n.medio)}</span><span>${fecha(n.fecha)}</span>
+        ${n.tipo === "comunicado" ? '<span class="etq comunicado">Comunicado de empresa</span>' : ""}
+        ${n.faenas.map(id => `<span class="etq">${esc(faenas[id]?.nombre || id)}</span>`).join("")}
+      </div>`;
+}
+
 function pintar() {
   const t = norm($("texto").value), f = $("faena").value, s = $("subcuenca").value, tp = $("tipo").value;
   const res = noticias.filter(n =>
@@ -69,17 +83,23 @@ function pintar() {
     (!f || n.faenas.includes(f)) &&
     (!s || n.subcuencas.includes(s)) &&
     (!tp || n.tipo === tp));
-  $("lista").innerHTML = res.slice(0, 300).map(n => `
+  // Agrupa las notas que cuentan el mismo hecho (campo "grupo")
+  const grupos = new Map();
+  res.forEach(n => {
+    const k = n.grupo || n.id;
+    if (!grupos.has(k)) grupos.set(k, []);
+    grupos.get(k).push(n);
+  });
+  const lista = [...grupos.values()].map(g => g.sort((a, b) => (b.fecha || "").localeCompare(a.fecha || "")));
+  lista.sort((a, b) => (b[0].fecha || "").localeCompare(a[0].fecha || ""));
+  $("lista").innerHTML = lista.slice(0, 200).map(g => `
     <li>
-      <a href="${esc(n.enlace)}" target="_blank" rel="noopener">${esc(n.titulo)}</a>
-      <div class="meta">
-        <span>${esc(n.medio)}</span><span>${fecha(n.fecha)}</span>
-        ${n.tipo === "comunicado" ? '<span class="etq comunicado">Comunicado de empresa</span>' : ""}
-        ${n.faenas.map(id => `<span class="etq">${esc(faenas[id]?.nombre || id)}</span>`).join("")}
-      </div>
+      ${nota(g[0])}
+      ${g.length > 1 ? `<details><summary>${g.length - 1} ${g.length === 2 ? "medio más" : "medios más"} con esta noticia</summary>
+        <ul class="otras">${g.slice(1).map(n => `<li>${nota(n)}</li>`).join("")}</ul></details>` : ""}
     </li>`).join("");
-  const extra = res.length > 300 ? " (se muestran las 300 más recientes)" : "";
-  $("estado").textContent = `${res.length} noticias${extra}`;
+  const extra = lista.length > 200 ? " (se muestran los 200 más recientes)" : "";
+  $("estado").textContent = `${lista.length} hechos, ${res.length} notas${extra}`;
 }
 
 Promise.all([

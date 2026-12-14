@@ -1,0 +1,145 @@
+{
+  "nota": "Directorio de fuentes para la cuenca del río Maipo. descargable = true cuando la fuente entrega una base de datos que se puede bajar (CSV, Excel, JSON, capas SIG).",
+  "categorias": [
+    "Monitoreo propio",
+    "Relaves",
+    "Fiscalización y sanciones",
+    "Evaluación ambiental",
+    "Agua",
+    "Datos abiertos y geoespaciales",
+    "Inversión minera",
+    "Justicia",
+    "Tesis",
+    "Estudios e informes"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Noticias de minería en la cuenca del Maipo",
+      "institucion": "Minería Transparente",
+      "categoria": "Monitoreo propio",
+      "descripcion": "Notas de prensa y comunicados de empresas sobre las faenas de la cuenca, agrupadas por hecho. Se actualiza cada hora.",
+      "url": "noticias.html",
+      "descargable": true,
+      "formato": "JSON",
+      "descarga": "data/noticias.json"
+    },
+    {
+      "nombre": "Faenas monitoreadas",
+      "institucion": "Minería Transparente",
+      "categoria": "Monitoreo propio",
+      "descripcion": "Lista de faenas, depósitos de relaves y zonas que sigue el sitio, con comuna y subcuenca.",
+      "url": "data/faenas.json",
+      "descargable": true,
+      "formato": "JSON",
+      "descarga": "data/faenas.json"
+    },
+    {
+      "nombre": "Plataforma Pública de Relaves",
+      "institucion": "Sernageomin",
+      "categoria": "Relaves",
+      "descripcion": "Catastro Nacional de Relaves 2026 con 839 depósitos: ubicación, estado, fichas técnicas y antecedentes geoquímicos, con mapa interactivo y bases descargables.",
+      "url": "https://www.sernageomin.cl/plataforma-publica-de-relaves/",
+      "descargable": true,
+      "formato": "Bases descargables y mapa"
+    },
+    {
+      "nombre": "SNIFA, Sistema Nacional de Información de Fiscalización Ambiental",
+      "institucion": "Superintendencia del Medio Ambiente (SMA)",
+      "categoria": "Fiscalización y sanciones",
+      "descripcion": "Historial de fiscalizaciones, procedimientos sancionatorios y medidas urgentes por unidad fiscalizable (por ejemplo, Los Bronces o Relaves Ovejería). Los informes se descargan uno a uno en PDF.",
+      "url": "https://snifa.sma.gob.cl/",
+      "descargable": false,
+      "formato": "Consulta en línea y documentos PDF"
+    },
+    {
+      "nombre": "SEIA, Sistema de Evaluación de Impacto Ambiental",
+      "institucion": "Servicio de Evaluación Ambiental (SEA)",
+      "categoria": "Evaluación ambiental",
+      "descripcion": "Proyectos en evaluación y aprobados, resoluciones de calificación ambiental (RCA) y procesos de participación ciudadana.",
+      "url": "https://seia.sea.gob.cl/",
+      "descargable": false,
+      "formato": "Consulta en línea y documentos PDF"
+    },
+    {
+      "nombre": "Red hidrométrica y calidad de aguas",
+      "institucion": "Dirección General de Aguas (DGA)",
+      "categoria": "Agua",
+      "descripcion": "Datos de estaciones fluviométricas, meteorológicas y de calidad de aguas superficiales y subterráneas del Banco Nacional de Aguas.",
+      "url": "https://dga.mop.gob.cl/",
+      "descargable": true,
+      "formato": "Reportes y series por estación"
+    },
+    {
+      "nombre": "IDE Chile, Infraestructura de Datos Geoespaciales",
+      "institucion": "Ministerio de Bienes Nacionales",
+      "categoria": "Datos abiertos y geoespaciales",
+      "descripcion": "Capas geoespaciales del Estado. Sernageomin publicó ahí 25 conjuntos de datos geológicos y mineros.",
+      "url": "https://www.ide.cl/",
+      "descargable": true,
+      "formato": "Capas SIG"
+    },
+    {
+      "nombre": "Portal de datos abiertos del Estado",
+      "institucion": "Gobierno de Chile",
+      "categoria": "Datos abiertos y geoespaciales",
+      "descripcion": "Catálogo de conjuntos de datos publicados por organismos públicos.",
+      "url": "https://datos.gob.cl/",
+      "descargable": true,
+      "formato": "CSV, Excel y otros"
+    },
+    {
+      "nombre": "Cartera de proyectos de inversión minera 2025-2034",
+      "institucion": "Comisión Chilena del Cobre (Cochilco)",
+      "categoria": "Inversión minera",
+      "descripcion": "Informe con los proyectos mineros que las empresas planean desarrollar en la próxima década.",
+      "url": "https://www.cochilco.cl/web/download/1004/2025/15198/informe-cartera-de-proyectos-de-inversion-minera-en-chile-2025-2034.pdf",
+      "descargable": false,
+      "formato": "Informe PDF"
+    },
+    {
+      "nombre": "Segundo Tribunal Ambiental (Santiago)",
+      "institucion": "Tribunales Ambientales",
+      "categoria": "Justicia",
+      "descripcion": "Causas y sentencias por reclamaciones y demandas por daño ambiental en la zona centro, que incluye la Región Metropolitana.",
+      "url": "https://tribunalambiental.cl/",
+      "descargable": false,
+      "formato": "Consulta en línea"
+    },
+    {
+      "nombre": "Repositorio Académico de la Universidad de Chile",
+      "institucion": "Universidad de Chile",
+      "categoria": "Tesis",
+      "descripcion": "Tesis y memorias de grado. Buscar por faena o tema (relaves, Mapocho, Til Til).",
+      "url": "https://repositorio.uchile.cl/",
+      "descargable": false,
+      "formato": "Documentos PDF"
+    },
+    {
+      "nombre": "Evaluación de riesgo ambiental del tranque de relave Las Tórtolas (2009)",
+      "institucion": "Universidad de Chile",
+      "categoria": "Tesis",
+      "descripcion": "Tesis sobre el riesgo ambiental del tranque Las Tórtolas, en Colina.",
+      "url": "https://repositorio.uchile.cl/handle/2250/100117",
+      "descargable": false,
+      "formato": "Documento PDF"
+    },
+    {
+      "nombre": "La minería y su pasivo ambiental",
+      "institucion": "Fundación Terram",
+      "categoria": "Estudios e informes",
+      "descripcion": "Análisis de políticas públicas sobre pasivos ambientales mineros, con ejemplos como Ovejería y Las Tórtolas.",
+      "url": "https://www.terram.cl/descargar/recursos_naturales/mineria/app_-_analisis_de_politicas_publicas/APP-24-La-mineria-y-su-pasivo-ambiental.pdf",
+      "descargable": false,
+      "formato": "Documento PDF"
+    },
+    {
+      "nombre": "Indicadores de transparencia en la minería chilena",
+      "institucion": "Fundación Terram",
+      "categoria": "Estudios e informes",
+      "descripcion": "Revisión de qué información pública existe sobre la minería en Chile y dónde está.",
+      "url": "https://www.terram.cl/descargar/recursos_naturales/mineria/app_-_analisis_de_politicas_publicas/APP-60-Indicadores-de-transparencia-en-la-mineria-chilena.pdf",
+      "descargable": false,
+      "formato": "Documento PDF"
+    }
+  ]
+}

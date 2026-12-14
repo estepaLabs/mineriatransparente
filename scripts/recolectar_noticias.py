@@ -120,6 +120,60 @@ def pasa_filtros(faena, titulo_n):
     return True
 
 
+PALABRAS_VACIAS = set(
+    "para como sobre desde entre tras ante bajo pero porque esta este estos estas ellos dice "
+    "tiene hace hacia hasta segun sera fueron puede cuando donde chile santiago nueva nuevo "
+    "nuevas nuevos".split())
+UMBRAL_GRUPO = 0.25      # similitud promedio mínima con las notas del grupo
+VENTANA_GRUPO = 2.5      # días máximos desde la primera nota del grupo
+
+
+def agrupar(noticias):
+    """Junta las notas que cuentan el mismo hecho.
+
+    Compara las palabras de los títulos (sin las muy comunes, como el nombre
+    de la faena) entre notas de la misma faena publicadas con pocos días de
+    diferencia. Cada grupo queda identificado por la id de su primera nota.
+    """
+    palabras = [{w for w in normalizar(n["titulo"]).split() if len(w) > 3 and w not in PALABRAS_VACIAS}
+                for n in noticias]
+    frecuencia = {}
+    for s in palabras:
+        for w in s:
+            frecuencia[w] = frecuencia.get(w, 0) + 1
+    limite = max(3, 0.08 * len(noticias))
+    palabras = [{w for w in s if frecuencia[w] <= limite} for s in palabras]
+    fechas = [datetime.fromisoformat(n["fecha"]) if n.get("fecha") else None for n in noticias]
+
+    def similitud(a, b):
+        union = palabras[a] | palabras[b]
+        return len(palabras[a] & palabras[b]) / len(union) if union else 0
+
+    orden = sorted(range(len(noticias)), key=lambda i: fechas[i] or datetime.min.replace(tzinfo=timezone.utc))
+    grupos = []
+    for i in orden:
+        mejor, puntaje = None, 0
+        for g in grupos:
+            lider = g[0]
+            if fechas[i] is None or fechas[lider] is None:
+                continue
+            if abs((fechas[i] - fechas[lider]).total_seconds()) > VENTANA_GRUPO * 86400:
+                continue
+            if not set(noticias[i]["faenas"]) & set(noticias[lider]["faenas"]):
+                continue
+            p = sum(similitud(i, j) for j in g) / len(g)
+            if p > puntaje:
+                mejor, puntaje = g, p
+        if mejor is not None and puntaje >= UMBRAL_GRUPO:
+            mejor.append(i)
+        else:
+            grupos.append([i])
+    for g in grupos:
+        for i in g:
+            noticias[i]["grupo"] = noticias[g[0]]["id"]
+    return sum(1 for g in grupos if len(g) > 1)
+
+
 def clave(noticia):
     """Identificador para quitar duplicados: el mismo título en el mismo medio."""
     base = normalizar(noticia["titulo"]) + "|" + normalizar(noticia["medio"])
@@ -186,6 +240,7 @@ def main():
                 nuevas += 1
 
     noticias = sorted(previas.values(), key=lambda n: n.get("fecha") or "", reverse=True)[:MAX_NOTICIAS]
+    con_grupo = agrupar(noticias)
     salida = {
         "actualizado": ahora,
         "total": len(noticias),
@@ -194,7 +249,7 @@ def main():
     }
     SALIDA.write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    print(f"Noticias nuevas: {nuevas}. Total: {len(noticias)}. Fuentes usadas: {usadas}")
+    print(f"Noticias nuevas: {nuevas}. Total: {len(noticias)}. Grupos con varias notas: {con_grupo}. Fuentes usadas: {usadas}")
     for e in errores:
         print("Error:", e, file=sys.stderr)
     # Solo falla si no funcionó ninguna búsqueda
