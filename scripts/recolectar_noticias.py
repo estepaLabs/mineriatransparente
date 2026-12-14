@@ -1,7 +1,8 @@
 """
 Recolector de noticias de Minería Transparente.
 
-Lee data/faenas.json, busca noticias en Google News (RSS) para cada faena,
+Lee data/faenas.json, busca noticias en Google News (RSS, con Bing News
+como respaldo) para cada faena,
 filtra las que no mencionan la faena en el título, quita duplicados y
 guarda el resultado en data/noticias.json.
 
@@ -31,7 +32,12 @@ RAIZ = Path(__file__).resolve().parent.parent
 FAENAS = RAIZ / "data" / "faenas.json"
 SALIDA = RAIZ / "data" / "noticias.json"
 MAX_NOTICIAS = 2000
-RSS_URL = "https://news.google.com/rss/search?q={q}&hl=es-419&gl=CL&ceid=CL:es-419"
+FUENTES_RSS = [
+    ("google", "https://news.google.com/rss/search?q={q}&hl=es-419&gl=CL&ceid=CL:es-419"),
+    ("bing", "https://www.bing.com/news/search?q={q}&format=rss&setlang=es&cc=CL"),
+]
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 
 
 def normalizar(texto):
@@ -41,10 +47,38 @@ def normalizar(texto):
     return re.sub(r"[^a-z0-9 ]+", " ", texto).strip()
 
 
-def descargar(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "mineriatransparente.cl recolector"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read()
+def descargar(url, intentos=3):
+    ultimo = None
+    for i in range(intentos):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-CL,es;q=0.9"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except Exception as e:
+            ultimo = e
+            time.sleep(3 * (i + 1))
+    raise ultimo
+
+
+def buscar(busqueda):
+    """Prueba cada fuente RSS en orden y devuelve los items de la primera que responda."""
+    errores = []
+    for nombre, plantilla in FUENTES_RSS:
+        try:
+            items = leer_rss(descargar(plantilla.format(q=urllib.parse.quote(busqueda))))
+            return nombre, items
+        except Exception as e:
+            errores.append(f"{nombre}: {e}")
+    raise RuntimeError("; ".join(errores))
+
+
+def enlace_real(url):
+    """Bing entrega enlaces de redirección; se extrae la dirección original."""
+    if "bing.com/news/apiclick" in url:
+        q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+        if q.get("url"):
+            return q["url"][0]
+    return url
 
 
 def leer_rss(xml_bytes):
@@ -53,8 +87,11 @@ def leer_rss(xml_bytes):
     raiz = ET.fromstring(xml_bytes)
     for it in raiz.iter("item"):
         titulo = (it.findtext("title") or "").strip()
-        medio_el = it.find("source")
-        medio = medio_el.text.strip() if medio_el is not None and medio_el.text else ""
+        medio = ""
+        for hijo in it:
+            if hijo.tag.split("}")[-1].lower() == "source" and hijo.text:
+                medio = hijo.text.strip()
+                break
         # Google News agrega " - Medio" al final del título
         if medio and titulo.endswith(" - " + medio):
             titulo = titulo[: -len(" - " + medio)].strip()
@@ -65,7 +102,7 @@ def leer_rss(xml_bytes):
             fecha_iso = None
         items.append({
             "titulo": titulo,
-            "enlace": (it.findtext("link") or "").strip(),
+            "enlace": enlace_real((it.findtext("link") or "").strip()),
             "fecha": fecha_iso,
             "medio": medio,
         })
@@ -94,17 +131,18 @@ def main():
     ahora = datetime.now(timezone.utc).isoformat()
     nuevas = 0
     errores = []
+    usadas = {}
 
     for faena in config["faenas"]:
         filtros = [normalizar(f) for f in faena.get("debe_contener", [])]
         for busqueda in faena["busquedas"]:
             try:
                 if args.rss_local:
-                    xml = Path(args.rss_local).read_bytes()
+                    fuente, items = "local", leer_rss(Path(args.rss_local).read_bytes())
                 else:
-                    xml = descargar(RSS_URL.format(q=urllib.parse.quote(busqueda)))
+                    fuente, items = buscar(busqueda)
                     time.sleep(1)  # no saturar el servicio
-                items = leer_rss(xml)
+                usadas[fuente] = usadas.get(fuente, 0) + 1
             except Exception as e:
                 errores.append(f"{faena['id']} / {busqueda}: {e}")
                 continue
@@ -135,12 +173,12 @@ def main():
     salida = {
         "actualizado": ahora,
         "total": len(noticias),
-        "fuente": "Google News (RSS). Se guardan solo título, medio, fecha y enlace.",
+        "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
         "noticias": noticias,
     }
     SALIDA.write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    print(f"Noticias nuevas: {nuevas}. Total: {len(noticias)}.")
+    print(f"Noticias nuevas: {nuevas}. Total: {len(noticias)}. Fuentes usadas: {usadas}")
     for e in errores:
         print("Error:", e, file=sys.stderr)
     # Solo falla si no funcionó ninguna búsqueda
