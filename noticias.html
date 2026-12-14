@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noticias | Minería Transparente</title>
+<style>
+  :root { --tinta:#ece6df; --suave:#a39a90; --linea:rgba(255,255,255,.09); --fondo:#14110f; --tarjeta:rgba(255,255,255,.04); --acento:#e8a46a; --emp:#c8763a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--tinta); background:radial-gradient(ellipse at top,#1f1a16 0%,#14110f 70%) fixed; line-height:1.45; }
+  header { padding:28px 20px 12px; max-width:960px; margin:auto; }
+  h1 { margin:0 0 4px; font-size:1.6rem; font-weight:600; }
+  .sub { color:var(--suave); margin:0; }
+  main { max-width:960px; margin:auto; padding:0 20px 40px; }
+  .filtros { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0; }
+  .filtros select, .filtros input { padding:8px 10px; border:1px solid var(--linea); border-radius:6px; background:#1f1a16; color:var(--tinta); font:inherit; }
+  .filtros input { flex:1; min-width:180px; }
+  .estado { color:var(--suave); font-size:.9rem; margin-bottom:8px; }
+  ul { list-style:none; padding:0; margin:0; }
+  li { background:var(--tarjeta); border:1px solid var(--linea); border-radius:8px; padding:12px 14px; margin-bottom:8px; }
+  li a { color:var(--tinta); text-decoration:none; font-weight:500; }
+  li a:hover { color:var(--acento); text-decoration:underline; }
+  .meta { font-size:.85rem; color:var(--suave); margin-top:4px; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+  .etq { background:rgba(232,164,106,.12); color:var(--acento); border-radius:4px; padding:1px 6px; font-size:.78rem; }
+  .etq.comunicado { background:rgba(200,118,58,.22); color:var(--emp); }
+  footer { max-width:960px; margin:auto; padding:0 20px 30px; font-size:.82rem; color:var(--suave); }
+</style>
+</head>
+<body>
+<header>
+  <p class="sub"><a href="./" style="color:var(--acento);text-decoration:none">Minería Transparente</a></p>
+  <h1>Noticias</h1>
+  <p class="sub">Minería en la cuenca del río Maipo. Se actualiza cada hora.</p>
+</header>
+<main>
+  <div class="filtros">
+    <input id="texto" type="search" placeholder="Buscar en títulos">
+    <select id="faena"><option value="">Todas las faenas</option></select>
+    <select id="subcuenca"><option value="">Todas las subcuencas</option></select>
+    <select id="tipo">
+      <option value="">Prensa y comunicados</option>
+      <option value="prensa">Solo prensa</option>
+      <option value="comunicado">Solo comunicados de empresas</option>
+    </select>
+  </div>
+  <div class="estado" id="estado">Cargando...</div>
+  <ul id="lista"></ul>
+</main>
+<footer>
+  Este sitio solo enlaza a las noticias publicadas por cada medio; el contenido pertenece a sus autores.
+  La información es solo referencial y no reemplaza a las fuentes oficiales.
+</footer>
+<script>
+const $ = id => document.getElementById(id);
+let noticias = [], faenas = {};
+
+const norm = s => (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const fecha = iso => iso ? new Date(iso).toLocaleDateString("es-CL", { day:"numeric", month:"short", year:"numeric", timeZone:"America/Santiago" }) : "";
+const esc = s => (s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+
+function opciones(sel, valores) {
+  [...valores].sort().forEach(([v, t]) => sel.insertAdjacentHTML("beforeend", `<option value="${esc(v)}">${esc(t)}</option>`));
+}
+
+function pintar() {
+  const t = norm($("texto").value), f = $("faena").value, s = $("subcuenca").value, tp = $("tipo").value;
+  const res = noticias.filter(n =>
+    (!t || norm(n.titulo).includes(t)) &&
+    (!f || n.faenas.includes(f)) &&
+    (!s || n.subcuencas.includes(s)) &&
+    (!tp || n.tipo === tp));
+  $("lista").innerHTML = res.slice(0, 300).map(n => `
+    <li>
+      <a href="${esc(n.enlace)}" target="_blank" rel="noopener">${esc(n.titulo)}</a>
+      <div class="meta">
+        <span>${esc(n.medio)}</span><span>${fecha(n.fecha)}</span>
+        ${n.tipo === "comunicado" ? '<span class="etq comunicado">Comunicado de empresa</span>' : ""}
+        ${n.faenas.map(id => `<span class="etq">${esc(faenas[id]?.nombre || id)}</span>`).join("")}
+      </div>
+    </li>`).join("");
+  const extra = res.length > 300 ? " (se muestran las 300 más recientes)" : "";
+  $("estado").textContent = `${res.length} noticias${extra}`;
+}
+
+Promise.all([
+  fetch("data/noticias.json", { cache:"no-store" }).then(r => r.json()),
+  fetch("data/faenas.json").then(r => r.json())
+]).then(([dn, df]) => {
+  noticias = dn.noticias || [];
+  df.faenas.forEach(f => faenas[f.id] = f);
+  opciones($("faena"), df.faenas.map(f => [f.id, f.nombre]));
+  opciones($("subcuenca"), [...new Set(df.faenas.map(f => f.subcuenca))].map(s => [s, s]));
+  ["texto", "faena", "subcuenca", "tipo"].forEach(id => $(id).addEventListener("input", pintar));
+  pintar();
+  if (dn.actualizado) $("estado").textContent += ` · actualizado ${new Date(dn.actualizado).toLocaleString("es-CL", { timeZone:"America/Santiago" })}`;
+}).catch(() => { $("estado").textContent = "No se pudieron cargar las noticias."; });
+</script>
+</body>
+</html>

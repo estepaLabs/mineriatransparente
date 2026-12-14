@@ -1,0 +1,66 @@
+{
+  "cuenca": "Cuenca del río Maipo",
+  "faenas": [
+    {
+      "id": "los-bronces",
+      "nombre": "Los Bronces",
+      "empresa": "Anglo American",
+      "tipo": "Mina de cobre",
+      "comuna": "Lo Barnechea",
+      "subcuenca": "Mapocho alto (río San Francisco)",
+      "busquedas": ["\"Los Bronces\" Anglo American", "\"Los Bronces\" río San Francisco", "\"Los Bronces\" Mapocho"],
+      "debe_contener": ["los bronces"]
+    },
+    {
+      "id": "las-tortolas",
+      "nombre": "Tranque de relaves Las Tórtolas",
+      "empresa": "Anglo American",
+      "tipo": "Depósito de relaves",
+      "comuna": "Colina",
+      "subcuenca": "Estero Colina (Mapocho bajo)",
+      "busquedas": ["\"Las Tórtolas\" relaves", "\"Las Tórtolas\" Colina"],
+      "debe_contener": ["las tortolas"]
+    },
+    {
+      "id": "perez-caldera",
+      "nombre": "Tranque Pérez Caldera",
+      "empresa": "Anglo American",
+      "tipo": "Depósito de relaves",
+      "comuna": "Lo Barnechea",
+      "subcuenca": "Mapocho alto (río San Francisco)",
+      "busquedas": ["\"Pérez Caldera\" relaves"],
+      "debe_contener": ["perez caldera"]
+    },
+    {
+      "id": "ovejeria",
+      "nombre": "Tranque de relaves Ovejería",
+      "empresa": "Codelco División Andina",
+      "tipo": "Depósito de relaves",
+      "comuna": "Til Til",
+      "subcuenca": "Estero Chacabuco (Til Til)",
+      "busquedas": ["Ovejería Codelco relaves", "Ovejería Til Til"],
+      "debe_contener": ["ovejeria"]
+    },
+    {
+      "id": "til-til-relaves",
+      "nombre": "Relaves en Til Til (general)",
+      "empresa": "Varias",
+      "tipo": "Zona",
+      "comuna": "Til Til",
+      "subcuenca": "Estero Chacabuco (Til Til)",
+      "busquedas": ["Til Til relaves", "Til Til minería"],
+      "debe_contener": ["til til", "tiltil"]
+    },
+    {
+      "id": "aridos-maipo",
+      "nombre": "Extracción de áridos en cauces",
+      "empresa": "Varias",
+      "tipo": "Áridos",
+      "comuna": "Varias",
+      "subcuenca": "Maipo y Mapocho (cauces)",
+      "busquedas": ["extracción de áridos río Maipo", "extracción de áridos Mapocho"],
+      "debe_contener": ["arido"]
+    }
+  ],
+  "fuentes_empresa": ["Anglo American", "Codelco"]
+}
