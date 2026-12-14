@@ -109,6 +109,17 @@ def leer_rss(xml_bytes):
     return items
 
 
+def pasa_filtros(faena, titulo_n):
+    """El título debe tener alguna palabra de debe_contener y, si existe, alguna de tambien_contiene."""
+    debe = [normalizar(x) for x in faena.get("debe_contener", [])]
+    tambien = [normalizar(x) for x in faena.get("tambien_contiene", [])]
+    if debe and not any(x in titulo_n for x in debe):
+        return False
+    if tambien and not any(x in titulo_n for x in tambien):
+        return False
+    return True
+
+
 def clave(noticia):
     """Identificador para quitar duplicados: el mismo título en el mismo medio."""
     base = normalizar(noticia["titulo"]) + "|" + normalizar(noticia["medio"])
@@ -123,10 +134,16 @@ def main():
     config = json.loads(FAENAS.read_text(encoding="utf-8"))
     fuentes_empresa = [normalizar(f) for f in config.get("fuentes_empresa", [])]
 
+    por_id = {f["id"]: f for f in config["faenas"]}
     previas = {}
     if SALIDA.exists():
         for n in json.loads(SALIDA.read_text(encoding="utf-8")).get("noticias", []):
-            previas[n["id"]] = n
+            # Se vuelven a aplicar los filtros por si cambiaron en faenas.json
+            titulo_n = normalizar(n["titulo"])
+            n["faenas"] = [f for f in n["faenas"] if f in por_id and pasa_filtros(por_id[f], titulo_n)]
+            if n["faenas"]:
+                n["subcuencas"] = sorted({por_id[f]["subcuenca"] for f in n["faenas"]})
+                previas[n["id"]] = n
 
     ahora = datetime.now(timezone.utc).isoformat()
     nuevas = 0
@@ -134,7 +151,6 @@ def main():
     usadas = {}
 
     for faena in config["faenas"]:
-        filtros = [normalizar(f) for f in faena.get("debe_contener", [])]
         for busqueda in faena["busquedas"]:
             try:
                 if args.rss_local:
@@ -151,8 +167,8 @@ def main():
                 if not it["titulo"] or not it["enlace"]:
                     continue
                 titulo_n = normalizar(it["titulo"])
-                if filtros and not any(f in titulo_n for f in filtros):
-                    continue  # el título no menciona la faena
+                if not pasa_filtros(faena, titulo_n):
+                    continue  # el título no menciona la faena o el tema
                 it["id"] = clave(it)
                 if it["id"] in previas:
                     n = previas[it["id"]]

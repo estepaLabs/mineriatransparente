@@ -8,8 +8,14 @@
       "tipo": "Mina de cobre",
       "comuna": "Lo Barnechea",
       "subcuenca": "Mapocho alto (río San Francisco)",
-      "busquedas": ["\"Los Bronces\" Anglo American", "\"Los Bronces\" río San Francisco", "\"Los Bronces\" Mapocho"],
-      "debe_contener": ["los bronces"]
+      "busquedas": [
+        "\"Los Bronces\" Anglo American",
+        "\"Los Bronces\" río San Francisco",
+        "\"Los Bronces\" Mapocho"
+      ],
+      "debe_contener": [
+        "los bronces"
+      ]
     },
     {
       "id": "las-tortolas",
@@ -18,8 +24,13 @@
       "tipo": "Depósito de relaves",
       "comuna": "Colina",
       "subcuenca": "Estero Colina (Mapocho bajo)",
-      "busquedas": ["\"Las Tórtolas\" relaves", "\"Las Tórtolas\" Colina"],
-      "debe_contener": ["las tortolas"]
+      "busquedas": [
+        "\"Las Tórtolas\" relaves",
+        "\"Las Tórtolas\" Colina"
+      ],
+      "debe_contener": [
+        "las tortolas"
+      ]
     },
     {
       "id": "perez-caldera",
@@ -28,8 +39,12 @@
       "tipo": "Depósito de relaves",
       "comuna": "Lo Barnechea",
       "subcuenca": "Mapocho alto (río San Francisco)",
-      "busquedas": ["\"Pérez Caldera\" relaves"],
-      "debe_contener": ["perez caldera"]
+      "busquedas": [
+        "\"Pérez Caldera\" relaves"
+      ],
+      "debe_contener": [
+        "perez caldera"
+      ]
     },
     {
       "id": "ovejeria",
@@ -38,8 +53,13 @@
       "tipo": "Depósito de relaves",
       "comuna": "Til Til",
       "subcuenca": "Estero Chacabuco (Til Til)",
-      "busquedas": ["Ovejería Codelco relaves", "Ovejería Til Til"],
-      "debe_contener": ["ovejeria"]
+      "busquedas": [
+        "Ovejería Codelco relaves",
+        "Ovejería Til Til"
+      ],
+      "debe_contener": [
+        "ovejeria"
+      ]
     },
     {
       "id": "til-til-relaves",
@@ -48,8 +68,25 @@
       "tipo": "Zona",
       "comuna": "Til Til",
       "subcuenca": "Estero Chacabuco (Til Til)",
-      "busquedas": ["Til Til relaves", "Til Til minería"],
-      "debe_contener": ["til til", "tiltil"]
+      "busquedas": [
+        "Til Til relaves",
+        "Til Til minería"
+      ],
+      "debe_contener": [
+        "til til",
+        "tiltil"
+      ],
+      "tambien_contiene": [
+        "relave",
+        "tranque",
+        "minera",
+        "mineria",
+        "minero",
+        "faena",
+        "codelco",
+        "anglo american",
+        "polvo"
+      ]
     },
     {
       "id": "aridos-maipo",
@@ -58,9 +95,38 @@
       "tipo": "Áridos",
       "comuna": "Varias",
       "subcuenca": "Maipo y Mapocho (cauces)",
-      "busquedas": ["extracción de áridos río Maipo", "extracción de áridos Mapocho"],
-      "debe_contener": ["arido"]
+      "busquedas": [
+        "extracción de áridos río Maipo",
+        "extracción de áridos Mapocho"
+      ],
+      "debe_contener": [
+        "arido"
+      ],
+      "tambien_contiene": [
+        "maipo",
+        "mapocho",
+        "maipu",
+        "pirque",
+        "puente alto",
+        "san jose de maipo",
+        "isla de maipo",
+        "el monte",
+        "talagante",
+        "buin",
+        "padre hurtado",
+        "penaflor",
+        "calera de tango",
+        "lo barnechea",
+        "colina",
+        "lampa",
+        "til til",
+        "tiltil",
+        "region metropolitana"
+      ]
     }
   ],
-  "fuentes_empresa": ["Anglo American", "Codelco"]
+  "fuentes_empresa": [
+    "Anglo American",
+    "Codelco"
+  ]
 }
