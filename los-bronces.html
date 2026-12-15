@@ -124,6 +124,9 @@ a { color: #e8a46a; }
 .ix-escala { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; flex: 1; min-width: 260px; }
 .ix-seg { border-radius: 4px; padding: 6px 6px; font-size: var(--cds-font-size-caption); text-align: center; border: 1px solid var(--color-border-line); color: var(--color-fg-muted); }
 .ix-seg.on { color: var(--color-fg); border-color: var(--color-warn); background: color-mix(in srgb, var(--color-warn) 22%, transparent); }
+.ix-exp { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-caption); letter-spacing: .08em; text-transform: uppercase; color: var(--color-warn); border: 1px solid var(--color-warn); border-radius: 999px; padding: 1px 8px; vertical-align: middle; margin-left: 6px; }
+.ix-aviso { border-left: 3px solid var(--color-warn); padding-left: var(--cds-pad-md); }
+#indice { margin-top: var(--cds-gap-md); }
 
 .nr-lista { list-style: none; margin: 0; padding: 0; max-width: 62rem; }
 .nr-lista li { padding: 8px 0; border-bottom: 1px solid var(--color-border-line); line-height: 1.4; }
@@ -155,6 +158,43 @@ a { color: #e8a46a; }
   <div class="piloto">Caso de estudio · Piloto</div>
 <div class="mp" data-read lang="es">
   <h1 class="mp-title" id="titulo">¿Qué le pasó al río Mapocho? El episodio de la mina Los Bronces, explicado con datos</h1>
+
+  <section class="mp-sec" id="indice">
+    <h2>Índice de transparencia del evento (piloto) <span class="ix-exp">Experimental</span></h2>
+    <p class="mp-intro ix-aviso">Esto es experimental. Es una forma propia de Minería Transparente de medir la transparencia de un evento, que estamos probando por primera vez con este caso. No es una medición oficial ni una certificación, y no reemplaza la evaluación de las autoridades. Las reglas y el puntaje pueden cambiar a medida que lo apliquemos a otros casos y recibamos comentarios; cada cambio quedará informado.</p>
+    <p class="mp-intro">Para comparar este episodio con otros futuros, armamos una escala de transparencia de 0 a 100 puntos. No mide si alguien actuó bien o mal: mide qué tan fácil es para cualquier persona conocer y verificar lo que pasó con información pública. Se calcula con los mismos datos de esta página, con reglas fijas, y Los Bronces es el primer caso en que se aplica.</p>
+    <div class="mp-card" id="card-indice" data-embeddable>
+      <div class="ix-top">
+        <div>
+          <span class="ix-num dash-skeleton" data-draw="ix-total" data-source="indice_total" data-field="puntos" data-row="0"></span><span class="mp-unit">de 100</span>
+          <p class="ix-nivel" data-draw="ix-nivel" data-source="indice_total" data-field="nombre" data-row="0"></p>
+        </div>
+        <div class="ix-escala" data-draw="ix-escala" data-source="indice_total" role="img" aria-label="Escala de cinco niveles de transparencia"></div>
+      </div>
+      <div class="mp-table-wrap">
+        <table class="mp-table" data-source="indice" data-row-key="id">
+          <thead><tr>
+            <th data-field="criterio">Criterio</th>
+            <th data-field="como">Cómo se mide</th>
+            <th data-field="resultado">Resultado en este episodio</th>
+            <th data-field="puntos" class="n">Puntos</th>
+            <th data-field="peso" class="n">Máximo</th>
+          </tr></thead>
+          <tbody data-draw="tabla-indice"></tbody>
+        </table>
+      </div>
+      <h3 class="mp-mh">La escala</h3>
+      <ul class="mp-mlist">
+        <li>Nivel 5, muy alta (80 a 100): los datos clave son públicos, abiertos y a tiempo, y las cifras están verificadas.</li>
+        <li>Nivel 4, alta (60 a 79): casi todo es público y verificable, con algunos vacíos.</li>
+        <li>Nivel 3, media (40 a 59): hay información útil, pero faltan datos importantes o llegan tarde.</li>
+        <li>Nivel 2, baja (20 a 39): lo esencial se conoce solo en parte, casi siempre por la prensa.</li>
+        <li>Nivel 1, muy baja (0 a 19): casi nada se puede conocer ni verificar.</li>
+      </ul>
+      <p class="mp-sub">Es una versión piloto (v0.1): las reglas y los pesos se pueden ajustar con la experiencia de nuevos casos, y cualquier cambio se informará. El puntaje se recalcula si se publican datos nuevos.</p>
+    </div>
+  </section>
+
   <p class="mp-lead" id="resumen">Desde el 25 de noviembre, la mina Los Bronces vertió líquidos con metales al río San Francisco, que desemboca en el Mapocho. El metal que más preocupa es el manganeso: lo más alto publicado en el Mapocho es <span data-draw="r-mnmax" class="dash-skeleton" data-source="resumen" data-field="mn_max_mapocho" data-row="0"></span> mg/L, y el <span data-draw="r-fult" class="dash-skeleton" data-source="resumen" data-field="fecha_ult" data-row="0"></span> la toma de agua de Aguas Andinas todavía tenía <span data-draw="r-mnult" class="dash-skeleton" data-source="resumen" data-field="mn_ult_captacion" data-row="0"></span> mg/L, <span data-draw="r-veces" class="dash-skeleton" data-source="resumen" data-field="veces_umbral" data-row="0"></span> veces lo que permite volver a usarla. Los gráficos de esta página usan datos oficiales de la Dirección General de Aguas (DGA), del Ministerio de Obras Públicas: su estación Río Mapocho en Los Almendros, en Lo Barnechea, mide el río cada 30 minutos aguas abajo de la mina y los publica en su Sistema Hidrométrico en Línea. Las mediciones de manganeso y las cifras de las descargas no las publica la DGA: vienen de resoluciones de la Superintendencia del Medio Ambiente, de Aguas Andinas y de la propia empresa, según noticias publicadas hasta el 14 de diciembre de 2026, cada una con su enlace.</p>
   <p class="mp-update" id="actualizacion">Datos de la DGA actualizados hasta el <span data-draw="ult" class="dash-skeleton" data-source="kpi" data-field="ultimo_dato" data-row="0"></span>. Noticias revisadas hasta el 14 de diciembre de 2026. Análisis hecho solo con datos públicos, por una persona con apoyo de inteligencia artificial; las fuentes y la metodología están al final de la página. Índice de transparencia del episodio: <span data-draw="ix-top" class="dash-skeleton" data-source="indice_total" data-field="resumen" data-row="0"></span> (<a href="#indice">ver cómo se calcula</a>).</p>
   <section class="mp-sec" id="estacion">
@@ -421,41 +461,6 @@ a { color: #e8a46a; }
           <tbody data-draw="tabla-transp"></tbody>
         </table>
       </div>
-    </div>
-  </section>
-
-  <section class="mp-sec" id="indice">
-    <h2>Índice de transparencia del evento (piloto)</h2>
-    <p class="mp-intro">Para comparar este episodio con otros futuros, armamos una escala de transparencia de 0 a 100 puntos. No mide si alguien actuó bien o mal: mide qué tan fácil es para cualquier persona conocer y verificar lo que pasó con información pública. Se calcula con los mismos datos de esta página, con reglas fijas, y Los Bronces es el primer caso en que se aplica.</p>
-    <div class="mp-card" id="card-indice" data-embeddable>
-      <div class="ix-top">
-        <div>
-          <span class="ix-num dash-skeleton" data-draw="ix-total" data-source="indice_total" data-field="puntos" data-row="0"></span><span class="mp-unit">de 100</span>
-          <p class="ix-nivel" data-draw="ix-nivel" data-source="indice_total" data-field="nombre" data-row="0"></p>
-        </div>
-        <div class="ix-escala" data-draw="ix-escala" data-source="indice_total" role="img" aria-label="Escala de cinco niveles de transparencia"></div>
-      </div>
-      <div class="mp-table-wrap">
-        <table class="mp-table" data-source="indice" data-row-key="id">
-          <thead><tr>
-            <th data-field="criterio">Criterio</th>
-            <th data-field="como">Cómo se mide</th>
-            <th data-field="resultado">Resultado en este episodio</th>
-            <th data-field="puntos" class="n">Puntos</th>
-            <th data-field="peso" class="n">Máximo</th>
-          </tr></thead>
-          <tbody data-draw="tabla-indice"></tbody>
-        </table>
-      </div>
-      <h3 class="mp-mh">La escala</h3>
-      <ul class="mp-mlist">
-        <li>Nivel 5, muy alta (80 a 100): los datos clave son públicos, abiertos y a tiempo, y las cifras están verificadas.</li>
-        <li>Nivel 4, alta (60 a 79): casi todo es público y verificable, con algunos vacíos.</li>
-        <li>Nivel 3, media (40 a 59): hay información útil, pero faltan datos importantes o llegan tarde.</li>
-        <li>Nivel 2, baja (20 a 39): lo esencial se conoce solo en parte, casi siempre por la prensa.</li>
-        <li>Nivel 1, muy baja (0 a 19): casi nada se puede conocer ni verificar.</li>
-      </ul>
-      <p class="mp-sub">Es una versión piloto (v0.1): las reglas y los pesos se pueden ajustar con la experiencia de nuevos casos, y cualquier cambio se informará. El puntaje se recalcula si se publican datos nuevos.</p>
     </div>
   </section>
 
