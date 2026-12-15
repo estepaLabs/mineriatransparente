@@ -19,9 +19,8 @@
       "categoria": "Monitoreo propio",
       "descripcion": "Notas de prensa y comunicados de empresas sobre la minería de montaña en la cuenca, agrupadas por hecho. Se actualiza cada hora.",
       "url": "noticias.html",
-      "descargable": true,
-      "formato": "JSON",
-      "descarga": "data/noticias.json"
+      "descargable": false,
+      "formato": "Página de noticias"
     },
     {
       "nombre": "Faenas monitoreadas",
