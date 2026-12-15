@@ -2,6 +2,7 @@
   "nota": "Directorio de fuentes para la cuenca del río Maipo. descargable = true cuando la fuente entrega una base de datos que se puede bajar (CSV, Excel, JSON, capas SIG).",
   "categorias": [
     "Noticias",
+    "Inventario minero",
     "Tesis",
     "Estudios e informes",
     "Geología",
@@ -40,7 +41,7 @@
       "institucion": "Sernageomin",
       "categoria": "Relaves",
       "descripcion": "Catastro Nacional de Relaves 2026 con 839 depósitos: ubicación, estado, fichas técnicas y antecedentes geoquímicos, con mapa interactivo y bases descargables.",
-      "url": "https://www.sernageomin.cl/plataforma-publica-de-relaves/",
+      "url": "https://www.sernageomin.cl/catastro-relaves.html",
       "descargable": true,
       "formato": "Bases descargables y mapa"
     },
@@ -147,8 +148,8 @@
       "nombre": "Portal GeoMin",
       "institucion": "Sernageomin",
       "categoria": "Geología",
-      "descripcion": "Catálogo nacional de información geológica y minera: cartografía geológica, peligros geológicos, volcanes, recursos minerales y proyectos de exploración, con mapas y descarga de datos oficiales. Se accede desde el sitio de Sernageomin.",
-      "url": "https://www.sernageomin.cl/",
+      "descripcion": "Catálogo nacional de información geológica y minera de Sernageomin: cartografía geológica, peligros geológicos, volcanes, recursos minerales y proyectos de exploración, con mapas y descarga de datos oficiales.",
+      "url": "https://arcgisawa.sernageomin.cl/portal/apps/experiencebuilder/experience/?id=fbb9b3b9acf6492783362fc2682e2084",
       "descargable": true,
       "formato": "Mapas y capas SIG"
     },
@@ -286,6 +287,78 @@
       "url": "https://hemera.umayor.cl/descargas/Geomorfologia-de-la-cuenca-alta-del-rio-Mapocho-Region-Metropolitana.pdf",
       "descargable": false,
       "formato": "Documento PDF"
+    },
+    {
+      "nombre": "Catastro Minero en línea",
+      "institucion": "Sernageomin",
+      "categoria": "Inventario minero",
+      "descripcion": "Concesiones mineras de exploración y explotación y faenas, con datos del territorio (áreas protegidas, recursos hídricos, infraestructura). Permite buscar por zona, titular o rol.",
+      "url": "https://appsngmaz.sernageomin.cl/catastro_SNGM/home/index",
+      "descargable": false,
+      "formato": "Visor y consulta en línea"
+    },
+    {
+      "nombre": "Visor de instalaciones mineras",
+      "institucion": "Sernageomin",
+      "categoria": "Inventario minero",
+      "descripcion": "Faenas e instalaciones mineras catastradas por Sernageomin (minas, plantas, depósitos), con su ubicación y estado.",
+      "url": "https://sernageomin.maps.arcgis.com/apps/dashboards/41c2c1f639c14421a6202d2891265a55",
+      "descargable": false,
+      "formato": "Visor en línea"
+    },
+    {
+      "nombre": "SIA Yacimientos",
+      "institucion": "Sernageomin",
+      "categoria": "Inventario minero",
+      "descripcion": "Sistema de información de yacimientos minerales de Chile.",
+      "url": "https://experience.arcgis.com/template/4d3b698b6c2a44d382135620a59964ff",
+      "descargable": false,
+      "formato": "Visor en línea"
+    },
+    {
+      "nombre": "Anuario de la Minería de Chile",
+      "institucion": "Sernageomin",
+      "categoria": "Inventario minero",
+      "descripcion": "Publicación anual oficial con producción por mineral, empleo, accidentabilidad, proyectos evaluados y cierre de faenas. La edición 2025 ya está publicada.",
+      "url": "https://www.sernageomin.cl/anuarios-mineria-chile/",
+      "descargable": false,
+      "formato": "Informe PDF"
+    },
+    {
+      "nombre": "Consulta de concesiones mineras por rol",
+      "institucion": "Sernageomin",
+      "categoria": "Inventario minero",
+      "descripcion": "Trámite gratuito para obtener el titular, la individualización y las coordenadas UTM de una concesión a partir de su rol.",
+      "url": "https://www.chileatiende.gob.cl/fichas/2797-consulta-por-rol-individualizacion-y-ubicacion-de-concesiones-mineras",
+      "descargable": false,
+      "formato": "Consulta en línea"
+    },
+    {
+      "nombre": "Visor de datos geoquímicos",
+      "institucion": "Sernageomin",
+      "categoria": "Geología",
+      "descripcion": "Resultados de análisis geoquímicos de muestras de Sernageomin.",
+      "url": "https://experience.arcgis.com/experience/90cc3e3cef914166a8b92a8322c0417b",
+      "descargable": false,
+      "formato": "Visor en línea"
+    },
+    {
+      "nombre": "Catálogo digital de publicaciones geológicas",
+      "institucion": "Sernageomin",
+      "categoria": "Geología",
+      "descripcion": "Mapas geológicos, cartas y publicaciones de Sernageomin, incluidas las hojas de la zona central.",
+      "url": "https://portalsdnmext.sernageomin.cl/publicacionesgeologicas",
+      "descargable": false,
+      "formato": "Documentos y mapas"
+    },
+    {
+      "nombre": "Catastro de remociones en masa (preliminar)",
+      "institucion": "Sernageomin",
+      "categoria": "Geología",
+      "descripcion": "Versión preliminar en revisión: Sernageomin advierte que puede tener inconsistencias y que es solo referencial.",
+      "url": "https://sernageomin.maps.arcgis.com/apps/mapviewer/index.html?layers=eb81fafaa7304d1c835c67b0585dce0e",
+      "descargable": false,
+      "formato": "Visor en línea"
     }
   ]
 }
