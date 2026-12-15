@@ -101,6 +101,7 @@ a { color: #e8a46a; }
 .mp-row-text h4 { font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: .04em; margin: var(--cds-gap-sm) 0 2px; }
 .mp-row-text h4:first-child { margin-top: 0; }
 .mp-row-text p { margin: 0 0 var(--cds-gap-xs); }
+.mp-sw-normal { background: var(--color-ok); opacity: .35; }
 .mp-sw-nodata { background: var(--cds-chart-muted); opacity: .3; }
 .mp-fases { display: grid; gap: var(--cds-gap-lg); }
 .mp-fase h3 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-heading); margin: 0 0 var(--cds-gap-sm); }
@@ -135,21 +136,21 @@ a { color: #e8a46a; }
   <p class="mp-update" id="actualizacion">Datos de la DGA actualizados hasta el <span data-draw="ult" class="dash-skeleton" data-source="kpi" data-field="ultimo_dato" data-row="0"></span>. Noticias revisadas hasta el 14 de diciembre de 2026. Análisis hecho solo con datos públicos, por una persona con apoyo de inteligencia artificial; las fuentes y la metodología están al final de la página.</p>
   <section class="mp-sec" id="estacion">
     <h2>Lo que muestra el río, medido por la DGA</h2>
-    <p class="mp-intro">La estación no mide metales, pero sí delata cuándo llegó agua distinta. En los cuatro gráficos, la zona gris es el tiempo en que la estación no midió la calidad del agua, las franjas rojas son momentos en que el agua cambió y las líneas verticales numeradas son hechos clave, explicados bajo el primer gráfico.</p>
+    <p class="mp-intro">La estación no mide metales, pero sí delata cuándo llegó agua distinta. En los cuatro gráficos, la franja verde es el rango normal del río (explicado en "¿Qué es normal en este río?"), la zona gris es el tiempo en que la estación no midió la calidad del agua, las franjas rojas son momentos en que el agua cambió y las líneas verticales numeradas son hechos clave, explicados bajo el primer gráfico.</p>
     <p class="mp-p" id="resumen-estacion">En resumen: entre el <span data-draw="ep-ini" class="dash-skeleton" data-source="kpi" data-field="ep_ini" data-row="0"></span> y el <span data-draw="ep-fin" class="dash-skeleton" data-source="kpi" data-field="ep_fin" data-row="0"></span> llegó al Mapocho agua ácida y cargada de sales: el pH bajó hasta <span data-draw="ph-min-t" class="dash-skeleton" data-source="kpi" data-field="ph_min" data-row="0"></span> y las sales subieron hasta <span data-draw="ce-max-t" class="dash-skeleton" data-source="kpi" data-field="ce_max" data-row="0"></span> µS/cm, unas <span data-draw="ce-veces" class="dash-skeleton" data-source="kpi" data-field="ce_veces" data-row="0"></span> veces lo normal. Después hubo <span data-draw="npulsos-t" class="dash-skeleton" data-source="kpi" data-field="n_pulsos" data-row="0"></span> episodios cortos más.</p>
 
     <div class="mp-card mp-row" id="card-ce" data-embeddable>
       <div class="mp-row-chart">
         <h3>Sales disueltas en el agua (conductividad)</h3>
         <p class="mp-sub">µS/cm. La línea punteada horizontal es el nivel normal del río.</p>
-        <div class="mp-chart" data-draw="ch-ce" data-source="mapocho eventos kpi cronologia"></div>
+        <div class="mp-chart" data-draw="ch-ce" data-source="mapocho eventos kpi cronologia normales"></div>
         <ol class="mp-marks" data-draw="marcas" data-source="cronologia"></ol>
       </div>
       <div class="mp-row-text">
         <h4>Qué mide</h4>
         <p>Qué tan fácil pasa la electricidad por el agua. Mientras más sales y metales tiene disueltos, más conduce. Funciona como alarma: si sube de golpe, llegó agua cargada de algo, aunque no dice de qué.</p>
         <h4>Valor normal</h4>
-        <p>En esta época el Mapocho anda en unos <span data-draw="base" class="mp-num dash-skeleton" data-source="kpi" data-field="base" data-row="0"></span> µS/cm (microsiemens por centímetro).</p>
+        <p>Entre 185 y 350 µS/cm según la temporada (la norma secundaria acepta hasta 400). En estos días anda en unos <span data-draw="base" class="mp-num dash-skeleton" data-source="kpi" data-field="base" data-row="0"></span> µS/cm (microsiemens por centímetro).</p>
         <h4>Qué muestra</h4>
         <p>Del 2 al 7 de diciembre el río llevó hasta cinco veces más sales de lo normal. El 6 en la tarde cae de golpe y el 8 vuelve a su nivel. Las subidas cortas del 9, 11 y 14 de diciembre muestran que siguió llegando agua distinta.</p>
       </div>
@@ -159,13 +160,13 @@ a { color: #e8a46a; }
       <div class="mp-row-chart">
         <h3>Acidez del agua (pH)</h3>
         <p class="mp-sub">La línea punteada (5,5) es el mínimo aceptable para regar según la norma chilena NCh 1333.</p>
-        <div class="mp-chart" data-draw="ch-ph" data-source="mapocho eventos cronologia"></div>
+        <div class="mp-chart" data-draw="ch-ph" data-source="mapocho eventos cronologia normales"></div>
       </div>
       <div class="mp-row-text">
         <h4>Qué mide</h4>
         <p>Qué tan ácida es el agua, de 0 a 14. El 7 es neutro; bajo 7 es ácido (el limón tiene pH 2). Cada punto menos es diez veces más ácido.</p>
         <h4>Valor normal</h4>
-        <p>El Mapocho está cerca de 7,4. Bajo 6 indica que llegó agua ácida, como la de una mina.</p>
+        <p>Entre 7,2 y 7,5 en el Mapocho alto. La norma secundaria acepta entre 6,5 y 8,5. Bajo 6 indica que llegó agua ácida, como la de una mina.</p>
         <h4>Qué muestra</h4>
         <p>La tarde del 2 de diciembre, cuando la empresa declaró subir su descarga, el pH cae de 6,3 a 5,1. Hasta el 7 el río estuvo ácido, varias veces bajo el mínimo para riego. Desde el 8 está neutro, salvo una caída fuerte la noche del 11, cuando la SMA detectó otra descarga.</p>
         <p class="mp-sub">Un pH normal no significa agua limpia: el manganeso sigue disuelto aunque el agua ya no sea ácida.</p>
@@ -176,11 +177,13 @@ a { color: #e8a46a; }
       <div class="mp-row-chart">
         <h3>Barro en el agua (turbiedad)</h3>
         <p class="mp-sub">NTU. Más alto, más turbia el agua.</p>
-        <div class="mp-chart" data-draw="ch-turb" data-source="mapocho eventos cronologia"></div>
+        <div class="mp-chart" data-draw="ch-turb" data-source="mapocho eventos cronologia normales"></div>
       </div>
       <div class="mp-row-text">
         <h4>Qué mide</h4>
         <p>Qué tan turbia o barrosa está el agua, por las partículas que flotan en ella.</p>
+        <h4>Valor normal</h4>
+        <p>En diciembre, sin lluvia ni descargas, entre 85 y 270 NTU. Con lluvia o deshielo fuerte puede subir mucho más.</p>
         <h4>Qué muestra</h4>
         <p>El 2 y 3 de diciembre el agua estuvo muy turbia, junto con la acidez: llegaba agua de la mina sin decantar. El pico del 12 de diciembre fue distinto: barro de la lluvia, porque el pH y las sales no cambiaron.</p>
       </div>
@@ -190,16 +193,18 @@ a { color: #e8a46a; }
       <div class="mp-row-chart">
         <h3>Cuánta agua pasa (caudal) y lluvia</h3>
         <p class="mp-sub">Caudal en m³/s. Las barras grises son lluvia, con su propia escala.</p>
-        <div class="mp-chart" data-draw="ch-q" data-source="mapocho eventos cronologia"></div>
+        <div class="mp-chart" data-draw="ch-q" data-source="mapocho eventos cronologia normales"></div>
       </div>
       <div class="mp-row-text">
         <h4>Qué mide</h4>
         <p>Cuánta agua pasa por segundo. El Mapocho lleva unos 20 metros cúbicos por segundo, es decir, unos 20.000 litros cada segundo.</p>
+        <h4>Valor normal</h4>
+        <p>Entre 18 y 27 m³/s en noviembre y diciembre, subiendo en la tarde y bajando en la noche por el deshielo.</p>
         <h4>Qué muestra</h4>
         <p>El río sube y baja cada día con el deshielo, y va bajando de a poco. Ni el derrame del 25 de noviembre ni las descargas se notan aquí: 150 litros por segundo es menos del 1 % del río. Poca agua, pero con muchísimo metal.</p>
       </div>
     </div>
-    <div class="mp-legend"><span><i class="mp-sw mp-sw-ev"></i>El agua cambió</span><span><i class="mp-sw mp-sw-nodata"></i>Sin datos de calidad</span><span><i class="mp-sw mp-sw-rain"></i>Lluvia</span><span><i class="mp-sw mp-sw-line"></i>Referencia</span></div>
+    <div class="mp-legend"><span><i class="mp-sw mp-sw-normal"></i>Rango normal</span><span><i class="mp-sw mp-sw-ev"></i>El agua cambió</span><span><i class="mp-sw mp-sw-nodata"></i>Sin datos de calidad</span><span><i class="mp-sw mp-sw-rain"></i>Lluvia</span><span><i class="mp-sw mp-sw-line"></i>Referencia</span></div>
   </section>
 
   <section class="mp-sec" id="normal">
@@ -812,6 +817,9 @@ dash.draw('ch-mn', function (el) {
       var hi = ext[1];
       var refs = typeof opt.refs === 'function' ? opt.refs() : (opt.refs || []);
       refs.forEach(function (rv) { lo = Math.min(lo, rv.v); hi = Math.max(hi, rv.v); });
+      var nd = dash.data('normales');
+      var band = nd.status === 'ok' && nd.data ? nd.data.find(function (r) { return r.campo === opt.field && r.min !== '' && r.max !== ''; }) : null;
+      if (band) { lo = Math.min(lo, +band.min); hi = Math.max(hi, +band.max); }
       var y = d3.scaleLinear().domain([lo, hi]).nice();
       var yFmt = opt.yfmt || F.i;
       var probe = svg.append('g').attr('class', 'tick');
@@ -827,6 +835,13 @@ dash.draw('ch-mn', function (el) {
           .style('fill', 'var(--cds-chart-muted)').style('opacity', 0.12);
         svg.append('text').attr('class', 'mp-axis-label').attr('x', (mg.l + x(first.fecha)) / 2).attr('y', (mg.t + H - mg.b) / 2)
           .attr('text-anchor', 'middle').text(x(first.fecha) - mg.l > 150 ? 'Sin datos de calidad del agua' : 'Sin datos');
+      }
+      if (band) {
+        svg.append('rect').attr('x', mg.l).attr('width', W - mg.l - mg.r)
+          .attr('y', y(+band.max)).attr('height', Math.max(1, y(+band.min) - y(+band.max)))
+          .style('fill', 'var(--color-ok)').style('opacity', 0.13);
+        svg.append('text').attr('class', 'mp-axis-label').attr('x', mg.l + 4).attr('y', y(+band.max) + 12)
+          .text('Rango normal');
       }
       var evRows = ev.status === 'ok' && ev.data ? ev.data : [];
       svg.append('g').selectAll('rect').data(evRows).join('rect')
