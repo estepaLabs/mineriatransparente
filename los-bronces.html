@@ -117,6 +117,12 @@ a { color: #e8a46a; }
 .mp-mh { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-md) 0 var(--cds-gap-xs); }
 .mp-mlist { margin: 0; padding-left: 1.1rem; max-width: 62rem; line-height: 1.5; }
 .mp-mlist li { margin: 4px 0; }
+
+.nr-lista { list-style: none; margin: 0; padding: 0; max-width: 62rem; }
+.nr-lista li { padding: 8px 0; border-bottom: 1px solid var(--color-border-line); line-height: 1.4; }
+.nr-lista a { color: var(--color-fg); text-decoration: none; }
+.nr-lista a:hover { color: #e8a46a; text-decoration: underline; }
+.nr-meta { display: block; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: 2px; }
 </style>
 </head>
 <body>
@@ -243,6 +249,13 @@ a { color: #e8a46a; }
     <h2>Los datos clave de las noticias</h2>
     <p class="mp-intro">De todas las noticias publicadas, estas son las cifras que importan para entender lo que pasó, ordenadas en cuatro etapas.</p>
     <div class="mp-fases" data-draw="claves" data-source="claves"></div>
+  </section>
+
+  <section class="mp-sec" id="noticias-recientes">
+    <h2>Últimas noticias sobre Los Bronces</h2>
+    <p class="mp-intro">Esta lista se actualiza sola varias veces al día con las noticias que recolecta Minería Transparente desde Google News y Bing News. Solo se muestran el título, el medio y la fecha, con enlace a la nota original. <span id="nr-act"></span></p>
+    <ul class="nr-lista" id="nr-lista"><li class="mp-err">Cargando noticias…</li></ul>
+    <p class="mp-sub"><a href="noticias.html">Ver todas las noticias del directorio</a></p>
   </section>
 
   <section class="mp-sec" id="balance">
@@ -932,6 +945,37 @@ dash.draw('ch-mn', function (el) {
       tr.insertCell().textContent = r.por_que;
     });
   });
+})();
+</script>
+<script>
+(function () {
+  var ul = document.getElementById('nr-lista'), act = document.getElementById('nr-act');
+  if (!ul) return;
+  var meses = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  function fecha(iso) {
+    var d = new Date(iso); if (isNaN(d)) return '';
+    var p = new Intl.DateTimeFormat('es-CL', { timeZone: 'America/Santiago', day: 'numeric', month: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(d);
+    var g = {}; p.forEach(function (x) { g[x.type] = x.value; });
+    return g.day + ' de ' + meses[+g.month - 1] + ' de ' + g.year + ', ' + g.hour + ':' + g.minute;
+  }
+  fetch('data/noticias.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+    var vistos = {};
+    var lista = (d.noticias || []).filter(function (n) { return (n.faenas || []).indexOf('los-bronces') >= 0; })
+      .sort(function (a, b) { return String(b.fecha).localeCompare(String(a.fecha)); })
+      .filter(function (n) { var k = n.grupo || n.id; if (vistos[k]) return false; vistos[k] = 1; return true; })
+      .slice(0, 15);
+    ul.replaceChildren();
+    if (!lista.length) { var e = document.createElement('li'); e.className = 'mp-err'; e.textContent = 'No hay noticias recolectadas todavía.'; ul.appendChild(e); }
+    lista.forEach(function (n) {
+      var li = document.createElement('li');
+      if (/^https?:\/\//.test(n.enlace || '')) { var a = document.createElement('a'); a.href = n.enlace; a.target = '_blank'; a.rel = 'noopener'; a.textContent = n.titulo; li.appendChild(a); }
+      else li.appendChild(document.createTextNode(n.titulo || ''));
+      var m = document.createElement('span'); m.className = 'nr-meta';
+      m.textContent = (n.medio || '') + (n.fecha ? ' · ' + fecha(n.fecha) : '') + (n.tipo === 'comunicado' ? ' · comunicado de la empresa' : '');
+      li.appendChild(m); ul.appendChild(li);
+    });
+    if (d.actualizado && act) act.textContent = 'Última revisión: ' + fecha(d.actualizado) + '.';
+  }).catch(function () { ul.replaceChildren(); var e = document.createElement('li'); e.className = 'mp-err'; e.textContent = 'No se pudieron cargar las noticias.'; ul.appendChild(e); });
 })();
 </script>
 </body>
