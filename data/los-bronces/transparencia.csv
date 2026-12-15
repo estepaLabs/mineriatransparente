@@ -1,15 +1,15 @@
-id,dato,quien,estado,que_hay,por_que
-1,Volumen derramado el 25 de noviembre,"Anglo American, SMA",No publicado,Solo una estimación de 5.600 m³; el rebosadero no tiene medidor.,Sin volumen no se puede calcular cuánto metal llegó al río.
-2,"Caudal de descarga hora a hora, 27 de noviembre al 11 de diciembre",Anglo American (reportes a la SMA),Parcial,Cuatro cifras sueltas en prensa; nada publicado después del 3 de diciembre.,Es la base del balance de masa de manganeso.
-3,Análisis diarios de pH y manganeso de la planta de neutralización,"Anglo American, laboratorios acreditados",No publicado,Solo las muestras del 1 de diciembre.,Es la concentración que entró al río cada día.
-4,Resultados de los 5 puntos de la SMA y los 20 puntos de Anglo American,"SMA, Anglo American",No publicado,"Se informa que hay mejoras, sin cifras.",Muestran cómo se diluye y dónde queda el manganeso.
-5,Serie de manganeso en la captación de Aguas Andinas,"Aguas Andinas, SISS",Parcial,Valores aislados en prensa y en el Senado.,"Es el criterio para reabrir las plantas (bajo 0,6 mg/L sostenido)."
-6,"Cobre, cadmio, arsénico, zinc y sulfato en el Mapocho","SMA, DGA, Aguas Andinas",Parcial,Un dato de cobre el 3 de diciembre; cadmio y arsénico mencionados sin cifras.,El manganeso no es el único metal de la solución de lixiviación.
-7,Estación DGA Río San Francisco antes de la junta con el Estero Yerba Loca,DGA,Sin datos,La estación no transmitió en el período revisado.,Es el punto en línea más cercano a la faena.
-8,Estación DGA Río Mapocho en Los Almendros,DGA,Parcial,"No registró pH, conductividad ni turbiedad en todo noviembre ni hasta el 2 de diciembre a las 14:44; caudal y temperatura sí. Son datos oficiales, preliminares hasta su validación.",Faltan justo los días del derrame y del peak de manganeso (25 de noviembre al 2 de diciembre).
-9,Sedimentos y agua de riego aguas abajo,"SMA, SAG, Achipia, DGA",No publicado,"La autoridad concluye que no hay riesgo significativo para riego, sin publicar mediciones.",Los metales pueden acumularse en sedimentos y cultivos.
-10,"Resoluciones de la SMA con número, fecha y expediente",SMA (SNIFA),Parcial,Se citan en prensa sin número; el expediente no aparece completo.,"Permite verificar plazos, obligaciones y cumplimiento."
-11,Carta del 9 de noviembre y plan de prevención por deshielo,"Anglo American, SMA",Parcial,Solo fragmentos citados en prensa.,Muestra qué se sabía y qué se previó antes del primer derrame.
-12,Detalle de la descarga del 11 de diciembre,SMA,No publicado,Solo se sabe que ocurrió.,Coincide con pulsos ácidos registrados en Los Almendros.
-13,Manganeso en el agua potable distribuida,"Aguas Andinas, Seremi de Salud, SISS",Parcial,"Afirmaciones de que cumple la norma, sin series de datos.",Confirma de forma verificable que el agua de la llave es segura.
-14,Actas de las siete fiscalizaciones y declaraciones de ejecutivos,SMA,No publicado,Se conocen por resúmenes en prensa.,Permite contrastar lo informado por la empresa con lo constatado.
+id,dato,quien,estado,que_hay,por_que,formato
+1,Volumen derramado el 25 de noviembre,"Anglo American, SMA",No publicado,Solo una estimación de 5.600 m³; el rebosadero no tiene medidor.,Sin volumen no se puede calcular cuánto metal llegó al río.,
+2,"Caudal de descarga hora a hora, 27 de noviembre al 11 de diciembre",Anglo American (reportes a la SMA),Parcial,Cuatro cifras sueltas en prensa; nada publicado después del 3 de diciembre.,Es la base del balance de masa de manganeso.,No reutilizable
+3,Análisis diarios de pH y manganeso de la planta de neutralización,"Anglo American, laboratorios acreditados",No publicado,Solo las muestras del 1 de diciembre.,Es la concentración que entró al río cada día.,
+4,Resultados de los 5 puntos de la SMA y los 20 puntos de Anglo American,"SMA, Anglo American",No publicado,"Se informa que hay mejoras, sin cifras.",Muestran cómo se diluye y dónde queda el manganeso.,
+5,Serie de manganeso en la captación de Aguas Andinas,"Aguas Andinas, SISS",Parcial,Valores aislados en prensa y en el Senado.,"Es el criterio para reabrir las plantas (bajo 0,6 mg/L sostenido).",No reutilizable
+6,"Cobre, cadmio, arsénico, zinc y sulfato en el Mapocho","SMA, DGA, Aguas Andinas",Parcial,Un dato de cobre el 3 de diciembre; cadmio y arsénico mencionados sin cifras.,El manganeso no es el único metal de la solución de lixiviación.,No reutilizable
+7,Estación DGA Río San Francisco antes de la junta con el Estero Yerba Loca,DGA,Sin datos,La estación no transmitió en el período revisado.,Es el punto en línea más cercano a la faena.,
+8,Estación DGA Río Mapocho en Los Almendros,DGA,Parcial,"No registró pH, conductividad ni turbiedad en todo noviembre ni hasta el 2 de diciembre a las 14:44; caudal y temperatura sí. Son datos oficiales, preliminares hasta su validación.",Faltan justo los días del derrame y del peak de manganeso (25 de noviembre al 2 de diciembre).,Con barrera
+9,Sedimentos y agua de riego aguas abajo,"SMA, SAG, Achipia, DGA",No publicado,"La autoridad concluye que no hay riesgo significativo para riego, sin publicar mediciones.",Los metales pueden acumularse en sedimentos y cultivos.,
+10,"Resoluciones de la SMA con número, fecha y expediente",SMA (SNIFA),Parcial,Se citan en prensa sin número; el expediente no aparece completo.,"Permite verificar plazos, obligaciones y cumplimiento.",No reutilizable
+11,Carta del 9 de noviembre y plan de prevención por deshielo,"Anglo American, SMA",Parcial,Solo fragmentos citados en prensa.,Muestra qué se sabía y qué se previó antes del primer derrame.,No reutilizable
+12,Detalle de la descarga del 11 de diciembre,SMA,No publicado,Solo se sabe que ocurrió.,Coincide con pulsos ácidos registrados en Los Almendros.,
+13,Manganeso en el agua potable distribuida,"Aguas Andinas, Seremi de Salud, SISS",Parcial,"Afirmaciones de que cumple la norma, sin series de datos.",Confirma de forma verificable que el agua de la llave es segura.,No reutilizable
+14,Actas de las siete fiscalizaciones y declaraciones de ejecutivos,SMA,No publicado,Se conocen por resúmenes en prensa.,Permite contrastar lo informado por la empresa con lo constatado.,
