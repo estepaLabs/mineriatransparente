@@ -202,6 +202,25 @@ a { color: #e8a46a; }
     <div class="mp-legend"><span><i class="mp-sw mp-sw-ev"></i>El agua cambió</span><span><i class="mp-sw mp-sw-nodata"></i>Sin datos de calidad</span><span><i class="mp-sw mp-sw-rain"></i>Lluvia</span><span><i class="mp-sw mp-sw-line"></i>Referencia</span></div>
   </section>
 
+  <section class="mp-sec" id="normal">
+    <h2>¿Qué es normal en este río?</h2>
+    <p class="mp-intro">"Normal" quiere decir los valores que el Mapocho alto suele tener en esta zona, según mediciones públicas hechas antes del episodio o en días tranquilos. Normal no es lo mismo que limpio: la cuenca alta del Mapocho está sobre uno de los mayores depósitos de cobre del mundo y tiene drenaje ácido natural de las rocas (en junio de 2025 la DGA midió pH 4,9 en el estero Yerba Loca, un santuario de la naturaleza), además de décadas de actividad minera. En 2024 el Estado declaró la cuenca del Maipo zona latente y saturada, incluido el Mapocho alto por sulfato, conductividad y zinc.</p>
+    <div class="mp-card" id="card-normal" data-embeddable>
+      <div class="mp-table-wrap">
+        <table class="mp-table" data-source="normales" data-row-key="id">
+          <thead><tr>
+            <th data-field="parametro">Medida</th>
+            <th data-field="normal">Normal en el Mapocho alto</th>
+            <th data-field="detalle">De dónde sale</th>
+            <th data-field="referencia">Límite o referencia</th>
+            <th data-field="fuente">Fuente</th>
+          </tr></thead>
+          <tbody data-draw="tabla-normal"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <section class="mp-sec" id="manganeso">
     <h2>¿Cuánto manganeso hay en el agua?</h2>
     <div class="mp-card mp-row" id="card-mn" data-embeddable>
@@ -249,6 +268,24 @@ a { color: #e8a46a; }
     <h2>Los datos clave de las noticias</h2>
     <p class="mp-intro">De todas las noticias publicadas, estas son las cifras que importan para entender lo que pasó, ordenadas en cuatro etapas.</p>
     <div class="mp-fases" data-draw="claves" data-source="claves"></div>
+  </section>
+
+  <section class="mp-sec" id="comunicados">
+    <h2>Lo que ha dicho la empresa</h2>
+    <p class="mp-intro">Resumen de las declaraciones públicas de Anglo American sobre el episodio, tal como las publicó la empresa o las informó la prensa, junto a los datos públicos de esas mismas fechas. No es una evaluación de la empresa: es para que cada persona pueda comparar.</p>
+    <div class="mp-card" id="card-comunicados" data-embeddable>
+      <div class="mp-table-wrap">
+        <table class="mp-table" data-source="comunicados" data-row-key="id">
+          <thead><tr>
+            <th data-field="fecha">Fecha</th>
+            <th data-field="que_dice">Qué dijo la empresa</th>
+            <th data-field="datos_publicos">Qué muestran los datos públicos</th>
+            <th data-field="fuente">Fuente</th>
+          </tr></thead>
+          <tbody data-draw="tabla-com"></tbody>
+        </table>
+      </div>
+    </div>
   </section>
 
   <section class="mp-sec" id="noticias-recientes">
@@ -368,7 +405,7 @@ a { color: #e8a46a; }
 (function () {
   var BASE = 'data/los-bronces/';
   var files = { mapocho: 'mapocho.csv', cronologia: 'cronologia.csv', mediciones: 'mediciones.csv', descargas: 'descargas.csv',
-                transparencia: 'transparencia.csv', claves: 'claves.csv', fuentes: 'fuentes.csv' };
+                transparencia: 'transparencia.csv', claves: 'claves.csv', fuentes: 'fuentes.csv', normales: 'normales.csv', comunicados: 'comunicados.csv' };
   var raw = {}, calcs = {}, cache = {}, draws = {};
   Object.keys(files).forEach(function (k) { raw[k] = { status: 'loading', data: [] }; });
   function data(id) {
@@ -661,7 +698,7 @@ dash.draw('fuentes', function (el) {
     p.textContent = d.status === 'error' ? 'No se pudo cargar la lista de fuentes.' : 's/d';
     el.appendChild(p); return;
   }
-  ['Datos oficiales', 'Noticias', 'Salud'].forEach(function (g) {
+  ['Datos oficiales', 'Valores de referencia', 'Comunicados de la empresa', 'Noticias', 'Salud'].forEach(function (g) {
     var rows = d.data.filter(function (r) { return r.grupo === g; });
     if (!rows.length) return;
     rows.sort(function (a, b) { return String(a.medio).localeCompare(String(b.medio), 'es') || String(a.fecha).localeCompare(String(b.fecha)); });
@@ -927,6 +964,34 @@ dash.draw('ch-mn', function (el) {
         if (i === 5 && e.ph_min < 6) td.classList.add('mp-bad');
         if (i === 8) { if (e.tipo.indexOf('Agua ácida y con') === 0) td.classList.add('mp-bad'); else if (e.tipo.indexOf('Muchas sales') === 0) td.classList.add('mp-warn'); }
       });
+    });
+  });
+
+  dash.draw('tabla-normal', function (tb) {
+    var d = dash.data('normales');
+    if (d.status === 'loading') return;
+    tb.replaceChildren();
+    if (d.status !== 'ok' || !d.data) { failRow(tb, d.status, 5, 'No se pudieron cargar los valores de referencia.'); return; }
+    d.data.forEach(function (r) {
+      var tr = tb.insertRow(); tr.setAttribute('data-key', String(r.id));
+      tr.insertCell().textContent = r.parametro;
+      tr.insertCell().textContent = r.normal;
+      tr.insertCell().textContent = r.detalle;
+      tr.insertCell().textContent = r.referencia;
+      srcCell(tr, r);
+    });
+  });
+  dash.draw('tabla-com', function (tb) {
+    var d = dash.data('comunicados');
+    if (d.status === 'loading') return;
+    tb.replaceChildren();
+    if (d.status !== 'ok' || !d.data) { failRow(tb, d.status, 4, 'No se pudieron cargar las declaraciones.'); return; }
+    d.data.forEach(function (r) {
+      var tr = tb.insertRow(); tr.setAttribute('data-key', String(r.id));
+      tr.insertCell().textContent = window.mpDia(r.fecha);
+      tr.insertCell().textContent = r.que_dice;
+      tr.insertCell().textContent = r.datos_publicos;
+      srcCell(tr, r);
     });
   });
   dash.draw('tabla-transp', function (tb) {
