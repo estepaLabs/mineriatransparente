@@ -1,8 +1,40 @@
 {
- "actualizado": "2026-12-15T16:48:48.042533+00:00",
- "total": 181,
+ "actualizado": "2026-12-15T19:28:08.515690+00:00",
+ "total": 187,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Anglo American busca especialista para Los Bronces a través de LinkedIn",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQekllc0N4U3k5YzRUQUVFRWxEYVBFMEpkR3Z0MUhXVld3T256NjRmd0R1UEdJbjkwanRROE9oaXhkajJSYUNKV0FzaWtSSm1uVDQzUmhOaEdCbEFpQU9MZElYWGY5eG1qMG51UE5WaGl0VTB0cHBtcl9BZV9iNW82cExqWXhPYmc3dW9UdFhsSVlKenpfMzRKZVVQT21mc3l5ZFQxYzNQQmdGY3Z6eGVETGo3RGNjYkhmZkliY3JEdjZFTVkweEg1U0hPR0hNZlJnNEFvSHFpVXpiaHI4UUpoQ21qbWVSdVh6LUR0WEItNNIBjAFBVV95cUxPenRKa1p1STRQem5OMjRjNU90TWw1UFdCY3F0bGVDaUtWRHdka0hCUHA3Si1IOVRHNEhoSkR1UFhDN3MtRXkzVE9lZnlUZnJkZEV5NjkxN3hGc2lON1hGUEdKMUVwVEsyOU90R0FqNlhJNTlObEpRWngwMXdRNlpaelNNZ1ZmV2dGZzdzbQ?oc=5",
+   "fecha": "2026-12-15T18:09:00+00:00",
+   "medio": "Cooperativa",
+   "id": "4200d40188443618",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-15T19:28:08.515690+00:00",
+   "grupo": "4200d40188443618"
+  },
+  {
+   "titulo": "Los Bronces suma nuevas denuncias por la contaminación del río Mapocho en Chile",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQUdHMnBkaTVOaTdTcXBjbzBpRXdzQjBvaTlSWFZtd2dzLWJlcnc4MjVOUDdzWjh4blRkRVVNYVpDcVZYTzd6RDJlNVB1Zjc1ZDV5dUlsVDNwUUNJQTBZbk81UWxHX1hCYmhKN0FmcHZ3Y2hHRFhOVkJWdllHZFRoRFJGaW52VmJFUHJMY1Y5ZlRMXzNPa2d1TFdtcU9hSmQzTE1jWU95SGV3cE1acUVOc3ozeENoUGRTUWlPQdIB0AFBVV95cUxPZncxU1pDaWlPbWNpRjdDZ210RnhRUjdxdmc5VHlteFdpUWxnZ0EzUzVfQjdsOFdHVlRNMXlVcFRJZGNIbHpiNlZJRGpRY1hTMFYxbWVWYTc5UnpNT2cxV0M3Mmo5SEJaQzljMENQMWt3M092QUc5a3dsTzRUUHpwQzRXdjVETVlab2xaUk5EdkEwdnowczhCeV8xSDJoUXBkVklWeEFMd1NrY3FEZlJNUTMzemtaV0VnTU13WHUwY3FwNklzck55Z0drTVJLVXlT?oc=5",
+   "fecha": "2026-12-15T16:08:37+00:00",
+   "medio": "EL PAÍS",
+   "id": "a31fd6c214515203",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-15T19:28:08.515690+00:00",
+   "grupo": "e57746593096ce6f"
+  },
   {
    "titulo": "Caso Los Bronces: superintendente de Servicios Sanitarios descarta contaminación de agua potable",
    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORWctUkNHNEg2LXNqc292dm8tdXQ3Vy1Wd0ZQY19EWWNmMnVfbFRGbkRDVWdOM1NyN0Q3UnhnYlBfQkUtbGlrNFBldHJfSGJoUlV6cy03b1VxcEdCWmYyYmRoYnY5eVJDaGU3VW9KWHgyaXlFZnpmR3M0QjFfV1JmcHBnNGstaUllMG82NGN6cHNtMzlnNUJfUC1sMmVXZ2hsYWh0TTM1Y1Z2M0pjSlRqeHl5Z1VPQW5CTVBtWmZxS2tUeG9uMU1jejAtSHlfSlR0c2sxNjFBV0kweVlILWM1cU1nZDBuOW1OUUhF?oc=5",
@@ -82,6 +114,22 @@
    ],
    "recolectada": "2026-12-15T16:48:48.042533+00:00",
    "grupo": "e5c6db697e2546b3"
+  },
+  {
+   "titulo": "Anglo American expone ante el Senado antecedentes y medidas adoptadas para abordar la contingencia de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT2o1ZjAyN1dMWjBtc1NMUTFQRGhEQWlLYzJmU05GbVpJZVBMUy1sdHQxRDJSdzU1MGE5eGNVc0hUZm80enBmSEZFTnlHcFNfZW9MSWpuSk1TamlKdFpld2pOZVpQdW1JaUsxM1dLMmJQSm9DSmJtbThENUNUUERxdzB2clhwemR5c0d4ZFBPYUlyS01CYjNUc1RGdF9feDRwT0V1YlZjY2VvaFpzZklNRWYyNHVsTUZoTGEtUFdsUkVpUzlaUUMyN0dQT1dHSFZaQkpnUFhfakpEQQ?oc=5",
+   "fecha": "2026-12-15T12:28:17+00:00",
+   "medio": "Portal Minero",
+   "id": "374a1f2f8d34fc87",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-15T19:28:08.515690+00:00",
+   "grupo": "fc5ea02600ceb1fb"
   },
   {
    "titulo": "Los Bronces: PDG impulsará comisión investigadora por descargas al Río Mapocho y Greenpeace presenta denuncia ante la SMA",
@@ -545,6 +593,22 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-14T23:47:19.965389+00:00",
+   "grupo": "e57746593096ce6f"
+  },
+  {
+   "titulo": "[Interferencia] Los Bronces y el Mapocho: Anglo American suma denuncias por la contaminación del río, un año después de la alerta de la DGA",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdHAtOUpGZEgtWDVldUNrUk9pd1BSMmpVU1I1WGRVVXFmb25fX1M3V19obTlFYXplX1hKM2R5LXVVaktpYmhBeVRvNDNCdWlJYzJtRS1ORGNYR3VRQUNFYmhBWkNWZzBqQjBfOXRLS191Q3RRa0pJXzRRQlFtZ3pJTzRnemxmZFZFa24xckk1MFN4bUlVVEZtX1E1TGpUUzFpZHI2VGc4YnNtRFBBNlNKQ3VwdXZwT1c4eGRjUEdMS0kzeGQwY1JjY0l4ZWhPa3RNaDJmNnRfMnUtUlhxSWdMaHlaU3pQTTFROS1wOURtSQ?oc=5",
+   "fecha": "2026-12-14T14:03:04+00:00",
+   "medio": "Fundación Terram",
+   "id": "305aaea1577bbd99",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-15T19:28:08.515690+00:00",
    "grupo": "e57746593096ce6f"
   },
   {
@@ -2468,6 +2532,22 @@
    "grupo": "1c9c6452efed29eb"
   },
   {
+   "titulo": "Emergencia Los Bronces: Greenpeace critica transparencia Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeWRPM21QMTNuQTdXeUxRaExpRUlNY1NvTDZJczZKRnFxR1FCOXMxSXZVM0hJbTlqRlh4Y2FYTjloaU5nQldfMzJpbUY5anNqTUR1VnFNNGJjRC1lNTRqT2F2cndxbWZHZFZNUGdPQkU4N3V5NDZRSS1NbDViNkVTa0l1bEFLUTRjdUVBTVNkeDBGYXZRUlpNRzM3LWp1YXVnc0h3Q1JOWXdrVGtndURxcm1TRlRndlFrbjlZVVZn?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "b2fdaceb11955b79",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-15T19:28:08.515690+00:00",
+   "grupo": "b2fdaceb11955b79"
+  },
+  {
    "titulo": "Declaración Pública de Anglo American sobre situación en mina Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ySVRubHdnaHJ6SUJVcUJna0FJYjNrY3VwbXR0NHVJUWs4bGpGTUR1SFdzcEtmekZIaVpxcndMLURHTnk2ZWVQX0RoanJoeXdXRkVCZDFxREQwNnpGVUY2MnpnOW1UVWRNbkJkX0RB?oc=5",
    "fecha": "2026-12-02T01:08:44+00:00",
@@ -2562,6 +2642,22 @@
    ],
    "recolectada": "2026-12-14T23:47:19.965389+00:00",
    "grupo": "4acfe4255d908a0a"
+  },
+  {
+   "titulo": "Anglo American reconoce descarga de solución minera al estero San Francisco tras falla eléctrica en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS0lLT3lwRjRjOXdyRmN2eU1kdzJteFE2SzlJUXFyTTdSel9YUG5PaUtuQWE1SVE1MFp3bmExTkd2WHBfZTZiTGR1QUkycHNVVEl4VEprNF96Zi1yaDBfWVNIVFNFMkwzMmJIb21xYzEwUWh5R0xiUkMwUEJzY2g4VGFpOW1sX1QyX3EyMUtZYmFzbjFFaVRfdzl0MnpscmZWNHBZOHdoRzZmZ2VJSnd6YU5zN1hIZ3pqNjdLRml6cTRXV2paQUtZcmpCUE1pN0plcF9hWTNjN3FQWmdoYkVMRUV3?oc=5",
+   "fecha": "2026-11-27T08:00:00+00:00",
+   "medio": "El Periodista",
+   "id": "f591a8714b75c8e8",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-15T19:28:08.515690+00:00",
+   "grupo": "76978f3d3f1e3181"
   },
   {
    "titulo": "Incidente en Los Bronces provocó descarga de solución de proceso al estero San Francisco",
