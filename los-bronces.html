@@ -124,7 +124,24 @@ a { color: #e8a46a; }
 .nr-lista a { color: var(--color-fg); text-decoration: none; }
 .nr-lista a:hover { color: #e8a46a; text-decoration: underline; }
 .nr-meta { display: block; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: 2px; }
+
+.emb-controles { display: grid; gap: 8px; margin-bottom: 12px; }
+.emb-grupo { display: flex; flex-wrap: wrap; gap: 6px; }
+.emb-grupo button { font: inherit; font-size: .85rem; padding: 4px 11px; border-radius: 999px; border: 1px solid var(--color-border-line); background: transparent; color: var(--color-fg-muted); cursor: pointer; }
+.emb-grupo button:hover { color: var(--color-fg); }
+.emb-grupo button.activo { border-color: rgba(200,118,58,.7); color: #e8a46a; background: rgba(200,118,58,.14); }
+.emb-fila { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 18px; }
+@media (max-width: 760px) { .emb-fila { grid-template-columns: 1fr; } }
+#emb-mapa { height: 440px; border-radius: 8px; border: 1px solid var(--color-border-line); background: #111; }
+.emb-panel h4 { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--color-fg-muted); margin: 0 0 4px; font-weight: 600; }
+.emb-dato { font-family: var(--font-anthropic-serif); font-size: 1.6rem; margin: 0 0 10px; line-height: 1.2; }
+.emb-dato small { display: block; font-family: var(--font-anthropic-sans); font-size: .85rem; color: var(--color-fg-muted); }
+.emb-leyenda div { display: flex; align-items: center; gap: 8px; font-size: .85rem; margin: 4px 0; }
+.emb-leyenda i { width: 16px; height: 12px; border-radius: 2px; display: inline-block; border: 1px solid rgba(255,255,255,.25); }
+.emb-h3 { font-size: 1rem; font-weight: 600; margin: 22px 0 4px; }
+.leaflet-container { font-family: var(--font-anthropic-sans); }
 </style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 </head>
 <body>
 <div class="marco">
@@ -273,6 +290,37 @@ a { color: #e8a46a; }
     <h2>Los datos clave de las noticias</h2>
     <p class="mp-intro">De todas las noticias publicadas, estas son las cifras que importan para entender lo que pasó, ordenadas en cuatro etapas.</p>
     <div class="mp-fases" data-draw="claves" data-source="claves"></div>
+  </section>
+
+  <section class="mp-sec" id="embalse">
+    <h2>El embalse San Francisco visto desde satélite</h2>
+    <p class="mp-intro">La empresa atribuye las descargas a una acumulación extraordinaria de agua en la faena por el deshielo. Con imágenes del satélite Sentinel-2 se puede medir cuánta superficie de agua tuvo el embalse San Francisco, dentro de la faena y junto al río del mismo nombre, en cada fecha con imagen despejada entre mediados de noviembre y mediados de diciembre de cada año desde 2020. <span id="emb-resumen"></span></p>
+    <div class="mp-card" id="card-embalse" data-embeddable>
+      <div class="emb-controles">
+        <div class="emb-grupo" role="tablist" aria-label="Qué mostrar en el mapa">
+          <button class="emb-modo activo" data-modo="fecha">Agua por fecha</button>
+          <button class="emb-modo" data-modo="cambio">Cambio 2026 frente a 2025</button>
+          <button class="emb-modo" data-modo="frecuencia">Con qué frecuencia hay agua</button>
+        </div>
+        <div class="emb-grupo" id="emb-anios" aria-label="Año"></div>
+        <div class="emb-grupo" id="emb-fechas" aria-label="Fecha con imagen"></div>
+        <div class="emb-grupo" id="emb-capas" aria-label="Período" hidden></div>
+      </div>
+      <div class="emb-fila">
+        <div id="emb-mapa" role="img" aria-label="Mapa satelital del embalse San Francisco en la faena Los Bronces con la superficie de agua detectada"></div>
+        <div class="emb-panel">
+          <h4 id="emb-titulo">Superficie de agua</h4>
+          <p id="emb-dato" class="emb-dato"></p>
+          <div id="emb-leyenda" class="emb-leyenda"></div>
+          <p class="mp-sub" id="emb-explica"></p>
+        </div>
+      </div>
+      <h3 class="emb-h3">Superficie de agua del embalse, año por año</h3>
+      <p class="mp-sub">Hectáreas de agua en cada fecha con imagen despejada, del 15 de noviembre al 15 de diciembre. Pasa el cursor sobre un punto para ver el valor.</p>
+      <div class="mp-chart" id="emb-grafico"></div>
+      <div class="mp-legend" id="emb-grafico-ley"></div>
+      <p class="mp-sub">Cómo se midió: imágenes Sentinel-2 del programa Copernicus procesadas en Google Earth Engine; se cuentan los píxeles de 10 metros clasificados como agua dentro del área del embalse. El volumen es una estimación a partir de la superficie y no una medición directa. Las nubes, la nieve o el hielo pueden hacer que algunas fechas no aparezcan o se subestimen. Fondo del mapa: imágenes Esri World Imagery, que no son de las mismas fechas.</p>
+    </div>
   </section>
 
   <section class="mp-sec" id="comunicados">
@@ -1056,6 +1104,128 @@ dash.draw('ch-mn', function (el) {
     });
     if (d.actualizado && act) act.textContent = 'Última revisión: ' + fecha(d.actualizado) + '.';
   }).catch(function () { ul.replaceChildren(); var e = document.createElement('li'); e.className = 'mp-err'; e.textContent = 'No se pudieron cargar las noticias.'; ul.appendChild(e); });
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+(function () {
+  if (!window.L || !document.getElementById('emb-mapa')) return;
+  var B = 'data/los-bronces/embalse/';
+  var meses = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  var dia = function (s) { var p = String(s).split('-'); return (+p[2]) + ' de ' + meses[+p[1] - 1] + ' de ' + p[0]; };
+  var fmt = d3.formatLocale({ decimal: ',', thousands: '.', grouping: [3], currency: ['$', ''] });
+  var f1 = fmt.format(',.1f'), f2 = fmt.format(',.2f'), f0 = fmt.format(',.0f');
+  var map = L.map('emb-mapa', { scrollWheelZoom: false, attributionControl: true });
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 18, attribution: 'Imágenes: Esri, Maxar, Earthstar Geographics'
+  }).addTo(map);
+  var capa = null, base = L.layerGroup().addTo(map);
+  var st = { modo: 'fecha', anio: '2026', fecha: null, per: '2026' };
+  var D = {};
+  function cargar(n) { return fetch(B + n, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(n); return n.slice(-4) === '.csv' ? r.text().then(d3.csvParse) : r.json(); }); }
+  Promise.all(['limites.geojson', 'agua_diaria.geojson', 'cambio.geojson', 'frecuencia.geojson', 'observaciones.csv', 'comparacion.csv'].map(cargar))
+    .then(function (r) {
+      D.lim = r[0]; D.agua = r[1]; D.cambio = r[2]; D.frec = r[3]; D.obs = r[4]; D.comp = r[5];
+      var reg = D.lim.features.find(function (f) { return f.properties.tipo === 'region_medida'; });
+      if (reg) { var rl = L.geoJSON(reg, { style: { color: '#e8a46a', weight: 1.5, fill: false, dashArray: '4 3' } }).addTo(base); map.fitBounds(rl.getBounds(), { padding: [10, 10] }); }
+      var pt = D.lim.features.find(function (f) { return f.properties.tipo === 'punto_interes'; });
+      if (pt) L.circleMarker([pt.geometry.coordinates[1], pt.geometry.coordinates[0]], { radius: 5, color: '#fff', weight: 2, fillColor: '#c8763a', fillOpacity: 1 }).bindTooltip('Punto de interés del análisis').addTo(base);
+      var fechas = D.obs.map(function (o) { return o.fecha; }).sort();
+      st.fecha = fechas[fechas.length - 1]; st.anio = st.fecha.slice(0, 4);
+      resumen(); botones(); dibujar(); grafico();
+    })
+    .catch(function () { document.getElementById('emb-dato').textContent = 'No se pudieron cargar los datos del mapa.'; });
+
+  function resumen() {
+    var c = D.comp && D.comp[0]; var el = document.getElementById('emb-resumen');
+    if (!c || !el) return;
+    el.textContent = 'Entre el 15 de noviembre y el 15 de diciembre de ' + c.anio_actual + ', el embalse tuvo en promedio ' + f1(+c.area_media_actual_m2 / 1e4) + ' hectáreas de agua: ' +
+      f0(+c.dif_vs_comparacion_pct) + ' % más que en el mismo período de ' + c.anio_comparacion + ' y ' + f0(+c.dif_vs_promedio_pct) + ' % más que el promedio 2020-2026 (' + f1(+c.area_media_promedio_m2 / 1e4) + ' ha).';
+  }
+  function boton(cont, txt, act, fn) { var b = document.createElement('button'); b.textContent = txt; if (act) b.className = 'activo'; b.onclick = fn; cont.appendChild(b); }
+  function botones() {
+    document.querySelectorAll('.emb-modo').forEach(function (b) {
+      b.classList.toggle('activo', b.getAttribute('data-modo') === st.modo);
+      b.onclick = function () { st.modo = b.getAttribute('data-modo'); botones(); dibujar(); };
+    });
+    var an = document.getElementById('emb-anios'), fe = document.getElementById('emb-fechas'), ca = document.getElementById('emb-capas');
+    an.replaceChildren(); fe.replaceChildren(); ca.replaceChildren();
+    an.hidden = fe.hidden = st.modo !== 'fecha'; ca.hidden = st.modo !== 'frecuencia';
+    if (st.modo === 'fecha') {
+      var anios = Array.from(new Set(D.obs.map(function (o) { return o.anio; }))).sort();
+      anios.forEach(function (a) { boton(an, a, a === st.anio, function () { st.anio = a; var fs = D.obs.filter(function (o) { return o.anio === a; }); st.fecha = fs[fs.length - 1].fecha; botones(); dibujar(); }); });
+      D.obs.filter(function (o) { return o.anio === st.anio; }).forEach(function (o) {
+        var p = o.fecha.split('-'); boton(fe, (+p[2]) + ' ' + meses[+p[1] - 1].slice(0, 3), o.fecha === st.fecha, function () { st.fecha = o.fecha; botones(); dibujar(); });
+      });
+    }
+    if (st.modo === 'frecuencia') {
+      ['2026', '2025', 'Promedio 2020-2026'].forEach(function (c) { boton(ca, c, c === st.per, function () { st.per = c; botones(); dibujar(); }); });
+    }
+  }
+  function leyenda(items) {
+    var l = document.getElementById('emb-leyenda'); l.replaceChildren();
+    items.forEach(function (it) { var d = document.createElement('div'); var i = document.createElement('i'); i.style.background = it[0]; d.appendChild(i); d.appendChild(document.createTextNode(it[1])); l.appendChild(d); });
+  }
+  function dibujar() {
+    if (capa) { map.removeLayer(capa); capa = null; }
+    var tit = document.getElementById('emb-titulo'), dato = document.getElementById('emb-dato'), ex = document.getElementById('emb-explica');
+    dato.replaceChildren();
+    if (st.modo === 'fecha') {
+      var f = D.agua.features.filter(function (x) { return x.properties.fecha === st.fecha && x.geometry && x.geometry.coordinates && x.geometry.coordinates.length; });
+      capa = L.geoJSON({ type: 'FeatureCollection', features: f }, { style: { color: '#4fb3ff', weight: 1, fillColor: '#4fb3ff', fillOpacity: .55 } }).addTo(map);
+      var o = D.obs.find(function (x) { return x.fecha === st.fecha; });
+      tit.textContent = 'Superficie de agua el ' + dia(st.fecha);
+      dato.appendChild(document.createTextNode(o ? f2(+o.area_ha) + ' ha' : 's/d'));
+      var sm = document.createElement('small'); sm.textContent = o ? 'Volumen estimado: ' + f2(+o.volumen_hm3) + ' millones de m³' : ''; dato.appendChild(sm);
+      leyenda([['#4fb3ff', 'Agua detectada en esa fecha'], ['transparent', 'Línea punteada: área analizada']]);
+      ex.textContent = 'Elige un año y una fecha. Solo aparecen las fechas con imagen sin nubes sobre el embalse.';
+    } else if (st.modo === 'cambio') {
+      var col = { 'Agua en ambos años': '#7f8c99', 'Agua nueva en 2026': '#4fb3ff', 'Agua que había en 2025 y ya no': '#ec8467' };
+      capa = L.geoJSON(D.cambio, { style: function (x) { var c = col[x.properties.descripcion] || '#888'; return { color: c, weight: .5, fillColor: c, fillOpacity: .6 }; } }).addTo(map);
+      tit.textContent = 'Cambio 2026 frente a 2025';
+      dato.textContent = 'Del 15 de noviembre al 15 de diciembre';
+      leyenda([['#7f8c99', 'Agua en ambos años'], ['#4fb3ff', 'Agua nueva en 2026'], ['#ec8467', 'Agua que había en 2025 y ya no']]);
+      ex.textContent = 'Compara dónde hubo agua en el mismo período de 2025 y de 2026. El azul muestra hacia dónde creció el embalse este año.';
+    } else {
+      var cf = { '0': '#d6ecff', '25': '#8cc9ff', '50': '#3d9be0', '75': '#0b5ea8' };
+      var fs2 = D.frec.features.filter(function (x) { return x.properties.capa === st.per; });
+      capa = L.geoJSON({ type: 'FeatureCollection', features: fs2 }, { style: function (x) { var c = cf[String(x.properties.frecuencia_min)] || '#888'; return { color: c, weight: .3, fillColor: c, fillOpacity: .65 }; } }).addTo(map);
+      tit.textContent = 'Frecuencia de agua: ' + st.per;
+      dato.textContent = 'Porcentaje de fechas con agua';
+      leyenda([['#d6ecff', 'Hasta 25 % de las fechas'], ['#8cc9ff', '25 a 50 %'], ['#3d9be0', '50 a 75 %'], ['#0b5ea8', 'Más de 75 %: agua casi siempre']]);
+      ex.textContent = 'Muestra qué partes del embalse tienen agua casi siempre y cuáles solo a veces, en el período elegido.';
+    }
+  }
+  function grafico() {
+    var el = document.getElementById('emb-grafico'); if (!el) return;
+    var dibuja = function () {
+      el.replaceChildren();
+      var W = Math.max(280, el.clientWidth), H = 240, mg = { t: 12, r: 14, b: 26, l: 40 };
+      var pts = D.obs.map(function (o) { var p = o.fecha.split('-'); return { anio: o.anio, fecha: o.fecha, x: new Date(Date.UTC(2000, +p[1] - 1, +p[2])), y: +o.area_ha }; });
+      var x = d3.scaleUtc().domain([new Date(Date.UTC(2000, 10, 14)), new Date(Date.UTC(2000, 11, 16))]).range([mg.l, W - mg.r]);
+      var y = d3.scaleLinear().domain([0, d3.max(pts, function (p) { return p.y; }) * 1.1]).nice().range([H - mg.b, mg.t]);
+      var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('role', 'img').attr('aria-label', 'Superficie de agua del embalse San Francisco por fecha, de 2020 a 2026');
+      svg.append('g').attr('transform', 'translate(0,' + (H - mg.b) + ')').call(d3.axisBottom(x).ticks(d3.utcDay.every(W < 420 ? 10 : 5)).tickFormat(d3.utcFormat('%-d/%m')).tickSizeOuter(0));
+      svg.append('g').attr('transform', 'translate(' + mg.l + ',0)').call(d3.axisLeft(y).ticks(5).tickFormat(f0).tickSize(-(W - mg.l - mg.r))).call(function (g) { g.select('.domain').remove(); });
+      svg.append('text').attr('class', 'mp-axis-label').attr('x', mg.l).attr('y', mg.t - 2).text('ha');
+      var col = function (a) { return a === '2026' ? '#e8a46a' : a === '2025' ? '#7fb7d6' : 'rgba(200,190,180,.45)'; };
+      var grupos = d3.groups(pts, function (p) { return p.anio; });
+      grupos.forEach(function (g) {
+        var c = col(g[0]);
+        svg.append('path').datum(g[1]).attr('d', d3.line().x(function (p) { return x(p.x); }).y(function (p) { return y(p.y); }))
+          .style('fill', 'none').style('stroke', c).style('stroke-width', g[0] >= '2025' ? 2.2 : 1.2);
+        svg.append('g').selectAll('circle').data(g[1]).join('circle').attr('cx', function (p) { return x(p.x); }).attr('cy', function (p) { return y(p.y); }).attr('r', 3.2).style('fill', c)
+          .append('title').text(function (p) { return dia(p.fecha) + ': ' + f2(p.y) + ' ha'; });
+        var last = g[1][g[1].length - 1];
+        if (g[0] >= '2025') svg.append('text').attr('class', 'mp-axis-label').attr('x', x(last.x) + 5).attr('y', y(last.y) + 4).text(g[0]);
+      });
+      var ley = document.getElementById('emb-grafico-ley');
+      ley.replaceChildren();
+      [['#e8a46a', '2026'], ['#7fb7d6', '2025'], ['rgba(200,190,180,.45)', '2020 a 2024']].forEach(function (z) { var s = document.createElement('span'); var i = document.createElement('i'); i.className = 'mp-sw'; i.style.background = z[0]; s.appendChild(i); s.appendChild(document.createTextNode(z[1])); ley.appendChild(s); });
+    };
+    dibuja();
+    var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(dibuja, 200); });
+  }
 })();
 </script>
 </body>
