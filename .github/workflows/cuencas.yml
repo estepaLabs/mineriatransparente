@@ -2,6 +2,11 @@ name: Generar cuencas
 
 on:
   workflow_dispatch:   # se corre a mano desde la pestaña Actions
+  push:                # y cada vez que cambia el script que genera las cuencas
+    branches: [main]
+    paths:
+      - scripts/generar_cuencas.py
+      - .github/workflows/cuencas.yml
 
 permissions:
   contents: write
