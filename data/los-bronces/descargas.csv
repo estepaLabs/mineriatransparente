@@ -1,0 +1,6 @@
+id,fecha,hora,caudal_ls,condicion,fuente,url
+1,2026-11-27,22:00,150,Informado por la SMA,Cooperativa,https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/sma-constato-cese-de-descargas-de-los-bronces-a-estero-san-francisco/2026-12-08/145247.html
+2,2026-12-01,,150,Constatado por la SMA en inspección,BioBioChile,https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/08/manganeso-12-veces-sobre-lo-tratable-y-acido-al-rio-como-los-bronces-termino-contaminando-el-mapocho.shtml
+3,2026-12-02,17:00,500,"Declarado por la empresa, sin verificar",BioBioChile,https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/08/manganeso-12-veces-sobre-lo-tratable-y-acido-al-rio-como-los-bronces-termino-contaminando-el-mapocho.shtml
+4,2026-12-03,14:00,187,Promedio de 24 h estimado por la empresa,BioBioChile,https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/08/manganeso-12-veces-sobre-lo-tratable-y-acido-al-rio-como-los-bronces-termino-contaminando-el-mapocho.shtml
+5,2026-12-08,08:00,0,Constatado por la SMA,CNN Chile,https://www.cnnchile.com/pais/sma-confirma-que-ceso-descarga-en-rio-san-francisco-y-mantiene-fiscalizaciones-en-los-bronces-por-si-existe-alguna-eventualidad/
