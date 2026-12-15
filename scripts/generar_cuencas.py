@@ -119,23 +119,25 @@ def codigo_de(p):
 
 # ---------------------------------------------------------------- fuente HydroBASINS
 
-def desde_hydrobasins(nivel=6):
+def desde_hydrobasins(nivel=9, nivel_sub=7):
+    """Recorre la red de HydroBASINS aguas arriba de la desembocadura del Maipo
+    a nivel fino (9) y agrupa las unidades en subcuencas según su código
+    Pfafstetter truncado al nivel 7."""
     import shapefile
     from shapely.geometry import Point, shape, mapping
     from shapely.ops import unary_union
 
     print("Descargando HydroBASINS nivel", nivel)
-    z = zipfile.ZipFile(io.BytesIO(get(HYBAS.format(n=nivel), timeout=600)))
+    z = zipfile.ZipFile(io.BytesIO(get(HYBAS.format(n=nivel), timeout=900)))
     base = next(n[:-4] for n in z.namelist() if n.endswith(".shp"))
     sf = shapefile.Reader(shp=io.BytesIO(z.read(base + ".shp")), dbf=io.BytesIO(z.read(base + ".dbf")),
                           shx=io.BytesIO(z.read(base + ".shx")))
     campos = [f[0] for f in sf.fields[1:]]
-    # solo la zona central de Chile para no cargar todo Sudamérica
     regs = []
     for sr in sf.iterShapeRecords():
         x0, y0, x1, y1 = sr.shape.bbox
         if x1 < -72.5 or x0 > -69.0 or y1 < -35.0 or y0 > -32.0:
-            continue
+            continue  # solo la zona central de Chile
         regs.append((dict(zip(campos, sr.record)), shape(sr.shape.__geo_interface__)))
     por_id = {r["HYBAS_ID"]: (r, g) for r, g in regs}
     punto = Point(*DESEMBOCADURA)
@@ -150,18 +152,29 @@ def desde_hydrobasins(nivel=6):
         i = pila.pop()
         cuenca.append(i)
         pila.extend(hijos.get(i, []))
-    print("Unidades aguas arriba:", len(cuenca))
+    area = sum(por_id[i][0].get("SUB_AREA", 0) for i in cuenca)
+    print("Unidades aguas arriba:", len(cuenca), "área total km2:", round(area))
+    if not 12000 <= area <= 18000:
+        raise RuntimeError("El área no cuadra con la cuenca del Maipo (unos 15.300 km2): %d" % area)
+
+    grupos = {}
+    for i in cuenca:
+        r, g = por_id[i]
+        clave = str(r["PFAF_ID"])[:nivel_sub]
+        grupos.setdefault(clave, []).append((r, g))
     feats = []
     contorno = unary_union([por_id[i][1] for i in cuenca]).simplify(SIMPLIFICAR)
     feats.append({"type": "Feature", "geometry": mapping(contorno),
                   "properties": {"tipo": "cuenca", "nombre": "Río Maipo", "codigo": None,
-                                 "fuente": "HydroBASINS (HydroSHEDS)"}})
-    for n, i in enumerate(sorted(cuenca), 1):
-        r, g = por_id[i]
-        feats.append({"type": "Feature", "geometry": mapping(g.simplify(SIMPLIFICAR)),
-                      "properties": {"tipo": "subcuenca", "nombre": None, "codigo": str(i),
-                                     "area_km2": round(r.get("SUB_AREA", 0)),
-                                     "fuente": "HydroBASINS (HydroSHEDS) nivel %d" % nivel}})
+                                 "area_km2": round(area), "fuente": "HydroBASINS (HydroSHEDS)"}})
+    for clave in sorted(grupos):
+        partes = grupos[clave]
+        geom = unary_union([g for r, g in partes]).simplify(SIMPLIFICAR)
+        feats.append({"type": "Feature", "geometry": mapping(geom),
+                      "properties": {"tipo": "subcuenca", "nombre": None, "codigo": clave,
+                                     "area_km2": round(sum(r.get("SUB_AREA", 0) for r, g in partes)),
+                                     "fuente": "HydroBASINS (HydroSHEDS), Pfafstetter nivel %d" % nivel_sub}})
+    print("Subcuencas:", [(f["properties"]["codigo"], f["properties"]["area_km2"]) for f in feats[1:]])
     return feats
 
 
