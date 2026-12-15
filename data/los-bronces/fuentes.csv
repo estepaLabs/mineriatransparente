@@ -44,4 +44,12 @@ id,grupo,medio,fecha,tema,url
 43,Comunicados de la empresa,Reporte Minero,,Declaración de Anglo American del 8 de diciembre,https://reporteminero.cl/noticia/noticias/2026/12/anglo-american-mejora-calidad-agua-rio-mapocho-los-bronces
 44,Comunicados de la empresa,Portal Innova,,Declaración de Anglo American del 10 de diciembre,https://portalinnova.cl/los-bronces-implementa-medidas-adicionales-ante-condiciones-meteorologicas-previstas-para-este-fin-de-semana/
 45,Comunicados de la empresa,Reporte Minero,,Declaración de Anglo American del 12 de diciembre,https://reporteminero.cl/noticia/noticias/2026/12/anglo-american-refuerza-contingencia-los-bronces-liderazgo-asesor
-46,Datos oficiales,Copernicus (Agencia Espacial Europea y Unión Europea),,"Imágenes del satélite Sentinel-2, usadas para medir la superficie de agua del embalse San Francisco",https://dataspace.copernicus.eu/
+46,Análisis satelital,Copernicus (Agencia Espacial Europea y Unión Europea),,"Imágenes del satélite Sentinel-2, usadas para medir la superficie de agua del embalse San Francisco",https://dataspace.copernicus.eu/
+47,Análisis satelital,Google Earth Engine,,Catálogo: Sentinel-2 nivel 2A armonizado (COPERNICUS/S2_SR_HARMONIZED),https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_SR_HARMONIZED
+48,Análisis satelital,Google Earth Engine,,Catálogo: máscara de nubes Cloud Score+ para Sentinel-2,https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_CLOUD_SCORE_PLUS_V1_S2_HARMONIZED
+49,Análisis satelital,Google,,"Google Earth Engine, plataforma usada para procesar las imágenes",https://earthengine.google.com/
+50,Análisis satelital,Xu (2006),,Índice MNDWI para detectar agua (International Journal of Remote Sensing),https://doi.org/10.1080/01431160600589179
+51,Análisis satelital,McFeeters (1996),,Índice NDWI para detectar agua (International Journal of Remote Sensing),https://doi.org/10.1080/01431169608948714
+52,Análisis satelital,Huggel y otros (2002),,"Fórmula de volumen a partir de la superficie, para lagos glaciares (Canadian Geotechnical Journal)",https://doi.org/10.1139/t01-099
+53,Análisis satelital,Cook y Quincey (2015),,Evaluación de los límites de las fórmulas de volumen a partir de la superficie (Earth Surface Dynamics),https://doi.org/10.5194/esurf-3-559-2015
+54,Análisis satelital,Esri,,"World Imagery, imagen de fondo del mapa",https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9

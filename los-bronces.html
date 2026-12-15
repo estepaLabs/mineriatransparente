@@ -365,7 +365,19 @@ a { color: #e8a46a; }
       <p class="mp-sub">Hectáreas de agua en cada fecha con imagen despejada, del 15 de noviembre al 15 de diciembre. Pasa el cursor sobre un punto para ver el valor.</p>
       <div class="mp-chart" id="emb-grafico"></div>
       <div class="mp-legend" id="emb-grafico-ley"></div>
-      <p class="mp-sub">Cómo se midió: imágenes Sentinel-2 del programa Copernicus procesadas en Google Earth Engine; se cuentan los píxeles de 10 metros clasificados como agua dentro del área del embalse. El volumen es una estimación a partir de la superficie y no una medición directa. Las nubes, la nieve o el hielo pueden hacer que algunas fechas no aparezcan o se subestimen. Fondo del mapa: imágenes Esri World Imagery, que no son de las mismas fechas.</p>
+      <h3 class="emb-h3">Fuentes y metodología del análisis satelital</h3>
+      <p class="mp-p">En palabras simples: el satélite toma una foto de la zona cada pocos días. En cada foto sin nubes, un programa reconoce qué partes son agua por cómo reflejan la luz, y suma esa superficie. Así se ve cuánto creció o se achicó el embalse, año a año.</p>
+      <ul class="mp-mlist">
+        <li>Imágenes: Sentinel-2, nivel 2A (reflectancia de superficie, colección armonizada), del programa Copernicus de la Agencia Espacial Europea y la Unión Europea. Resolución de 10 metros. Se procesaron en Google Earth Engine.</li>
+        <li>Nubes: se usó la máscara Cloud Score+ de Google. Se descartan los píxeles con un puntaje de cielo despejado menor a 0,60 y solo se usan las fechas en que al menos el 80 % del área está despejada.</li>
+        <li>Área analizada: un círculo de 1,5 km de radio alrededor del embalse San Francisco (33°13'05,9"S, 70°20'33,2"W), dentro de la faena Los Bronces. Es la línea punteada del mapa.</li>
+        <li>Fechas: todas las imágenes despejadas entre el 15 de noviembre y el 15 de diciembre de cada año, de 2020 a 2026.</li>
+        <li>Qué cuenta como agua: un píxel es agua si su índice MNDWI (verde frente a infrarrojo de onda corta) es mayor a 0,20, su índice NDWI (verde frente a infrarrojo cercano) es mayor a 0 y su reflectancia en el azul es menor a 0,30, para no confundir agua con nieve.</li>
+        <li>Superficie: se suman los píxeles de agua de cada fecha y se expresa en hectáreas (1 ha = 10.000 m²).</li>
+        <li>Volumen: se estima con la fórmula V = 0,104 × A^1,42 (Huggel y otros, 2002), donde A es la superficie en m². Esa fórmula se hizo para lagos glaciares, no para embalses mineros, así que el volumen es solo una referencia de orden de magnitud.</li>
+        <li>Comparaciones: el promedio de cada año es la media de sus fechas; la frecuencia es el porcentaje de fechas en que cada píxel tuvo agua; el mapa de cambio compara dónde hubo agua en 2025 y en 2026 en el mismo período. El promedio 2020-2026 incluye a 2026.</li>
+      </ul>
+      <p class="mp-sub">Límites: el agua turbia, lechosa o turquesa de una faena minera puede no reconocerse completa; la nieve, el hielo o las sombras pueden confundirse; de 2026 hay solo dos fechas despejadas; y la superficie no dice la profundidad ni el nivel del agua. El fondo del mapa (Esri World Imagery) no es de las mismas fechas. Las fuentes con enlace están en la lista de fuentes, al final de la página.</p>
     </div>
   </section>
 
@@ -844,7 +856,7 @@ dash.draw('fuentes', function (el) {
     p.textContent = d.status === 'error' ? 'No se pudo cargar la lista de fuentes.' : 's/d';
     el.appendChild(p); return;
   }
-  ['Datos oficiales', 'Valores de referencia', 'Comunicados de la empresa', 'Noticias', 'Salud'].forEach(function (g) {
+  ['Datos oficiales', 'Análisis satelital', 'Valores de referencia', 'Comunicados de la empresa', 'Noticias', 'Salud'].forEach(function (g) {
     var rows = d.data.filter(function (r) { return r.grupo === g; });
     if (!rows.length) return;
     rows.sort(function (a, b) { return String(a.medio).localeCompare(String(b.medio), 'es') || String(a.fecha).localeCompare(String(b.fecha)); });
