@@ -34,16 +34,6 @@
       "descarga": "data/faenas.json"
     },
     {
-      "nombre": "Cuenca del Maipo y subcuencas",
-      "institucion": "Minería Transparente",
-      "categoria": "Monitoreo propio",
-      "descripcion": "Mapa del área de estudio con los límites de la cuenca, sus subcuencas y las faenas monitoreadas.",
-      "url": "mapa.html",
-      "descargable": true,
-      "formato": "GeoJSON",
-      "descarga": "data/cuenca_maipo.geojson"
-    },
-    {
       "nombre": "Plataforma Pública de Relaves",
       "institucion": "Sernageomin",
       "categoria": "Relaves",
