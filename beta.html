@@ -19,6 +19,11 @@
   .controles input[type=search] { flex:1; min-width:200px; padding:8px 10px; border-radius:6px; border:1px solid var(--linea); background:#1f1a16; color:var(--texto); font:inherit; }
   .controles label { font-size:.9rem; color:var(--suave); display:flex; gap:6px; align-items:center; cursor:pointer; }
   .leyenda { font-size:.85rem; color:var(--suave); margin-bottom:18px; display:flex; gap:16px; flex-wrap:wrap; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin:4px 0 14px; }
+  .chip { font:inherit; font-size:.85rem; padding:4px 11px; border-radius:999px; border:1px solid var(--linea); background:transparent; color:var(--suave); cursor:pointer; }
+  .chip:hover { color:var(--texto); }
+  .chip.activo { border-color:rgba(200,118,58,.6); color:var(--cobre-claro); background:rgba(200,118,58,.12); }
+  .chip span { opacity:.7; margin-left:4px; }
   h2 { font-size:1rem; font-weight:600; color:var(--suave); text-transform:uppercase; letter-spacing:.08em; border-bottom:1px solid var(--linea); padding-bottom:6px; margin:26px 0 6px; }
   .fuente { padding:12px 0; border-bottom:1px solid var(--linea); }
   .fuente:last-child { border-bottom:none; }
@@ -45,6 +50,7 @@
     <input id="texto" type="search" placeholder="Buscar fuente, institución o tema">
     <label><input id="solo" type="checkbox"> Solo bases de datos descargables</label>
   </div>
+  <div class="chips" id="chips"></div>
   <div class="leyenda">
     <span><span class="marca si">Base de datos descargable</span> se pueden bajar los datos</span>
     <span><span class="marca no">Consulta</span> solo se consulta en línea o en documentos</span>
@@ -62,10 +68,19 @@ const $ = id => document.getElementById(id);
 const norm = s => (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const esc = s => (s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
 let datos = { categorias: [], fuentes: [] };
+let tipo = "";
+
+function chips() {
+  const cats = datos.categorias.filter(c => datos.fuentes.some(f => f.categoria === c));
+  $("chips").innerHTML = [["", "Todo", datos.fuentes.length], ...cats.map(c => [c, c, datos.fuentes.filter(f => f.categoria === c).length])]
+    .map(([v, t, n]) => `<button class="chip${v === tipo ? " activo" : ""}" data-v="${esc(v)}">${esc(t)}<span>${n}</span></button>`).join("");
+  $("chips").querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => { tipo = b.dataset.v; chips(); pintar(); }));
+}
 
 function pintar() {
   const t = norm($("texto").value), solo = $("solo").checked;
   const visibles = datos.fuentes.filter(f =>
+    (!tipo || f.categoria === tipo) &&
     (!solo || f.descargable) &&
     (!t || norm([f.nombre, f.institucion, f.descripcion, f.categoria].join(" ")).includes(t)));
   const html = datos.categorias.map(cat => {
@@ -87,7 +102,14 @@ function pintar() {
 
 fetch("data/directorio.json", { cache: "no-store" })
   .then(r => r.json())
-  .then(d => { datos = d; ["texto", "solo"].forEach(id => $(id).addEventListener("input", pintar)); pintar(); })
+  .then(d => {
+    datos = d;
+    const pedido = new URLSearchParams(location.search).get("tipo");
+    if (pedido && d.categorias.includes(pedido)) tipo = pedido;
+    chips();
+    ["texto", "solo"].forEach(id => $(id).addEventListener("input", pintar));
+    pintar();
+  })
   .catch(() => { $("lista").innerHTML = '<p class="vacio">No se pudo cargar el directorio.</p>'; });
 </script>
 </body>

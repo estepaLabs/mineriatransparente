@@ -1,22 +1,25 @@
 {
   "nota": "Directorio de fuentes para la cuenca del río Maipo. descargable = true cuando la fuente entrega una base de datos que se puede bajar (CSV, Excel, JSON, capas SIG).",
   "categorias": [
-    "Monitoreo propio",
+    "Noticias",
+    "Tesis",
+    "Estudios e informes",
+    "Geología",
+    "Glaciología",
     "Relaves",
+    "Agua",
     "Fiscalización y sanciones",
     "Evaluación ambiental",
-    "Agua",
-    "Datos abiertos y geoespaciales",
-    "Inversión minera",
     "Justicia",
-    "Tesis",
-    "Estudios e informes"
+    "Inversión minera",
+    "Datos abiertos y geoespaciales",
+    "Monitoreo propio"
   ],
   "fuentes": [
     {
       "nombre": "Noticias de minería en la cuenca del Maipo",
       "institucion": "Minería Transparente",
-      "categoria": "Monitoreo propio",
+      "categoria": "Noticias",
       "descripcion": "Notas de prensa y comunicados de empresas sobre la minería de montaña en la cuenca, agrupadas por hecho. Se actualiza cada hora.",
       "url": "noticias.html",
       "descargable": false,
@@ -139,6 +142,42 @@
       "url": "https://www.terram.cl/descargar/recursos_naturales/mineria/app_-_analisis_de_politicas_publicas/APP-60-Indicadores-de-transparencia-en-la-mineria-chilena.pdf",
       "descargable": false,
       "formato": "Documento PDF"
+    },
+    {
+      "nombre": "Portal GeoMin",
+      "institucion": "Sernageomin",
+      "categoria": "Geología",
+      "descripcion": "Catálogo nacional de información geológica y minera: cartografía geológica, peligros geológicos, volcanes, recursos minerales y proyectos de exploración, con mapas y descarga de datos oficiales. Se accede desde el sitio de Sernageomin.",
+      "url": "https://www.sernageomin.cl/",
+      "descargable": true,
+      "formato": "Mapas y capas SIG"
+    },
+    {
+      "nombre": "Datos geológicos y mineros de Sernageomin en IDE Chile",
+      "institucion": "Sernageomin / IDE Chile",
+      "categoria": "Geología",
+      "descripcion": "25 conjuntos de datos geoespaciales del Portal GeoMin (cartografía geológica, peligros geológicos, volcanes activos, relaves, concesiones, minerales críticos) publicados con estándares abiertos.",
+      "url": "https://www.geoportal.cl",
+      "descargable": true,
+      "formato": "Capas SIG"
+    },
+    {
+      "nombre": "Inventario Público de Glaciares 2022 (IPG2022)",
+      "institucion": "Dirección General de Aguas (DGA)",
+      "categoria": "Glaciología",
+      "descripcion": "Segundo inventario nacional de glaciares, con 26.169 glaciares registrados en Chile. Incluye los glaciares de la cordillera de la cuenca del Maipo. Se accede desde el sitio de la DGA.",
+      "url": "https://dga.mop.gob.cl/",
+      "descargable": true,
+      "formato": "Capas SIG e informe"
+    },
+    {
+      "nombre": "Randolph Glacier Inventory (RGI)",
+      "institucion": "GLIMS",
+      "categoria": "Glaciología",
+      "descripcion": "Inventario mundial de contornos de glaciares, útil para comparar con el inventario de la DGA.",
+      "url": "https://www.glims.org/RGI/",
+      "descargable": true,
+      "formato": "Shapefile"
     }
   ]
 }
