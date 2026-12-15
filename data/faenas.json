@@ -15,7 +15,10 @@
       ],
       "debe_contener": [
         "los bronces"
-      ]
+      ],
+      "lat": -33.152,
+      "lon": -70.283,
+      "ubicacion_aproximada": true
     },
     {
       "id": "las-tortolas",
@@ -30,7 +33,10 @@
       ],
       "debe_contener": [
         "las tortolas"
-      ]
+      ],
+      "lat": -33.105,
+      "lon": -70.705,
+      "ubicacion_aproximada": true
     },
     {
       "id": "perez-caldera",
@@ -44,7 +50,10 @@
       ],
       "debe_contener": [
         "perez caldera"
-      ]
+      ],
+      "lat": -33.17,
+      "lon": -70.33,
+      "ubicacion_aproximada": true
     },
     {
       "id": "ovejeria",
@@ -59,74 +68,23 @@
       ],
       "debe_contener": [
         "ovejeria"
-      ]
-    },
-    {
-      "id": "til-til-relaves",
-      "nombre": "Relaves en Til Til (general)",
-      "empresa": "Varias",
-      "tipo": "Zona",
-      "comuna": "Til Til",
-      "subcuenca": "Estero Chacabuco (Til Til)",
-      "busquedas": [
-        "Til Til relaves",
-        "Til Til minería"
       ],
-      "debe_contener": [
-        "til til",
-        "tiltil"
-      ],
-      "tambien_contiene": [
-        "relave",
-        "tranque",
-        "minera",
-        "mineria",
-        "minero",
-        "faena",
-        "codelco",
-        "anglo american",
-        "polvo"
-      ]
-    },
-    {
-      "id": "aridos-maipo",
-      "nombre": "Extracción de áridos en cauces",
-      "empresa": "Varias",
-      "tipo": "Áridos",
-      "comuna": "Varias",
-      "subcuenca": "Maipo y Mapocho (cauces)",
-      "busquedas": [
-        "extracción de áridos río Maipo",
-        "extracción de áridos Mapocho"
-      ],
-      "debe_contener": [
-        "arido"
-      ],
-      "tambien_contiene": [
-        "maipo",
-        "mapocho",
-        "maipu",
-        "pirque",
-        "puente alto",
-        "san jose de maipo",
-        "isla de maipo",
-        "el monte",
-        "talagante",
-        "buin",
-        "padre hurtado",
-        "penaflor",
-        "calera de tango",
-        "lo barnechea",
-        "colina",
-        "lampa",
-        "til til",
-        "tiltil",
-        "region metropolitana"
-      ]
+      "lat": -33.06,
+      "lon": -70.79,
+      "ubicacion_aproximada": true
     }
   ],
   "fuentes_empresa": [
     "Anglo American",
     "Codelco"
+  ],
+  "alcance": "Solo minería de montaña (gran minería cordillerana) y sus depósitos de relaves dentro de la cuenca del Maipo.",
+  "excluir": [
+    "relleno sanitario",
+    "vertedero",
+    "basural",
+    "residuos domiciliarios",
+    "residuos industriales",
+    "rellenos sanitarios"
   ]
 }

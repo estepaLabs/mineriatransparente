@@ -109,8 +109,14 @@ def leer_rss(xml_bytes):
     return items
 
 
+EXCLUIR = []  # se llena desde faenas.json ("excluir"): temas que no son minería
+
+
 def pasa_filtros(faena, titulo_n):
-    """El título debe tener alguna palabra de debe_contener y, si existe, alguna de tambien_contiene."""
+    """El título debe tener alguna palabra de debe_contener y, si existe, alguna de tambien_contiene.
+    Se descartan los títulos con palabras de la lista global "excluir"."""
+    if any(x in titulo_n for x in EXCLUIR):
+        return False
     debe = [normalizar(x) for x in faena.get("debe_contener", [])]
     tambien = [normalizar(x) for x in faena.get("tambien_contiene", [])]
     if debe and not any(x in titulo_n for x in debe):
@@ -186,6 +192,7 @@ def main():
     args = ap.parse_args()
 
     config = json.loads(FAENAS.read_text(encoding="utf-8"))
+    EXCLUIR[:] = [normalizar(x) for x in config.get("excluir", [])]
     fuentes_empresa = [normalizar(f) for f in config.get("fuentes_empresa", [])]
 
     por_id = {f["id"]: f for f in config["faenas"]}

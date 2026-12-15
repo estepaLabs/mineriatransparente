@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-14T23:57:58.795033+00:00",
- "total": 186,
+ "actualizado": "2026-12-15T00:01:32.727068+00:00",
+ "total": 161,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -2260,54 +2260,6 @@
    "grupo": "76978f3d3f1e3181"
   },
   {
-   "titulo": "Agua desalinizada para comunidades de Colina y Tiltil: el proyecto de Anglo American que genera apoyo y cuestionamientos",
-   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdEp1VVduYWsydExmVjJGajVXUTlCLVJsT0lsVFE4eThPZFVjS0VUTWhYQ21NMXhUV2ZvMWhXRk9Rck9QbUU0clRDbmdsZVpVb2JSYlJBUzBYSldsWW81WTI2TnNSeTU4ZTh5Z1VhdUIza2VFNTlDekdNLWRLVmR3S1ZlZXdydGg5bi1URWZDamxxLUplaVoxVFV5YUtobG5hVWNJMTJNUUhyMFpxYVJpc1poNUpzYW11bHViOERmZTJYbmViblVXRDhNQjJubWVzaFdhbTNyT19Jdmo4ME1lNjV2WUNJcVVibzlYRk1HVQ?oc=5",
-   "fecha": "2026-10-15T07:00:00+00:00",
-   "medio": "Chicureo Hoy",
-   "id": "81b8b112e04b6144",
-   "tipo": "prensa",
-   "faenas": [
-    "til-til-relaves"
-   ],
-   "subcuencas": [
-    "Estero Chacabuco (Til Til)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "81b8b112e04b6144"
-  },
-  {
-   "titulo": "Anglo American avanza hacia una minería con agua desalada, aportando con el recurso para Tiltil y Colina",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ01hbU9aNHQyNXc3YnBzenFkYUdFbXBrZmw0NVFVS0lzVVh3YUtnTGc1WVExSW5BbWhoWHM1MFpZcnNraURIV1VWeUN2czcxRnZ4VTJBZjcwakFtcnZzZTh5QXFxTEtEYzY4UklRR0txZGF5SzRLbHdPc05iZk5HeW9DSmo1VTh0MWxZNll3YnIwTDFRTUluRVEyd3ROX0s5dGdveWxDdmIxVWNNa2xVbTY0SGVfeFR0bkNHRkZ2ZFYwaEhPREkyN3FkcERRQXPSAfABQVVfeXFMTXpFODRMN3lodHJPSWZLVWh3Vms1bHlnNGhwZFc4UHdGbjExNU5WWXBMQjkxTzdjaTZYemRJbWJOa1U0dndXTnFER01Qa01EdG9NRjlYWUk1U25hamdZcEVZd3RoN3VZam4tVU5MS2xHVW5ZTGhHYjB0dUV2WV9qMlh1cFloNnIyNVhISkhDeVJOSlJZVUl0YXJFM3NGWHVwVXhPVGZlN2publpDZkNVSjdwZHdFNmhwcHhxSmQ0Y04yRXF1N0R2OTZUTUVxNkhZS3FXSnFXVEFJb3hScjM0am9lR0lRTmhQWmNLMFY0dU5J?oc=5",
-   "fecha": "2026-09-28T07:00:00+00:00",
-   "medio": "La Tercera",
-   "id": "d06a743147fb40df",
-   "tipo": "prensa",
-   "faenas": [
-    "til-til-relaves"
-   ],
-   "subcuencas": [
-    "Estero Chacabuco (Til Til)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "d06a743147fb40df"
-  },
-  {
-   "titulo": "La vecina de TilTil que impulsó el Comité Ambiental Comunal para enfrentar relaves y proteger el agua",
-   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRVNMdUhIamdRUWxLamtrNTZSaDZ1cGF6V2huM0pubmNESGRYX3EtWjMtcS0zSmd6a1NmVlJYOEVEZXFUQmVFTGs1Y2lXWk5NYldvbmx6eURvMk1sOHJTdU5na1AzVUplUnlJT1RUNkM4VVJHTWhMU2pQQ3k1dFRsWEhmWG5iVmtDUlhyZkZRemp6dnYyb0h2U1hyN2QwNUlaVmlmQmRtVExhWGExUHNubXJLd2JGc0pxY3FncUJ6MkVXc0J6M3lOaER2Ql9QaWVFdnNQaVVuSzRFOTg?oc=5",
-   "fecha": "2026-08-13T07:00:00+00:00",
-   "medio": "El Desconcierto",
-   "id": "be5553c479375a42",
-   "tipo": "prensa",
-   "faenas": [
-    "til-til-relaves"
-   ],
-   "subcuencas": [
-    "Estero Chacabuco (Til Til)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "be5553c479375a42"
-  },
-  {
    "titulo": "Cierre 17 de julio: Anglo American ofrece turno 5x2 en Las Tórtolas y empleos en Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUVNGMG9LTmNGZVFuUjg0ZUtBaDBfOGtwSFRfNEcycXVxZnlYRnkwZTd1enRtZ1FhM3J3ZGVudmdtQVNRWDlHRXJfdDdpdFNTUG5EQ1VGYWk0M3M5YTlUSkdla3RydGEwbG1yMWxOSmRJYWRQUy0zN21LcFhQbmJFQ21GeEJpSjVsczhuQzE1OHdZcWRKY1E5aHB4YkNVczBWVXJNaUw1REZKVURubk9uS21oc3ViN0c2OW1wSnhtU0JOdUtOaXgwa0RqNXQ?oc=5",
    "fecha": "2026-07-13T07:00:00+00:00",
@@ -2331,11 +2283,9 @@
    "id": "371abd1aa5b66435",
    "tipo": "prensa",
    "faenas": [
-    "las-tortolas",
-    "til-til-relaves"
+    "las-tortolas"
    ],
    "subcuencas": [
-    "Estero Chacabuco (Til Til)",
     "Estero Colina (Mapocho bajo)"
    ],
    "recolectada": "2026-12-14T23:47:19.965389+00:00",
@@ -2356,70 +2306,6 @@
    ],
    "recolectada": "2026-12-14T23:47:19.965389+00:00",
    "grupo": "385a6f5a911358ec"
-  },
-  {
-   "titulo": "Piloto con camiones eléctricos reduce emisiones en faena en Til Til.",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbEdQVm9wSEhfbWJ5bjBBZTlHSG5WU1ZsQksybGVoVWZCXzU4bEJOYVp4S0FNWTE2bzRFNHVoaXZyd0pQbFlDSmN3UFAwb0ZLMURjaTBuOThSUVJyVGxYSHJhMGFFdWRUSHJ0VVNIa1p2R0g5VEx2YXpDRXZMeGRrRWc1ek1wNzk2Q1dvRVNmZElEazYyZXBZYUZoel9zSUl4Vi1ncGxEVU9hUQ?oc=5",
-   "fecha": "2025-07-31T07:00:00+00:00",
-   "medio": "Reporte Minero",
-   "id": "37a0dad6cf0fa5b4",
-   "tipo": "prensa",
-   "faenas": [
-    "til-til-relaves"
-   ],
-   "subcuencas": [
-    "Estero Chacabuco (Til Til)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "37a0dad6cf0fa5b4"
-  },
-  {
-   "titulo": "Aprueban 4 proyectos de explotación de áridos en Pirque en medio de opiniones divididas",
-   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNajdITzZYNHBkQl9SWE1lSFVzZ01PTEJIYkZUSGNlZjl1ZUtNTFl4RUZIU3pmWFJRdTVhX2ViYlRzbEl2YmRtbTZseUY2VUItdTF0bHBzYVphNHRRUWhhSzJNTmNzVkFXLUY4U19PWTI3ZEs2ZVl4ZllJSjRwUnh5ejdud0RoLWhWWlFnZ09kN2NFRWYzaEdsY0M0RWVDZkJqNm9zLWFPZy1iSzQ2S0pyRjdQSVR3bVRvWjhMRmxTVmdYM2lhYVhMNV9vT2haR1JiYzZ0dWZQeVZjSW5FQ0hjVzhR?oc=5",
-   "fecha": "2025-04-01T07:00:00+00:00",
-   "medio": "Portal Pirque",
-   "id": "a794091d7684fb42",
-   "tipo": "prensa",
-   "faenas": [
-    "aridos-maipo"
-   ],
-   "subcuencas": [
-    "Maipo y Mapocho (cauces)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "a794091d7684fb42"
-  },
-  {
-   "titulo": "Vecinos de Pirque abandonaron casas por erosión del río Maipo y demandan a empresas de extracción de áridos",
-   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQODNRVncwZGRKU1ZpZHdTTUZYZ0lNcDVfQ2I2LVlWZE81R0xOSENWWHhiSFpzclBCSEdsNWxZWDBCSDFZeHIwQjA4UmRoS1Y5Y0VZOU5rajN4OTJrT193VVBIZ1NYZFNNMzBvTjRmNjlnNnhycGhsUHNWZFZaZnI0MC1TT2h0MTJhd1lGT0drc1Z0NS1CNV8wZVFOeVlKM2o1T0hBX0sybkNNM2lISmxBNjdPNUlMbjdZUVIzVHhHRjdwMV9pUms2SXV3?oc=5",
-   "fecha": "2025-01-02T08:00:00+00:00",
-   "medio": "Fundación Terram",
-   "id": "c75524329b4d482a",
-   "tipo": "prensa",
-   "faenas": [
-    "aridos-maipo"
-   ],
-   "subcuencas": [
-    "Maipo y Mapocho (cauces)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "c75524329b4d482a"
-  },
-  {
-   "titulo": "Investigan a Empresas de Áridos y Municipios de Puente Alto, Pirque y San José de Maipo por Daños Ambientales",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLWhGNXdES1c1T3MtMWRhZTM2cXlDaFZRRzZEczNoUnBtVDd4ekJ5V0xCNFRXZkxfbmpCR1lSSjVPN2RlYTViLWM2S2ZzMGpPRFA3X0g3ckFvSUZMam1Vd0U4bXBLNFRGUTVOS3RFeVJkRHd3Z3F6clE0QjM3Y2FMQUZySXZDV2ZoS1Q5RXhlV01xWVNiM2JoNjAzRExwVERidWJJal9LelVTN1BzcG04Uk5oTDBvaGNReXkyeXNLUndXbDhhUUFHakpXQQ?oc=5",
-   "fecha": "2024-12-04T08:00:00+00:00",
-   "medio": "Fundación Terram",
-   "id": "1ec8c3932f7f5927",
-   "tipo": "prensa",
-   "faenas": [
-    "aridos-maipo"
-   ],
-   "subcuencas": [
-    "Maipo y Mapocho (cauces)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "1ec8c3932f7f5927"
   },
   {
    "titulo": "Innovador simulacro en tranque de relaves Las Tórtolas deja positivo balance",
@@ -2486,54 +2372,6 @@
    "grupo": "69d802cf25e4e98b"
   },
   {
-   "titulo": "Pese a advertencias 30 proyectos de extracción de áridos en el río Maipo están modificando peligrosamente su cauce",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMmVReHFMN2toUWVMb04tOVFHbDJJamZpX1NoVWJ2R0RhMVJTV2N5azg1OVRoUjlUd1dXb01mWEd4TkhjZXlnbFZmanNXYWZ3NmpsZHYzalg4ZnF6OEwydm92cHdEUnVYdFJOQjY3cHhxVlBRSlFoS2wwWmxNNkRocFhIQWozemwyMTlSdTdEcEc3a1NRbld4ZG14T2c5ZHJLMWp4UzdLMWFaWGpTNmtOSXBHbFloN3VIaWtyQlNxUzRacmhfR1lXZFdEam42YlAzclpR?oc=5",
-   "fecha": "2024-07-25T11:14:45+00:00",
-   "medio": "Fundación Terram",
-   "id": "d032950490f1fcef",
-   "tipo": "prensa",
-   "faenas": [
-    "aridos-maipo"
-   ],
-   "subcuencas": [
-    "Maipo y Mapocho (cauces)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "d032950490f1fcef"
-  },
-  {
-   "titulo": "Minería y extracción de áridos en Maipú: un negocio contaminante que no paga patente ni se somete a evaluación ambiental",
-   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUlBpa21rUkhrcFhhQktybW9FMjJWN3g4SXFOSlo4ZkJmcy1uekNuNndaV2x4RXExcnNDdWVBMThXQk9keVZIVHZ6UFptRS1fWUZLR1hYYTUtS3JWQ1lWUmZ6NTFYV1ZVMWJ2MVBFZXNValAyWko3YWxDSWtid1BPRHBtWkEtYW9mRG1WNTJTWldST3VRU21pYkNfOW1VYlhjNS1YNmZiZ3BtdGZLeWxlY3JOS082R3Z5UUQ0MDRmTGFfZEs2RW5FSER0RXBlZHpXQmZRQUpyb20xczllS0hBaWpnc3o2bW5Tc2xYdkVR?oc=5",
-   "fecha": "2024-05-17T07:00:00+00:00",
-   "medio": "- CIPER Chile",
-   "id": "b0a959ff7fa9371d",
-   "tipo": "prensa",
-   "faenas": [
-    "aridos-maipo"
-   ],
-   "subcuencas": [
-    "Maipo y Mapocho (cauces)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "b0a959ff7fa9371d"
-  },
-  {
-   "titulo": "Comité de Ministros retrotrae proyecto minero en Cabildo y posterga decisión sobre una planta de residuos en Tiltil",
-   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSzVrY1BMOFYtam9tRU9GMnlrc1RYenhWRi12eXhJS2IzQWZlVlRMbVltZW5neUhyMlFJVEJROG1majBHcGg3ZzJSVldfX0t5eGNEc2ZuUHNsNThkRThQd19SLWZpVWlnM0FhZW9XZ3I0c21QN29HYTRvaUk0akJVYS1lZDY1V1VnY3hRc2c1VWJtWm1wRm9MRk1MdFYtTWNINlNNVFJqZ1RJeG4zWU03eEg5aUF0Z2p6TEpIeUlpZ0xYcmVuODVRMTdrSmxKSFlxXy1jVG1ZalpWYlU5elhPajdnZmZJS01DTHROTXo3TDhQYlhEZVJ3RXN0ODJUUXpvVV90S2RaZ0RSQUVUZVQyRg?oc=5",
-   "fecha": "2024-03-18T07:00:00+00:00",
-   "medio": "La Tercera",
-   "id": "01efbaf38fe2b958",
-   "tipo": "prensa",
-   "faenas": [
-    "til-til-relaves"
-   ],
-   "subcuencas": [
-    "Estero Chacabuco (Til Til)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "01efbaf38fe2b958"
-  },
-  {
    "titulo": "Lo Barnechea emite observaciones al proyecto de Remoción del Tranque Pérez Caldera",
    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOakNFazRndmJNZGRnMHNQQXRSa3JpQTk4ZElVY182RS1qOWxjNEczbkw0bk1HYUwxTDMyTDRydElKUTNVczZzVlVBNU5EeVlTa1NUcmdHMkpVNjBoVFJRN2FzRkFEWThtUGxwU040SWtabUs1dUs0ZUQ5U0lqSHJpaDBhdnVrVjIwRDZYZFFNMVQ5ajRDY2JpWUlRVzBKMGd5bjlGaWI4cGFLbWJWTzJYODlUNWRWQQ?oc=5",
    "fecha": "2024-02-12T08:00:00+00:00",
@@ -2548,38 +2386,6 @@
    ],
    "recolectada": "2026-12-14T23:47:19.965389+00:00",
    "grupo": "d98598a6b28b52e6"
-  },
-  {
-   "titulo": "Vecinos conocieron impacto de nuevo proyecto de extracción de áridos en Río Maipo",
-   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckxDR25ocFBsenloT0dkTlByelk3S3p4S1o5dXVoLTB6Ny1HcXhXWVlsTTJzdDNqSzhQdkZLRTRZSkFZUlNxcUxDbXlGYW52aGxHdDBIaUJfT2JRSm1hdXkyTVBvdG14dEl2Wk1lZUFhMEZiaDNRYVpxcHM4OXdsb1RKVDVyck9lRDZVWWlLVWNzMzJiNkh1S2V6Y2JMN1pKRm9hcHFHSHF5WENzQXc?oc=5",
-   "fecha": "2023-11-22T08:00:00+00:00",
-   "medio": "El Amanecer de lo Herrera",
-   "id": "615d583cfc65e073",
-   "tipo": "prensa",
-   "faenas": [
-    "aridos-maipo"
-   ],
-   "subcuencas": [
-    "Maipo y Mapocho (cauces)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "615d583cfc65e073"
-  },
-  {
-   "titulo": "Rinconada de Maipú: En zona aledaña a Población Joaquín Olivares cierran faena ilegal de extracción de áridos. Un cuento de nunca acabar",
-   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZHR3VC1udktqX09NWlZDeThaZlpGVG16ZWJDZ3gzenlvZTRPZVQ5OTNsaEZrcHdLM0tCQjZ1a0w1Ymd5UWR0emI3WkZMQldyOFlRUXNVSjVYTk5tdW5aeHhUMjRObWZNSXJRX0V5cUk3U3AxYVdxN2V6dW93d09jdUxGdVQ1aDAyUUk1S29CVmRuSGVWTWtfLVBuQWRiWm1EY0lldEtYYXJvX2o0c05wMV9lTE90Q2V2X2NBU1V2RW1PcUxlb2lLVkZQSE1nVEVrYkdDQnpxQk9haXQwZi0zS1dVWElWRjdma1ZibUotNl9mdw?oc=5",
-   "fecha": "2023-10-22T21:23:50+00:00",
-   "medio": "Diario La Batalla de Maipú",
-   "id": "c7d221641c665f30",
-   "tipo": "prensa",
-   "faenas": [
-    "aridos-maipo"
-   ],
-   "subcuencas": [
-    "Maipo y Mapocho (cauces)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "c7d221641c665f30"
   },
   {
    "titulo": "Codelco Andina realiza simulacro en tranque de relaves Ovejería con inédita participación de la comunidad de Huechún",
@@ -2605,46 +2411,13 @@
    "id": "3a9031fc08a67c49",
    "tipo": "prensa",
    "faenas": [
-    "ovejeria",
-    "til-til-relaves"
+    "ovejeria"
    ],
    "subcuencas": [
     "Estero Chacabuco (Til Til)"
    ],
    "recolectada": "2026-12-14T23:47:19.965389+00:00",
    "grupo": "3a9031fc08a67c49"
-  },
-  {
-   "titulo": "Diputada Camila Musante denuncia extracción desmedida de áridos en Río Maipo",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeE1tcXBJeXEyV2FPcDNGd3p3LVJNb0E2WEdoQmJMMTZFSl9WeVBmR2F3TU5BdkhWWi03UzU1cFBYMXdLTkZtVVFUaE02WDdwVWZWQnU5M3RnUFJrX1NPbVNLWlVRQldlT2EwbnBjR0NfZmFUZWJQS2lzOGk4SG05UVlmM2xXS2xCZktrOTh5Ul9OLWdqbGNLWTVHMUpraURIaGliS25NRQ?oc=5",
-   "fecha": "2023-10-02T07:00:00+00:00",
-   "medio": "El Amanecer de lo Herrera",
-   "id": "e4f799dd009e32f6",
-   "tipo": "prensa",
-   "faenas": [
-    "aridos-maipo"
-   ],
-   "subcuencas": [
-    "Maipo y Mapocho (cauces)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "e4f799dd009e32f6"
-  },
-  {
-   "titulo": "Pese a crisis hídrica: Denuncian a premiada Minera San Pedro por verter residuos al cauce del río Til Til",
-   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQS1VKTk5yWkliRUNXREZYSWdYbl9oSVBhZ19VNkw0bm9acDVoSTdCYmZ1aWhaZk5IVDhGaTI4SHJVd0E3S0VhX2dlenByanNzVjh2V0V3Q19zT1VfaXE4T2lta0pMSnRENjNSUEllSWQyU0ljRno3MndSWHpGVlU4SXMwVTRHRTNoQXFCbW9RalNKWlZiWTlmbFpqallNd2ZoTFhiVHQwQnJMZGxuOHF1elA2RTZ2dXNIVDVDa2xhRmFGZzBOQ0Z0d0RlbnUzd21SY2puYXd0LTd1RkxNUXYzcTBVOFZGZTduYU5KY1BGTHVsWEMxY1E?oc=5",
-   "fecha": "2023-09-28T07:00:00+00:00",
-   "medio": "elciudadano.com",
-   "id": "0c57b45b92fa16fb",
-   "tipo": "prensa",
-   "faenas": [
-    "til-til-relaves"
-   ],
-   "subcuencas": [
-    "Estero Chacabuco (Til Til)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "0c57b45b92fa16fb"
   },
   {
    "titulo": "Preparan simulacro de emergencia en Depósito de Relaves Ovejería de Codelco Andina",
@@ -2663,54 +2436,6 @@
    "grupo": "0a4d8e60e0550d2e"
   },
   {
-   "titulo": "Crecen amenazas para Río Maipo con nuevo proyecto de extracción de áridos",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0VWdG1aVmJUS1RyS2o2MEJMOVpSNE5KQ1E3RlZpU3VxQUFIZV90ZU8tYXhZOHpBMzBqenBsRXdhOExKWWp3WFVLTEtrWUNOdWE1Q1pjZURfOWRzR0dPNWR6NkRwQzVtMm5IZ0RrTUw4YllnbHRmRExoMVBFek1tM1Q5cnpxR29BMHdNWDBCOUdDZy0xSUtjb2lGTElRS2xvRENj?oc=5",
-   "fecha": "2023-09-25T07:00:00+00:00",
-   "medio": "El Amanecer de lo Herrera",
-   "id": "25765a84e8e8cbde",
-   "tipo": "prensa",
-   "faenas": [
-    "aridos-maipo"
-   ],
-   "subcuencas": [
-    "Maipo y Mapocho (cauces)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "25765a84e8e8cbde"
-  },
-  {
-   "titulo": "Fiscalizan Minera San Pedro en Tiltil por denuncia de presunto escurrimiento de relave",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS1FBa3ZGeU9QRWUyckxnVkNTUmxSVTUzc0RicmpJVHIyNUtvRkpkRWdVdkZRMmZsTjNDeG9KUFQ5ZHR2ME9ENFlvTTJMajFJRWNTQzRhMWt1bmFEVHM1MmxMY0w3d010WU5ZWVEyempTeGZ0VVpiWFNDRGE0VjNJWVJVdDRUODFIeXFaSk5fZXQ3SG5KTS0zdGV3UTVxT1E0Ry13N3BwSXpZMVgwOER1UkVZQVRUazNYcXAteG52c0tmY28?oc=5",
-   "fecha": "2023-08-24T07:00:00+00:00",
-   "medio": "Chicureo Hoy",
-   "id": "3e5322c51753029c",
-   "tipo": "prensa",
-   "faenas": [
-    "til-til-relaves"
-   ],
-   "subcuencas": [
-    "Estero Chacabuco (Til Til)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "3e5322c51753029c"
-  },
-  {
-   "titulo": "Despejan vertedero ilegal en Maipú: operaban mafias dedicadas a la extracción de áridos y al retiro ilegal de escombros",
-   "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOVWJTbmJ4ckFMdEpjNnpremdYbndJVW5LVFQ3UEFnRzY2V0RpU2JrS2RSUzdaOVFVS0N0cDN6VHIwNWtEMzlZSXNELXkyeUJoVUZpbnhFYjNJZDBVU0E2VWxvY0o3MGJiZUhSTHR5WjQxcklaRTlQYkFoelJTdTlzbXhmcDliR1MzNGgxaWZmQXdWWXY1NUExTFdVVmF4V1FRR09MbHZxcWRsMDhOdFpJblhwNkV3aTlNc012QXM1ZGdGS2J2R1BCQ1p4QXJTN0kxR2cxNzlhSmViblljejdxMzBodEVlcHE4VzNvaGlmczB4ME9xZE45V2MyUDlManRYUWREMW5tbXNBUGp6cUxhbnlYcnNzQk540gG6AkFVX3lxTFBZMnM1SE5FS2dDSkN6ZDgwODZHTVRCV0N5Q2NDSWhoMDBDb3FVRXNybHVfaU14dVZEV0YwbTlXUVZycDhwWUJOaUJrQUllTTVLNkNqXzQxano0WV9GR3M0RUVHWnNZNEtCRFRmNUxwbHNsSm9IR1pRdV8weGNqbS1HWFB0Zkg2d0haaTAyVUNPY2NkNUdZMmFLNWdCNVo1T1Nlc2RsdlNjUTYyWWdGeVpTZFY0UjVjR2F2TWhJNlpxUjFzNGhMUkVRc25jRTJQQ2wtMkZ6UFU2ZE9mMnZaMHEyNXFjeEEzaVlfbWgxc1REWVA5ZV9vQWtnWGNaenAtZUs3b25ILVRnOTRLYjNhOGRTenFYRzdKYXNvTU12Z2t1MFhlakxjUTFSQTZabHd6eXNwZ2xjTGJXMGhR?oc=5",
-   "fecha": "2023-07-10T07:00:00+00:00",
-   "medio": "La Tercera",
-   "id": "ef1cbc7793d69eb8",
-   "tipo": "prensa",
-   "faenas": [
-    "aridos-maipo"
-   ],
-   "subcuencas": [
-    "Maipo y Mapocho (cauces)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "ef1cbc7793d69eb8"
-  },
-  {
    "titulo": "Comunidad de Huertos Familiares conoció en detalle la operación del Depósito de Relaves Ovejería de Codelco Andina",
    "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYngwM1JTNTNpMUZscDhDRnpMeEVZRmU1Vm0zZTF3djlMeVFhX1A2MXBlZHg5QlhaX2E3U0JXdXIzQ2oxdUFhZmNjbVlCb1k4YUhESnNJTWx4Zi1KT2ZvQnJuZTVONm1KSi0wNTIyS0s5MGdDSkp5dUF3NzhFS0FteERKcS1sSnJEMWM4cDhWZG1hdlhhSF9scUh0WlZkZjUxcS11RWJWR3FRanhnRzdJaXg0MWFhTVdyeGZlb1otTlBHYnhmUFpj?oc=5",
    "fecha": "2023-07-04T07:00:00+00:00",
@@ -2727,22 +2452,6 @@
    "grupo": "bb5b00c50368bf54"
   },
   {
-   "titulo": "Río Maipo, otra vez bajo amenaza por nuevo proyecto de extracción de áridos",
-   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX0tZcUtobktoaUVFeG90cnlyaWRzckpNUlVvVFdHTzdLMkFBTUs0WnVsVldzRkhLellOSWRVWjJaUWJzREMwcUotRWU1d3BER3pfUTFyZl9jaV9MR1Vnb1VMNndZa3pJSGxiSU9adDhOUjV1bUZxRk9VTGFnTlU2NjNOTU5JUTdpYjRZSGlvaS1qTnk5bExDYVlCWldUQTFZcllvcw?oc=5",
-   "fecha": "2023-06-20T07:00:00+00:00",
-   "medio": "El Amanecer de lo Herrera",
-   "id": "35c86ae46ff0c082",
-   "tipo": "prensa",
-   "faenas": [
-    "aridos-maipo"
-   ],
-   "subcuencas": [
-    "Maipo y Mapocho (cauces)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "35c86ae46ff0c082"
-  },
-  {
    "titulo": "Tranque Ovejería de Codelco Andina potenciará empleabilidad en la comuna de Tiltil",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbl9DdDJGakszclBjSDRsRjd1UGNBTENJS2wyM3NTck8xeVNuZlVzM3I4OUU0RWtfRGprNGRnSFhQUVFzRVhnanh5RHJmM0RpeTVUNmc3NmtBUkM0dmNadXVkWm42UndHV09LYV8tcEp6SDltcUdEMFBESko2MFJ5dkNOY2pTUTkxb2Q2SmtLVVZLS2NCallSbEFjaW02OE1fckZDRWE0eDVHRm9rLUxWVQ?oc=5",
    "fecha": "2023-05-24T07:00:00+00:00",
@@ -2750,46 +2459,13 @@
    "id": "08830db80286fc57",
    "tipo": "prensa",
    "faenas": [
-    "ovejeria",
-    "til-til-relaves"
+    "ovejeria"
    ],
    "subcuencas": [
     "Estero Chacabuco (Til Til)"
    ],
    "recolectada": "2026-12-14T23:47:19.965389+00:00",
    "grupo": "08830db80286fc57"
-  },
-  {
-   "titulo": "Extracción de áridos: Denuncian que degradación de orillas del río Maipo amenaza consumo de agua de Santiago",
-   "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSnRHeUVZTGdWQ0NXQjhLWTBrSHduY3h1LWVZM1g1OXl1dHR1WU9ZTXg5Q3pkclJJYWZ1UlRiX0VQN0NsNjdVRjJNVDZoQ3Y2S003U1h1bVctcGJvNnp2Wi1FcEVaWk1neThQTERXV1NRX3U5aENQRVZ4QzhKbzRJUE14Mk9RdDZ0d3FjemVMQzZMcG1BNEFZelRXOUswdGxTbW94N0tfWXBJOGZDLVNoNVZSQ1BmempWOUllMTJfekVEM3RoRjdZem1oeHZTYzBjYTJrTDdiV043X2doOE9UN0hSX0hkaGY2UUJ0cmlZUFhVMVRtOWZsV2FjOWFSYXdvdmlmUlBVWHFBZ9IBqwJBVV95cUxPcjFXdFk2bnU1c3F5NUFjOEV2U1pJUHhpUlR5VXcxaDZQbm51ZDMzRzRfYnFJd0NDa18yck1uQnZpRTBPUHdoQzhFR2NGVUloelpNU28zc3ZUdzRTenpVTDNZTHZUZnN4ZG9PUktXVXp2XzNmSGR4SE45cFNldGwzWDFhRDFDMW9peUJRaUNPZTF6c1JjVXNYN3JZX0JDUnl4QWROY1ZVRWZyWDd3WWNKNlo1eUVmWWp0REQ4Q1NXVU9CTlRBaEtzbkhaS24yMmlFY1FHd0VDNzRDT3gxdzFrZG5SRmktOXlPN1J6MXhxRmF3bGN2QkxoaFNRWVBFeEloZzRFTFBiUzJqTGpZN2xJTnlfWEVXVlZweEg1c1BJRFpZVk16Ym41QUNMMA?oc=5",
-   "fecha": "2023-03-22T07:00:00+00:00",
-   "medio": "La Tercera",
-   "id": "e24959393de7062f",
-   "tipo": "prensa",
-   "faenas": [
-    "aridos-maipo"
-   ],
-   "subcuencas": [
-    "Maipo y Mapocho (cauces)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "e24959393de7062f"
-  },
-  {
-   "titulo": "Estudiantes del Liceo Polivalente de Til Til adquieren nuevos conocimientos sobre tranques de relaves",
-   "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3BWVzFKY1JCUkxlcTJPeGk3SWJmRVNBVy05NVJiVmpkMTlGY0ZXamlac0h0d0x6X2NONklKM3BDbWJpNV8zdUs0X2lWdWZUQUJmTWZzeERYOURoNGo2LVFiMjFNOERTZ3VENkx1d2xEdnpyX2xNZk42Q1B0d2N5RVpacXlHekVlMFBqb0ZLMFVpcXI3OFZ3?oc=5",
-   "fecha": "2022-12-01T01:42:39+00:00",
-   "medio": "Codelco",
-   "id": "941ddd198d26c77a",
-   "tipo": "comunicado",
-   "faenas": [
-    "til-til-relaves"
-   ],
-   "subcuencas": [
-    "Estero Chacabuco (Til Til)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "941ddd198d26c77a"
   },
   {
    "titulo": "Alcalde de Tiltil y equipo municipal conocieron controles operacionales y de seguridad de Tranque Ovejería",
@@ -2806,54 +2482,6 @@
    ],
    "recolectada": "2026-12-14T23:47:19.965389+00:00",
    "grupo": "5e62b1489d9a5c1f"
-  },
-  {
-   "titulo": "Isla de Maipo Sigue exigiendo NO MÁS EXTRACCIÓN DE ÁRIDOS",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRzByQjNLUVJzN2RtU2NfdTlpRFlYdkxoZ19rMnpiN0VFMU1RSnlCNVkwcW9vcVRkdFgyR19iWFBFZHIzcC15VWhZNlg2SXAyVXd6a3l6bWFQVTZtSXhLSVVHUmpIQldGUWNoOEhZWlNwS2hIUERWaFFaT2NyY1dzQkRfOWs1eXdyM0NweHJVTkc0dFZUNDNuVUxxZDVaQTZvOG9EYVR0RQ?oc=5",
-   "fecha": "2021-07-11T07:06:21+00:00",
-   "medio": "Change.org",
-   "id": "e1bfb018492477c1",
-   "tipo": "prensa",
-   "faenas": [
-    "aridos-maipo"
-   ],
-   "subcuencas": [
-    "Maipo y Mapocho (cauces)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "e1bfb018492477c1"
-  },
-  {
-   "titulo": "Vivir bajo una nube de polvo: Vecinos de Tiltil acusan a dos faenas mineras por enfermedades respiratorias",
-   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdDRGcHQ5ZlM1eUdkelFlcFl3RVlQS2pEUG1ESHhibk5KZkFiNm83RDlVdkJzekVld01GWjA1WHNvcUIzMVIwYUU4UXU4WVg1dk50UzlDanFfTjZUel9wRmFuemtRSmRpTGxkMjYyNU9sQ1dGYXdoVVBrRVBYaWlGdndKb1VNMVJFa3M3NFRtOHBOZlFUdFo2UjRoYzBVcWd2WU9OZlJZLU5Kd2RfVUZxeGpuN0FSalVxTkptbEJEemp3YURXMVpiUmxmejVTc3l4ZDBXVUtVazVoblpTVXA0cjJwUGxfWWpxWHlra2ZHTkR0blE?oc=5",
-   "fecha": "2021-04-20T07:00:00+00:00",
-   "medio": "Chilevisión",
-   "id": "56d8a4f3102059a3",
-   "tipo": "prensa",
-   "faenas": [
-    "til-til-relaves"
-   ],
-   "subcuencas": [
-    "Estero Chacabuco (Til Til)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "56d8a4f3102059a3"
-  },
-  {
-   "titulo": "El Monte: Denuncian extracción ilegal de aguas y áridos en ribera del Maipo",
-   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2dhWVdIZVBOUEJvQUQ5cG42c0FEVlFjZVplTWx1WFBYMFhta2pBQW5fLXAzMGlST2t0cGtKVXBOck9la2tHWC1QXzlmT2FkRFYwLU53dk1XUlh0OXQyQ1JXNUNYdko5M3VvdmQzNUxlRXRELWROWTlwWHJ3WVI2SVdXYzdwVW05QjB4UkxRN0NqZE5zeGhFYUJ4SDZzN2JsRV83Yw?oc=5",
-   "fecha": "2021-03-24T07:00:00+00:00",
-   "medio": "El Amanecer de lo Herrera",
-   "id": "2e0a049991cc7be7",
-   "tipo": "prensa",
-   "faenas": [
-    "aridos-maipo"
-   ],
-   "subcuencas": [
-    "Maipo y Mapocho (cauces)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "2e0a049991cc7be7"
   },
   {
    "titulo": "Rechazan reclamación contra cambios en RCA del tranque de relaves Ovejería de Codelco",
@@ -2886,22 +2514,6 @@
    ],
    "recolectada": "2026-12-14T23:47:19.965389+00:00",
    "grupo": "2140813602be9a67"
-  },
-  {
-   "titulo": "Millonario negocio ilegal de extracción de áridos en Maipú: empresario deja en ridículo a municipio y autoridades de gobierno",
-   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc0xvY1ZaZGlkVTRTbzZPOEp4dHhidmc0Y2p3MmQ3ZFJSTlVDZUtGQWQ4NlJFNF9qQjA1YW9kOTdLRHVxdmwyMjVtUzBmTEsyT01oSElNZUU4SDB3Yk9xSmhtTEhyTmVnLU1QdmhZSTE4ZzhTV25ySzlna3I5QldlWDNlN2pzOU9wNFdFYmhOY0I3MHozN0p6Z0NQdTJad0ZsS1k1RVZXLWlzVUc5eGlxRnVVbDQxaF9ENWpRRHZiMTdNSVA3VVRtWTJQSWZHOFA1VFlCQl8wVDM0ZEw0WWtBNHM4SQ?oc=5",
-   "fecha": "2020-07-03T07:00:00+00:00",
-   "medio": "La Voz de Maipú",
-   "id": "feb3353a1cea994b",
-   "tipo": "prensa",
-   "faenas": [
-    "aridos-maipo"
-   ],
-   "subcuencas": [
-    "Maipo y Mapocho (cauces)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "feb3353a1cea994b"
   },
   {
    "titulo": "Codelco Andina implementa nuevo plan integral de control de polución en Tranque de relaves Ovejería",
@@ -2966,22 +2578,6 @@
    ],
    "recolectada": "2026-12-14T23:47:19.965389+00:00",
    "grupo": "ebc6c7156d1bee8f"
-  },
-  {
-   "titulo": "Vecinos de Tiltil protestan por relave de Codelco",
-   "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fVkkzanhIRks1ZFhjTi11ejNlYjJMWTR1eGZXS3hELXk1WUFPczlsRnJFeC1mZGJENmJtbkFhQ0pidTYwTXhrS0x3bjJtSVQzN0E0LUh3?oc=5",
-   "fecha": "2012-12-26T08:00:00+00:00",
-   "medio": "Observatorio Latinoamericano de Conflictos Ambientales (OLCA)",
-   "id": "94f49fe7fd7d5517",
-   "tipo": "prensa",
-   "faenas": [
-    "til-til-relaves"
-   ],
-   "subcuencas": [
-    "Estero Chacabuco (Til Til)"
-   ],
-   "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "94f49fe7fd7d5517"
   }
  ]
 }

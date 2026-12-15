@@ -111,6 +111,8 @@ Promise.all([
   opciones($("faena"), df.faenas.map(f => [f.id, f.nombre]));
   opciones($("subcuenca"), [...new Set(df.faenas.map(f => f.subcuenca))].map(s => [s, s]));
   ["texto", "faena", "subcuenca", "tipo"].forEach(id => $(id).addEventListener("input", pintar));
+  const pedida = new URLSearchParams(location.search).get("faena");
+  if (pedida && faenas[pedida]) $("faena").value = pedida;
   pintar();
   if (dn.actualizado) $("estado").textContent += ` · actualizado ${new Date(dn.actualizado).toLocaleString("es-CL", { timeZone:"America/Santiago" })}`;
 }).catch(() => { $("estado").textContent = "No se pudieron cargar las noticias."; });

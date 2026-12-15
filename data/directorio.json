@@ -17,7 +17,7 @@
       "nombre": "Noticias de minería en la cuenca del Maipo",
       "institucion": "Minería Transparente",
       "categoria": "Monitoreo propio",
-      "descripcion": "Notas de prensa y comunicados de empresas sobre las faenas de la cuenca, agrupadas por hecho. Se actualiza cada hora.",
+      "descripcion": "Notas de prensa y comunicados de empresas sobre la minería de montaña en la cuenca, agrupadas por hecho. Se actualiza cada hora.",
       "url": "noticias.html",
       "descargable": true,
       "formato": "JSON",
@@ -32,6 +32,16 @@
       "descargable": true,
       "formato": "JSON",
       "descarga": "data/faenas.json"
+    },
+    {
+      "nombre": "Cuenca del Maipo y subcuencas",
+      "institucion": "Minería Transparente",
+      "categoria": "Monitoreo propio",
+      "descripcion": "Mapa del área de estudio con los límites de la cuenca, sus subcuencas y las faenas monitoreadas.",
+      "url": "mapa.html",
+      "descargable": true,
+      "formato": "GeoJSON",
+      "descarga": "data/cuenca_maipo.geojson"
     },
     {
       "nombre": "Plataforma Pública de Relaves",
