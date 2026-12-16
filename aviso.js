@@ -24,6 +24,7 @@
       '<h2 id="mt-av-tit">Este sitio está en etapa experimental</h2>' +
       '<div id="mt-av-txt">' +
       '<p>Minería Transparente está en construcción. Reunimos y explicamos información pública sobre la minería; la revisa una persona con apoyo de inteligencia artificial, y puede tener errores u omisiones.</p>' +
+      '<p>Su único propósito es que la información pública sea transparente y fácil de entender. No representa a ningún partido, organización ni posición política.</p>' +
       '<p>No reemplaza a las fuentes oficiales ni las indicaciones de la autoridad. El caso piloto y el índice de transparencia son pruebas: sus reglas pueden cambiar.</p>' +
       '</div>' +
       '<button type="button">Entendido</button>' +
