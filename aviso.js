@@ -25,7 +25,6 @@
       '<div id="mt-av-txt">' +
       '<p>Minería Transparente está en construcción. Reunimos y explicamos información pública sobre la minería; la revisa una persona con apoyo de inteligencia artificial, y puede tener errores u omisiones.</p>' +
       '<p>No reemplaza a las fuentes oficiales ni las indicaciones de la autoridad. El caso piloto y el índice de transparencia son pruebas: sus reglas pueden cambiar.</p>' +
-      '<p>Si ves un error, escríbenos a <a href="mailto:estepalabs@gmail.com">estepalabs@gmail.com</a>.</p>' +
       '</div>' +
       '<button type="button">Entendido</button>' +
       '</div>';
