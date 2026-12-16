@@ -1,8 +1,120 @@
 {
- "actualizado": "2026-12-16T10:50:24.826420+00:00",
- "total": 209,
+ "actualizado": "2026-12-16T16:50:30.053903+00:00",
+ "total": 218,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "SMA confirma cese de descargas de Los Bronces al río San Francisco y mantiene medidas urgentes y transitorias",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVUszajRTRFZ6czhvdzdZTDRFTjNsOFdLLVJ5S3kyNVNJUWdjajZ4ekpQSDF4eUhDZ0UzNU9FNk9jYWluRE04dm5KNDdaOFJvWHBCSjg1SDgtRWl3b3g1WVdDejdTN0N6TUJJUk8wcEpHbGJobkxiQS1zVk44Z2VvUGlzV2Rvd3NJdm10T3VlSEJNdUNDS3liUlZWbU4yZWNZb0xSOFN4Rl9odmJiQWM3cmRkb0Jqc2FCbE9qREtaanI4V2lBZkJMRWVlbFd4a1lfbjhUU1VraUZJSDgt?oc=5",
+   "fecha": "2026-12-16T15:33:58+00:00",
+   "medio": "home.doe.cl",
+   "id": "0b30f51dbe2c488e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T16:50:30.053903+00:00",
+   "grupo": "0b30f51dbe2c488e"
+  },
+  {
+   "titulo": "El INDH exige a la SMA aclarar los derrames de Los Bronces que contaminaron aguas del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSU5NVEU0b2tKSXo4b0FWMnl1V0VHbzhreHk1Rm44S2tES0RHZG50eHE4Q2xxdFg0ZG5mMEtocjRqMXNUaUlFOElDS29CTENqdWw0aWs1WVAtS2FrMzJQS1JmTHV2TmJZb3doS0h2M1B0SVdCMGwzbHFrRXkzWkxkOERXNTlTeVJSQlBrOHpDVGdTWUo5Tzg5cFZ0NXVVVzNLU0hnQV9HaGx2NjJSQTRVRGpYUGY2QWZNNDdpajRJSDB6bjlLdW5NaS05OFZQckI3REZwMEpKS09DVTA?oc=5",
+   "fecha": "2026-12-16T14:24:02+00:00",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "id": "f88c9708d4147c1d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T16:50:30.053903+00:00",
+   "grupo": "8dcad784b3505772"
+  },
+  {
+   "titulo": "Crisis ambiental en el río Mapocho: minera Los Bronces registró 13 filtraciones, roturas y derrames en ocho días",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeFFIeTZvYy13aTNHUktscjYtYXo0X2ZJOE1wR1hSNlQwaDMtM2FRYkxnTmwxdFVzYnlLVkpLQjV4WHhzeElUeWQ5d3FLZFRlZ240RWY5SGczdlhkQjV6WHhrTEh3Zk8wRm9YNFNLWXp0ZHBmdkNnYlltblZfSnBHNFRpVUZoakU3REdFcHExak1hNER5c3lDYW81aTQyZHM3eWQ4bm1qaUJIRWEwdEZsTFk4WU5aWXpGU2xtTzk3QmlTRzQ2aVZ5TEVTNlNabUk1S1ZaYjh3OTQ1OEZibURjeHVyNV_SAYYCQVVfeXFMUEkwd0p4ODFnd2d3b0o3QTJNbnhSTUlOa2FGcmhYRjI1MWlxbXd6Q2dtM3MzSWZNdnY2TDZaMEFZZzV4SVdrQW1xeC0tbmdJSmVyb2NOZ3NZYnBTMG96dHhPTTN0cDJWczlCSWhTblRfRDVyX2VNUVdVS1dBUkphaEVEdTNyUXBickIxVkxpcGtGT19TbEVRWlFrT3BEY1hJZEVmVU4xRVR2S280b0o3dm5hdTJjYVFPWU1aekZRQVZZQUxvQl90U2lvZTQtOG5JX3VpanlLVkxLeHNYN2ZvdFVheEI1VG0tZXFEaEVyQ00yaUFNQ2l6Q2NqN1ZXRW9BRkEycDlSQQ?oc=5",
+   "fecha": "2026-12-16T14:15:23+00:00",
+   "medio": "La Cuarta",
+   "id": "de1525676c727e91",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T16:50:30.053903+00:00",
+   "grupo": "de1525676c727e91"
+  },
+  {
+   "titulo": "Gerente general de Los Bronces es sobrino de la ministra de Bienes Nacionales Catalina Parot",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUllyNXhGZ0RRNVhFSTlaczZsc0N5aWlqaGJKQUREMnRZRWJEdE9SMURJRFlfZUdCVmJ6NUEyR2hUdHZ5bUJVeUNJV0NweVJVV0diMGk4ZE9CM0NGaFh4SURzZUhjUm1LRDBlZWNWV0xNUFJka2dmN1dmWWVUTnpJQXdSSWctMmV1dHRBVFA4dnZsaXBocGdBOExQZWRITmZ5bzlVSDZuMDVjbTJhUzl5SDVvU243YnhjSUtuZ3NB?oc=5",
+   "fecha": "2026-12-16T14:15:06+00:00",
+   "medio": "Contrapoder Chile",
+   "id": "d48dbc19b55beaf9",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T16:50:30.053903+00:00",
+   "grupo": "d48dbc19b55beaf9"
+  },
+  {
+   "titulo": "INDH pide explicaciones a SMA por derrames de mina Los Bronces que afectaron a aguas del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOelp0ZGlkOERvZm9hUkwxSm1HVElxSlBpYU05TTRoWmpOaFpYR1B0djdkUXU0dGo4RXNib1NNaHVBOFg5eXdpVkxyZzA2dkVoV094WWt2NmVoRXpybkNLMno3R2tRa21vdlBqbTJ4MEtZYUNVTFVZdE5fOWpQN1BrU2tGb1pBZzVvLURiRXhiUXdHSUozOFprVXBYcE5ROXdPR1BmODdOX3M0a2xsdWQ4MTFCU3FJTDRPYktFTG1uQXotWmprR1l0Ry1KM1ljcXl0aHJRTlgyVEpGM3J0b1FoSTNKbDljZHhZbTVSc0JZYk40czZ5V0lYZTczVHk?oc=5",
+   "fecha": "2026-12-16T13:47:09+00:00",
+   "medio": "BioBioChile",
+   "id": "8dcad784b3505772",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T16:50:30.053903+00:00",
+   "grupo": "8dcad784b3505772"
+  },
+  {
+   "titulo": "Los Bronces: Quién es quién en la crisis por las descargas de Anglo American que contaminaron el río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HXzVqb2dodG1QNFp1WDA5S3dqX0p4dzlMYktHOGl6NGdQdnJHRU94RHdCMGpEN0V1dFRhd1o4MEMtQmNzS2NiM1ZaLTZsdXBFb1BqMUpQZHpQTTJseTd1M2pHM1RDZlZGUUhwZmcyMHBSSW5wVGF5TjBXVVFzM2M?oc=5",
+   "fecha": "2026-12-16T13:27:42+00:00",
+   "medio": "Ex-ante",
+   "id": "299c2fcec5fea1a6",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T16:50:30.053903+00:00",
+   "grupo": "299c2fcec5fea1a6"
+  },
+  {
+   "titulo": "Manganeso en el Mapocho llega a 94 veces el límite de riego tras incidentes en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeUIxYnZIV2lDd1dYVWU2NExzTlA4WldzakZXaDhrODJPS3drUktYbVNGZHY4ZjJ5ZUY2WlhCcmNtNlFreTYtT3Y4MGxKYjB1UFFJSUItdGM5RDNHM1A0ZjhyQ3oyZS1Ia2hMSk5FYUxfWUgwRVhybllvTnV0YlF1bnd6VFdrTnQ5endtSEVTZnZ3cjFDb0FpQm56cFVGRXpTdDcwcDNqR0k?oc=5",
+   "fecha": "2026-12-16T12:40:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "dcde370ef3654d36",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T16:50:30.053903+00:00",
+   "grupo": "dcde370ef3654d36"
+  },
   {
    "titulo": "Los Bronces, bajo presión: la piscina de emergencia llega al 97% y se detectan 13 filtraciones en ocho días",
    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb01VSmhLSkxzOXd3YUc0dU1sTmVEOEZKZTBCRi1aSXowMksxVEFNVEU4WEt5dmhjbzFxdlBCc1MyNTVJZ2VLalFQVXdpeVJMWmt6bklJUzNZbXZYYXluT2FhclBoWUM2ckp4T01VSDhtRGJGRFNXRmlmTzlfZHRFdEQ5ZGt6Vk0takNfNnNScHA4YkQzUXdkTWxEOE43OWpZUzE0UmFOaGRFUVBLSDFRV0NncGJZWGNvN3M4b2h1aFJFcFFIclZqclBTcmdvWWtjNXBKY2pZUQ?oc=5",
@@ -418,6 +530,22 @@
    ],
    "recolectada": "2026-12-15T10:56:19.009035+00:00",
    "grupo": "c99df488d3235b3f"
+  },
+  {
+   "titulo": "Entrevista a Jaime Mañalich, coordinador de Salud de CLAPES UC sobre contaminación del río Mapocho por minera Los Bronces y riesgos para la salud",
+   "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONmczcXhOS3gyVmx1bkNpX1JvUmhKR213OWQ1OFlzQ0l0NUF1bzdoalU2dEUwREFhcFYtc0Y5T1BKRmNwMVVPVXhvTkdNb3FkdHRnV3JvQWVOdTExYWI5Mm9FamZ5MFBEUmJtN1pkNlpuOWFmREgteEFxQU9WZHlIWmp1ajVNUHpGNTlBSFYwV0xNb3dCNXY0eGNKN18tT3pmMjFvQWw2LVVoN2NiQzFvLW1RdEN2OG9NSUZlRGQ4RkJvUmpQdUgyWk4tTXpiaVpwWkNjVm9FdnQwMXByOUV6ZTY3TVo2RUtrZnhmeV9BVmpoSEZnbmNodmJmMVFzT0tZdXdfaW5WVU00QQ?oc=5",
+   "fecha": "2026-12-15T08:00:00+00:00",
+   "medio": "Clapes UC",
+   "id": "c1c9fdc8a97b0faa",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T16:50:30.053903+00:00",
+   "grupo": "c1c9fdc8a97b0faa"
   },
   {
    "titulo": "Anglo American expone ante el Senado antecedentes y medidas adoptadas para abordar la contingencia de Los Bronces",
@@ -2898,6 +3026,22 @@
    ],
    "recolectada": "2026-12-16T09:10:45.261905+00:00",
    "grupo": "fac942aee28e2072"
+  },
+  {
+   "titulo": "SMA dicta medidas urgentes a Anglo American por contingencia en Los Bronces y cita a declarar a representantes de la empresa – Superintendencia Del Medio Ambiente",
+   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYi01RzBmLU1xSFhEZW1VMXlGZDgyT25PWTNidThtdjdXYUNDS0VuVlN0N1pxU2d6eWFZYjZEcV8xZ0tFQl9rcFhOMDRIaEhVTV8wYUxIWmRhOXozeExtbGhaWUxKTk50cjgteVNGaXk5VE5KZVRsSW1Zdl9iRU9NcUpWZDVtRlNtNW42TnpYX21Eb3ZqYW1ZTmN2a3habjdXOXVhZWtIajF4c0ZEWUNJTHhPR1MyTFRMSWMyVlFGMTR4UXI2emg1LUVlNGh0VEI2WnVTMm54dmdPam0tLXlnSGNMVmxNanRHcUx2ZWVGazYtcDA?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "medio": "Superintendencia Del Medio Ambiente",
+   "id": "d048150c7b18462d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T16:50:30.053903+00:00",
+   "grupo": "ddf177209ce925cc"
   },
   {
    "titulo": "Declaración Pública de Anglo American sobre situación en mina Los Bronces",
