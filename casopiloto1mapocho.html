@@ -149,6 +149,20 @@ a { color: #e8a46a; }
 .emb-leyenda i { width: 16px; height: 12px; border-radius: 2px; display: inline-block; border: 1px solid rgba(255,255,255,.25); }
 .emb-h3 { font-size: 1rem; font-weight: 600; margin: 22px 0 4px; }
 .leaflet-container { font-family: var(--font-anthropic-sans); }
+
+.cu-vistas { margin-bottom: 10px; }
+#cu-mapa { height: 520px; border-radius: 8px; background: #1b1714; }
+@media (max-width: 640px) { #cu-mapa { height: 420px; } }
+.cu-ley { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 10px 0 6px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.cu-ley span { display: inline-flex; align-items: center; gap: 6px; }
+.cu-ley i { display: inline-block; width: 22px; height: 4px; border-radius: 2px; }
+.cu-ley i.pt { width: 12px; height: 12px; border-radius: 50%; border: 2px solid #1b1714; }
+.cu-ley i.area { height: 12px; border-radius: 2px; }
+.leaflet-tooltip.cu-lab { background: none; border: 0; box-shadow: none; color: #e8f1f6; font-size: 11px; text-shadow: 0 0 3px #000, 0 0 3px #000; padding: 0; }
+.leaflet-tooltip.cu-lab::before { display: none; }
+.leaflet-tooltip.cu-lab.naranjo { color: #f2b27e; }
+.leaflet-container .cu-pop { font-size: 13px; line-height: 1.4; }
+.cu-pop-t { color: #b4581f; }
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <script src="aviso.js" defer></script>
@@ -200,6 +214,20 @@ a { color: #e8a46a; }
 
   <p class="mp-lead" id="resumen">Desde el 25 de noviembre, la mina Los Bronces vertió líquidos con metales al río San Francisco, que desemboca en el Mapocho. El metal que más preocupa es el manganeso: lo más alto publicado en el Mapocho es <span data-draw="r-mnmax" class="dash-skeleton" data-source="resumen" data-field="mn_max_mapocho" data-row="0"></span> mg/L, y el <span data-draw="r-fult" class="dash-skeleton" data-source="resumen" data-field="fecha_ult" data-row="0"></span> la toma de agua de Aguas Andinas todavía tenía <span data-draw="r-mnult" class="dash-skeleton" data-source="resumen" data-field="mn_ult_captacion" data-row="0"></span> mg/L, <span data-draw="r-veces" class="dash-skeleton" data-source="resumen" data-field="veces_umbral" data-row="0"></span> veces lo que permite volver a usarla. Los gráficos de esta página usan datos oficiales de la Dirección General de Aguas (DGA), del Ministerio de Obras Públicas: su estación Río Mapocho en Los Almendros, en Lo Barnechea, mide el río cada 30 minutos aguas abajo de la mina y los publica en su Sistema Hidrométrico en Línea. Las mediciones de manganeso y las cifras de las descargas no las publica la DGA: vienen de resoluciones de la Superintendencia del Medio Ambiente, de Aguas Andinas y de la propia empresa, según noticias publicadas hasta el 16 de diciembre de 2026, cada una con su enlace.</p>
   <p class="mp-update" id="actualizacion">Datos de la DGA actualizados hasta el <span data-draw="ult" class="dash-skeleton" data-source="kpi" data-field="ultimo_dato" data-row="0"></span>. Noticias revisadas hasta el 16 de diciembre de 2026. Análisis hecho solo con datos públicos, por una persona con apoyo de inteligencia artificial; las fuentes y la metodología están al final de la página. Índice de transparencia del episodio: <span data-draw="ix-top" class="dash-skeleton" data-source="indice_total" data-field="resumen" data-row="0"></span> (<a href="#indice">ver cómo se calcula</a>).</p>
+  <section class="mp-sec" id="mapa-cuenca">
+    <h2>Dónde está la mina y por dónde viaja el agua</h2>
+    <p class="mp-intro">La mina Los Bronces está en la cordillera de Lo Barnechea, en la cabecera del río San Francisco. El San Francisco se junta con el río Molina y desde ahí se llama Mapocho, que baja por Lo Barnechea, cruza Santiago y desemboca en el río Maipo cerca de El Monte. En naranjo, el camino que siguió el agua que salió de la mina: unos 25 km por el San Francisco y unos 95 km por el Mapocho hasta el Maipo, según el trazado del mapa.</p>
+    <div class="mp-card" id="card-mapa-cuenca" data-embeddable>
+      <div class="emb-grupo cu-vistas" role="group" aria-label="Encuadre del mapa">
+        <button class="cu-btn activo" data-vista="cuenca">Toda la cuenca</button>
+        <button class="cu-btn" data-vista="mina">Zona de la mina</button>
+      </div>
+      <div id="cu-mapa" role="img" aria-label="Mapa de la cuenca del río Mapocho desde la mina Los Bronces hasta el río Maipo, con los ríos y esteros afluentes, la faena minera, las zonas aproximadas de descarga y la estación de la DGA"></div>
+      <div class="cu-ley" id="cu-ley"></div>
+      <p class="mp-sub">Las zonas de descarga son aproximadas: ni la empresa ni la SMA han publicado las coordenadas de los puntos de vertido. Se ubicaron según los cauces que nombran las noticias y los reportes citados en esta página. Ríos, esteros y límites de la faena: OpenStreetMap (ODbL), simplificados. Ubicación de la estación: ficha de la Dirección Meteorológica de Chile. Fondo del mapa: CARTO con datos de OpenStreetMap.</p>
+    </div>
+  </section>
+
   <section class="mp-sec" id="estacion">
     <h2>Lo que muestra el río, medido por la DGA</h2>
     <p class="mp-intro">La estación no mide metales, pero sí delata cuándo llegó agua distinta. En los cuatro gráficos, la franja verde es el rango normal del río (explicado en "¿Qué es normal en este río?"), la zona gris es el tiempo en que la estación no midió la calidad del agua, las franjas rojas son momentos en que el agua cambió y las líneas verticales numeradas son hechos clave, explicados bajo el primer gráfico.</p>
@@ -1048,7 +1076,12 @@ dash.draw('ch-mn', function (el) {
       });
       var line = d3.line().defined(function (r) { return isFinite(r[opt.field]); })
         .x(function (r) { return x(r.fecha); }).y(function (r) { return y(r[opt.field]); });
-      svg.append('path').datum(rows).attr('d', line).style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 1.5);
+      var rowsG = [];
+      rows.forEach(function (r, i) {
+        if (i && r.fecha - rows[i - 1].fecha > 2 * 3600e3) { var h = {fecha: new Date((+r.fecha + +rows[i - 1].fecha) / 2)}; h[opt.field] = NaN; rowsG.push(h); }
+        rowsG.push(r);
+      });
+      svg.append('path').datum(rowsG).attr('d', line).style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 1.5);
       var guide = svg.append('line').attr('y1', mg.t).attr('y2', H - mg.b).style('stroke', 'var(--cds-chart-axis)').style('opacity', 0);
       var dot = svg.append('circle').attr('r', 3.5).style('fill', dash.colors[0]).style('opacity', 0);
       var tip = document.createElement('div'); tip.className = 'mp-tip'; tip.hidden = true; el.appendChild(tip);
@@ -1371,6 +1404,87 @@ dash.draw('ch-mn', function (el) {
     dibuja();
     var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(dibuja, 200); });
   }
+})();
+</script>
+<script>
+(function () {
+  if (!window.L || !document.getElementById('cu-mapa')) return;
+  var NAR = '#f08a3c', AZ = '#5fb3e0', MINA = '#d9534f';
+  var map = L.map('cu-mapa', { scrollWheelZoom: false, attributionControl: true, zoomSnap: 0.25 });
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png', {
+    maxZoom: 16, subdomains: 'abcd',
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+  }).addTo(map);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}{r}.png', { maxZoom: 16, subdomains: 'abcd', opacity: 0.55 }).addTo(map);
+  var VISTAS = { cuenca: [[-33.74, -71.08], [-33.11, -70.25]], mina: [[-33.40, -70.48], [-33.11, -70.25]] };
+  map.fitBounds(VISTAS.cuenca);
+  document.querySelectorAll('.cu-vistas button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.cu-vistas button').forEach(function (x) { x.classList.toggle('activo', x === b); });
+      map.flyToBounds(VISTAS[b.dataset.vista], { duration: 0.6 });
+    });
+  });
+
+  var recorrido = { 'Río San Francisco': 1, 'Río Mapocho': 1, 'Estero Dolores': 1 };
+  var etiquetas = {
+    'Río San Francisco': [-33.29, -70.33], 'Río Mapocho': [-33.55, -70.86], 'Río Maipo': [-33.655, -70.62], 'Río Molina': [-33.40, -70.32]
+  };
+  function pop(t, d) { return '<div class="cu-pop"><span class="cu-pop-t">' + t + '</span><br>' + d + '</div>'; }
+
+  fetch('data/los-bronces/rios.geojson', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (gj) {
+    L.geoJSON(gj, {
+      filter: function (f) { return f.properties.tipo === 'mina'; },
+      style: function (f) {
+        var rajo = /Rajo|Planta/.test(f.properties.nombre);
+        return { color: MINA, weight: rajo ? 1 : 1.5, fillColor: MINA, fillOpacity: rajo ? 0.45 : 0.15, dashArray: rajo ? null : '4 3' };
+      },
+      onEachFeature: function (f, l) { l.bindPopup(pop(f.properties.nombre, 'Operación de Anglo American en Lo Barnechea.')); }
+    }).addTo(map);
+    L.geoJSON(gj, {
+      filter: function (f) { return f.properties.tipo === 'cauce'; },
+      style: function (f) {
+        var n = f.properties.nombre, r = recorrido[n];
+        var w = /Mapocho|Maipo/.test(n) ? 3 : (r ? 3 : 1.6);
+        return { color: r ? NAR : AZ, weight: w, opacity: r ? 0.95 : 0.8 };
+      },
+      onEachFeature: function (f, l) {
+        var n = f.properties.nombre;
+        l.bindTooltip(n, { sticky: true });
+        l.bindPopup(pop(n, recorrido[n] ? 'Por aquí bajó el agua que salió de la mina.' : (n === 'Río Maipo' ? 'Recibe al Mapocho cerca de El Monte.' : 'Afluente de la cuenca.')));
+      }
+    }).addTo(map);
+    Object.keys(etiquetas).forEach(function (n) {
+      L.tooltip({ permanent: true, direction: 'center', className: 'cu-lab' + (recorrido[n] ? ' naranjo' : '') })
+        .setLatLng(etiquetas[n]).setContent(n).addTo(map);
+    });
+
+    var puntos = [
+      { ll: [-33.142, -70.287], c: MINA, t: 'Mina Los Bronces', d: 'Rajo y planta de procesos, a unos 3.500 m de altura.' },
+      { ll: [-33.1706, -70.339], c: NAR, t: 'Vertido al estero Dolores, 13 de diciembre (aproximado)', d: 'Según reportes de la empresa, una tubería rota vertió 216 m³ en unas tres horas. El estero desemboca en el San Francisco.' },
+      { ll: [-33.21829, -70.34255], c: AZ, t: 'Embalse San Francisco', d: 'El embalse que medimos con imágenes satelitales más abajo en esta página.' },
+      { ll: [-33.370554, -70.451111], c: '#f4f1ea', t: 'Estación DGA Río Mapocho en Los Almendros', d: 'Mide el río cada 30 minutos. Sus datos son los gráficos de esta página.' }
+    ];
+    L.circle([-33.205, -70.325], { radius: 3200, color: NAR, weight: 1.5, dashArray: '5 4', fillColor: NAR, fillOpacity: 0.12 })
+      .bindPopup(pop('Zona del derrame y de las descargas (aproximada)', 'El 25 de noviembre la solución ácida de la planta de cátodos rebalsó hacia la quebrada La Disputada y llegó al río San Francisco. Desde el 27 de noviembre la mina vertió al mismo río agua de su planta de neutralización. Ni la empresa ni la SMA han publicado las coordenadas de esos puntos, por eso se marca una zona y no un punto.'))
+      .bindTooltip('Zona aproximada del derrame y las descargas', { direction: 'top' }).addTo(map);
+    puntos.forEach(function (p) {
+      L.circleMarker(p.ll, { radius: 7, color: '#1b1714', weight: 2, fillColor: p.c, fillOpacity: 1 })
+        .bindPopup(pop(p.t, p.d)).bindTooltip(p.t, { direction: 'top', offset: [0, -6] }).addTo(map);
+    });
+    L.tooltip({ permanent: true, direction: 'center', className: 'cu-lab' }).setLatLng([-33.445, -70.655]).setContent('Santiago').addTo(map);
+  }).catch(function () {
+    document.getElementById('cu-mapa').insertAdjacentHTML('afterend', '<p class="mp-err">No se pudo cargar el mapa.</p>');
+  });
+
+  var ley = document.getElementById('cu-ley');
+  ley.innerHTML = [
+    '<span><i style="background:' + NAR + '"></i>Recorrido del agua de la mina</span>',
+    '<span><i style="background:' + AZ + '"></i>Otros ríos y esteros</span>',
+    '<span><i class="area" style="background:rgba(217,83,79,.35);border:1px dashed ' + MINA + '"></i>Faena Los Bronces</span>',
+    '<span><i class="pt" style="background:rgba(240,138,60,.25);border:1px dashed ' + NAR + '"></i>Zona aproximada del derrame y las descargas</span>',
+    '<span><i class="pt" style="background:' + NAR + '"></i>Vertido al estero Dolores (13 dic., aproximado)</span>',
+    '<span><i class="pt" style="background:#f4f1ea"></i>Estación DGA</span>'
+  ].join('');
 })();
 </script>
 </body>
