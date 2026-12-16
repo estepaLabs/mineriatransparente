@@ -224,7 +224,7 @@ a { color: #e8a46a; }
       </div>
       <div id="cu-mapa" role="img" aria-label="Mapa de la cuenca del río Mapocho desde la mina Los Bronces hasta el río Maipo, con los ríos y esteros afluentes, la faena minera, las zonas aproximadas de descarga y la estación de la DGA"></div>
       <div class="cu-ley" id="cu-ley"></div>
-      <p class="mp-sub">Las zonas de descarga son aproximadas: ni la empresa ni la SMA han publicado las coordenadas de los puntos de vertido. Se ubicaron según los cauces que nombran las noticias y los reportes citados en esta página. Ríos, esteros y límites de la faena: OpenStreetMap (ODbL), simplificados. Ubicación de la estación: ficha de la Dirección Meteorológica de Chile. Fondo del mapa: CARTO con datos de OpenStreetMap.</p>
+      <p class="mp-sub">Las zonas de descarga son aproximadas: ni la empresa ni la SMA han publicado las coordenadas de los puntos de vertido. Se ubicaron según los cauces que nombran las noticias y los reportes citados en esta página. Ríos, esteros y límites de la faena: OpenStreetMap (ODbL), simplificados. Ubicación de la estación: ficha de la Dirección Meteorológica de Chile. Fondo del mapa: Esri (World Dark Gray Canvas).</p>
     </div>
   </section>
 
@@ -1411,11 +1411,10 @@ dash.draw('ch-mn', function (el) {
   if (!window.L || !document.getElementById('cu-mapa')) return;
   var NAR = '#f08a3c', AZ = '#5fb3e0', MINA = '#d9534f';
   var map = L.map('cu-mapa', { scrollWheelZoom: false, attributionControl: true, zoomSnap: 0.25 });
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png', {
-    maxZoom: 16, subdomains: 'abcd',
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 16, attribution: 'Fondo: Esri, HERE, Garmin, &copy; colaboradores de OpenStreetMap'
   }).addTo(map);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}{r}.png', { maxZoom: 16, subdomains: 'abcd', opacity: 0.55 }).addTo(map);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16, opacity: 0.6 }).addTo(map);
   var VISTAS = { cuenca: [[-33.74, -71.08], [-33.11, -70.25]], mina: [[-33.40, -70.48], [-33.11, -70.25]] };
   map.fitBounds(VISTAS.cuenca);
   document.querySelectorAll('.cu-vistas button').forEach(function (b) {
