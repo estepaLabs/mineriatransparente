@@ -1,8 +1,152 @@
 {
- "actualizado": "2026-12-16T19:53:34.782661+00:00",
- "total": 225,
+ "actualizado": "2026-12-16T22:50:27.839059+00:00",
+ "total": 239,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Anglo American reporta mejora calidad del agua en Río Mapocho tras contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNzBqU0I1TGttZXlKRVVDbzNxOEtTRGxFUEFKS3BKZHhvQnZEY3VkR2pTQ3JzM0NkNHljU2NmR0t6V0pocGxsSTNDOTlucWZJWHVGZWhfV3doRS0taTZQejJRZ0ZOSmJqV2d2Zk1TV2pKNWJ3YTZMejNCQVB4NWFaNDB5LXRKckFkVDF4WUlHQ3FtS0U2cUYtWkxKTDVhMmg1RFpISHlIUkZzc1FI?oc=5",
+   "fecha": "2026-12-16T22:12:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "5849152b04a36c4d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T22:50:27.839059+00:00",
+   "grupo": "5849152b04a36c4d"
+  },
+  {
+   "titulo": "Seremi de Salud confirma el inicio dos sumarios contra minera Los Bronces por contaminación del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZDFocTdlcVhlQVNMdnBkaEZpaVltUEJBVVhjT1pvZ1B4LW9pa0FhcmRwNE1IX09Cc2MyNFpFSW5ScDNZU0E2amlaNld1XzhGUTZ1M1dfNXhKallfRV80VGRJZVNJTF8tMHVVcWJTdmpqMDZlTm9lclBhTTZqNkxBcENLMVpmbmp5VnhkM1JZNDRlLVJfX25KaUFOSVA2TmFUZFpHYjJ4NHFDUmkxUzQ2UlNNVi15QVJWZnNiM2lKM0l2RjFQaEttYTh0cFpZWm1zaThNVlgtVzdSOXPSAe8BQVVfeXFMTjhJZnlIcHJ0YWZaUVZIR0pmenliMF9rNTVITVNod2swV0xrYnM5eGNBaWpWbzllbFNiZkpOd1h2VzVicUlHTklpRlVTOEdONWU2eUMzbTRuVzlhWVZtaEhOelZhcTYySnBDX3RlMjZPQnVTUXdrbTFDZGNkejVOODRNQmwwSldRQ2RjOEVuNTBrb3N6R0RyMU9ESjhfMlpmMEZPeWh6dHVSTVQ3TmVVb05oaUxXSzNhYmZNTU11TGlIUVBtXzZCSWo2X3pWclNUTlhCRGNldkNwWldwdXpGMXpzS0FhNzA0SGlxaHFUc28?oc=5",
+   "fecha": "2026-12-16T22:03:51+00:00",
+   "medio": "ADN Radio",
+   "id": "92215e66857cc975",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T22:50:27.839059+00:00",
+   "grupo": "92215e66857cc975"
+  },
+  {
+   "titulo": "Tras emergencia en Los Bronces: Lo Barnechea detecta una serie de metales sobre la norma en río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRF9ManVfY2tfZWRlSHNxc2pwdi1mNTh3UUxGYURTcTVfTEtGWVdCRFFGN0FGY1F2VS1mZkdWWXZDZGJMcVh5NGZ5ZlB1OEcxd1VHa1ZfUjFybE9KTnp4eHFMLTRUdXYxZjNURUxRUUN1S2pwaFRlcjBMTFJhMC1KeVFsaGhJdXpjb29vMU1jTnBHdFp5QldlM0tMbVhaRmlYeGtYRXZEOHk5akJ3cXktcGZ5SE5mMXNpdmxaQ3hDaXI0alRpa0stU3UyNTdaczFHVmhJaXhVZ1FMRENUTkwzMzZhbzlLTTdNZmxoaWEyblJ0dDJy?oc=5",
+   "fecha": "2026-12-16T21:58:33+00:00",
+   "medio": "El Dínamo",
+   "id": "d02d3c7225fc8b8e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T22:50:27.839059+00:00",
+   "grupo": "9c604a301dd285e8"
+  },
+  {
+   "titulo": "ONG FIMA por contaminación en Los Bronces: “Este caso muestra lo que cuesta una evaluación ambiental incompleta”",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ0RucmM4VG5oV1BBeUZpYWFNZThGS1dlXy1CNWdwUXVGS2pLcVNmcXJyVnBFUDh1SklDbHpQWHQ4OW4tNUkxQWVkZl9LMVVuMmlOUzFFSU04SENsRXdPdGNuZ2pITzc0TVR4bE1fU1RuMno4QUo0ejR5NmF6eU9jdjVfUTcxQzZNdjJHcEZKd29mOWpTMVBsSnVTYm1sNE9TN3EycHZSSGZDY2diOWpCM3NiUkpzajNpTkFPYXU4emFjOWxxZTM0TmdGWTJGMkxGZks3VERQT2xrWktrMVE?oc=5",
+   "fecha": "2026-12-16T21:33:34+00:00",
+   "medio": "Universidad de Chile",
+   "id": "5e7bf0d479f5f4e1",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T22:50:27.839059+00:00",
+   "grupo": "5e7bf0d479f5f4e1"
+  },
+  {
+   "titulo": "Contaminación del río Mapocho: Gobierno adelanta que formularán cargos contra minera Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQTJsZTBBTHlpTGRkTGJiX3dvd2NLaEt5QzhIV3BlYjlGazltVXZBdkgzMGdkajlVdjJERDVsWDRvTkxVYXl2QnBSZU5CWDFQaXJWcHVGRnhMbGxaeDJVNVhJR2VsVWJ5RDFHUDBtYnN4YWM2YzV6NGc1SUYyeExCMkxnOE9VVVJIZ1daMHA2aXRuUzBNVmF4Umw5b0xDUlVPLTJOeUNqck9KbC1kM1MwRkVzbmJZUEFLaEwzOHFBVHVaNEpnU05kTVg5UdIB3wFBVV95cUxNNHBmZlYxMWlZMi10SVF4OGJOaVRUWXJCSjVWbnRFZk5KaXhmRUxtWXR0bE16bm5Fcjg3VWYzZXRwSDBCM0tLbmlBZ2RUMV90SjZMdnU0NXM3MzRqcGtzcjJpc0F6Ni1pSXF0UlR4X0RTamtDRy1hWDV2WVN3eGdYMFNfbExiU3VkcTBRVmFNOEpibzR5MWQwdjRHTE53dWdtaGhOT29zZm9mZU5odGRjcG5ET2RRQkQwMklVQm9IOFNuOEFOWU5vbi1xR2lCS0FGcHhaN3dURjYxSU14TGJ3?oc=5",
+   "fecha": "2026-12-16T21:17:58+00:00",
+   "medio": "ADN Radio",
+   "id": "63f11d377b135111",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T22:50:27.839059+00:00",
+   "grupo": "fff0080e95a9ac5f"
+  },
+  {
+   "titulo": "Delegado Codina dice que hay contaminación en el Mapocho por derrame de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0loM0lpc1JKeTJVQ3MwcmJpdnNPV0pkc1lQcm9xM21FVkdVOWpSUmpCMjA4eTBKMncybTFDUjlkaFVlUVlrb2JDQTc5aC1FSEZFQ2R2a3BYUGhuWHkyb1g2bDB6Nnh4eFFuR1JvMHRrRmtTVndGenI4M2swUjdFYUVLNXlxOEJLMHJLT1Mxbm5NYnpTN1F4MkQ3R2dNbkU?oc=5",
+   "fecha": "2026-12-16T20:44:00+00:00",
+   "medio": "24horas",
+   "id": "93a2a3d8c199c92d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T22:50:27.839059+00:00",
+   "grupo": "93a2a3d8c199c92d"
+  },
+  {
+   "titulo": "Pobladores exigen que Anglo American pague la descontaminación del Mapocho tras descargas de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY0sxUHhwQTducERleUhMdzZDQ0IzWDhJaTAzRWtBN0NJeHVyTUNZYWVlWnZwekUxeHo5bEo1SlgwRlFTMlp1Rjk2WVNDb3VNY0pwYV9OdDdTSXROeXhUc1Yzd3lKT1ViQ0wwRmxDbmt4ZDd5b21QVVJzaXlPc0RSdEp5djFzYVNiai1FSnNjRU9yQ3BXRjJxcXlvSzBjWC1xb09yN2ZOM3NoNkVzOWxaLUlHU3ZsakszYjZsN3MyY1FLUQ?oc=5",
+   "fecha": "2026-12-16T20:08:56+00:00",
+   "medio": "El Siglo",
+   "id": "00b228895842f6d7",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T22:50:27.839059+00:00",
+   "grupo": "00b228895842f6d7"
+  },
+  {
+   "titulo": "Contaminación de mina Los Bronces: Lo Barnechea detecta siete metales sobre los límites permitidos en aguas del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMjJoTzExMXNuYnIxYzlzNjUwSXF1R3lPcjZFSHBVRF9HX3Z2NXhRYmNYNWcxTklkUjhGY0ZnM3NDNVdRbGtHNHRLVHNmdmo0ZU5yZ3l2Z3N1UGFTMFRVeTNLNEYwNTJqWjdqRUxWV25GYmMyRlNvLXpxbDduc05rOHB5c00wNlVsOGthUVpVdlRkWDVEVHlQd0k3alppOFZOa3B5eGRDeURuWVc0UV9jdGhsdWd4QUU0QjRhV0czOXBFTG5hT2QxWU5Md05aQ2ZtRUY1c2RlUmd3R3p5dGtwOTljMUotSHh5aEdXLWVOT24?oc=5",
+   "fecha": "2026-12-16T19:55:30+00:00",
+   "medio": "The Clinic",
+   "id": "452936fae695ef6e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T22:50:27.839059+00:00",
+   "grupo": "9c604a301dd285e8"
+  },
+  {
+   "titulo": "Derrame Los Bronces: estudio en el Mapocho detecta siete metales sobre límite para el riego",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdDg2dHRZeEd0eGRfR1VUYnp2eU53N3h5Uk9TRjZWODJ4ekpLc2wxQnA2ci1oMGp4REhJeUZTZzdwbEstekJPVlpZbUNpOHZsbWlTX1pfU1B1VjFwYnVFVEhEeTNiZzMyZ1EyeXM3TEVtSkhZWWJaZWVROFJLQUpDa2xvREJub0hhS2hzclYxUzY2MXVFWUJuWTdvTWFMY2d1cElqTjdPSm1xLVc3M1NUWVFNUVnSAboBQVVfeXFMT241SmkxQmJjTDh0VjRsYkphcTBERlZxY2VIY1FveUExX1pLOXZQUG5pSkhyWUtHU3lnbFUxYWRmV3pQS2RZdnNXUzRaYkRpTXpqV1JtY1FVdEltU21KTG0zSXRwWmtoOVJxbThnOTBfTzNTX2RCcUJhNUtmREVMU2poTy03ZmYwSEIwYnJtZjY5LXBWRVZpVll0aGVTRlRHZWJZWjlrcWduUTAwZTh6OUJzMGJkeFo0Zzdn?oc=5",
+   "fecha": "2026-12-16T19:53:00+00:00",
+   "medio": "24horas",
+   "id": "9c604a301dd285e8",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T22:50:27.839059+00:00",
+   "grupo": "9c604a301dd285e8"
+  },
   {
    "titulo": "Gobierno confirma cargos contra Anglo American por emergencia en Los Bronces que afectó al río Mapocho",
    "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQQkJhV0RPN1pWVUFVTkhWVXhmMWoxbXFSVjMtdHZoN1RQc0ltZmFZd2xRbDAwdVpIaDlyS3hlaFlHRlJ4SG5rLXZvMS00WU5GTGFjSWxqRjJWUG43MWl6QWRoc0cyc1NqeVhmQnpvWE81ZGtXSEtiaGl0OWNhRkpxVmFpZ1dzSGNsZTZ5aUNhX3o5clVtd0tISmZmU3J6UVMtRFh2eWFSdVdRcERpSnVwWkdweUxuZzFDYlktZnJ6VFpxQVZKdnh5LTBseVFBRklaR00xdlYwTFRUekdiYm96SG9FRFU0QllSM1g4VW9fSEh1ZjlCTVlSUHpIdUpEUzk2M3JTZnk5TWJNTTdLTU5MRGdqMA?oc=5",
@@ -18,6 +162,22 @@
    ],
    "recolectada": "2026-12-16T19:53:34.782661+00:00",
    "grupo": "fff0080e95a9ac5f"
+  },
+  {
+   "titulo": "“Nuestro río Mapocho está contaminado y eso es un delito”: Fabry por vertimientos de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNW53WDJoazBsLXE0WUI5bGxWNXY5UWtha0IwdkllNTJ0Mm1KSjZvYlNzNksxdmZCSlNwN0NXNVJQX011THo2bzFlSXNMeEstdElRWEtEcnJMbzV5T284TGs0WWhqTFRpNDBGdGtFRzZkZVV4RTgxYmF2ZGdyWXF1TzN0blh0NFNiVTl4M19NX0QxeUZIVjc0SndEMWNXeWIwUEllYzNFSjB4VVJOQmdtZV9KUkxzT2tjSFNjTUd1SUkzTTI4cjZwNEVIMlB3VTlBOGRjQ1N6NmMyRXhfUlHSAeYBQVVfeXFMTnBVSGthUF9fV1p2VjV2N3ptcW1GMFpEdUt3OENVNEdCdGZDaDdQbEIwTHFRM3JLaDhaVnZEcVRaajh1ellsNHc2ZFduRzVPN0d3c2k5d0tFMHkxdkE5R2laYVd2U2k1NG4weW9GV2YtWUhxTzVBdHBhcmd5dnJ5VTVTQnhqSUVSQl9jQW9xMWhaT3RETHhYM3cwd1FMdnB1X0xaYmNmLVhaOEczZFRnYlJpdlY4ci1WbklfZHJWdFY0emh5OUppeXFzN2dPWGtfQkthdndQOUY1My0tZkZva1VnUzNDanc?oc=5",
+   "fecha": "2026-12-16T18:18:46+00:00",
+   "medio": "Infinita",
+   "id": "44a825cf13c08e61",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T22:50:27.839059+00:00",
+   "grupo": "44a825cf13c08e61"
   },
   {
    "titulo": "Delegación RM asegura que agua potable es apta para consumo tras descargas de Los Bronces en río Mapocho",
@@ -98,6 +258,22 @@
    ],
    "recolectada": "2026-12-16T19:53:34.782661+00:00",
    "grupo": "fff0080e95a9ac5f"
+  },
+  {
+   "titulo": "Caso Los Bronces: Aguas Andinas confirma que “ni un metro cúbico de estas plantas salió para el consumo en la red”",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWFZMNExPcWota0lYMnRURjJmMDJZOFNqVHhXc0tXbVNvMmVMQzRZOHFoOVFlV2tlb3d5dklyNm05c2t3dzVIdFRxSFlxX0VrNUhTMzlMakstTDhoeXFjenBtQVUzeGF2cF9VNnQ4V2J0aEhjeWhVdWd6MWNGVU9CRGEtU3NCV1prM1ZOMF9KQmxzSXlHOHZBRXBSUGxvRUpGdVdR?oc=5",
+   "fecha": "2026-12-16T16:31:17+00:00",
+   "medio": "El Dínamo",
+   "id": "782bec345bdf7b8b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T22:50:27.839059+00:00",
+   "grupo": "782bec345bdf7b8b"
   },
   {
    "titulo": "SMA confirma cese de descargas de Los Bronces al río San Francisco y mantiene medidas urgentes y transitorias",
@@ -1396,6 +1572,22 @@
    "grupo": "e9f4e880f987dd7b"
   },
   {
+   "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYnpKS0pyS1FBV1JKTXJ2bTVhZ2dDU2ZfRThwMkM0YlRPa1p0SmNOTVN2bjhPUDRZanBxNG1FMGNpVHo2YkpTV3kwTUozc2h5X0lIb29nTmlLT1g2aUVGNGVSSmhBd2ZjQzkwWHg2MExITFh0UDQ4UFpUUmRxT2tJSWFPaEZHcnduc0dGUXdmSGlZVG9xX1Z4emZJVWMtNDhWSlRkc1d0YVN4VGxIQ2JvTU9yMWE?oc=5",
+   "fecha": "2026-12-13T14:08:37+00:00",
+   "medio": "El Conquistador FM",
+   "id": "224a316119143060",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T22:50:27.839059+00:00",
+   "grupo": "1b8a6a706866de1a"
+  },
+  {
    "titulo": "Los Bronces tenía sus estanques sobrepasados y sin espacio para emergencias: lo que detectó Sernageomin tras derrame",
    "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSnI3Sk9Md1NVZFZFMzRPdzk2bGlsUmpjai1SeHVYb2hOUjFpYS1kdWhCYjRtTFhRcERFRXVfNWZvUC15N2xjaGFzRkdjc0MwZG1CR1YtT05LeUlGTnBpeV9TbmxWQXJ1LWduS3FxUlB3SlBvRnp2SWtPSmZWbnh2WFZyOFozSEdZSGRIZm5JTHRBQXc5MmxPcHZ0NDFHZERaYjNFbHdNWGhFd0c0cHR6QWFvMnZGV1R3NmV3T2ZRNVFaUmhWa3NtSGc3OHJvSUYwd3h2TV9HRVM2azZmc29FTQ?oc=5",
    "fecha": "2026-12-13T13:00:00+00:00",
@@ -1506,6 +1698,22 @@
    ],
    "recolectada": "2026-12-14T23:47:19.965389+00:00",
    "grupo": "4f403a2df31d671a"
+  },
+  {
+   "titulo": "Anglo American conforma grupo asesor externo y presenta plan reforzado para abordar contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYldzbWFEallTckMwaFJDLVJmbzNiQWtvTDFwQnQtM0FBQTdEVTA3bUlIbE1tZUtxYmJPSF8wMUU5TUtNME8xVGFPcWMtbThBWVA0a2J6c2JUZS1pbkktNWRPbmRTLUNpU3U4OHpReGxRMmpmRWZtUFJlY19GTGJCNmRMZnI1MXlNRXZmQkRGb2hLUzJ4RWswSHk5a2ZMenJ5NGdiT1ViU0tDc2VkeUJ2OUFNcERwMHZYRXRfaHhYcTNGVWlnZERwdTExU1lDQzJBVGc?oc=5",
+   "fecha": "2026-12-13T02:42:36+00:00",
+   "medio": "Portal Innova",
+   "id": "046c7f8063b22e6a",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T22:50:27.839059+00:00",
+   "grupo": "e9f4e880f987dd7b"
   },
   {
    "titulo": "Contaminación del río Mapocho: Anglo American anuncia nuevas medidas por derrame de Los Bronces en medio críticas transversales",
@@ -3473,6 +3681,22 @@
     "Estero Chacabuco (Til Til)"
    ],
    "recolectada": "2026-12-14T23:47:19.965389+00:00",
+   "grupo": "bb5b00c50368bf54"
+  },
+  {
+   "titulo": "Comunidad Huertos Familiares conocen Depósito de Relaves Ovejería de Codelco Andina",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDhCY3VXQ0k0amRFZjdpT2trV0Y3NXZVaC0zQ1RwQjFiWGZQRVdIMmJRMFR5ejdYR0xMci0xTzY4WmpZR3JIVDhjVWR1UEZISE9hWVVUVjd3dnB0bkRFWHZ4d3Mwdmsxbm1JWnUxRDFkUElydDVYX1RxdlRtUTFHbDdUVnFnbFExNWVoaTVNZlhZLUZxbEtTNFhTR2dTTDVXYnlYYVN3?oc=5",
+   "fecha": "2023-07-04T07:00:00+00:00",
+   "medio": "Minería Chilena",
+   "id": "be98a45e1ece18bd",
+   "tipo": "prensa",
+   "faenas": [
+    "ovejeria"
+   ],
+   "subcuencas": [
+    "Estero Chacabuco (Til Til)"
+   ],
+   "recolectada": "2026-12-16T22:50:27.839059+00:00",
    "grupo": "bb5b00c50368bf54"
   },
   {
