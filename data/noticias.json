@@ -1,8 +1,24 @@
 {
- "actualizado": "2026-12-16T09:10:45.261905+00:00",
- "total": 205,
+ "actualizado": "2026-12-16T10:50:24.826420+00:00",
+ "total": 209,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Los Bronces, bajo presión: la piscina de emergencia llega al 97% y se detectan 13 filtraciones en ocho días",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb01VSmhLSkxzOXd3YUc0dU1sTmVEOEZKZTBCRi1aSXowMksxVEFNVEU4WEt5dmhjbzFxdlBCc1MyNTVJZ2VLalFQVXdpeVJMWmt6bklJUzNZbXZYYXluT2FhclBoWUM2ckp4T01VSDhtRGJGRFNXRmlmTzlfZHRFdEQ5ZGt6Vk0takNfNnNScHA4YkQzUXdkTWxEOE43OWpZUzE0UmFOaGRFUVBLSDFRV0NncGJZWGNvN3M4b2h1aFJFcFFIclZqclBTcmdvWWtjNXBKY2pZUQ?oc=5",
+   "fecha": "2026-12-16T10:14:36+00:00",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "id": "0fccdc7c06aca3a0",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T10:50:24.826420+00:00",
+   "grupo": "6082451c73211cd8"
+  },
   {
    "titulo": "Los bronces al límite: piscina de emergencia al 97%, un estanque roto y 13 filtraciones en ocho días",
    "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQRXhfWjdKYk5vUWxnc1ZVakJjNFF4dnFWUVJJZkg5N3BoQ1VxRklwRlp2b0hZQmMwLTlCcXdhaVpnMTMzMW85bHAzcmtYemRjRFBMVEJYUjN4cDU1YVAtS2hlWnphSzF5QjNaR0hadkh0VWJtdW5UTTdWZzJlLVY5NnU1TFlWZVo3TUF2ajN5OExYQWRLLVZlV09ySFhKWG0xOUJCSDFIQ21ZSi15SE54cDc2Qk52bU1GaFdrRHBRSXNFSmNyN25NaC1jS1hJNDNoNGJWelFiRlFfTXhuYlhCQnB6QVlhWUN4ajlpUm5Hay1IZ3l2ei1qV282aXJwbmdqTG13ZXFlNms4Tm05UkNFOHV3?oc=5",
@@ -49,7 +65,23 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-16T09:10:45.261905+00:00",
-   "grupo": "c68c5816fca7e9c0"
+   "grupo": "d53f3828e1aff7e0"
+  },
+  {
+   "titulo": "Caso mina «Los Bronces»: llamado apunta a extremar cuidados en los hogares y especialmente con lactantes si hay dudas sobre el agua – La Razón",
+   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPV2tPWWxpMmtTdEM4U1NaUG9NRjgwS09VOXdSdV8yd1c5NV9JNGpMdU5Cc2ZKdWh2cVVxSU5KemZUUXM1N2pzTVVuSS1KcWNSYmdTdjNiV1gtMkVGUGltXy1MbHpMMjE4cUJtSDRMUXNTWU02T3hiRVNUY1hFYWt6YzdKSVZvY1R6NTExQmVPbzhUX2VnNU5VdGR0ZmhvSmllNGl0R204VUtrajV6eElWMndKOUhDNm4wWHE2QkNsbDZrSXFVM2UzYWRvUUVZWWt6dFVfcDFtcmdSem1FN3V0MkEzOFlMbXJpVU9EelpsQkFCSFhYcUE?oc=5",
+   "fecha": "2026-12-16T02:26:05+00:00",
+   "medio": "La Razon.cl",
+   "id": "d53f3828e1aff7e0",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T10:50:24.826420+00:00",
+   "grupo": "d53f3828e1aff7e0"
   },
   {
    "titulo": "En plena crisis por el Mapocho: Anglo American busca en LinkedIn especialista hídrico para Los Bronces",
@@ -114,6 +146,22 @@
    ],
    "recolectada": "2026-12-16T09:10:45.261905+00:00",
    "grupo": "ca1face8beca9976"
+  },
+  {
+   "titulo": "SNA rebate al GORE y asegura que descargas de Los Bronces al Mapocho no afectan riego \"por el momento\"",
+   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQZ092WGZQLTNnN1pLenhqQ2dQalp1MVkyS0hmSWYyUGsydlpOWE9Fam9kX3c1bkZXLTZ6X0dZbDZGdVVUVjE0Rl9Wc2pHZ2c4RHRxZkh0VGhNaGlOelNJbjlKdGNoZmRuZER3dW5vXzZER19QbWJFZi13Nmx5RFp4YjBOc2llV3RXSVgteThuWTA3VGhWTy1HSmJJNTBlU05feTNCWHI5ZHBtRUpNd3puOXFHMnRXWVlFbEJfbTFZTk9YUTBEN0ZrYVh5cEcwSllEeVZyblFLNWhNaVlSbWFxNkY4S1hKUWJyWERRUlVCaHVacjVuVF9SQXpBeEg0TVNFUmphekRxQWVtZUpqYmlYZQ?oc=5",
+   "fecha": "2026-12-15T22:56:32+00:00",
+   "medio": "BioBioChile",
+   "id": "dda29b4deb92d2d3",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T10:50:24.826420+00:00",
+   "grupo": "dda29b4deb92d2d3"
   },
   {
    "titulo": "Anglo American busca especialista en Los Bronces tras alerta por vertimiento en Estero San Francisco",
@@ -306,6 +354,22 @@
    ],
    "recolectada": "2026-12-15T19:28:08.515690+00:00",
    "grupo": "fc5ea02600ceb1fb"
+  },
+  {
+   "titulo": "A días de constatar el cese de vertimientos: SMA detecta nueva descarga de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX21qZXFmdThPLWRTSVM3X19LSG5YVXA2MjBPZktmUWlKSUNiX0Y2a0U0UWF0ci1hYkdpQi1QWkFtaEV6ZHphbWc0Sm1JUWtKVzdFQlZCRzhTejZ3MldXNEJXMDhzRzFOa2FjM3RxYnhEM0ZkeThpZmhMNU5GdktTYnY1Umsxd3lORjljbnQyNHE2YmRBbGUzcXloT0NxU2RURDhBX3dnc1VSaHZlRWt3Q1JvbVI5TGZmYWtsV3l30gHSAUFVX3lxTFBnVzRyLWJ5MHJzblVxMDYwMFJ2QlU0QlFWbWhwaFppR0htdV9IdGZyVHozUnAtalNYeXVRWkdocXlQUjNfMGJZRExfVFVmNmgzU2RHbXNldnV3b0Q5OXU4UXB1NGtla3VMRzBLaDB2Q2w3aFVRRFFtUHRINlFWbDNmQ3NUWlNnRkltQ0dvWklFOXc5VFl6ek9mUTdZY3hJU3RuSlNpcHhwVmVYckZ3bjFqTlFqWGo4anZ1RUlzb1hPMU5nbmtaY0N3ZXVfaHJRNVo5UQ?oc=5",
+   "fecha": "2026-12-15T12:22:21+00:00",
+   "medio": "ADN Radio",
+   "id": "99bb63fb76223f5a",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T10:50:24.826420+00:00",
+   "grupo": "99bb63fb76223f5a"
   },
   {
    "titulo": "Los Bronces: PDG impulsará comisión investigadora por descargas al Río Mapocho y Greenpeace presenta denuncia ante la SMA",
