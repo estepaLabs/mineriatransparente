@@ -1,0 +1,58 @@
+/* Aviso de sitio experimental. Se muestra una vez por sesión del navegador. */
+(function () {
+  var CLAVE = 'mt-aviso-experimental';
+  try { if (sessionStorage.getItem(CLAVE)) return; } catch (e) {}
+
+  function mostrar() {
+    var css = document.createElement('style');
+    css.textContent =
+      '.mt-av-fondo{position:fixed;inset:0;background:rgba(10,8,6,.72);display:flex;align-items:center;justify-content:center;padding:16px;z-index:9999}' +
+      '.mt-av{max-width:460px;width:100%;background:#1f1a16;color:#efe6dc;border:1px solid rgba(200,118,58,.6);border-radius:12px;padding:22px 22px 18px;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 12px 40px rgba(0,0,0,.5)}' +
+      '.mt-av-et{display:inline-block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#e0a172;border:1px solid rgba(224,161,114,.6);border-radius:999px;padding:2px 10px;margin-bottom:10px}' +
+      '.mt-av h2{font-size:1.15rem;font-weight:600;margin:0 0 10px}' +
+      '.mt-av p{margin:0 0 10px;color:#d8ccc0}' +
+      '.mt-av a{color:#e0a172}' +
+      '.mt-av button{margin-top:6px;background:#c8763a;color:#1a1410;border:0;border-radius:8px;padding:9px 18px;font:inherit;font-weight:600;cursor:pointer}' +
+      '.mt-av button:focus-visible{outline:2px solid #efe6dc;outline-offset:2px}';
+    document.head.appendChild(css);
+
+    var fondo = document.createElement('div');
+    fondo.className = 'mt-av-fondo';
+    fondo.innerHTML =
+      '<div class="mt-av" role="dialog" aria-modal="true" aria-labelledby="mt-av-tit" aria-describedby="mt-av-txt">' +
+      '<span class="mt-av-et">Experimental</span>' +
+      '<h2 id="mt-av-tit">Este sitio está en etapa experimental</h2>' +
+      '<div id="mt-av-txt">' +
+      '<p>Minería Transparente está en construcción. Reunimos y explicamos información pública sobre la minería; la revisa una persona con apoyo de inteligencia artificial, y puede tener errores u omisiones.</p>' +
+      '<p>No reemplaza a las fuentes oficiales ni las indicaciones de la autoridad. El caso piloto y el índice de transparencia son pruebas: sus reglas pueden cambiar.</p>' +
+      '<p>Si ves un error, escríbenos a <a href="mailto:estepalabs@gmail.com">estepalabs@gmail.com</a>.</p>' +
+      '</div>' +
+      '<button type="button">Entendido</button>' +
+      '</div>';
+    document.body.appendChild(fondo);
+
+    var previo = document.activeElement;
+    var boton = fondo.querySelector('button');
+    var overflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+
+    function cerrar() {
+      try { sessionStorage.setItem(CLAVE, '1'); } catch (e) {}
+      document.removeEventListener('keydown', tecla);
+      fondo.remove();
+      document.body.style.overflow = overflow;
+      if (previo && previo.focus) previo.focus();
+    }
+    function tecla(ev) {
+      if (ev.key === 'Escape') cerrar();
+      if (ev.key === 'Tab') { ev.preventDefault(); boton.focus(); }
+    }
+    boton.addEventListener('click', cerrar);
+    fondo.addEventListener('click', function (ev) { if (ev.target === fondo) cerrar(); });
+    document.addEventListener('keydown', tecla);
+    boton.focus();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mostrar);
+  else mostrar();
+})();
