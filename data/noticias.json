@@ -1,8 +1,104 @@
 {
- "actualizado": "2026-12-16T16:50:30.053903+00:00",
- "total": 218,
+ "actualizado": "2026-12-16T19:53:34.782661+00:00",
+ "total": 225,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Gobierno confirma cargos contra Anglo American por emergencia en Los Bronces que afectó al río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQQkJhV0RPN1pWVUFVTkhWVXhmMWoxbXFSVjMtdHZoN1RQc0ltZmFZd2xRbDAwdVpIaDlyS3hlaFlHRlJ4SG5rLXZvMS00WU5GTGFjSWxqRjJWUG43MWl6QWRoc0cyc1NqeVhmQnpvWE81ZGtXSEtiaGl0OWNhRkpxVmFpZ1dzSGNsZTZ5aUNhX3o5clVtd0tISmZmU3J6UVMtRFh2eWFSdVdRcERpSnVwWkdweUxuZzFDYlktZnJ6VFpxQVZKdnh5LTBseVFBRklaR00xdlYwTFRUekdiYm96SG9FRFU0QllSM1g4VW9fSEh1ZjlCTVlSUHpIdUpEUzk2M3JTZnk5TWJNTTdLTU5MRGdqMA?oc=5",
+   "fecha": "2026-12-16T19:25:54+00:00",
+   "medio": "BioBioChile",
+   "id": "141b349d7ee3ac04",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T19:53:34.782661+00:00",
+   "grupo": "fff0080e95a9ac5f"
+  },
+  {
+   "titulo": "Delegación RM asegura que agua potable es apta para consumo tras descargas de Los Bronces en río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZGRSQW5FSGlXQTVENk11TjVTaGJfbVRNR0ZLY0YtajZSVjFlNlBmLW80NmktbkFfcVQxeU5USHdZQ1pBSWNFeGM2UXpjQWNUVERILWJPMzB3d3o1MVNjOTE3d2VTbXE5dWtJUGRBRi0zdk9KandBZHZ0NjMtRXJ2eGJUamc2SDlzcU1KTFM2Vkg1SlJiQXJwVjFySHlJZU45Z0QydTBRcFc4dlpXMzNvZGMwamlmWDNubEdhLW9sOGtBOC1wT1h1V29oSmV0WEJaeG1jTzQtaHR3S0E?oc=5",
+   "fecha": "2026-12-16T18:03:24+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "d59c4d3c1ce4cb18",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T19:53:34.782661+00:00",
+   "grupo": "d59c4d3c1ce4cb18"
+  },
+  {
+   "titulo": "Manganeso en el río Mapocho: advierten riesgos neurológicos en menores tras emergencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOUHhlQUZWTUlNVWhJVHZ0Y2dtNDI1Z1FBajNzck9sdmtsR203dlRPaFVPZm5pdWVLSFFHYWxqdmZFVmRkUEs5d2I5VW5aTWxPSE5wN0xGcVN4SUd1YXQxYWprMWxYTE9tQnpBZF8tZFYxT0E3MU9aSHp1OGw3UkZSX1pveUxneDRTY3pfa3lDSWJqZjdCWGtsd18zRWlwbnZUMTRfTklmSl80V3pGcDEyVGtVTFRlamo2QjRtd0RzN0c1WlI0U1BRLTl1Y2RqRk5lMTlCMjVpX3ZYUlBuNzF0ckJwckFvM0FXaHV0eXhQM0l3OUpRZFFuZXJvaHBuYUFKd2RxNmFBU0FPb2dZN0g0Zw?oc=5",
+   "fecha": "2026-12-16T17:47:43+00:00",
+   "medio": "BioBioChile",
+   "id": "082d354646eeff6d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T19:53:34.782661+00:00",
+   "grupo": "082d354646eeff6d"
+  },
+  {
+   "titulo": "Filtraciones en Los Bronces: piscina de emergencia al 97%",
+   "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13Zm12LTEyRWtWbFFBVXQ1eUVZckFTNjNSc3BTZmttaXhOV3BVcHVaQzBhOVhMVVRfY0hKR0Z2NFB5N0otN196WVBXdEVrc3RFbWZaNGNzTXlvbDZvcEI3TzY2eFNoemF4VU1SNjZwZHNGX3Y5VkVN?oc=5",
+   "fecha": "2026-12-16T17:35:39+00:00",
+   "medio": "Portal Innova",
+   "id": "74193ef7b5308ee0",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T19:53:34.782661+00:00",
+   "grupo": "6082451c73211cd8"
+  },
+  {
+   "titulo": "Alerta en el Mapocho: experta advierte los efectos del manganeso tras descargas de mina Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNamNqb3JCbl96djRoR0VHNzNJTU44Y0ZyYzRkS2RUdU9WOFpWaExMNjkwN3RTRnBfNkhFdTJrS1lBb1Y2R0dHRTA3UWFDVTFqa1ZLLWVVU1NmanVaZExDRWU1RWZMSWFSazB4Wnc1RHlxVXVmdFZVN2hBbncwTExibWFQQ0JyU01qWXdyQ0lub1pYc2xRNTVIS054Z1lnb29oQ3dZd2lHczZVdFYzT2RPOUJEcTJjYnUwMXRVQjAwOENUdWwySU5leDZHSkloZ1dkRGhxcXAxc9IB-AFBVV95cUxQZUFuWlgzLVVMTXhfeGZVZHFQeVVLZGkwWWhlaDVvNkZGU29WYzdtdWxCSUVvRXozS0dPT0Q3QXp1Ums2OXVqSGRyQ0tiY3NoQXd6YlJyQ2Y4cGhNelhxTThpZUJJUkFXdHlnb3dOZ2szUl9VaFdhcjd6Wm93MmRGTXU0V1hGRVF0N0RhdTFzREotbjQzaDFJRnJKb2d5aE5hQ1plMVFDcWVKcmlQa016Y20wSjlNRm5qT0FCdUJLUWZReFRRa2xkWXRMWmwycEl1enZOcGM1Sng0NkFlc1FONWtDaVBCZ2tKbXNFQXFYa1FIMXR5eVVJRA?oc=5",
+   "fecha": "2026-12-16T16:47:25+00:00",
+   "medio": "La Tercera",
+   "id": "12008f5affd85f39",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T19:53:34.782661+00:00",
+   "grupo": "12008f5affd85f39"
+  },
+  {
+   "titulo": "Gobierno confirma que formularán cargos contra Los Bronces por contaminacion del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTVlQeXpFbHg2RWxmdldIOUstN1ZXY2NSeXFUR0Yxb1BGMmhEUWQ5NE1sdC1kaktPR0NVa0tBbWc1MTVmc0hmMlJ4RGpxNkZDMjkxY01XMjZWbUJBR1AxVzBkNkFPem9FVEoteGtpbGEwRV94emdUcGNFQTF2RENYWUNCUVlxRFMzOGE0OFZheDF1Z2pTem55WHg3RXgweFJ6Z3F2aUdNTW1UWEtpZFlEd1pmRnVmckR6VzlYS29yVmJRYkhx?oc=5",
+   "fecha": "2026-12-16T16:45:00+00:00",
+   "medio": "Teletrece",
+   "id": "fff0080e95a9ac5f",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T19:53:34.782661+00:00",
+   "grupo": "fff0080e95a9ac5f"
+  },
   {
    "titulo": "SMA confirma cese de descargas de Los Bronces al río San Francisco y mantiene medidas urgentes y transitorias",
    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVUszajRTRFZ6czhvdzdZTDRFTjNsOFdLLVJ5S3kyNVNJUWdjajZ4ekpQSDF4eUhDZ0UzNU9FNk9jYWluRE04dm5KNDdaOFJvWHBCSjg1SDgtRWl3b3g1WVdDejdTN0N6TUJJUk8wcEpHbGJobkxiQS1zVk44Z2VvUGlzV2Rvd3NJdm10T3VlSEJNdUNDS3liUlZWbU4yZWNZb0xSOFN4Rl9odmJiQWM3cmRkb0Jqc2FCbE9qREtaanI4V2lBZkJMRWVlbFd4a1lfbjhUU1VraUZJSDgt?oc=5",
@@ -114,6 +210,22 @@
    ],
    "recolectada": "2026-12-16T16:50:30.053903+00:00",
    "grupo": "dcde370ef3654d36"
+  },
+  {
+   "titulo": "Los Bronces: Contraloría pide antecedentes sobre fiscalización y Fiscalía inicia investigación penal",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUUJaXzM0THZxalI4R3RxQklaSzdUYXVTa0xKYmtYTG44NzJQWnU2SEJweFFteUcySEV0VHlnWnpqampwYTFMakhlVGNrLXVrU0pGTWVHNXd4MzNaLUVQMzAxV2VIdG0yYXQxcTlxQml6bl9fQ0Voblh4ejlNUWQwWmlDdlNjbHloRVNrV1NkcXpqdW9ZT2hQUkVkWll4amM5VkM0eU8wUDdPanFpT3hvTEhselkyRDlLUGZvTzFlUFQwVEliSTA4elRId25QemtvajhR?oc=5",
+   "fecha": "2026-12-16T11:57:20+00:00",
+   "medio": "Revista Nueva Minería",
+   "id": "965eeb0bc9e19d1a",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-16T19:53:34.782661+00:00",
+   "grupo": "c42a82139abe4cd8"
   },
   {
    "titulo": "Los Bronces, bajo presión: la piscina de emergencia llega al 97% y se detectan 13 filtraciones en ocho días",
