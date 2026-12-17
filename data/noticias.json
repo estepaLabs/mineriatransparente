@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-17T20:38:45.094464+00:00",
- "total": 278,
+ "actualizado": "2026-12-17T21:38:41.710042+00:00",
+ "total": 279,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -146,6 +146,22 @@
    ],
    "recolectada": "2026-12-17T17:38:44.917711+00:00",
    "grupo": "c5c34d021ce74ca4"
+  },
+  {
+   "titulo": "Los Bronces: los 3 cargos de la SMA contra Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02ZFdMbXdPYVJGM21hSk5iZUlUc1dYbV9faUc1enFSLXRmOHVzbGJMYVNDdXpwa0VIM0F4ODJsbUZPS2VVSjdDVTh4WEd6eWFLazBNSHVOTVZkS01BVHRzUndGYWpON0tWdzZJUzJHb3Jubm82cmNuZkRzSUk?oc=5",
+   "fecha": "2026-12-17T17:00:00+00:00",
+   "medio": "Ex-ante",
+   "id": "dd53c505ba7d3a5b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T21:38:41.710042+00:00",
+   "grupo": "dd53c505ba7d3a5b"
   },
   {
    "titulo": "Anglo American: daño ambiental e indicios de delitos en Los Bronces",
