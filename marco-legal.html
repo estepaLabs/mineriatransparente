@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marco legal y política editorial | Minería Transparente</title>
+<meta name="description" content="Con qué base legal funciona Minería Transparente, cómo se eligen y presentan los datos, qué mide el índice de transparencia y cómo pedir una corrección.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><polygon points='16,3 29,27 3,27' fill='%23c8763a'/></svg>">
+<style>
+  :root {
+    --fondo: #14110f;
+    --fondo2: #1f1a16;
+    --cobre: #c8763a;
+    --cobre-claro: #e8a46a;
+    --texto: #ece6df;
+    --suave: #a39a90;
+    --linea: rgba(255, 255, 255, .10);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  a { color: var(--cobre-claro); }
+  main { max-width: 760px; margin: 0 auto; padding: 2rem 16px 1rem; }
+  .volver { display: inline-block; font-size: .9rem; text-decoration: none; margin-bottom: 1.2rem; }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: clamp(1.9rem, 5vw, 2.6rem);
+    line-height: 1.15;
+    margin-bottom: .8rem;
+  }
+  .intro { color: #d8ccc0; font-size: 1.08rem; margin-bottom: .6rem; }
+  .fecha { color: var(--suave); font-size: .85rem; margin-bottom: 1.2rem; }
+  nav.indice {
+    background: var(--fondo2);
+    border: 1px solid var(--linea);
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    margin-bottom: .6rem;
+  }
+  nav.indice p { color: var(--suave); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: .4rem; }
+  nav.indice ol { margin-left: 1.2rem; columns: 2; column-gap: 2rem; }
+  nav.indice li { margin-bottom: .25rem; break-inside: avoid; }
+  nav.indice a { text-decoration: none; }
+  nav.indice a:hover { text-decoration: underline; }
+  section { padding: 1.6rem 0; border-bottom: 1px solid var(--linea); scroll-margin-top: 1rem; }
+  section:last-of-type { border-bottom: 0; }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 1.45rem;
+    margin-bottom: .7rem;
+  }
+  h2 .num { color: var(--cobre); margin-right: .4rem; }
+  section p { color: #d8ccc0; margin-bottom: .8rem; }
+  section ul { list-style: none; margin: 0 0 .8rem; }
+  section li { position: relative; padding-left: 1.2rem; margin-bottom: .6rem; color: #d8ccc0; }
+  section li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: .62em;
+    width: 7px; height: 7px;
+    background: var(--cobre);
+    transform: rotate(45deg);
+  }
+  .nota {
+    background: var(--fondo2);
+    border-left: 3px solid var(--cobre);
+    border-radius: 0 8px 8px 0;
+    padding: .8rem 1rem;
+    color: #d8ccc0;
+    margin: .4rem 0 .8rem;
+  }
+  footer {
+    text-align: center;
+    padding: 1.5rem 1rem 2rem;
+    font-size: .8rem;
+    color: var(--suave);
+    line-height: 1.6;
+    border-top: 1px solid var(--linea);
+    margin-top: 1rem;
+  }
+  footer a { color: var(--cobre-claro); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    nav.indice ol { columns: 1; }
+  }
+</style>
+<script src="aviso.js" defer></script>
+<script src="estado.js" defer></script>
+</head>
+<body>
+
+<main>
+  <a class="volver" href="index.html">&larr; Minería Transparente</a>
+
+  <h1>Marco legal y política editorial</h1>
+  <p class="intro">Esta página explica con qué base funciona el sitio, cómo se eligen y presentan los datos, qué mide el índice de transparencia y qué hacer si encuentras un error.</p>
+  <p class="fecha">Última actualización: 17 de diciembre de 2026.</p>
+
+  <nav class="indice" aria-label="Contenido de la página">
+    <p>Contenido</p>
+    <ol>
+      <li><a href="#base">Qué hacemos y con qué base</a></li>
+      <li><a href="#noticias">Noticias y propiedad intelectual</a></li>
+      <li><a href="#editorial">Política editorial y neutralidad</a></li>
+      <li><a href="#indice">El índice de transparencia</a></li>
+      <li><a href="#datos-personales">Datos personales</a></li>
+      <li><a href="#correcciones">Correcciones y derecho a réplica</a></li>
+      <li><a href="#quien">Quién hace este sitio</a></li>
+      <li><a href="#responsabilidad">Limitación de responsabilidad</a></li>
+    </ol>
+  </nav>
+
+  <section id="base">
+    <h2><span class="num">1.</span>Qué hacemos y con qué base</h2>
+    <ul>
+      <li>Minería Transparente reúne información que ya es pública: datos de organismos del Estado, documentos oficiales, estudios publicados y noticias de prensa. La ordena en un directorio y, cuando ocurre un suceso relevante, la usa para armar un caso.</li>
+      <li>En Chile, la información de los órganos del Estado es pública por regla general, según el artículo 8 de la Constitución y la Ley 20.285 sobre Acceso a la Información Pública.</li>
+      <li>Solo usamos información disponible públicamente. No usamos documentos filtrados ni información obtenida por medios que no sean públicos.</li>
+      <li>Cada dato indica su fuente, con enlace cuando existe. Los valores no se modifican. Si un dato se transforma, por ejemplo al convertir unidades o calcular cuántas veces supera un límite, se explica en la metodología del caso.</li>
+    </ul>
+  </section>
+
+  <section id="noticias">
+    <h2><span class="num">2.</span>Noticias y propiedad intelectual</h2>
+    <ul>
+      <li>Un recolector automático busca cada hora noticias publicadas en Google News y Bing News. De cada nota se guarda solo el título, el medio, la fecha y el enlace a la nota original. No se copia el texto, las fotos ni los videos, que pertenecen a sus autores.</li>
+      <li>Los titulares se muestran tal como los publicó cada medio. Son citas de terceros, no afirmaciones de este sitio, y mostrarlos no significa que el sitio los respalde.</li>
+      <li>Si eres responsable de un medio y prefieres que tus notas no aparezcan, escríbenos y las retiramos.</li>
+      <li>Las fuentes del directorio mantienen sus propios términos de uso. Antes de reutilizar sus datos, revisa las condiciones de cada una.</li>
+    </ul>
+  </section>
+
+  <section id="editorial">
+    <h2><span class="num">3.</span>Política editorial y neutralidad</h2>
+    <p>El sitio no toma posición a favor ni en contra de la minería, de una empresa, de una autoridad ni de una organización. Su único propósito es que la información pública sea fácil de encontrar y de entender. Para eso seguimos estas reglas:</p>
+    <ul>
+      <li>Atribuir siempre. Cada hecho se atribuye a quien lo informó: "según la SMA", "según la empresa", "según Aguas Andinas".</li>
+      <li>Separar los datos de su interpretación. Las mediciones se muestran tal como las publica su fuente. Cualquier lectura de esos datos se presenta como tal y se distingue del dato.</li>
+      <li>Escribir sin adjetivos calificativos ni llamados a la acción. El sitio no promueve campañas, denuncias, movilizaciones ni candidaturas.</li>
+      <li>Incluir a todos los actores. Cada caso recoge lo informado por la empresa, las autoridades y otros actores, cuando esa información está disponible.</li>
+      <li>No pronunciarse sobre responsabilidades. Determinar si alguien incumplió una norma o causó un daño corresponde a las autoridades y a los tribunales, no a este sitio.</li>
+    </ul>
+  </section>
+
+  <section id="indice">
+    <h2><span class="num">4.</span>El índice de transparencia</h2>
+    <p>Para cada caso calculamos un índice de transparencia.</p>
+    <ul>
+      <li>Qué mide: cuánta información sobre el suceso es pública, completa, oportuna y verificable, venga de quien venga.</li>
+      <li>Qué no mide: no evalúa la conducta, la culpa ni el cumplimiento normativo de ninguna empresa, autoridad u organización. Tampoco mide la gravedad del suceso ni es una sanción o una calificación de riesgo.</li>
+      <li>Cómo se calcula: la metodología, los criterios y los pesos se publican en cada caso. Se aplican las mismas reglas a todos los casos y a todos los actores.</li>
+      <li>Es una versión piloto. Las reglas pueden ajustarse con la experiencia, y cualquier cambio se informa en el caso.</li>
+    </ul>
+  </section>
+
+  <section id="datos-personales">
+    <h2><span class="num">5.</span>Datos personales</h2>
+    <ul>
+      <li>No publicamos datos personales de personas naturales. Nombramos a autoridades y representantes de empresas u organizaciones solo en el ejercicio de su cargo y según lo informado por fuentes públicas.</li>
+      <li>El sitio no usa cookies de seguimiento, publicidad ni herramientas de analítica, y no tiene formularios. El aviso de entrada guarda en tu navegador solo una marca temporal de que ya lo leíste, que se borra al cerrarlo.</li>
+      <li>El sitio está alojado en GitHub Pages. Algunos mapas y librerías se cargan desde servicios externos (Esri, Cloudflare y jsDelivr). Estos servicios pueden registrar datos técnicos de tu visita, como la dirección IP, según sus propias políticas de privacidad.</li>
+      <li>Si nos escribes, usamos tu correo solo para responderte.</li>
+      <li>Si crees que el sitio publica un dato personal tuyo, puedes pedir que se revise, corrija o elimine escribiendo al correo de contacto.</li>
+    </ul>
+  </section>
+
+  <section id="correcciones">
+    <h2><span class="num">6.</span>Correcciones y derecho a réplica</h2>
+    <ul>
+      <li>Cualquier persona, empresa, organización o autoridad puede pedir una corrección o enviar su versión de los hechos a <a href="mailto:estepalabs@gmail.com">estepalabs@gmail.com</a>. Revisamos cada solicitud y respondemos a la brevedad.</li>
+      <li>Si un dato está equivocado, lo corregimos e indicamos qué cambió y en qué fecha.</li>
+      <li>Si una empresa, autoridad u organización mencionada en un caso envía su versión, la publicamos en ese caso, siempre que se refiera a los hechos del caso.</li>
+      <li>El código y los datos del sitio están en un <a href="https://github.com/estepaLabs/mineriatransparente" rel="noopener">repositorio público</a>, donde queda registrado cada cambio con su fecha.</li>
+    </ul>
+  </section>
+
+  <section id="quien">
+    <h2><span class="num">7.</span>Quién hace este sitio</h2>
+    <ul>
+      <li>Minería Transparente es un proyecto personal de una persona natural residente en Chile, titular del dominio mineriatransparente.cl.</li>
+      <li>No tiene financiamiento externo ni publicidad. No recibe aportes de empresas, partidos políticos, organizaciones ni autoridades. Si eso cambia, se informará en esta página.</li>
+      <li>Es un sitio independiente, sin relación con Chile Transparente ni con otras organizaciones.</li>
+      <li>El trabajo lo hace una persona con apoyo de herramientas de inteligencia artificial, y cada publicación es revisada por esa persona.</li>
+    </ul>
+  </section>
+
+  <section id="responsabilidad">
+    <h2><span class="num">8.</span>Limitación de responsabilidad</h2>
+    <ul>
+      <li>La información del sitio es referencial y puede contener errores u omisiones. Muchos datos vienen de terceros; por ejemplo, la DGA advierte que sus datos en línea son preliminares hasta que los valida.</li>
+      <li>El sitio no reemplaza a las fuentes oficiales, las indicaciones de la autoridad ni una asesoría profesional, sea legal, sanitaria o técnica.</li>
+      <li>Las decisiones que se tomen a partir de esta información son responsabilidad de quien las toma.</li>
+      <li>El sitio enlaza a páginas de terceros cuyo contenido no controla. Cada enlace lleva a la fuente original para que puedas verificarla.</li>
+    </ul>
+    <p class="nota">¿Encontraste un error o falta una fuente? Escríbenos a <a href="mailto:estepalabs@gmail.com">estepalabs@gmail.com</a>.</p>
+  </section>
+</main>
+
+<footer>
+  Sitio de carácter solo informativo.<br>
+  Sitio independiente, sin relación con Chile Transparente ni con otras organizaciones.<br>
+  &copy; <span id="anio">2026</span> mineriatransparente.cl<br>
+  <a href="beta.html">Directorio</a> · <a href="casopiloto1mapocho.html">Caso Los Bronces</a> · <a href="noticias.html">Noticias</a> · <a href="marco-legal.html">Marco legal y política editorial</a><br>
+  <span class="contacto" style="font-size:.8em;opacity:.8">Contacto: <a href="mailto:estepalabs@gmail.com">estepalabs@gmail.com</a></span>
+</footer>
+
+<script>
+  document.getElementById("anio").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
