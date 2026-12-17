@@ -1,8 +1,56 @@
 {
- "actualizado": "2026-12-17T08:21:07.690372+00:00",
- "total": 244,
+ "actualizado": "2026-12-17T10:50:32.729315+00:00",
+ "total": 248,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Gobierno anticipa cargos contra Anglo American: la SMA da a conocer hoy los resultados de su investigación por Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTG1ab0RDVmlQVkEzc3Vmekx0QlItNjVpYVpueGJ4LUw0R19KRUpsTkZfb1lVSEp3QzdUaHhrbUxBQktPaHhzcDNVVFpVVXJKbVJ3UHZfRkM4YmhaZnVsMUVtVTJkZEFva0l5RXJEZE1BbGYyWVpkOUFfWks3SkgwdkhIOVZCVXp5dElyMElsLWNIR3hkMDZLa3ZpTlAtZmpPUkt3T25sT2Rac1ROanVqcXh5czZqRVg0N2ZKV0FSbzBjdw?oc=5",
+   "fecha": "2026-12-17T09:00:00+00:00",
+   "medio": "Interferencia |",
+   "id": "9607d293328b77b8",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T10:50:32.729315+00:00",
+   "grupo": "fff0080e95a9ac5f"
+  },
+  {
+   "titulo": "Mundaca alerta por contaminación asociada a derrame de Los Bronces y exige tomar muestras en río Maipo",
+   "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOa0NBWWZDZ0ZMcHBKZFZlUndYOExHMHhUR2tIV1UwM2FDaEJVMUlHNmRJSURYaW1MenBVU2xrRTh0c1cwS0xJWHZvZkFlWmUtRjBralJ6UGNKQl9xckRXMnphNG9tR0RmbGFUOVdqLTBQbHdZc1U5OXlERTBKdlhkaGhIcTJLeGNvYnVGckdZcy1Yb2ZSVktwTVpkc3hvVDV1RXg1QWozUmMtd05WY2F2OTItT0hWN0RwR0gtajZPZEZhMTJVNVc5cWxtWGMxYm5yVjFULWpKYkJwWE5oS3VuR09ScDlJeFNmbmUteGpXdXNrVFZKVmpVbjkzWnAzc3JzYUtfLWZCLTF2QzZScDlZNEpkbw?oc=5",
+   "fecha": "2026-12-17T08:45:33+00:00",
+   "medio": "BioBioChile",
+   "id": "86b4eadd7b73ea76",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T10:50:32.729315+00:00",
+   "grupo": "86b4eadd7b73ea76"
+  },
+  {
+   "titulo": "Delegado Codina no descarta suspensión de faenas de la minera Los Bronces por contaminación del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdjRGMTFBLTBkcDNMSGRvbjVwVzloaG5BY01NWF9XaXc5UmE4VFJXcW45M0V4XzBVRWVucUdKcWgtSHhIWVZVMERXSDNjVVpHMnoxWFZqREVadnVSLUNiMHNqODV2aHRTTVp0V2oyWUhhd05JMEhsc0ZIdmdBMkxOWXNkU1FlaVhGNnlWR3k3cjRxTFlIVGNSc3ItSWNEeU84WkRWX3RESDhmZzdqZEE?oc=5",
+   "fecha": "2026-12-17T01:56:00+00:00",
+   "medio": "Puranoticia.cl",
+   "id": "3559ac59fe31f69b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T10:50:32.729315+00:00",
+   "grupo": "a7adf47bf1244aac"
+  },
   {
    "titulo": "Codina no descarta suspensión de faenas de Los Bronces por contaminación del Mapocho",
    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaXVGMWNDc2dMRkcyX0k2RnY0R3ZUZUNOaWFPTy01U0FtNE1TY0huU3lhcHN4eGFXdVdtLWxPcXFXY0xlRmxFZkFfLVNlWEMtMHQ4T2YteDhMemZBd19jTGIwLU8zdG5DMUdBSzV4M09KOW41NGZqVnd2Ymt5SnhEMGc3WUJnM2NQanIza1JNbTNYd1V5SG41XzJIQ2FpZEtieXY0WUNVUHFER0JaQzhaekNyc2pXcmo1UUR3bFhzTnl2NDlDWkNIcE5QTEFnaUk?oc=5",
@@ -449,7 +497,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-16T16:50:30.053903+00:00",
-   "grupo": "dcde370ef3654d36"
+   "grupo": "14c36c212c2c4913"
   },
   {
    "titulo": "Los Bronces: Contraloría pide antecedentes sobre fiscalización y Fiscalía inicia investigación penal",
@@ -658,6 +706,22 @@
    ],
    "recolectada": "2026-12-15T22:50:30.070071+00:00",
    "grupo": "f54db2326043ca7a"
+  },
+  {
+   "titulo": "Tras descarga de Los Bronces: estudio advierte que nivel de manganeso en el río Mapocho alcanzó 94 veces el límite para riego",
+   "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaWU1UW1rSHYyb2o5LVl2emJYZU8zelIwWUFJZUZHeUVqS1dfRTVZVGJnSzVIMmczMklBdllDbUFQQ3FMZVcyZHNlY2lJUERFazBKYkRwalJjaWVLUG52OEdpVjBVVzZrdHhDakJvbGIzbW9ObEVlb2RXYVBrSWZFemd0TXU0eFJUTHk0VFQwdFh6NWxST2NZU2stay13QU5JUVdxUmZ6TjdiVlcxOXVoak1FOG9QeFBkcFpLNl9kaDVLZ081M0ZNdWU0d01mRmpLVXlIbVNadXAxMjBMVE9NVXVrSnRobktocDgtNW56V3VQS3d1R09HMlhqZU5RQzQ?oc=5",
+   "fecha": "2026-12-15T20:52:34+00:00",
+   "medio": "Chilevisión",
+   "id": "14c36c212c2c4913",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T10:50:32.729315+00:00",
+   "grupo": "14c36c212c2c4913"
   },
   {
    "titulo": "«¿Debiese existir una minera en la precordillera?»: duro análisis de alcaldesa de Las Condes tras desastre en Los Bronces que contaminó el río Mapocho",
