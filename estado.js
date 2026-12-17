@@ -1,0 +1,65 @@
+/* Franja de estado: cuándo se actualizó el sitio y cada cuánto se actualiza cada fuente. */
+(function () {
+  var MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+
+  function fechaChile(iso) {
+    var d = new Date(iso);
+    if (isNaN(d)) return null;
+    try {
+      return d.toLocaleString('es-CL', {
+        timeZone: 'America/Santiago', day: 'numeric', month: 'short', year: 'numeric',
+        hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+      }).replace(',', ' a las');
+    } catch (e) { return d.toISOString().slice(0, 16).replace('T', ' '); }
+  }
+
+  /* Las fechas de la DGA ya vienen en hora local: "2026-12-16 08:44:00". */
+  function fechaDGA(txt) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})/.exec(txt || '');
+    if (!m) return null;
+    return (+m[3]) + ' ' + MESES[+m[2] - 1] + ' ' + m[1] + ' a las ' + m[4] + ':' + m[5];
+  }
+
+  function mostrar() {
+    var css = document.createElement('style');
+    css.textContent =
+      '.mt-estado{background:#1f1a16;color:#d8ccc0;border-bottom:1px solid rgba(200,118,58,.35);font:13px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;padding:7px 16px;text-align:center}' +
+      '.mt-estado>span{display:inline-block;margin:0 6px}' +
+      '.mt-estado .mt-et{margin:0;color:#e8a46a}' +
+      '.mt-estado .mt-sep{color:#6f655c;margin:0}' +
+      '@media (max-width:640px){.mt-estado{text-align:left}.mt-estado>span{display:block;margin:0}.mt-estado .mt-sep{display:none}}';
+    document.head.appendChild(css);
+
+    var barra = document.createElement('div');
+    barra.className = 'mt-estado';
+    barra.setAttribute('role', 'note');
+    barra.setAttribute('aria-label', 'Estado de actualización del sitio');
+    barra.innerHTML =
+      '<span><span class="mt-et">Sitio actualizado:</span> <span id="mt-est-sitio" style="margin:0">cargando...</span></span>' +
+      '<span class="mt-sep">·</span>' +
+      '<span><span class="mt-et">Noticias:</span> se buscan automáticamente cada hora</span>' +
+      '<span class="mt-sep">·</span>' +
+      '<span><span class="mt-et">Datos de la DGA:</span> se actualizan a mano una vez al día, en la mañana<span id="mt-est-dga" style="margin:0"></span></span>';
+    document.body.insertBefore(barra, document.body.firstChild);
+
+    fetch('data/noticias.json', { cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        var f = d && d.actualizado ? fechaChile(d.actualizado) : null;
+        document.getElementById('mt-est-sitio').textContent = f || 'sin información';
+      })
+      .catch(function () { document.getElementById('mt-est-sitio').textContent = 'sin información'; });
+
+    fetch('data/los-bronces/mapocho.csv', { cache: 'no-store' })
+      .then(function (r) { return r.text(); })
+      .then(function (t) {
+        var filas = t.trim().split('\n');
+        var f = fechaDGA((filas[filas.length - 1] || '').split(',')[0]);
+        if (f) document.getElementById('mt-est-dga').textContent = ' (último dato: ' + f + ')';
+      })
+      .catch(function () {});
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mostrar);
+  else mostrar();
+})();
