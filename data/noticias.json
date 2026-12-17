@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-17T01:23:38.443084+00:00",
- "total": 242,
+ "actualizado": "2026-12-17T08:21:07.690372+00:00",
+ "total": 244,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -385,6 +385,22 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-16T16:50:30.053903+00:00",
+   "grupo": "d48dbc19b55beaf9"
+  },
+  {
+   "titulo": "Gerente general de Los Bronces es sobrino de la ministra de Bienes Nacionales Catalina Parot",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUllyNXhGZ0RRNVhFSTlaczZsc0N5aWlqaGJKQUREMnRZRWJEdE9SMURJRFlfZUdCVmJ6NUEyR2hUdHZ5bUJVeUNJV0NweVJVV0diMGk4ZE9CM0NGaFh4SURzZUhjUm1LRDBlZWNWV0xNUFJka2dmN1dmWWVUTnpJQXdSSWctMmV1dHRBVFA4dnZsaXBocGdBOExQZWRITmZ5bzlVSDZuMDVjbTJhUzl5SDVvU243YnhjSUtuZ3NB?oc=5",
+   "fecha": "2026-12-16T14:15:06+00:00",
+   "medio": "ContrapoderChile.cl",
+   "id": "bd924a323b7fdbd5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T08:21:07.690372+00:00",
    "grupo": "d48dbc19b55beaf9"
   },
   {
@@ -1714,6 +1730,22 @@
    ],
    "recolectada": "2026-12-14T23:47:19.965389+00:00",
    "grupo": "e57746593096ce6f"
+  },
+  {
+   "titulo": "SMA citó a Anglo American para que entregue antecedentes de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHpiRnJNcFRkcld4OFRHYzJxVEtMODVsTzg0azFvTmQ0bjM0d0JKbDF1QjRxVDNSb19DeU92U3JmOEJSeUVsQk1za3hpYm54cl9sNUhEdGpVTk9kdm9laXRBNV9oQlowM21lWXhJazZqUHZySVMxMGctNkZ0eHVHLXRKblpKZUgxbUh4SWJQNWJMOTFkM05WUVQ2bDJ4elc3SnRsbHZTVDBXNW41TmNN?oc=5",
+   "fecha": "2026-12-13T03:38:48+00:00",
+   "medio": "Diario El Heraldo · Linares Chile",
+   "id": "2d4e7b801ae7159d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T08:21:07.690372+00:00",
+   "grupo": "79cef9ae660ffc1e"
   },
   {
    "titulo": "Anglo American anunció plan reforzado y grupo asesor para abordar contingencia en Los Bronces",
