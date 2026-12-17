@@ -1,8 +1,24 @@
 {
- "actualizado": "2026-12-17T14:38:54.149947+00:00",
- "total": 250,
+ "actualizado": "2026-12-17T15:38:59.348822+00:00",
+ "total": 253,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Anglo American enfrenta hoy los cargos de la SMA por las descargas de Los Bronces al Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa241TU1tMDVxTEZrR3k3QzltZWhpY05xb05Lbm5hajJUejEtNGg2Wm52M1ZVRGZjQWdlWWRrUnlURlJIVDhoSHJYUjhJUGp5Rk05Wmloa01UcEp5cmRQSE1BdElBeVo4RHdpZzZsVWhtNVJtbXhxcGtwcmdWazVkMDBJaDdDMnZod2lLTEJ5WHBnZFF3bnU0NmZEYl9Xa0d6aENDNzNocWRieGhGaFY3VVhuR0lxdDV5bGJQUHFkbXhXdw?oc=5",
+   "fecha": "2026-12-17T14:48:56+00:00",
+   "medio": "Canal ViaX",
+   "id": "77db67409ab30190",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T15:38:59.348822+00:00",
+   "grupo": "77db67409ab30190"
+  },
   {
    "titulo": "Alcalde Alessandri pide revisar permiso ambiental de Los Bronces y pone foco en el riego con agua del Mapocho",
    "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcTJIOXBuVzdmc2NoMEVFZGQxZTlnM0h6d0lvbDlKdHI5WElfWEhxRjFPSDJTX0RDRExjQTUyd19GWmMydjRaX1RsaFFoVV9fZWxLMlpJLWtvZFBDbTY0dHUwSXZQYllJNXNWTEdad0RsOXg1Z0kxSTJOMEoyQlo0eGNvX1cxMk9wU3FrNDlsaklnOVBadzRpQ01KbDdDMXZnQk1Bb2tXdk5zUUpFd3BFdTM2d3ZZYTZPSXpzS2ZjLWNHWnc5Q2wwZWVzM0NxMVFJSTkxQUtTeVBhYk1MaVRWN2pMN0RJLWRM0gGKAkFVX3lxTE5sMWFZTGlnbERqakdzemlXNy1SdEJPTjZwZngxZjgyUUZxWWFHaEtSTUd4YUM2Q3FEVERxbE1iWlB3Nk9QZDE2cU5FVHNITWtQZmdJUGlUd1ZMcTA1WDd4dXBBb185THpVeUFnY1RXM0F1Z2V4Y29wRGVQa3U3TGhBZjE5Y1JvXy1QWng1TG1xWXV4WGlBZGVqNTVlYjM3Tk1RdW5nbG5lVFdXTkJZcE9MVUpxOVM4ZV9Wb3RnbEQyb0t0SzRvWTNmZkpYdjh4cUU2Y3hfdmtHZEEzTmtTOWVBNUR0aUhhNHkxNHJteFJpRjN0TGlfbFhMcVZRYUNFSGpBWGxlckVxSVBn?oc=5",
@@ -49,6 +65,22 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-17T10:50:32.729315+00:00",
+   "grupo": "86b4eadd7b73ea76"
+  },
+  {
+   "titulo": "Mundaca alerta por contaminación asociada a derrame de Los Bronces y exige tomar muestras en río Maipo",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTTFzODg3dkh3cVBkWWk4aHNmcTdDVG9OUWMzRmVDYi1Ba00xWVA1Z3VqR3NrQ0F5dVRWZWRCU25mRkhYTHZ4TEhBdHctSnVMNUJEWmFRelpITGZEeWlNVFl5RWw5Z0U0NkRQZE03aHhhdlVKLUNwU0ZxWVNkUlVEWC1JcVZ6YUNXa0Z2UmNZRUsyY2haM3FFY3R4RWl4Q0haS2Q5dmpFcmFzWF9WUzJWWG1PM3Vrd0c2enZVV1dGZTNSQ3NPSzJ2TVhqbEplaE1tY29yX3gwWldJUTcxTFE?oc=5",
+   "fecha": "2026-12-17T08:45:33+00:00",
+   "medio": "Atacama Noticias",
+   "id": "fd2d2af103de57d8",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T15:38:59.348822+00:00",
    "grupo": "86b4eadd7b73ea76"
   },
   {
@@ -1042,6 +1074,22 @@
    ],
    "recolectada": "2026-12-15T16:48:48.042533+00:00",
    "grupo": "c99df488d3235b3f"
+  },
+  {
+   "titulo": "\"A puertas cerradas\": El desconocido acuerdo entre Anglo American y Codelco para aumentar la explotación en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN1djcTJZbF9MbHYtSlpUTU9ISnMxSjNncDcyNGxzUzVZT0RWbE9oVzgtWWNianp1WVprNDRZUlFJSm8xLVVmelBURFhqdGJDWk5hLTdaNGRDeTQ5Q3dTaEdUd19UUWFReDdPdjBDdFNOeU54b0l3TjJKMVEtMXR1Q3BWQkgzVjhDajd0ZWxYR2dBdTdxTjY4MWJyNHFHdS1vWEJqa0pUbDVfR0RlR0J5ZVR4R21YdVJWRnE4T1d0N2lfS1MzX2pTc0JpX2lXX3ZSaDQ0bk1rdVp2OXhsWUE?oc=5",
+   "fecha": "2026-12-15T01:03:48+00:00",
+   "medio": "ContrapoderChile.cl",
+   "id": "ec582d45f7dcca10",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T15:38:59.348822+00:00",
+   "grupo": "626b0bb2820f88f5"
   },
   {
    "titulo": "“El río Mapocho no es el desagüe de Anglo American”: PDG impulsa comisión investigadora por contaminación en Los Bronces",
