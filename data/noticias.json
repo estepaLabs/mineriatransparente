@@ -1,8 +1,120 @@
 {
- "actualizado": "2026-12-17T15:45:29.310568+00:00",
- "total": 253,
+ "actualizado": "2026-12-17T16:38:37.010702+00:00",
+ "total": 261,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Caso Los Bronces: SMA formula cargos contra Anglo American y deriva antecedentes al Ministerio Público",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRThhdXRjWGhDX2ZDel9qektTRkNpc1dQYTh2WUZFdF9uV2MxLUNKSnBka3ZCeFpzNUl4UTRZMUdwVlpUMWxKcTFURzI4eDdIVmxLaGlGVU1KYnBqcnk2SGxGN3YwVVFnYngxSWd6WWpqZXlrNlJFV3F4RmRSN0doaXFuYm5aempyTWZEWW9icG5rYjhScW9qU2gyNGJpRTFJQkdKVGxWV2QzNXBWeVl1c1hPZDV1QlA5ZVQ4bUFPcVE4UzhGaWx2WXYtQVBfT1JWQTZKQXRXV2FwNGhWb09HU1RiQQ?oc=5",
+   "fecha": "2026-12-17T16:28:16+00:00",
+   "medio": "Radio Pauta 100.5",
+   "id": "509bf23a922ce423",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T16:38:37.010702+00:00",
+   "grupo": "509bf23a922ce423"
+  },
+  {
+   "titulo": "SMA formula cargos a Anglo American Los Bronces por descargas al estero San Francisco que habrían causado daño ambiental y por el reporte tardío e incompleto de la contingencia",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVnN0RzlyOUY3T1FYU1VLZF8zdnk4VlJDMGRxOTN4aDkxQ2lPb2VBZ0VLbmRJY19jVkRrYU1QLTRpMGNKZUp2TGd1V2tqdmZXYzdhalVaQ19aQ0ZPSlNIdzd3SHJYRlp3U2tfSDdIT1RnMTZRQjJoTVdOTUVsbHpndWxUUTRmTDB3WGxVLXNaUHZaai1DaTF6Z2ZBY3NrUVFEVlhrRXYzbXVfS0VFT2VjczU3WHQ2cWFoNkc0SmNYaFZlMUpuSmZqaUwwTXZWVWJEamU1dDZDSGNLemFyQU5RX0NKbFpiWkxjNnNtcTE1STBOdFNlS0o3cExTcTZJWFVOZTVjQmRYeWRxa253MzMxdGV5c1liWXRjWVYtcWxGNXVhaG00N0RLLU5IUm4teDVpcFpSNklZSXA?oc=5",
+   "fecha": "2026-12-17T16:22:16+00:00",
+   "medio": "Superintendencia Del Medio Ambiente",
+   "id": "cf07fb00f677aa1f",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T16:38:37.010702+00:00",
+   "grupo": "cf07fb00f677aa1f"
+  },
+  {
+   "titulo": "SMA formula cargos “gravísimos” contra Anglo American por contaminación en Mapocho: Los Bronces arriesga clausura",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRzVFOHlRbkRZQUNkRU55ZkxEMFozMjJQZnZQc2VNWmtDTHZnVVdaV0VaQXFVZVNudnBMWDdpanpRVmdzSVFMWllNYUlYNDhNWm9PbmxjUkIwb0xaenVXa3RQNzhOMFg3QUdGaHlJOFlWdzJpLUxIREZwU3ZzT3FnbEpoeVVwSG5LVXM3UXMxR0RLNS1BQ1VZbHhrN3dLRWc1TTdNY2FLSm5BVjlFajhPYV9DVW1fS0FOeTdNUFZldmF4Z2R4clJGOGpvLVZ1MWtROS1VUEJ6aS1PWU5kQVJZ?oc=5",
+   "fecha": "2026-12-17T16:19:00+00:00",
+   "medio": "El Periodista",
+   "id": "b80a0319f26eefb4",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T16:38:37.010702+00:00",
+   "grupo": "6dbfbef7c5d293f6"
+  },
+  {
+   "titulo": "Superintendencia formula cargos graves y gravísimos a Los Bronces por contaminación del río Mapocho: arriesga cierre o multa de hasta $14 mil millones",
+   "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOelA4ZExHMUZ2OEZTdUhRWGRpVFZmZGV2VWJIcklfeTBPUWxfMWpaVE5KYl9CbmVVdEhtdXVjem5PUjRtZEhhaXBiWXlCeWxhRW93RlBnQjh0MWUtQ1NpVDA5bUI1TTlIS1p5blJXaGgzcHJEQzJGd3JIVFhsN0NKU1BCSS1yZHVJcG9SQ3Ywc3FKQmo2Vko5aXlQd09hVkp5WnMtbkZlXzhNVE9nZ3Y3WEJTMW9KUlNZMld2MDgyZXk4NmwzR2ZaUXR1SExkZVE0SmtNVVE5c1RLNjFCV1NXRkRTXy1xMXVpQWM0eUVGTkdxSW9LR2U4VXd0R3BBLURXN0V5b3lCbm4tVXFrLXBwd3pZSF9NN2pS?oc=5",
+   "fecha": "2026-12-17T16:07:50+00:00",
+   "medio": "La Tercera",
+   "id": "09573f51e89d2cce",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T16:38:37.010702+00:00",
+   "grupo": "6dbfbef7c5d293f6"
+  },
+  {
+   "titulo": "Contaminación del río Mapocho: alertan por riesgos para hortalizas tras episodios en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ3JDeGI2dTFfa3Vwd2hXWF9EV2praE1XVnR3Nm05LXdfQ1VULUdrX2l3NjBEYTBGcHZxdHFjOHBmVnFxc2ZHak9PakY5ZTJnNzV4UnYycDVpanVSZjk4V1dseDBFcWJpUFp6bTRSV2NjSlBSUDlsQmRzR0p6QXRJek1wV2t3UnktWGZWZ2VOMTJxdVFqejQzUTZPOVJmTjVUMHZDbEtBd3ZBTGpTcF9sSnVTWXRkcng4TnB5bTR4YnVfTmpZZGxZ?oc=5",
+   "fecha": "2026-12-17T15:56:00+00:00",
+   "medio": "El Desconcierto",
+   "id": "15b50e99436c898b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T16:38:37.010702+00:00",
+   "grupo": "15b50e99436c898b"
+  },
+  {
+   "titulo": "SMA formula cargos gravísimos contra Anglo American por contaminación del Mapocho, y minera arriesga millonarias multas y hasta la clausura de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTBZejYwZE9HMDFqUW9aZ2VmLWxMN3FTeWZJNFRwZ3FOMHpNbDNqOVVIdGtWRXBUUTBlZU0wWkYzSzU3bVQtV09uQkFIdnVOQ2VfQTdVZlpRNlZYRGlWN1FmenkzMV9vQ1daVlV4S05ld3BxWGJZeF9DYmpVa1JWSWdQTS1WcXBYd1lGcUJTU0VuX3FoaVY2d0oxYkJfUG1zZFZzWGlYcHdFdndWUVM3dVdNSjZ1QQ?oc=5",
+   "fecha": "2026-12-17T15:50:00+00:00",
+   "medio": "Diario Financiero",
+   "id": "6dbfbef7c5d293f6",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T16:38:37.010702+00:00",
+   "grupo": "6dbfbef7c5d293f6"
+  },
+  {
+   "titulo": "Los Bronces arriesga clausura: SMA formula cargo gravísimo a Anglo American tras derrame minero",
+   "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNSktuc1Brd2pBU0M1cnRuVklIZU0xN3EyUTdtdVFmdGF4anBsRHVYMVpsbmtwUXJtUXBfTlJpaENVQ05jNkljV2kyWXVhS204b2dSS1VxLThhdFZlZVFrQlI1VXNWSnIyZklRQ0I1b2UzbDZiczYtdGQ5U0FOZUZ4cmItWWM3YWVFMDdhaHlqYkppaGxUZTZSMmRVcmFaSWVSdDZXSnlsSTdXazd6X1pSdG1YX2cyaUVvRlhVcC1WNjhJUlVXNWVpdGczZ1BqbGxBOHFfVlcwSG90TzN4NlF4YndpUm1sWUMxTHhCTnZDZnR2REYzZ0tkMWNrYjI1dHp4R1FlWlVtNjFFYkF5ZFE?oc=5",
+   "fecha": "2026-12-17T15:48:15+00:00",
+   "medio": "BioBioChile",
+   "id": "d5e490408e09d243",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T16:38:37.010702+00:00",
+   "grupo": "d5e490408e09d243"
+  },
   {
    "titulo": "Anglo American enfrenta hoy los cargos de la SMA por las descargas de Los Bronces al Mapocho",
    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa241TU1tMDVxTEZrR3k3QzltZWhpY05xb05Lbm5hajJUejEtNGg2Wm52M1ZVRGZjQWdlWWRrUnlURlJIVDhoSHJYUjhJUGp5Rk05Wmloa01UcEp5cmRQSE1BdElBeVo4RHdpZzZsVWhtNVJtbXhxcGtwcmdWazVkMDBJaDdDMnZod2lLTEJ5WHBnZFF3bnU0NmZEYl9Xa0d6aENDNzNocWRieGhGaFY3VVhuR0lxdDV5bGJQUHFkbXhXdw?oc=5",
@@ -210,6 +322,22 @@
    ],
    "recolectada": "2026-12-16T22:50:27.839059+00:00",
    "grupo": "5e7bf0d479f5f4e1"
+  },
+  {
+   "titulo": "Ministra Francisca Toledo defiende fiscalización en caso Los Bronces y proyecto que fortalece a la SMA",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMUtjYkJITGFSbm1iMFJLSmZTZEhlNC02dVpBT3FWRk1iRjJMSWQtYmd4SjFpMzFJQ2oyRkRGa0ZJTUNhQV9uX2FYVzQwcFJka3RKTnhCRHQzMkxXa3dUajU0RmZsNTNSanJhUmk0d2FiTVdXNVZIVk55bG13a3pUc0tvVjFPQURnSHBUTXJsWUhCZGdkbzdEam1oMDNGVGZBbnJ5RmIwaXpodkY4U05rYk5UemE0V1lQZmhYcHRwb2xuSTBHbjB1T28zSQ?oc=5",
+   "fecha": "2026-12-16T21:31:25+00:00",
+   "medio": "Induambiente",
+   "id": "6f695337e183bad2",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T16:38:37.010702+00:00",
+   "grupo": "6f695337e183bad2"
   },
   {
    "titulo": "Contaminación del río Mapocho: Gobierno adelanta que formularán cargos contra minera Los Bronces",
