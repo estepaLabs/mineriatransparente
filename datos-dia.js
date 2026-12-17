@@ -158,23 +158,101 @@
     return c;
   }
 
-  /* 4. Noticias de hoy. */
-  function noticias(d, hoy) {
-    var vistos = {};
-    var lista = ((d && d.noticias) || []).filter(function (n) { return n.fecha && (n.faenas || []).indexOf('los-bronces') >= 0 && diaChile(n.fecha) === hoy; })
-      .sort(function (a, b) { return String(b.fecha).localeCompare(String(a.fecha)); })
-      .filter(function (n) { var k = n.grupo || n.id; if (vistos[k]) return false; vistos[k] = 1; return true; });
-    var c = tarjeta('Noticias de hoy', lista.length === 1 ? '1 noticia sobre Los Bronces.' : lista.length + ' noticias sobre Los Bronces.');
+  /* Nombre del medio limpio: sin barras sobrantes ni "https://". */
+  function medioLimpio(m) {
+    return String(m || '').replace(/\s*\|\s*$/, '').replace(/^https?:\/\//, '').replace(/\/$/, '').trim();
+  }
+  function notasBronces(d) {
+    return ((d && d.noticias) || []).filter(function (n) { return n.fecha && (n.faenas || []).indexOf('los-bronces') >= 0; });
+  }
+  /* Junta las notas por historia (campo "grupo" que calcula el recolector). */
+  function historias(notas) {
+    var g = {};
+    notas.forEach(function (n) {
+      var k = n.grupo || n.id;
+      (g[k] = g[k] || { notas: [], medios: {} }).notas.push(n);
+      var m = medioLimpio(n.medio); if (m) g[k].medios[m.toLowerCase()] = m;
+    });
+    return Object.keys(g).map(function (k) {
+      var h = g[k];
+      h.medios = Object.keys(h.medios).map(function (x) { return h.medios[x]; });
+      h.ultima = h.notas.reduce(function (a, n) { return n.fecha > a ? n.fecha : a; }, '');
+      /* Título que representa la historia: el que trae cifras y, si empatan, el más largo. */
+      h.rep = h.notas.slice().sort(function (a, b) {
+        var da = /\d/.test(a.titulo) ? 1 : 0, db = /\d/.test(b.titulo) ? 1 : 0;
+        return (db - da) || (String(b.titulo).length - String(a.titulo).length);
+      })[0];
+      h.cifras = /\d/.test(h.rep.titulo);
+      return h;
+    });
+  }
+
+  /* 4. Las historias con más información de las últimas 24 horas. */
+  function noticias(d) {
+    var desde = new Date(Date.now() - 24 * 3600e3).toISOString();
+    var todas = historias(notasBronces(d));
+    var lista = todas.filter(function (h) { return h.notas.some(function (n) { return new Date(n.fecha).toISOString() >= desde; }); })
+      .sort(function (a, b) {
+        return (b.medios.length - a.medios.length) || ((b.cifras ? 1 : 0) - (a.cifras ? 1 : 0)) || b.ultima.localeCompare(a.ultima);
+      });
+    var c = tarjeta('Las noticias con más información',
+      lista.length ? 'Últimas 24 horas. Las notas que cuentan lo mismo se juntan en una sola historia; primero van las que cubrieron más medios y las que traen cifras.' : null);
+    if (!lista.length) { c.appendChild(el('p', 'mp-sub', 'No hay noticias en las últimas 24 horas. Se buscan automáticamente cada hora.')); return c; }
     var ul = el('ul', 'nr-lista');
-    lista.slice(0, 6).forEach(function (n) {
+    lista.slice(0, 6).forEach(function (h) {
       var li = el('li');
-      li.appendChild(enlace(n.titulo, n.enlace));
-      li.appendChild(el('span', 'nr-meta', String(n.medio || '').replace(/\s*\|\s*$/, '') + ' · ' + horaChile(n.fecha)));
+      li.appendChild(enlace(h.rep.titulo, h.rep.enlace));
+      var n = h.medios.length;
+      var meta = n > 1 ? n + ' medios: ' + h.medios.slice(0, 4).join(', ') + (n > 4 ? ' y ' + (n - 4) + ' más' : '') : (h.medios[0] || '');
+      li.appendChild(el('span', 'nr-meta', meta + ' · ' + diaTxt(diaChile(h.ultima)) + ', ' + horaChile(h.ultima)));
       ul.appendChild(li);
     });
-    if (lista.length) c.appendChild(ul);
-    else c.appendChild(el('p', 'mp-sub', 'Todavía no hay noticias de hoy. Se buscan automáticamente cada hora.'));
-    if (lista.length > 6) { var p = el('p', 'mp-sub'); var a = el('a', null, 'Ver las ' + lista.length + ' noticias de hoy'); a.href = '#noticias-recientes'; p.appendChild(a); c.appendChild(p); }
+    c.appendChild(ul);
+    if (lista.length > 6) c.appendChild(el('p', 'mp-sub', 'Hay ' + lista.length + ' historias distintas en las últimas 24 horas. La lista completa está más abajo, en Últimas noticias.'));
+    return c;
+  }
+
+  /* 5. Contador de noticias del evento, con barras por día desde el inicio. */
+  var INICIO_EVENTO = '2026-11-25';
+  function contador(d, hoy) {
+    var notas = notasBronces(d).filter(function (n) { return diaChile(n.fecha) >= INICIO_EVENTO; });
+    var hs = historias(notas), medios = {}, porDia = {};
+    notas.forEach(function (n) {
+      var m = medioLimpio(n.medio); if (m) medios[m.toLowerCase()] = 1;
+      var k = diaChile(n.fecha); porDia[k] = (porDia[k] || 0) + 1;
+    });
+    var c = tarjeta('Contador de noticias del evento', 'Descargas de Los Bronces al río San Francisco y al Mapocho, desde el ' + diaTxt(INICIO_EVENTO) + '.');
+    c.classList.add('dd-ancho');
+    var k = el('div', 'dd-kpis');
+    [[notas.length, 'notas publicadas'], [hs.length, 'historias distintas'], [Object.keys(medios).length, 'medios'], [porDia[hoy] || 0, 'notas hoy']].forEach(function (x) {
+      var b = el('div', 'dd-kpi'); b.appendChild(el('span', 'mp-big', num(x[0], 0))); b.appendChild(el('span', 'mp-sub', x[1])); k.appendChild(b);
+    });
+    c.appendChild(k);
+
+    /* Barras por día (SVG simple). */
+    var dias = [], f = new Date(INICIO_EVENTO + 'T12:00:00Z'), fin = new Date(hoy + 'T12:00:00Z');
+    while (f <= fin) { dias.push(f.toISOString().slice(0, 10)); f = new Date(f.getTime() + 864e5); }
+    var max = Math.max.apply(null, dias.map(function (x) { return porDia[x] || 0; }).concat([1]));
+    var W = 100 / dias.length, NS = 'http://www.w3.org/2000/svg';
+    var svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', '0 0 100 40'); svg.setAttribute('preserveAspectRatio', 'none'); svg.setAttribute('class', 'dd-barras');
+    svg.setAttribute('role', 'img');
+    var pico = dias.reduce(function (a, x) { return (porDia[x] || 0) > (porDia[a] || 0) ? x : a; }, dias[0]);
+    svg.setAttribute('aria-label', 'Notas por día desde el ' + diaTxt(INICIO_EVENTO) + '. El día con más notas fue el ' + diaTxt(pico) + ', con ' + (porDia[pico] || 0) + '.');
+    dias.forEach(function (x, i) {
+      var v = porDia[x] || 0, h = v / max * 38;
+      var r = document.createElementNS(NS, 'rect');
+      r.setAttribute('x', (i * W + W * 0.15).toFixed(3)); r.setAttribute('width', (W * 0.7).toFixed(3));
+      r.setAttribute('y', (40 - h).toFixed(3)); r.setAttribute('height', Math.max(h, v ? 0.6 : 0).toFixed(3));
+      r.setAttribute('fill', x === hoy ? '#e8a46a' : '#c8763a'); r.setAttribute('opacity', x === hoy ? '1' : '.75');
+      var t = document.createElementNS(NS, 'title'); t.textContent = diaTxt(x) + ': ' + v + (v === 1 ? ' nota' : ' notas'); r.appendChild(t);
+      svg.appendChild(r);
+    });
+    var caja = el('div', 'dd-graf'); caja.appendChild(svg);
+    var ej = el('div', 'dd-eje'); ej.appendChild(el('span', null, diaTxt(INICIO_EVENTO))); ej.appendChild(el('span', null, 'Más notas: ' + diaTxt(pico) + ' (' + (porDia[pico] || 0) + ')')); ej.appendChild(el('span', null, 'Hoy'));
+    caja.appendChild(ej);
+    c.appendChild(caja);
+    c.appendChild(el('p', 'mp-sub', 'Cuenta las notas que el sitio recolecta cada hora desde Google News y Bing News; algunas notas de los primeros días pueden no estar. Una historia junta las notas de distintos medios que cuentan el mismo hecho.'));
     return c;
   }
 
@@ -195,7 +273,13 @@
       '.dd-hechos li{font-size:.94rem;padding:8px 0;border-bottom:1px solid var(--color-border-line,rgba(255,255,255,.1));line-height:1.45}' +
       '.dd-actor{display:block;font-size:var(--cds-font-size-caption,.82rem);color:#e8a46a}' +
       '.dd-fuente{font-size:var(--cds-font-size-caption,.82rem)}' +
-      '@media (max-width:640px){.dd-grid{grid-template-columns:1fr}}';
+      '.dd-ancho{grid-column:1/-1}' +
+      '.dd-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:6px 0 14px}' +
+      '.dd-kpi .mp-sub{display:block;margin:0}' +
+      '.dd-graf{margin:0 0 8px}' +
+      '.dd-barras{display:block;width:100%;height:110px;border-bottom:1px solid rgba(255,255,255,.28)}' +
+      '.dd-eje{display:flex;justify-content:space-between;gap:8px;font-size:var(--cds-font-size-caption,.82rem);color:var(--color-fg-muted,#a39a90);margin-top:4px}' +
+      '@media (max-width:640px){.dd-grid{grid-template-columns:1fr}.dd-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}';
     document.head.appendChild(css);
 
     var hoy = hoyChile();
@@ -210,8 +294,9 @@
       var grid = el('div', 'dd-grid');
       grid.appendChild(rio(r[0], r[1]));
       grid.appendChild(manganeso(r[2]));
-      grid.appendChild(noticias(r[4], hoy));
+      grid.appendChild(noticias(r[4]));
       grid.appendChild(hechos(r[3], hoy));
+      grid.appendChild(contador(r[4], hoy));
       cont.appendChild(grid);
     });
   }
