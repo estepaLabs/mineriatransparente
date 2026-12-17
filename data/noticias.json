@@ -1,8 +1,56 @@
 {
- "actualizado": "2026-12-16T22:50:27.839059+00:00",
- "total": 239,
+ "actualizado": "2026-12-17T01:23:38.443084+00:00",
+ "total": 242,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Codina no descarta suspensión de faenas de Los Bronces por contaminación del Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaXVGMWNDc2dMRkcyX0k2RnY0R3ZUZUNOaWFPTy01U0FtNE1TY0huU3lhcHN4eGFXdVdtLWxPcXFXY0xlRmxFZkFfLVNlWEMtMHQ4T2YteDhMemZBd19jTGIwLU8zdG5DMUdBSzV4M09KOW41NGZqVnd2Ymt5SnhEMGc3WUJnM2NQanIza1JNbTNYd1V5SG41XzJIQ2FpZEtieXY0WUNVUHFER0JaQzhaekNyc2pXcmo1UUR3bFhzTnl2NDlDWkNIcE5QTEFnaUk?oc=5",
+   "fecha": "2026-12-17T00:03:28+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "a7adf47bf1244aac",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T01:23:38.443084+00:00",
+   "grupo": "a7adf47bf1244aac"
+  },
+  {
+   "titulo": "Estudio revela contaminación extrema por metales en ríos San Francisco y Mapocho tras incidente en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQlJyQjlXdGZtVUg1UG5MMUMydTIySDc3RFFjOHpqb3lBVl9fc3B4bFMtZ3ppZzgxdzZra2g3SnJnLVo2QnBveWJQZnFPMkk0X2hoMXFKcU0tdDU3MTF4NkFMVHU2UlhWb3RBRzljSVl2UE1BRjlKbFhfWnk2eUNLaDRfS3pyXzZ0OVZ0ZDNER0w3NTFFYVVlTkdBOGFRcmlITWt4N0VjTERtN2FGUjRKdGtZZ3RkaGhVSjdXUm0wclRMOF8zMkdVa1g2bXExVFNhTFMw?oc=5",
+   "fecha": "2026-12-16T23:32:02+00:00",
+   "medio": "Enfoque Digital TV",
+   "id": "f573f60b4c8936b4",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T01:23:38.443084+00:00",
+   "grupo": "f573f60b4c8936b4"
+  },
+  {
+   "titulo": "Gobierno adelantó que formularán cargos contra minera Los Bronces tras presuntas descargas en el Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQjdlSU5BSmxIZnVjbEkwZmhaZ1RlYmgyZUpyR0Y2U1ZjZ3NGNUstMnlQX0J2TGJPam12dnRmRUFxeXVySDhLSG9Obk9tUmN4dDVxZjVCd3Z0UXM4ZmRlMU9hRzYwbnk4XzdxRVVrX1BwNnhuLVBiNkNtRTcwRHpBYVVxUzgycVhUWHNOUXdpMWFhQmhoeGJ3R1dpdzVsc3o2OEx3UUxfeERWLVZDRGc?oc=5",
+   "fecha": "2026-12-16T23:26:36+00:00",
+   "medio": "SoyChile.cl",
+   "id": "233f2d85d5c53649",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T01:23:38.443084+00:00",
+   "grupo": "fff0080e95a9ac5f"
+  },
   {
    "titulo": "Anglo American reporta mejora calidad del agua en Río Mapocho tras contingencia en Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNzBqU0I1TGttZXlKRVVDbzNxOEtTRGxFUEFKS3BKZHhvQnZEY3VkR2pTQ3JzM0NkNHljU2NmR0t6V0pocGxsSTNDOTlucWZJWHVGZWhfV3doRS0taTZQejJRZ0ZOSmJqV2d2Zk1TV2pKNWJ3YTZMejNCQVB4NWFaNDB5LXRKckFkVDF4WUlHQ3FtS0U2cUYtWkxKTDVhMmg1RFpISHlIUkZzc1FI?oc=5",
