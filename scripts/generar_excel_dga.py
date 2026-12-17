@@ -14,6 +14,9 @@ Uso:
 """
 
 import csv
+import io
+import re
+import zipfile
 from datetime import datetime
 from pathlib import Path
 
@@ -124,8 +127,31 @@ def main():
     info.column_dimensions["A"].width = 24
     info.column_dimensions["B"].width = 90
 
+    # Fechas internas fijas (la última medición), para que el archivo sea idéntico
+    # si los datos no cambian y no se generen commits innecesarios.
+    wb.properties.creator = "Minería Transparente"
+    wb.properties.lastModifiedBy = "Minería Transparente"
+    wb.properties.created = ultima
+    wb.properties.modified = ultima
+
+    buffer = io.BytesIO()
+    wb.save(buffer)
+    fecha_zip = (ultima.year, ultima.month, ultima.day, ultima.hour, ultima.minute, 0)
+    salida = io.BytesIO()
+    with zipfile.ZipFile(buffer) as origen, zipfile.ZipFile(salida, "w", zipfile.ZIP_DEFLATED) as destino:
+        for item in origen.infolist():
+            nuevo = zipfile.ZipInfo(item.filename, date_time=fecha_zip)
+            nuevo.compress_type = zipfile.ZIP_DEFLATED
+            nuevo.external_attr = 0o644 << 16
+            contenido = origen.read(item.filename)
+            if item.filename == "docProps/core.xml":
+                # openpyxl pone la hora actual como fecha de modificación al guardar.
+                fija = ultima.strftime("%Y-%m-%dT%H:%M:%SZ").encode()
+                contenido = re.sub(rb"(<dcterms:modified[^>]*>)[^<]*(</dcterms:modified>)", rb"\g<1>" + fija + rb"\g<2>", contenido)
+            destino.writestr(nuevo, contenido)
+
     SALIDA.parent.mkdir(parents=True, exist_ok=True)
-    wb.save(SALIDA)
+    SALIDA.write_bytes(salida.getvalue())
     print(f"{len(filas)} mediciones guardadas en {SALIDA.relative_to(RAIZ)}")
 
 

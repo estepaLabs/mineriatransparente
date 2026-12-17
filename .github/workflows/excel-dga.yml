@@ -28,18 +28,25 @@ jobs:
       - name: Instalar openpyxl
         run: pip install openpyxl==3.1.5
 
-      - name: Generar Excel
-        run: python scripts/generar_excel_dga.py
-
-      - name: Guardar cambios
+      - name: Generar y guardar el Excel
         run: |
           git config user.name "generador-excel-dga"
           git config user.email "actions@users.noreply.github.com"
-          git add data/los-bronces/dga/datos_dga_mapocho.xlsx
-          if git diff --cached --quiet; then
-            echo "Sin cambios en el Excel"
-          else
-            git commit -m "Excel DGA actualizado $(date -u +'%Y-%m-%d %H:%M') UTC"
-            git pull --rebase
-            git push
-          fi
+          # Si otro cambio llega mientras corre, se trae lo nuevo y se vuelve a generar.
+          for intento in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python scripts/generar_excel_dga.py
+            git add data/los-bronces/dga/datos_dga_mapocho.xlsx
+            if git diff --cached --quiet; then
+              echo "Sin cambios en el Excel"
+              exit 0
+            fi
+            git commit -q -m "Excel DGA actualizado $(date -u +'%Y-%m-%d %H:%M') UTC"
+            if git push -q origin HEAD:main; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "No se pudo guardar el Excel después de 3 intentos"
+          exit 1
