@@ -167,6 +167,7 @@ a { color: #e8a46a; }
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <script src="aviso.js" defer></script>
 <script src="estado.js" defer></script>
+<script src="datos-dia.js" defer></script>
 </head>
 <body>
 <div class="marco">
@@ -215,6 +216,12 @@ a { color: #e8a46a; }
 
   <p class="mp-lead" id="resumen">Desde el 25 de noviembre, la mina Los Bronces vertió líquidos con metales al río San Francisco, que desemboca en el Mapocho. El metal que más preocupa es el manganeso: lo más alto publicado en el Mapocho es <span data-draw="r-mnmax" class="dash-skeleton" data-source="resumen" data-field="mn_max_mapocho" data-row="0"></span> mg/L, y el <span data-draw="r-fult" class="dash-skeleton" data-source="resumen" data-field="fecha_ult" data-row="0"></span> la toma de agua de Aguas Andinas todavía tenía <span data-draw="r-mnult" class="dash-skeleton" data-source="resumen" data-field="mn_ult_captacion" data-row="0"></span> mg/L, <span data-draw="r-veces" class="dash-skeleton" data-source="resumen" data-field="veces_umbral" data-row="0"></span> veces lo que permite volver a usarla. Los gráficos de esta página usan datos oficiales de la Dirección General de Aguas (DGA), del Ministerio de Obras Públicas: su estación Río Mapocho en Los Almendros, en Lo Barnechea, mide el río cada 30 minutos aguas abajo de la mina y los publica en su Sistema Hidrométrico en Línea. Las mediciones de manganeso y las cifras de las descargas no las publica la DGA: vienen de resoluciones de la Superintendencia del Medio Ambiente, de Aguas Andinas y de la propia empresa, según noticias publicadas hasta el 16 de diciembre de 2026, cada una con su enlace.</p>
   <p class="mp-update" id="actualizacion">Datos de la DGA actualizados hasta el <span data-draw="ult" class="dash-skeleton" data-source="kpi" data-field="ultimo_dato" data-row="0"></span>. Noticias revisadas hasta el 16 de diciembre de 2026. Análisis hecho solo con datos públicos, por una persona con apoyo de inteligencia artificial; las fuentes y la metodología están al final de la página. Índice de transparencia del episodio: <span data-draw="ix-top" class="dash-skeleton" data-source="indice_total" data-field="resumen" data-row="0"></span> (<a href="#indice">ver cómo se calcula</a>).</p>
+  <section class="mp-sec" id="datos-dia">
+    <h2>Datos relevantes del día <span class="mp-sub" id="dd-fecha" style="font-family:var(--font-anthropic-sans)"></span></h2>
+    <p class="mp-intro">Un resumen que se arma solo con los datos de esta página: cómo está el río según la DGA, las últimas mediciones de manganeso publicadas, las noticias de hoy y los últimos hechos registrados.</p>
+    <div id="dd-contenido"><p class="mp-sub">Cargando datos del día...</p></div>
+  </section>
+
   <section class="mp-sec" id="mapa-cuenca">
     <h2>Dónde está la mina y por dónde viaja el agua</h2>
     <p class="mp-intro">La mina Los Bronces está en la cordillera de Lo Barnechea, en la cabecera del río San Francisco. El San Francisco se junta con el río Molina y desde ahí se llama Mapocho, que baja por Lo Barnechea, cruza Santiago y desemboca en el río Maipo cerca de El Monte. En naranjo, el camino que siguió el agua que salió de la mina: unos 25 km por el San Francisco y unos 95 km por el Mapocho hasta el Maipo, según el trazado del mapa.</p>
