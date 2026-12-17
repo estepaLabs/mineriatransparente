@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-17T20:31:29.595882+00:00",
- "total": 277,
+ "actualizado": "2026-12-17T20:38:45.094464+00:00",
+ "total": 278,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -18,6 +18,22 @@
    ],
    "recolectada": "2026-12-17T20:31:29.595882+00:00",
    "grupo": "475b54079e8a1df3"
+  },
+  {
+   "titulo": "Delegado Millones asegura que el río Maipo está bajo monitoreo tras contaminación del Mapocho por derrame de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTXZJNnpJeG9xcE9DaC1XWmJOd1k3QVZSekx6MjZObDIybHRvdmJobnFNVGZZNVBIMG13Z2Z3VlpHMEVhQ0dZVXk5dTdzVk5QQy1tUWpsd2R4dmJTTF9xRkF2ZlRVM2Y1N2JaNTZfU1dadjY4M0ZrbWRMUEF2ejNjYkQ1ZWpQQmM2Wmx2QnA5ZHpLd1V4Q3h4WVdWMXJWSGlXa1hmUXpXakNaNGFYVEwxUGVB?oc=5",
+   "fecha": "2026-12-17T19:56:00+00:00",
+   "medio": "Puranoticia.cl",
+   "id": "1333746f67ab1b43",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T20:38:45.094464+00:00",
+   "grupo": "93a2a3d8c199c92d"
   },
   {
    "titulo": "Los Bronces: SMA formula tres cargos contra Anglo American por descargas al estero San Francisco que habrían provocado daño ambiental",
