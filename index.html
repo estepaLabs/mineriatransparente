@@ -77,6 +77,49 @@
   .boton.secundario { color: var(--cobre-claro); }
   .boton.secundario:hover { background: rgba(200, 118, 58, .12); }
   .boton:focus-visible { outline: 2px solid var(--texto); outline-offset: 2px; }
+  .boton.grande { font-size: 1.2rem; padding: 1rem 2.4rem; border-radius: 10px; }
+  .flujo { max-width: 760px; margin: 0 auto; padding: 2.5rem 16px 0; }
+  .nivel-dir, .caso {
+    display: block;
+    text-decoration: none;
+    color: var(--texto);
+    background: var(--fondo2);
+    border: 1px solid var(--linea);
+    border-radius: 12px;
+  }
+  .nivel-dir { padding: 1.6rem 1.6rem 1.4rem; border: 1px solid rgba(200, 118, 58, .55); }
+  .nivel-dir:hover, a.caso:hover { border-color: var(--cobre-claro); background: #241e19; }
+  .nivel-dir:focus-visible, a.caso:focus-visible { outline: 2px solid var(--texto); outline-offset: 2px; }
+  .nivel-et, .caso-et {
+    display: block;
+    font-size: .75rem;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--cobre-claro);
+    margin-bottom: .4rem;
+  }
+  .nivel-tit { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 1.7rem; line-height: 1.2; margin-bottom: .5rem; }
+  .nivel-txt, .caso-txt { display: block; color: #d8ccc0; margin-bottom: .8rem; }
+  .nivel-cifras { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; margin-bottom: 1rem; }
+  .nivel-cifras span { color: var(--suave); font-size: .9rem; }
+  .nivel-cifras em { font-style: normal; font-family: Georgia, "Times New Roman", serif; font-size: 1.6rem; color: var(--texto); margin-right: .35rem; }
+  .nivel-ir { color: var(--cobre-claro); text-decoration: underline; }
+  .conector { display: flex; flex-direction: column; align-items: center; padding: .4rem 0; }
+  .conector-linea { width: 2px; height: 26px; background: var(--cobre); opacity: .6; }
+  .conector-txt { font-size: .85rem; color: var(--suave); padding: .3rem .8rem; border: 1px dashed rgba(200, 118, 58, .45); border-radius: 999px; }
+  .conector-flecha { width: 2px; height: 22px; background: var(--cobre); opacity: .6; position: relative; }
+  .conector-flecha::after {
+    content: ""; position: absolute; left: 50%; bottom: -2px;
+    width: 10px; height: 10px; border-right: 2px solid var(--cobre); border-bottom: 2px solid var(--cobre);
+    transform: translateX(-50%) rotate(45deg); opacity: .9;
+  }
+  .nivel-casos { margin-top: .6rem; }
+  .nivel-casos h2 { text-align: center; margin-bottom: 1rem; }
+  .casos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .caso { padding: 1.2rem; }
+  .caso-tit { display: block; font-size: 1.15rem; font-weight: 600; margin-bottom: .4rem; }
+  .caso-prox { background: transparent; border-style: dashed; color: var(--suave); }
+  .caso-prox .caso-txt { color: var(--suave); }
   .montanas {
     position: absolute;
     left: 0; right: 0; bottom: 0;
@@ -122,6 +165,9 @@
     .portada { padding: 3rem 16px 7rem; }
     .montanas { height: 100px; }
     .boton { width: 100%; text-align: center; }
+    .casos { grid-template-columns: 1fr; }
+    .nivel-dir { padding: 1.2rem; }
+    .nivel-tit { font-size: 1.4rem; }
   }
   @media (prefers-reduced-motion: reduce) {
     .logo .capa { animation: none; }
@@ -152,10 +198,41 @@
   <p class="lema">Un directorio de las fuentes públicas sobre la minería en la cuenca del río Maipo.</p>
 
   <div class="botones">
-    <a class="boton principal" href="beta.html">Ver el directorio</a>
-    <a class="boton secundario" href="casopiloto1mapocho.html">Ver el caso Los Bronces</a>
+    <a class="boton principal grande" href="beta.html">Ver el directorio</a>
   </div>
 </header>
+
+<div class="flujo">
+  <a class="nivel-dir" href="beta.html">
+    <span class="nivel-et">Directorio</span>
+    <span class="nivel-tit">Fuentes públicas sobre la minería</span>
+    <span class="nivel-txt">Mediciones de agua y glaciares, catastros de faenas y relaves, evaluación ambiental, fiscalización, causas judiciales, estudios y noticias.</span>
+    <span class="nivel-cifras" id="dir-cifras" aria-live="polite"></span>
+    <span class="nivel-ir">Ver el directorio</span>
+  </a>
+
+  <div class="conector" aria-hidden="true">
+    <span class="conector-linea"></span>
+    <span class="conector-txt">Con estas fuentes se arman los casos</span>
+    <span class="conector-flecha"></span>
+  </div>
+
+  <section class="nivel-casos" id="ver-casos" aria-labelledby="casos-tit">
+    <h2 id="casos-tit">Ver casos</h2>
+    <div class="casos">
+      <a class="caso" href="casopiloto1mapocho.html">
+        <span class="caso-et">Piloto · noviembre y diciembre de 2026</span>
+        <span class="caso-tit">Los Bronces y el río Mapocho</span>
+        <span class="caso-txt">El episodio explicado con datos de la DGA y fuentes públicas, con su índice de transparencia.</span>
+        <span class="nivel-ir">Ver el caso</span>
+      </a>
+      <div class="caso caso-prox">
+        <span class="caso-tit">Próximos casos</span>
+        <span class="caso-txt">Se agregarán a medida que ocurran sucesos relevantes.</span>
+      </div>
+    </div>
+  </section>
+</div>
 
 <main>
   <section id="que-es">
@@ -205,6 +282,18 @@
 
 <script>
   document.getElementById("anio").textContent = new Date().getFullYear();
+</script>
+<script>
+  fetch("data/directorio.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+    const f = d.fuentes || [];
+    const inst = new Set(f.map(x => x.institucion)).size;
+    const desc = f.filter(x => x.descargable).length;
+    const el = document.getElementById("dir-cifras");
+    [[f.length, "fuentes"], [inst, "instituciones"], [desc, "bases de datos descargables"]].forEach(([n, t]) => {
+      const s = document.createElement("span"); const e = document.createElement("em");
+      e.textContent = n; s.appendChild(e); s.appendChild(document.createTextNode(t)); el.appendChild(s);
+    });
+  }).catch(() => {});
 </script>
 </body>
 </html>
