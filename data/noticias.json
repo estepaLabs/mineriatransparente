@@ -1,8 +1,88 @@
 {
- "actualizado": "2026-12-17T22:38:48.648856+00:00",
- "total": 280,
+ "actualizado": "2026-12-17T23:38:45.619073+00:00",
+ "total": 285,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Anglo American responde a la SMA y defiende su gestión en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbE9DVVN2OVV0dWlXZ3FDazVpS3BWaE9SdEdKYmthZzdaYmthNkZyc3NGRjhRb1QySGU0Y0x2N3FWLXNKeVNrVlF0U0c3Q0xtczVtb2xibHdyY2hCRlV1b3MxRkMzNWV5RFBnblh5STg4NkpfdVU3S2I2NXJGcHphLVdQcUdaSHFFOVQ3blVacXEtLWY4ZUJ4SGxaUEdTYVR3akkxdGx2YjIxcFU?oc=5",
+   "fecha": "2026-12-17T23:37:12+00:00",
+   "medio": "Revista Nueva Minería",
+   "id": "7b6d2b8f2dfbd755",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T23:38:45.619073+00:00",
+   "grupo": "84df93428b5a87d7"
+  },
+  {
+   "titulo": "Caso Anglo American Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GekVEVVZfZnRhM2xUeFdaS2tqRFU2N1U2YzM1bHd4OVA2ckVwc2RETmZDa3hjOXc3dGhhYlp1anU2X0Q5a0VmMTdCS21GZVdQWjBSV0ZoYWZKY2dUZVZNWExmSGtnSVZmeTJCeGxKd2F1d2xEZnhPaWlVN1FCU1E?oc=5",
+   "fecha": "2026-12-17T23:28:26+00:00",
+   "medio": "Diario Constitucional",
+   "id": "3d1262961383e8f3",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T23:38:45.619073+00:00",
+   "grupo": "3d1262961383e8f3"
+  },
+  {
+   "titulo": "Anglo American responde a la formulación de cargos de la SMA por la contingencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6blBlNmF1dDFVTkN1dnFaMHJPMlBWRlJpeGxqQ3ZEcDE4MFlkZ0M3bUcwbks2VkRFNWJENUVuaFJWeHprSEVOeGo2WmNNYWdSclpZRk5YdlZRcVlhdXlQU21vV3hYY0NQMlFVbndVcmtUVmdpak1ERUktZw?oc=5",
+   "fecha": "2026-12-17T23:12:44+00:00",
+   "medio": "Portal Innova",
+   "id": "84df93428b5a87d7",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T23:38:45.619073+00:00",
+   "grupo": "84df93428b5a87d7"
+  },
+  {
+   "titulo": "El Mapocho antes de la crisis con Los Bronces: ​Estudio reveló severo deterioro ambiental en cuenca del río Maipo",
+   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMGVVb2lzWGZsSC1kY3Z0V1g3Zzd6X25sc1g1ejVYUUNfSkdRcV9KRFh5bTdJV2pmdXp6dEJmRGVCcGRwcERLZEM4d1RWNnJMbzJ3bDFCaUt4VG5zLUxoQVhlYXAzenIyX0toQjZfUnY5SkpuUlYtTV9jWFl0Vm5pUFA2bjF4c0ktN1BMTXFTZWkxa20tZVhNc2MzdE5mbm5IT2JUXzVQWUYtRUc0aGxtSHZQS3FsQjl2RDFIZzROWEZPazQzMXc5dXM4R083aE1saVpEZ2plYVJ1c09PWjV3aUZETkhRd2c?oc=5",
+   "fecha": "2026-12-17T22:53:54+00:00",
+   "medio": "elciudadano.com",
+   "id": "8495a77af997085d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T23:38:45.619073+00:00",
+   "grupo": "8495a77af997085d"
+  },
+  {
+   "titulo": "SMA formula cargos a Anglo American Los Bronces por descargas al estero San Francisco y río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb293bUUyeDJwdXdnUGkwVktOMW5CRURCNHU5LUpnOHQ5WWVUQkszODN3VXl4WlQydUFFcWlrWXB3azRtN2VnNmJXTmQzSHh1UjlsTEEwQnVYVGE5TTVIalNFQkFhcFVfODc3Nlh2N0Q0c2RZT3E3WlU0cXBpeVVpa0x2Rk45eHVrWTR1SW1kenl5QjM3dk9hRERmTENnbHg0ZEY0NjZ5aUNiQlIyR1lTS2k3OVdzalRvZEE?oc=5",
+   "fecha": "2026-12-17T20:35:00+00:00",
+   "medio": "Infogate.cl",
+   "id": "34410664dcbb6b87",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T23:38:45.619073+00:00",
+   "grupo": "cf07fb00f677aa1f"
+  },
   {
    "titulo": "Anglo American: SMA formula tres cargos por Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVTktQ3NYU1NuZV9GdHpKSXlVclRJNkI5dEdDV3JPZzRNejF1QU82c2JrNU5oNHl0Z1diWVc2c0pscnlkRnduN1ZlUl9TRTF2M25OOGF0ZE5NTUg1X2NoZ0dfMmJTLUNIR2NPOVhzVWpVaThmaVhqSUVXNFYya3oyYTZqY1FUUGZBR3BGWUZVLThTb2tjQkRXU285YVN2dm5KclRGVkFwcWJDMzE1NzBPeGRzcWE1Y1FvWTd5TW1nV3VvdWEtVDM0Sy1IV0gtOGZDdkkwQ3ZOOXNiQWRRczhyc0xVSUpyZw?oc=5",
