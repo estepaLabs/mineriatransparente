@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-17T21:38:41.710042+00:00",
- "total": 279,
+ "actualizado": "2026-12-17T22:38:48.648856+00:00",
+ "total": 280,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -3873,7 +3873,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-14T23:47:19.965389+00:00",
-   "grupo": "3dfbbc5863845571"
+   "grupo": "ac6e55e3493082d5"
   },
   {
    "titulo": "Anglo American atribuye a deshielos históricos contingencia en Los Bronces",
@@ -4002,6 +4002,22 @@
    ],
    "recolectada": "2026-12-16T16:50:30.053903+00:00",
    "grupo": "ddf177209ce925cc"
+  },
+  {
+   "titulo": "SMA ordena medidas urgentes a Anglo American por descargas de Los Bronces al río San Francisco",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVHBWWmVWZlFkUUo0ckVROTdtbGhjemtBTzl0ZkxsSU16QWxfZDdLUk5xTlR5TS1Sd1BhcFJJQTZudEhSR0U2MkRWeHBtTUd4cmYtN0E4T0pCalBzdU83Z3NfeHFmTVVfTGRVSEtCZXp6YXBYVVBWdk5BM3JDeUZaSUZLWGU3OExVY1V5dU9mZ0JnWUdRQXZMN05JZGg2ZVg2c1dqRXpkbFd0dHhfUEQtdWlkQng5Mm9iYXlNOU5ES3BnVG8yT0ZXNUFMdEgwTUUwR0xDX3VYcw?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "medio": "Diario Constitucional",
+   "id": "ac6e55e3493082d5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T22:38:48.648856+00:00",
+   "grupo": "ac6e55e3493082d5"
   },
   {
    "titulo": "Declaración Pública de Anglo American sobre situación en mina Los Bronces",
