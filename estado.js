@@ -42,13 +42,22 @@
       '<span><span class="mt-et">Datos de la DGA:</span> se actualizan a mano una vez al día, en la mañana<span id="mt-est-dga" style="margin:0"></span></span>';
     document.body.insertBefore(barra, document.body.firstChild);
 
-    fetch('data/noticias.json', { cache: 'no-store' })
+    /* "Sitio actualizado" es el cambio más reciente publicado en el sitio, sea de noticias,
+       datos de la DGA u otro contenido: la fecha del último cambio en el repositorio público.
+       Si GitHub no responde, se usa la fecha de la última búsqueda de noticias. */
+    var ultimoCambio = fetch('https://api.github.com/repos/estepaLabs/mineriatransparente/commits?sha=main&per_page=1', { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (c) { return c && c[0] && c[0].commit && c[0].commit.committer ? c[0].commit.committer.date : null; })
+      .catch(function () { return null; });
+    var ultimaBusqueda = fetch('data/noticias.json', { cache: 'no-store' })
       .then(function (r) { return r.json(); })
-      .then(function (d) {
-        var f = d && d.actualizado ? fechaChile(d.actualizado) : null;
-        document.getElementById('mt-est-sitio').textContent = f || 'sin información';
-      })
-      .catch(function () { document.getElementById('mt-est-sitio').textContent = 'sin información'; });
+      .then(function (d) { return d && d.actualizado ? d.actualizado : null; })
+      .catch(function () { return null; });
+    Promise.all([ultimoCambio, ultimaBusqueda]).then(function (f) {
+      var fechas = f.filter(Boolean).map(function (x) { return new Date(x); }).filter(function (d) { return !isNaN(d); });
+      var max = fechas.length ? new Date(Math.max.apply(null, fechas)) : null;
+      document.getElementById('mt-est-sitio').textContent = max ? fechaChile(max.toISOString()) : 'sin información';
+    });
 
     fetch('data/los-bronces/mapocho.csv', { cache: 'no-store' })
       .then(function (r) { return r.text(); })
