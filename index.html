@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Minería Transparente | En construcción</title>
-<meta name="description" content="Minería Transparente: directorio de datos abiertos y públicos para el monitoreo de la minería en Chile. Sitio en construcción.">
+<title>Minería Transparente | Directorio de fuentes públicas sobre minería</title>
+<meta name="description" content="Minería Transparente: un directorio de las fuentes públicas sobre la minería en la cuenca del río Maipo. Versión beta.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><polygon points='16,3 29,27 3,27' fill='%23c8763a'/></svg>">
 <style>
   :root {
@@ -14,41 +14,30 @@
     --cobre-claro: #e8a46a;
     --texto: #ece6df;
     --suave: #a39a90;
+    --linea: rgba(255, 255, 255, .10);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { height: 100%; }
   body {
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background: radial-gradient(ellipse at top, var(--fondo2) 0%, var(--fondo) 70%);
+    background: var(--fondo);
     color: var(--texto);
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
+    line-height: 1.6;
     overflow-x: hidden;
   }
-  main {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 3rem 1.5rem 2rem;
+  a { color: var(--cobre-claro); }
+  .portada {
     position: relative;
-    z-index: 1;
+    text-align: center;
+    padding: 4rem 1rem 9rem;
+    background: radial-gradient(ellipse at top, var(--fondo2) 0%, var(--fondo) 75%);
+    overflow: hidden;
   }
-  .logo {
-    width: 84px;
-    height: 84px;
-    margin-bottom: 1.75rem;
-  }
+  .portada > * { position: relative; z-index: 1; }
+  .logo { width: 76px; height: 76px; margin-bottom: 1.5rem; }
   .logo .capa { animation: brillo 4s ease-in-out infinite; }
   .logo .capa:nth-child(2) { animation-delay: .4s; }
   .logo .capa:nth-child(3) { animation-delay: .8s; }
-  @keyframes brillo {
-    0%, 100% { opacity: .55; }
-    50% { opacity: 1; }
-  }
+  @keyframes brillo { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
   .etiqueta {
     display: inline-block;
     font-size: .8rem;
@@ -58,7 +47,7 @@
     border: 1px solid rgba(200, 118, 58, .45);
     padding: .4rem .9rem;
     border-radius: 999px;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.4rem;
   }
   h1 {
     font-size: clamp(2.2rem, 6vw, 3.8rem);
@@ -69,74 +58,73 @@
   }
   h1 span { color: var(--cobre); }
   p.lema {
-    max-width: 560px;
-    font-size: clamp(1rem, 2.2vw, 1.15rem);
-    line-height: 1.6;
-    color: var(--suave);
-    margin-bottom: 2.5rem;
-  }
-  .barra {
-    width: min(320px, 80vw);
-    height: 6px;
-    background: rgba(255, 255, 255, .08);
-    border-radius: 999px;
-    overflow: hidden;
-    margin-bottom: .75rem;
-  }
-  .barra div {
-    width: 35%;
-    height: 100%;
-    background: linear-gradient(90deg, var(--cobre), var(--cobre-claro));
-    border-radius: 999px;
-    animation: avance 2.6s ease-in-out infinite;
-  }
-  @keyframes avance {
-    0% { transform: translateX(-100%); }
-    100% { transform: translateX(300%); }
-  }
-  .estado {
-    font-size: .9rem;
+    max-width: 580px;
+    margin: 0 auto 2rem;
+    font-size: clamp(1.05rem, 2.2vw, 1.2rem);
     color: var(--suave);
   }
-  .temas {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .6rem;
-    justify-content: center;
-    margin-top: 2.5rem;
-    max-width: 620px;
-  }
-  .temas span {
-    font-size: .85rem;
-    background: rgba(255, 255, 255, .05);
-    border: 1px solid rgba(255, 255, 255, .08);
-    padding: .45rem .85rem;
+  .botones { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; }
+  .boton {
+    display: inline-block;
+    padding: .75rem 1.3rem;
     border-radius: 8px;
-    color: var(--texto);
+    text-decoration: none;
+    font-size: 1rem;
+    border: 1px solid var(--cobre);
   }
+  .boton.principal { background: var(--cobre); color: #1a1410; }
+  .boton.principal:hover { background: var(--cobre-claro); border-color: var(--cobre-claro); }
+  .boton.secundario { color: var(--cobre-claro); }
+  .boton.secundario:hover { background: rgba(200, 118, 58, .12); }
+  .boton:focus-visible { outline: 2px solid var(--texto); outline-offset: 2px; }
   .montanas {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
     width: 100%;
-    height: 32vh;
+    height: 150px;
     z-index: 0;
     pointer-events: none;
   }
+  main { max-width: 760px; margin: 0 auto; padding: 2.5rem 16px 1rem; }
+  main section { padding: 1.6rem 0; border-bottom: 1px solid var(--linea); }
+  main section:last-child { border-bottom: 0; }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+    margin-bottom: .6rem;
+    color: var(--texto);
+  }
+  main p { color: #d8ccc0; margin-bottom: .8rem; }
+  main ul { list-style: none; margin: 0 0 .8rem; }
+  main li { position: relative; padding-left: 1.2rem; margin-bottom: .55rem; color: #d8ccc0; }
+  main li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: .62em;
+    width: 7px; height: 7px;
+    background: var(--cobre);
+    transform: rotate(45deg);
+  }
+  .enlace-seccion { display: inline-block; margin-top: .2rem; }
   footer {
-    position: relative;
-    z-index: 1;
     text-align: center;
-    padding: 1.25rem 1rem 1.5rem;
+    padding: 1.5rem 1rem 2rem;
     font-size: .8rem;
     color: var(--suave);
     line-height: 1.6;
+    border-top: 1px solid var(--linea);
+    margin-top: 1rem;
   }
   footer a { color: var(--cobre-claro); text-decoration: none; }
   footer a:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    .portada { padding: 3rem 16px 7rem; }
+    .montanas { height: 100px; }
+    .boton { width: 100%; text-align: center; }
+  }
   @media (prefers-reduced-motion: reduce) {
-    .logo .capa, .barra div { animation: none; }
+    .logo .capa { animation: none; }
   }
 </style>
 <script src="aviso.js" defer></script>
@@ -144,36 +132,74 @@
 </head>
 <body>
 
-<svg class="montanas" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
-  <path d="M0,320 L0,210 L160,120 L300,190 L460,80 L620,180 L760,110 L900,200 L1060,90 L1220,170 L1340,120 L1440,160 L1440,320 Z" fill="#1c1714"/>
-  <path d="M0,320 L0,250 L200,190 L380,240 L560,170 L740,235 L920,180 L1100,240 L1280,195 L1440,230 L1440,320 Z" fill="#241d18"/>
-  <path d="M0,320 L0,285 L240,260 L520,290 L800,255 L1080,285 L1440,265 L1440,320 Z" fill="#2c231d"/>
-</svg>
+<header class="portada">
+  <svg class="montanas" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,320 L0,210 L160,120 L300,190 L460,80 L620,180 L760,110 L900,200 L1060,90 L1220,170 L1340,120 L1440,160 L1440,320 Z" fill="#1c1714"/>
+    <path d="M0,320 L0,250 L200,190 L380,240 L560,170 L740,235 L920,180 L1100,240 L1280,195 L1440,230 L1440,320 Z" fill="#241d18"/>
+    <path d="M0,320 L0,285 L240,260 L520,290 L800,255 L1080,285 L1440,265 L1440,320 Z" fill="#2c231d"/>
+  </svg>
 
-<main>
   <svg class="logo" viewBox="0 0 84 84" aria-hidden="true">
     <polygon class="capa" points="42,8 78,74 6,74" fill="none" stroke="#c8763a" stroke-width="3" stroke-linejoin="round"/>
     <polygon class="capa" points="42,28 64,68 20,68" fill="#c8763a" opacity=".7"/>
     <polygon class="capa" points="42,46 52,64 32,64" fill="#e8a46a"/>
   </svg>
 
-  <div class="etiqueta">Sitio en construcción</div>
+  <div><span class="etiqueta">Versión beta</span></div>
 
   <h1>Minería <span>Transparente</span></h1>
 
-  <p class="lema">
-    Directorio de datos abiertos y públicos para el monitoreo de la minería en Chile.
-  </p>
+  <p class="lema">Un directorio de las fuentes públicas sobre la minería en la cuenca del río Maipo.</p>
 
-  <div class="barra"><div></div></div>
-  <div class="estado">Estamos preparando el lanzamiento. Vuelve pronto.</div>
+  <div class="botones">
+    <a class="boton principal" href="beta.html">Ver el directorio</a>
+    <a class="boton secundario" href="casopiloto1mapocho.html">Ver el caso Los Bronces</a>
+  </div>
+</header>
+
+<main>
+  <section id="que-es">
+    <h2>Qué es</h2>
+    <p>La minería es una de las actividades más importantes de Chile, y sobre ella se publica mucha información: mediciones, estudios, permisos, fiscalizaciones y noticias. Esa información existe, pero está repartida en decenas de sitios. Minería Transparente la reúne en un directorio, para que cualquier persona pueda encontrar en un solo lugar dónde está cada dato, quién lo publica y si se puede descargar.</p>
+  </section>
+
+  <section id="directorio">
+    <h2>El directorio</h2>
+    <ul>
+      <li>Reúne fuentes sobre la minería de montaña en la cuenca del río Maipo y sus subcuencas. Incluye mediciones de agua y glaciares, catastros de faenas y relaves, evaluación ambiental, fiscalización, causas judiciales, inversión minera, estudios, tesis y noticias.</li>
+      <li>Cada fuente indica qué institución la publica, qué contiene y en qué formato está.</li>
+      <li>Marcamos cuáles son bases de datos descargables y cuáles solo se pueden consultar en línea o en documentos.</li>
+    </ul>
+    <a class="enlace-seccion" href="beta.html">Ir al directorio</a>
+  </section>
+
+  <section id="casos">
+    <h2>Los casos y el índice de transparencia</h2>
+    <p>Cuando ocurre un suceso relevante, como un incidente operacional, una medición fuera de lo habitual o un cambio importante en un proyecto, usamos esas mismas fuentes para armar un caso: qué ocurrió, qué muestran las mediciones y qué información está disponible. Para cada caso calculamos un índice de transparencia, que mide qué tan pública, completa y oportuna es la información sobre el suceso, venga de donde venga.</p>
+    <a class="enlace-seccion" href="casopiloto1mapocho.html">Ver el primer caso: Los Bronces y el río Mapocho</a>
+  </section>
+
+  <section id="para-quien">
+    <h2>Para quién es</h2>
+    <p>Para cualquier persona que quiera informarse con datos verificables: comunidades, empresas, autoridades, investigadores y prensa. Creemos que la información pública, ordenada y fácil de entender sirve a todos por igual.</p>
+  </section>
+
+  <section id="beta">
+    <h2>Versión beta</h2>
+    <p>El sitio está en versión beta. El directorio sigue creciendo, y estamos probando los casos con uno primero: Los Bronces y el río Mapocho, de noviembre y diciembre de 2026. Las reglas del índice y el diseño pueden cambiar con la experiencia, y cualquier cambio se informará.</p>
+  </section>
+
+  <section id="lo-que-no-es">
+    <h2>Lo que no es</h2>
+    <p>Solo reúne información que ya es pública y siempre indica su fuente. No reemplaza a las fuentes oficiales ni las indicaciones de la autoridad, y no representa a ningún partido, empresa, organización ni posición política. ¿Conoces una fuente que falte o encontraste un error? <a href="mailto:estepalabs@gmail.com">Escríbenos</a>.</p>
+  </section>
 </main>
 
 <footer>
   Sitio de carácter solo informativo.<br>
   Sitio independiente, sin relación con Chile Transparente ni con otras organizaciones.<br>
   &copy; <span id="anio">2026</span> mineriatransparente.cl<br>
-  <a href="beta.html">Versión beta</a><br>
+  <a href="beta.html">Directorio</a> · <a href="casopiloto1mapocho.html">Caso Los Bronces</a> · <a href="noticias.html">Noticias</a><br>
   <span class="contacto" style="font-size:.8em;opacity:.8">Contacto: <a href="mailto:estepalabs@gmail.com">estepalabs@gmail.com</a></span>
 </footer>
 
