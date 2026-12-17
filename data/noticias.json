@@ -1,8 +1,24 @@
 {
- "actualizado": "2026-12-17T12:38:52.875286+00:00",
- "total": 248,
+ "actualizado": "2026-12-17T13:38:55.020715+00:00",
+ "total": 250,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Alcalde Alessandri pide revisar permiso ambiental de Los Bronces y pone foco en el riego con agua del Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcTJIOXBuVzdmc2NoMEVFZGQxZTlnM0h6d0lvbDlKdHI5WElfWEhxRjFPSDJTX0RDRExjQTUyd19GWmMydjRaX1RsaFFoVV9fZWxLMlpJLWtvZFBDbTY0dHUwSXZQYllJNXNWTEdad0RsOXg1Z0kxSTJOMEoyQlo0eGNvX1cxMk9wU3FrNDlsaklnOVBadzRpQ01KbDdDMXZnQk1Bb2tXdk5zUUpFd3BFdTM2d3ZZYTZPSXpzS2ZjLWNHWnc5Q2wwZWVzM0NxMVFJSTkxQUtTeVBhYk1MaVRWN2pMN0RJLWRM0gGKAkFVX3lxTE5sMWFZTGlnbERqakdzemlXNy1SdEJPTjZwZngxZjgyUUZxWWFHaEtSTUd4YUM2Q3FEVERxbE1iWlB3Nk9QZDE2cU5FVHNITWtQZmdJUGlUd1ZMcTA1WDd4dXBBb185THpVeUFnY1RXM0F1Z2V4Y29wRGVQa3U3TGhBZjE5Y1JvXy1QWng1TG1xWXV4WGlBZGVqNTVlYjM3Tk1RdW5nbG5lVFdXTkJZcE9MVUpxOVM4ZV9Wb3RnbEQyb0t0SzRvWTNmZkpYdjh4cUU2Y3hfdmtHZEEzTmtTOWVBNUR0aUhhNHkxNHJteFJpRjN0TGlfbFhMcVZRYUNFSGpBWGxlckVxSVBn?oc=5",
+   "fecha": "2026-12-17T12:33:06+00:00",
+   "medio": "La Tercera",
+   "id": "e4575c26907464c5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T13:38:55.020715+00:00",
+   "grupo": "e4575c26907464c5"
+  },
   {
    "titulo": "Gobierno anticipa cargos contra Anglo American: la SMA da a conocer hoy los resultados de su investigación por Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTG1ab0RDVmlQVkEzc3Vmekx0QlItNjVpYVpueGJ4LUw0R19KRUpsTkZfb1lVSEp3QzdUaHhrbUxBQktPaHhzcDNVVFpVVXJKbVJ3UHZfRkM4YmhaZnVsMUVtVTJkZEFva0l5RXJEZE1BbGYyWVpkOUFfWks3SkgwdkhIOVZCVXp5dElyMElsLWNIR3hkMDZLa3ZpTlAtZmpPUkt3T25sT2Rac1ROanVqcXh5czZqRVg0N2ZKV0FSbzBjdw?oc=5",
@@ -242,6 +258,22 @@
    ],
    "recolectada": "2026-12-16T22:50:27.839059+00:00",
    "grupo": "9c604a301dd285e8"
+  },
+  {
+   "titulo": "Situación en el Mapocho por Los Bronces: Delegación Metropolitana reitera que “el agua que llega a los hogares es segura”",
+   "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVkVrb2pVM2hKZ3VOZ3YyZElHcGpIWi1DckFKS0FpRmk3Y0tYUlF4TjhtTVQ4b2lxZ210WHhvZE5oZXI5TXVDdEIxVlBjQmVUVW0tN0g4RW1ZUTZ1RFItN1ZoOGpZMVREN1ROcWQxX1JPbkxxTlFDRjBpa1B4N2xnYzRYSDhGa2hSNF8tRnZNM2NmTjZJZjZRb0hiaE95RHJQOFViRGJnRVFyTnFJbVBXOXpERnJVNVYtbmVnQVFRcDJUcEs1TFluOTJRZGxGTG14UUI5TDM4VWNCaFVPSWVGa3NYcHFTY3pxUG5GMWpOZVRmNUdJ0gGWAkFVX3lxTE9EUlJ6c1d2U1VlTmxWVm5sNnpCUUNLOEhjUUh4XzUyLTRXc1lWZTBLRHo4SlQzdEg0dXdLZTVzcDVyYktyQU1ybndhZmkwMFdBRm5vNGdfZXpZRHFYYUpTT0pRX3J4cUdWUmljLVJmV3N0VEJteEt2dXVPdzAwZTA0c2s5Z3hBUVo0TUEzUXFxeUd0OUNNRDNpdTlOcHRFZEdSbkVYR0lScDV0cnR3el9xbEd5ZzRVd19CSEYtOHpjc1k0aFZOOUtjVEg5TG9YRE9MdHdPSU84LVVNOExicHlaVmtvSzB5QTRZNmhyTjQtdUFMTWs1ZjZJNHVubk83VnlzS3c2ZmNqWlBmTGREZnZzejhxajh3?oc=5",
+   "fecha": "2026-12-16T19:40:05+00:00",
+   "medio": "La Tercera",
+   "id": "2c308e79ee99c059",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-17T13:38:55.020715+00:00",
+   "grupo": "2c308e79ee99c059"
   },
   {
    "titulo": "Gobierno confirma cargos contra Anglo American por emergencia en Los Bronces que afectó al río Mapocho",
