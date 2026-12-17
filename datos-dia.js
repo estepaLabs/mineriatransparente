@@ -110,6 +110,8 @@
     });
     c.appendChild(ul);
     c.appendChild(el('p', 'mp-sub', 'La DGA no mide manganeso en esta estación. Sus datos en línea son preliminares hasta que los valida.'));
+    var dl = el('p', 'mp-sub'); var a = el('a', null, 'Descargar todas las mediciones en Excel');
+    a.href = 'data/los-bronces/dga/datos_dga_mapocho.xlsx'; a.setAttribute('download', ''); dl.appendChild(a); c.appendChild(dl);
     return c;
   }
 

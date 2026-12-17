@@ -37,6 +37,16 @@
       "descarga": "data/faenas.json"
     },
     {
+      "nombre": "Mediciones de la DGA en el río Mapocho (caso Los Bronces)",
+      "institucion": "Minería Transparente",
+      "categoria": "Monitoreo propio",
+      "descripcion": "Todas las mediciones de la estación DGA Río Mapocho en Los Almendros desde noviembre de 2026: temperatura, caudal, precipitación, conductividad, pH y turbiedad, cada 30 minutos. Se actualiza una vez al día.",
+      "url": "data/los-bronces/dga/datos_dga_mapocho.xlsx",
+      "descargable": true,
+      "formato": "Excel",
+      "descarga": "data/los-bronces/dga/datos_dga_mapocho.xlsx"
+    },
+    {
       "nombre": "Plataforma Pública de Relaves",
       "institucion": "Sernageomin",
       "categoria": "Relaves",
