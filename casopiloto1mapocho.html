@@ -944,7 +944,7 @@ dash.draw('ch-mn', function (el) {
     .filter(function (r) { return r.t && r.v > 0; });
   var W = Math.max(280, el.clientWidth), H = 300;
   var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('role', 'img')
-    .attr('aria-label', 'Concentraciones de manganeso publicadas entre el 29 de noviembre y el 14 de diciembre de 2026, en la faena, el río San Francisco y el Mapocho, en escala logarítmica');
+    .attr('aria-label', 'Concentraciones de manganeso publicadas entre el 26 de noviembre y el 14 de diciembre de 2026, en la faena, el río San Francisco y el Mapocho, en escala logarítmica');
   var y = d3.scaleLog().domain([0.05, 3000]);
   var mg = {t: 12, r: 16, b: 26, l: 48};
   var x = d3.scaleUtc().domain([new Date(Date.UTC(2026, 10, 24)), new Date(Date.UTC(2026, 11, 16))]).range([mg.l, W - mg.r]);
