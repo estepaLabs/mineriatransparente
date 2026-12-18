@@ -182,7 +182,7 @@ a { color: #e8a46a; }
   <section class="mp-sec" id="indice">
     <h2>Índice de transparencia del evento (piloto) <span class="ix-exp">Experimental</span></h2>
     <p class="mp-intro ix-aviso">Esto es experimental. Es una forma propia de Minería Transparente de medir la transparencia de un evento, que estamos probando por primera vez con este caso. No es una medición oficial ni una certificación, y no reemplaza la evaluación de las autoridades. Las reglas y el puntaje pueden cambiar a medida que lo apliquemos a otros casos y recibamos comentarios; cada cambio quedará informado.</p>
-    <p class="mp-intro">Para comparar este episodio con otros futuros, armamos una escala de transparencia de 0 a 100 puntos. No mide si alguien actuó bien o mal: mide qué tan fácil es para cualquier persona conocer y verificar lo que pasó con información pública. Se calcula con los mismos datos de esta página, con reglas fijas, y Los Bronces es el primer caso en que se aplica.</p>
+    <p class="mp-intro">Para comparar este episodio con otros futuros, armamos una escala de transparencia de 0 a 100 puntos. No mide si alguien actuó bien o mal: mide qué tan fácil es para cualquier persona conocer y verificar lo que pasó con información pública. Se calcula con los mismos datos de esta página, con reglas fijas, y este es el primer evento en que se aplica.</p>
     <div class="mp-card" id="card-indice" data-embeddable>
       <div class="ix-top">
         <div>
@@ -219,12 +219,12 @@ a { color: #e8a46a; }
   <p class="mp-update" id="actualizacion">Datos de la DGA actualizados hasta el <span data-draw="ult" class="dash-skeleton" data-source="kpi" data-field="ultimo_dato" data-row="0"></span>. Noticias revisadas hasta el 16 de diciembre de 2026. Análisis hecho solo con datos públicos, por una persona con apoyo de inteligencia artificial; las fuentes y la metodología están al final de la página. Índice de transparencia del episodio: <span data-draw="ix-top" class="dash-skeleton" data-source="indice_total" data-field="resumen" data-row="0"></span> (<a href="#indice">ver cómo se calcula</a>).</p>
   <section class="mp-sec" id="datos-dia">
     <h2>Datos relevantes del día <span class="mp-sub" id="dd-fecha" style="font-family:var(--font-anthropic-sans)"></span></h2>
-    <p class="mp-intro">Un resumen que se arma solo con los datos de esta página: cómo está el río según la DGA, las últimas mediciones de manganeso publicadas, las noticias con más información, los últimos hechos registrados y un contador de noticias del evento.</p>
+    <p class="mp-intro">Un resumen que se arma solo con los datos de esta página: cómo está el río según la DGA, las últimas mediciones publicadas, las noticias con más información, los últimos hechos registrados y un contador de noticias del evento.</p>
     <div id="dd-contenido"><p class="mp-sub">Cargando datos del día...</p></div>
   </section>
 
   <section class="mp-sec" id="mapa-cuenca">
-    <h2>Dónde está la mina y por dónde viaja el agua</h2>
+    <h2>Dónde está la faena y por dónde viaja el agua</h2>
     <p class="mp-intro">La mina Los Bronces está en la cordillera de Lo Barnechea, en la cabecera del río San Francisco. El San Francisco se junta con el río Molina y desde ahí se llama Mapocho, que baja por Lo Barnechea, cruza Santiago y desemboca en el río Maipo cerca de El Monte. En naranjo, el camino que siguió el agua que salió de la mina: unos 25 km por el San Francisco y unos 95 km por el Mapocho hasta el Maipo, según el trazado del mapa.</p>
     <div class="mp-card" id="card-mapa-cuenca" data-embeddable>
       <div class="emb-grupo cu-vistas" role="group" aria-label="Encuadre del mapa">
@@ -318,7 +318,7 @@ a { color: #e8a46a; }
         <table class="mp-table" data-source="normales" data-row-key="id">
           <thead><tr>
             <th data-field="parametro">Medida</th>
-            <th data-field="normal">Normal en el Mapocho alto</th>
+            <th data-field="normal">Normal en el río</th>
             <th data-field="detalle">De dónde sale</th>
             <th data-field="referencia">Límite o referencia</th>
             <th data-field="fuente">Fuente</th>
@@ -330,10 +330,10 @@ a { color: #e8a46a; }
   </section>
 
   <section class="mp-sec" id="manganeso">
-    <h2>¿Cuánto manganeso hay en el agua?</h2>
+    <h2>¿Cuánto contaminante hay en el agua?</h2>
     <div class="mp-card mp-row" id="card-mn" data-embeddable>
       <div class="mp-row-chart">
-        <h3>Manganeso medido, por lugar y fecha</h3>
+        <h3>Mediciones publicadas, por lugar y fecha</h3>
         <p class="mp-sub">mg/L. La escala vertical sube de diez en diez veces (0,1, 1, 10, 100, 1.000) para que quepan valores muy distintos.</p>
         <div class="mp-chart mp-tall" data-draw="ch-mn" data-source="mediciones"></div>
         <div class="mp-legend">
@@ -379,7 +379,7 @@ a { color: #e8a46a; }
   </section>
 
   <section class="mp-sec" id="embalse">
-    <h2>El embalse San Francisco visto desde satélite</h2>
+    <h2>La faena vista desde satélite</h2>
     <p class="mp-intro">La empresa atribuye las descargas a una acumulación extraordinaria de agua en la faena por el deshielo. Con imágenes del satélite Sentinel-2 se puede medir cuánta superficie de agua tuvo el embalse San Francisco, dentro de la faena y junto al río del mismo nombre, en cada fecha con imagen despejada entre mediados de noviembre y mediados de diciembre de cada año desde 2020. <span id="emb-resumen"></span></p>
     <div class="mp-card" id="card-embalse" data-embeddable>
       <div class="emb-controles">
@@ -401,7 +401,7 @@ a { color: #e8a46a; }
           <p class="mp-sub" id="emb-explica"></p>
         </div>
       </div>
-      <h3 class="emb-h3">Superficie de agua del embalse, año por año</h3>
+      <h3 class="emb-h3">Superficie de agua, año por año</h3>
       <p class="mp-sub">Hectáreas de agua en cada fecha con imagen despejada, del 15 de noviembre al 15 de diciembre. Pasa el cursor sobre un punto para ver el valor.</p>
       <div class="mp-chart" id="emb-grafico"></div>
       <div class="mp-legend" id="emb-grafico-ley"></div>
@@ -447,7 +447,7 @@ a { color: #e8a46a; }
   </section>
 
   <section class="mp-sec" id="balance">
-    <h2>¿Cómo una descarga tan chica contamina un río tan grande?</h2>
+    <h2>Cuánto aporta la descarga al río</h2>
     <div class="mp-grid2">
       <div class="mp-card" id="card-balance" data-embeddable>
         <h3>La cuenta</h3>
