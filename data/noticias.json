@@ -1,8 +1,24 @@
 {
- "actualizado": "2026-12-18T13:46:39.911095+00:00",
- "total": 339,
+ "actualizado": "2026-12-18T14:39:13.335099+00:00",
+ "total": 340,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "PDI llega a Los Bronces para realizar peritajes por contaminación en el río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb1A3dExuQnoydXBlTUR1bDlQRm15SWMzTHh2eXYzU1k2UFlkbzdPYmdJNVEyajVzNlVSaWltMlZjcE9zM012VElfTlFIY09zd0ZPS3VtMlNPNnpQb0tUYUlOTHVuaE01U0syd0pSZXdvazh4ckJOWDNKZ3RlX2diSHN4WTE4SkJnNE41bDhPLUR3TmNyVF9iT1diRVZJMks5cl9NTHhzNEFZY1lNUWR1OFdOWTRKMDA4UDJ1ZWR2MEV4aFViTF9kYnVtaWzSAdIBQVVfeXFMUHNfTTVjOTluandvdVdETFN5M1hlTWFQMGVsQXo5U2Y2bDktN2c0Y1dZREt6WUFaMEY0dmktX3ZMTkZObUhPUGxHTkpNRFY2QTUwdmJuRjhTSXE5cVV2UGpwZlcteTE4ZnVURkV5TnZGV1N3dE1tYV94cFIyYlZKdDJDZXZVaHdiS2tJVVZVOEpGRkhYYndzcDYtbEdNNkRNYnFVYm5SN0RCY2dHNXNkSVhiSDI3czRIUXRqRUZPc0MzTU1mYUVqbGZhdW1sZ1lqZkhR?oc=5",
+   "fecha": "2026-12-18T13:54:00+00:00",
+   "medio": "Meganoticias",
+   "id": "93a2eb85bc03aed3",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T14:39:13.335099+00:00",
+   "grupo": "93a2eb85bc03aed3"
+  },
   {
    "titulo": "Contaminación del Mapocho: Anglo American arriesga clausura de Los Bronces por cargos de daño ambiental y obstrucción deliberada a la SMA",
    "enlace": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNS1l0b2hCLTA0bmFpMXJ5YnBSUTRHRzdUVDh0TzZ5V19TNzhmdUpVWXlER2ZKeUNUX1UydkFLa3MtN1pfNmljS2E0V0Y5dWNibl84RzBSdzhSc0FZUUpnSXQwYXE3UWlTZDFiMlpyV0l6RFB0Rk5QekJKVjVRYTdBUVNicUwzLUViQW5iME9vT245cER2b0RVcVNNY1BSckZodVNibEs2OGtMWTVCUnFtU2NKaDFsTEVPWnNqQmpGbnFOSTVtSU1tSlJ1UGtBT3JhNWZlOVZmT3dHNGJtc1pOSDFvWnRKOTlGbDNEZTUtVzNFZlF0NmdHYkRrY1BXZENHNGNoYlJYZzdBSldsQTB6d3pLYTg?oc=5",
