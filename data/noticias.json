@@ -1,8 +1,40 @@
 {
- "actualizado": "2026-12-18T18:48:56.904714+00:00",
- "total": 363,
+ "actualizado": "2026-12-18T19:39:00.909487+00:00",
+ "total": 366,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Gobernador de Santiago plantea paralizar mina Los Bronces por contaminación del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUkZDYnF0Qi1LYWJ6cUx5c3U1Tnd5ZUd0NUxGNldyVHNhVnZ1NmxmWFlOM3hsOVU3NFJDTDAxZTRPM21xMDZBdHljVjl6ZURYWnFrUUVxb3BjeFE4X3I5THpCVDlMRDMwTEpLNFVQdEwzLXF5TDUwRThiSEN4X0Fid1I2eEFjTUY2NjVVYjJadWRaVHhjM3RTNmhRdzFiT2xGT25lMkZmb3o2aENTT1VUMWNPUlNOSTVKTzgtLXg3SHhPSkxLWlFVeg?oc=5",
+   "fecha": "2026-12-18T19:20:06+00:00",
+   "medio": "Radio Maray",
+   "id": "0709c55a0073103e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T19:39:00.909487+00:00",
+   "grupo": "0709c55a0073103e"
+  },
+  {
+   "titulo": "PDI llega a Los Bronces para hacer peritajes e incautar equipos de Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNm4wdTJTYlFIaHlrdnVFOFZzdnAxRGQ0VXIzUGV3bHM5dnA5QW1oV1dFTUgxT3FJb2lTUUlzVlFERWtVRlFYSHNadjRnQnFNUVVWQnZ1Z2YtZmU2bzZFUUpTQ2J2X3dQYzBCZW5BdDFiM3BqNkdTN1pYbTExcmFIa1lobURHSzRiWl9KaFV3VjBmNDZrcmlScXFkOTNjZUtnVG05QVUxempFaFhtdTdFRUVtX3c?oc=5",
+   "fecha": "2026-12-18T18:33:00+00:00",
+   "medio": "Diario Financiero",
+   "id": "9d6cd2c32702208f",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T19:39:00.909487+00:00",
+   "grupo": "93a2eb85bc03aed3"
+  },
   {
    "titulo": "El Mapocho antes de la crisis de Los Bronces: Estudio revela el deterioro ambiental de la cuenca del río Maipo",
    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWGNJSDBVSXhDdkN6NFB2ejVFM1dlOXd6T29aR3JheHpmNlp5VDYxcnpwZGhoeFNmSHVKZnUwT0dCTGVoWjdxemozWHFUcHJ2ZEl0czdpN2VwN2ZrcjB5a1pmMXNHbnBPVk0wV09uZVlMQlZfb1ZySFZFbUVzMFFWQ3BFZmlyODVoTm4zU0RfanRzUV9fUnM3RkVBUUxkMlM3UDF3SjdyLVZMc0lBWkRuYy12c202Q0dGNDlVaGhyOGVZNjJ4djB0ZnAwLUI3RVRXX2J0cGI2VEhiNXll?oc=5",
@@ -674,6 +706,22 @@
    ],
    "recolectada": "2026-12-18T00:27:22.360004+00:00",
    "grupo": "67ee37e04e005a93"
+  },
+  {
+   "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQazBmSlZTM3l3R0l6bkFqUFQtVmRGVjhtbERkdmNBTnlPNnhSaUNhRm1najZLX0tRSEJQNF9LWDdXY1JLU3Qza2FEdXFZQ0xkVzk1bHJqaFh6M2RwOWczdEJzU1lpbXh0aWlLZGw0R0lhREc3N0RQMG1BMl9ka2hldzlUeGVXVDBDV2M3MDVKamtET3h0ekhTVjFMNHl6X3VwOGYyX0NSSlhMazc5UTJLUmtrdmNENVh3LWc?oc=5",
+   "fecha": "2026-12-18T00:05:49+00:00",
+   "medio": "El Conquistador FM",
+   "id": "19037744ffa7adee",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T19:39:00.909487+00:00",
+   "grupo": "91b7fcd1b6448c4d"
   },
   {
    "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
