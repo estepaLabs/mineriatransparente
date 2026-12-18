@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-18T05:38:53.344488+00:00",
- "total": 302,
+ "actualizado": "2026-12-18T06:29:25.905651+00:00",
+ "total": 304,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -49,7 +49,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-18T03:38:48.456502+00:00",
-   "grupo": "16eef23cdb8f2e7b"
+   "grupo": "6d4c422b087f78a3"
   },
   {
    "titulo": "Cuarto Juzgado de Garantía admite querella de Modatima contra Anglo American por derrame en Los Bronces",
@@ -129,6 +129,22 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-18T00:27:22.360004+00:00",
+   "grupo": "16eef23cdb8f2e7b"
+  },
+  {
+   "titulo": "Tribunal da curso a la querella de Modatima contra Anglo American por derrame en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQU1zTzFac0Y0YTM1NlpiNFhONjEtOTBoRm1BTlBhcXFtbThscWhDNy14b2NPUnU1bXJCbENtZU5GRlBieEtHdFJQMzR1ajNDODZwR3pLRTZzYmd5LU85andJMmxKNDVnVFVma0dkOHF5R0VOQkZJSkpVVHFxS0hwOE13aHBSSWJiZzJKSVFpUjZZQzEzX1NzajdLTV9SaDVQa3BjaGl1ZXFwcmstSFYyZTNGNjRYVndiSVhuVzYyUlJhQk9HTW9aUzRLd1ZLc3BTa2FQSQ?oc=5",
+   "fecha": "2026-12-18T00:21:33+00:00",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "id": "ae76ddab2a554aee",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T06:29:25.905651+00:00",
    "grupo": "16eef23cdb8f2e7b"
   },
   {
@@ -673,6 +689,22 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-17T18:38:41.223031+00:00",
+   "grupo": "8d84385113d78ff2"
+  },
+  {
+   "titulo": "Diputado Jaime Mulet pide suspender de inmediato operaciones de Los Bronces por contaminación en la cuenca del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcVVtU3AyRFV3X0pQTHdBTU96WXpaR2UxN0tTV2pTNFIxenBxb2ZsYkhJUWxwQURyT3J3M1BtZk02cWNadWRHd1c1TURzMWN3Q3c1N1R3UWU1aUhzS1lWSHRUYkFQZEE5R1BfVTVWdXFua0Jld2oydHJyc1J1aUFCcHc3WkRGVjBnaGlhMFRpOWhxMHQwWnVUTUlRM3d4dlJYMnBUQ3pFVXdJMHpoVjI0aw?oc=5",
+   "fecha": "2026-12-17T15:52:00+00:00",
+   "medio": "Puranoticia",
+   "id": "f8c7cdb65e9834f0",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T06:29:25.905651+00:00",
    "grupo": "8d84385113d78ff2"
   },
   {
