@@ -1,8 +1,24 @@
 {
- "actualizado": "2026-12-18T09:38:52.015638+00:00",
- "total": 324,
+ "actualizado": "2026-12-18T10:38:52.180695+00:00",
+ "total": 325,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Anglo American rompe el silencio tras cargos por contaminación: \"Los Bronces avisó oportunamente sobre la emergencia\"",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYWpXN2xYZE5ueWtiMGVMMnNXdk80N1c2a2RrUjdaZEhLMkxnLVp6WHhjZS1lNUtiRHVnNW1EZ1dKSl9YdGxSX2NRYksxLWZhcmNDR05HZjVoTUJ3NFE0WTJYcUNKSDc2bXA2UHVCYlEwSWtBZ2JROEZyNFJoOEtQbnlOZmt5WFMwOGk2dGp2Y1BnZjlVZl94Qnh6cEFfYVJWQ1NQcg?oc=5",
+   "fecha": "2026-12-18T10:17:00+00:00",
+   "medio": "Puranoticia.cl",
+   "id": "a41140939da47fc5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T10:38:52.180695+00:00",
+   "grupo": "a41140939da47fc5"
+  },
   {
    "titulo": "Anglo American prepara sus descargos por Los Bronces y atribuye la emergencia a un deshielo excepcional",
    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2FFaHR4SEdRdGM4OGthS2kzSE9WM2dWbU5BdXhVWjZCa25jZkR6MmFsQktWeUt3cWJsTGNSUlozX01wTTR6cW13eXp4WmFZRDNQaWIwVk5ISC1YcUxVNDZxVEVCM3lMRU1jcWVua1Y3cFF6OEZZeUh3Q2ZmY0pqdmZEN3lJTGxlMUFGRVJGVDhlTUN2U3c?oc=5",
@@ -49,7 +65,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-18T03:38:48.456502+00:00",
-   "grupo": "67ee37e04e005a93"
+   "grupo": "6d4c422b087f78a3"
   },
   {
    "titulo": "Cuarto Juzgado de Garantía admite querella de Modatima contra Anglo American por derrame en Los Bronces",
@@ -353,7 +369,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-17T20:38:45.094464+00:00",
-   "grupo": "1333746f67ab1b43"
+   "grupo": "93a2a3d8c199c92d"
   },
   {
    "titulo": "Delegado Millones asegura que el río Maipo está bajo monitoreo tras contaminación del Mapocho por derrame de Los Bronces",
@@ -369,7 +385,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-18T08:39:07.419466+00:00",
-   "grupo": "1333746f67ab1b43"
+   "grupo": "93a2a3d8c199c92d"
   },
   {
    "titulo": "Los Bronces: SMA formula tres cargos contra Anglo American por descargas al estero San Francisco que habrían provocado daño ambiental",
@@ -1649,7 +1665,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-16T09:10:45.261905+00:00",
-   "grupo": "c39ac2c90fba25c9"
+   "grupo": "a68ccad470620a6f"
   },
   {
    "titulo": "Derrame Mina «Los Bronces»: autoridades llaman a extremar cuidados en los hogares y especialmente con lactantes si hay dudas sobre el agua – La Razón",
