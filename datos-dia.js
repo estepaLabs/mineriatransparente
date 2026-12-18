@@ -121,7 +121,7 @@
     var ultima = lista.map(function (m) { return m.fecha; }).sort().pop();
     var del = lista.filter(function (m) { return m.fecha === ultima; })
       .sort(function (a, b) { return parseFloat(b.valor) - parseFloat(a.valor); });
-    var c = tarjeta('Últimas mediciones publicadas', ultima ? 'Las más recientes publicadas, del ' + diaTxt(ultima) + '. El máximo para riego es ' + num(LIMITE_RIEGO_MN, 1) + ' mg/L.' : null);
+    var c = tarjeta('Últimas mediciones publicadas', ultima ? 'Las mediciones de manganeso más recientes publicadas, del ' + diaTxt(ultima) + '. El máximo para riego es ' + num(LIMITE_RIEGO_MN, 1) + ' mg/L.' : null);
     if (!del.length) { c.appendChild(el('p', 'mp-sub', 'Sin mediciones publicadas.')); return c; }
     var ul = el('ul', 'dd-lista');
     del.forEach(function (m) {
@@ -223,7 +223,7 @@
       var m = medioLimpio(n.medio); if (m) medios[m.toLowerCase()] = 1;
       var k = diaChile(n.fecha); porDia[k] = (porDia[k] || 0) + 1;
     });
-    var c = tarjeta('Contador de noticias del evento', 'Noticias publicadas desde el ' + diaTxt(INICIO_EVENTO) + '.');
+    var c = tarjeta('Contador de noticias del evento', 'Noticias sobre las descargas de Los Bronces al río San Francisco y al Mapocho, publicadas desde el ' + diaTxt(INICIO_EVENTO) + '.');
     c.classList.add('dd-ancho');
     var k = el('div', 'dd-kpis');
     [[notas.length, 'notas publicadas'], [hs.length, 'historias distintas'], [Object.keys(medios).length, 'medios'], [porDia[hoy] || 0, 'notas hoy']].forEach(function (x) {

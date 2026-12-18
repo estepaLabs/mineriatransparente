@@ -318,7 +318,7 @@ a { color: #e8a46a; }
         <table class="mp-table" data-source="normales" data-row-key="id">
           <thead><tr>
             <th data-field="parametro">Medida</th>
-            <th data-field="normal">Normal en el río</th>
+            <th data-field="normal">Normal en el río (Mapocho alto)</th>
             <th data-field="detalle">De dónde sale</th>
             <th data-field="referencia">Límite o referencia</th>
             <th data-field="fuente">Fuente</th>
@@ -331,10 +331,11 @@ a { color: #e8a46a; }
 
   <section class="mp-sec" id="manganeso">
     <h2>¿Cuánto contaminante hay en el agua?</h2>
+    <p class="mp-intro">En este evento, el contaminante que más preocupa es el manganeso, un metal que salió disuelto en las descargas de la mina Los Bronces hacia el río San Francisco y el Mapocho.</p>
     <div class="mp-card mp-row" id="card-mn" data-embeddable>
       <div class="mp-row-chart">
         <h3>Mediciones publicadas, por lugar y fecha</h3>
-        <p class="mp-sub">mg/L. La escala vertical sube de diez en diez veces (0,1, 1, 10, 100, 1.000) para que quepan valores muy distintos.</p>
+        <p class="mp-sub">Manganeso, en mg/L. La escala vertical sube de diez en diez veces (0,1, 1, 10, 100, 1.000) para que quepan valores muy distintos.</p>
         <div class="mp-chart mp-tall" data-draw="ch-mn" data-source="mediciones"></div>
         <div class="mp-legend">
           <span><i class="mp-sw mp-sw-z" data-z="0"></i>En la mina (planta de tratamiento)</span>
@@ -402,7 +403,7 @@ a { color: #e8a46a; }
         </div>
       </div>
       <h3 class="emb-h3">Superficie de agua, año por año</h3>
-      <p class="mp-sub">Hectáreas de agua en cada fecha con imagen despejada, del 15 de noviembre al 15 de diciembre. Pasa el cursor sobre un punto para ver el valor.</p>
+      <p class="mp-sub">Hectáreas de agua del embalse San Francisco, en la faena Los Bronces, en cada fecha con imagen despejada, del 15 de noviembre al 15 de diciembre. Pasa el cursor sobre un punto para ver el valor.</p>
       <div class="mp-chart" id="emb-grafico"></div>
       <div class="mp-legend" id="emb-grafico-ley"></div>
       <h3 class="emb-h3">Fuentes y metodología del análisis satelital</h3>
@@ -448,6 +449,7 @@ a { color: #e8a46a; }
 
   <section class="mp-sec" id="balance">
     <h2>Cuánto aporta la descarga al río</h2>
+    <p class="mp-intro">La descarga de Los Bronces era chica comparada con el caudal del Mapocho, pero llevaba tanto manganeso que alcanzó para contaminar el río. Esta es la cuenta.</p>
     <div class="mp-grid2">
       <div class="mp-card" id="card-balance" data-embeddable>
         <h3>La cuenta</h3>
