@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-18T08:39:07.419466+00:00",
- "total": 323,
+ "actualizado": "2026-12-18T09:38:52.015638+00:00",
+ "total": 324,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -481,7 +481,23 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-17T17:38:44.917711+00:00",
-   "grupo": "c5c34d021ce74ca4"
+   "grupo": "2ec3464982f14946"
+  },
+  {
+   "titulo": "Minsal no descarta nuevos sumarios contra Los Bronces por derrames en afluente del Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNekItd2xrdTNGX05CUC1BZElXN2xzV1J4cW1OdUJVSHY3dFR0eVRIX0k2cGpLMlhNdWFBS09xRmVoTWYxTDJxYnhVRjczbmNLRHEtS3VrT3FlNmxJVmhHVzE3ekxGV0dxeG9iTzJvUDhMQzRiMThpdWV2aE5NTFZyTzVkZVFHUmhSdkFPN01QWF9JUnB0dzIxVXJ2T0UyR2VFNGZ1S0plc2xNcFFra0J1QVpETS0?oc=5",
+   "fecha": "2026-12-17T17:11:00+00:00",
+   "medio": "El Conquistador FM",
+   "id": "2ec3464982f14946",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T09:38:52.015638+00:00",
+   "grupo": "2ec3464982f14946"
   },
   {
    "titulo": "Los Bronces: los 3 cargos de la SMA contra Anglo American",
