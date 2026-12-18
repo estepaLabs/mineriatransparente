@@ -1,0 +1,54 @@
+name: Historial del índice de transparencia
+
+on:
+  schedule:
+    # Todos los días a las 02:50 UTC (cerca de medianoche en Chile).
+    - cron: "50 2 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "data/los-bronces/transparencia.csv"
+      - "data/los-bronces/claves.csv"
+      - "data/los-bronces/avisos.csv"
+      - "scripts/registrar_indice.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: indice-historial
+  cancel-in-progress: false
+
+jobs:
+  registrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Registrar el índice del día
+        run: |
+          git config user.name "registro-indice"
+          git config user.email "actions@users.noreply.github.com"
+          # Si otro cambio llega mientras corre, se trae lo nuevo y se vuelve a calcular.
+          for intento in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python scripts/registrar_indice.py
+            git add data/los-bronces/indice_historial.csv
+            if git diff --cached --quiet; then
+              echo "Sin cambios en el historial"
+              exit 0
+            fi
+            git commit -q -m "Historial del índice actualizado $(date -u +'%Y-%m-%d %H:%M') UTC"
+            if git push -q origin HEAD:main; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "No se pudo guardar el historial después de 3 intentos"
+          exit 1
