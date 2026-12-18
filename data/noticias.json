@@ -1,8 +1,40 @@
 {
- "actualizado": "2026-12-18T12:38:45.001764+00:00",
- "total": 334,
+ "actualizado": "2026-12-18T13:39:12.894828+00:00",
+ "total": 336,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Greenpeace pide evaluar la revocación del permiso ambiental de Los Bronces tras contaminación del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMjVwWFd1NnNLUldRQ191MENyaGViUkI0cVMydG91UWxwSU9tMlBSQm1pRldTM19hajE3alFHbDZwNmUyQzR3NTMtTi13UWFvU0FNdVpuMFgzaklUWUJJanVkMmpia1pTeTdUN0tkcVU1UXpxUUZYWHB0aDZyLURTaWVveGRRZ3lpNzlkSmRXczd0c3JZQjJhVGtWY0NwRktZemRVdW54U29EUzJJRzhZLUtvQUtrV0VwcDV1QQ?oc=5",
+   "fecha": "2026-12-18T13:02:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "d75e61fefffb7d65",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T13:39:12.894828+00:00",
+   "grupo": "d75e61fefffb7d65"
+  },
+  {
+   "titulo": "Anglo American analizará cargos de la SMA contra Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45UGRaczVyR19yVVpyTHlDNHc0QU9aYlN5bVlZbURHQUxWSWhYd095M2ZnNDIzUGVDcGplLTY3NzBXMmRWXzZNZ09lRHZPUVEzbUxtVENsTnEwamRPSlBMSDhXem5zVWpmMGdSM21kTXdHZ2xfTVkzRlh2UllRR0E?oc=5",
+   "fecha": "2026-12-18T13:00:13+00:00",
+   "medio": "Electrominería",
+   "id": "ccb037454846e0fc",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T13:39:12.894828+00:00",
+   "grupo": "ccb037454846e0fc"
+  },
   {
    "titulo": "Felipe Rau: el ingeniero que asumió Los Bronces cuatro meses antes de la crisis del Mapocho",
    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTlBWMWNOSWhNRGgtZzZ1MzFuZHNtTW03Wng3ZjdBMDdieXB3dGVKUG80bXpjaWtJT0RVOU1YcTlVakJLck01dWhKRDFVVUlhNXZTMVF4Z0owSWpad3V1bF90V1ZFc2dKYlNpVHJxLTVGN19nU3ZWclgwcVZUT2hCMmcyN2dJNk81akk1dGlBb0Z5d2hrVDFWdHY4TUNETndnTk9kZnQyNUN5SUJwZFVaUU41OA?oc=5",
