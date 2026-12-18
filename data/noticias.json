@@ -1,8 +1,40 @@
 {
- "actualizado": "2026-12-18T17:38:52.234632+00:00",
- "total": 358,
+ "actualizado": "2026-12-18T18:39:02.319427+00:00",
+ "total": 362,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "El Mapocho antes de la crisis de Los Bronces: Estudio revela el deterioro ambiental de la cuenca del río Maipo",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWGNJSDBVSXhDdkN6NFB2ejVFM1dlOXd6T29aR3JheHpmNlp5VDYxcnpwZGhoeFNmSHVKZnUwT0dCTGVoWjdxemozWHFUcHJ2ZEl0czdpN2VwN2ZrcjB5a1pmMXNHbnBPVk0wV09uZVlMQlZfb1ZySFZFbUVzMFFWQ3BFZmlyODVoTm4zU0RfanRzUV9fUnM3RkVBUUxkMlM3UDF3SjdyLVZMc0lBWkRuYy12c202Q0dGNDlVaGhyOGVZNjJ4djB0ZnAwLUI3RVRXX2J0cGI2VEhiNXll?oc=5",
+   "fecha": "2026-12-18T18:28:00+00:00",
+   "medio": "La Razon.cl",
+   "id": "a86f80e171d77ba5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T18:39:02.319427+00:00",
+   "grupo": "8495a77af997085d"
+  },
+  {
+   "titulo": "Investigación por contaminación del río Mapocho: Fiscalía realiza peritajes en la faena Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVlVNWDBSNVRNdU9NREo3NnM5Z3RtQUtxSWJfUVNqNmhfWElPZ3RjZ2I1U0RTamg2X1B0NzNWN0JzQ256QkpGOEF2S3YzQ0RoVk5lbjc4S0NiOUwyUHQxRlIwSmRtZ3hzUEFlRllPZjBoQUNoVWlwSzNwRVVRbnhfRkxNQTBraGM4Q3ZBdUVEeVFCUlFHc0w3MzJocWlJaDVrcHg2dXF0bW5RempVb21OSkJhbDlDZjQ0akR6VGtZcTBYUDZOX1dUdkVB?oc=5",
+   "fecha": "2026-12-18T17:46:31+00:00",
+   "medio": "Ladera Sur",
+   "id": "67fb9a7da407cbba",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T18:39:02.319427+00:00",
+   "grupo": "29c82fb818968482"
+  },
   {
    "titulo": "Crisis del Mapocho: Gobernador Orrego y Consejo Regional exigen al Gobierno revisar la RCA de Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSnl5TDB1c1ZmVlcxY2VVeUZxZUhKVnBGcl84UDBpLWFLY1lhUG9pa0lKSlp3MmdWU2dQSkdnNy13MG9mLV9OeFdZTzdDaW91R2FUOXp6YVZmWXBDc0VQRExEWWwxendXQkJNTUozblBlZkgwSWFGR0hTV0xKRlpFOExFcHFlblBIbHRGemRmOTNfMWYzaDBack8zVGk1MzAyZnFOZUVHZzZBQTJ4cHJocGY5TWlVMklSc3pzc3RHZnZBVGttZjlKRk56dmpkRmZnNHZqdWdMbTUybUJybTIwM2N3?oc=5",
@@ -338,6 +370,38 @@
    ],
    "recolectada": "2026-12-18T13:39:12.894828+00:00",
    "grupo": "ccb037454846e0fc"
+  },
+  {
+   "titulo": "Anglo American analizará cargos formulados por la SMA contra Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45UGRaczVyR19yVVpyTHlDNHc0QU9aYlN5bVlZbURHQUxWSWhYd095M2ZnNDIzUGVDcGplLTY3NzBXMmRWXzZNZ09lRHZPUVEzbUxtVENsTnEwamRPSlBMSDhXem5zVWpmMGdSM21kTXdHZ2xfTVkzRlh2UllRR0E?oc=5",
+   "fecha": "2026-12-18T13:00:13+00:00",
+   "medio": "Electrominería",
+   "id": "b1e6e1cf6f2994a8",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T18:39:02.319427+00:00",
+   "grupo": "ccb037454846e0fc"
+  },
+  {
+   "titulo": "Anglo American dice mina chilena Los Bronces opera normal, dentro de restricciones por elevado nivel de agua",
+   "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhNmNWVjNUUDV6VFBIZTNNdXZadDdnQVRVemRZLW1JZ1NMTkdZbjVmaU5Wai1XcE5uYktTNlRfbXVlWnAwQnl6bXpHQ2ttMzJoS3RuVEFueXVVamVXUmZTdmgwV2RpYTh3NS1vTEhISXVlUGtyMDB6LQ?oc=5",
+   "fecha": "2026-12-18T12:56:47+00:00",
+   "medio": "TradingView",
+   "id": "22242c9f4b0376c1",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T18:39:02.319427+00:00",
+   "grupo": "22242c9f4b0376c1"
   },
   {
    "titulo": "Anglo American arriesga multas de US$13,8 millones y la clausura de Los Bronces por descargas al Mapocho",
