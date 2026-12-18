@@ -1,8 +1,40 @@
 {
- "actualizado": "2026-12-18T22:42:30.238930+00:00",
- "total": 374,
+ "actualizado": "2026-12-18T23:38:51.905451+00:00",
+ "total": 376,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Contaminación del Mapocho: Fiscalía y PDI incautan equipos electrónicos en instalaciones de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZjZmTmZzQmlOODNaaGYwNFkwOUJodzV4MGtrRHU3T2xUZXVkenFDSFZ5Wkl0NUxHNzgyUmpnYl9iTXk2c3JZWktxOElLeHRYYWdnY0M3ZTRnUG91YVZ3V0JxbEJxMWs3YlNEQTBacE1SM0tIa1E1SlA1LWRWOU81b0NKN19XZG5hVjEtSHFIWDlkMkhfMEJPLVdVT3FwNjczamNxaWRpTms1QzduZlMyaG9oMXJPSU9BUUw3NjRsVmYxZS1ubEs3UDFNLVdrSTdhYzNSU3J5Ry1udTZDMy1F0gGAAkFVX3lxTFBKWEJvODVrT2Q4TndkMXlmUVppdUhjZUEtdmhrTmgwT1hteGdPc1ZDc0dmUTRiUXB5aXRITENTdDhXOTRRa0FyX214WUU1UFhTV1FoRk8yaXp6UjJ3SXp4MENwZFI0ZU0xRFcxWHlBb1RWVk5tVVd6M1lSbUtSQVZPbXlwY0FQUS1QbkdqRDM0Y3JIQm04YXphTS1WUnU1R21LZ0dodzgtUFI3R2ZQX1hBTnB1WkN2QjlCY0dMTXdYWVBxcGxkWE9GVklsRVZWLXRSaGJoV1ZZdGs2cXVfSHVHdldxeE00ZFU5RWJyem83NE1UcTM2akk1dGhhY05HelM?oc=5",
+   "fecha": "2026-12-18T23:12:38+00:00",
+   "medio": "La Tercera",
+   "id": "d94a107714d8a34a",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T23:38:51.905451+00:00",
+   "grupo": "d94a107714d8a34a"
+  },
+  {
+   "titulo": "PDI incauta equipos tras nueve horas de peritajes en Los Bronces: Fiscalía indaga la cadena de mando",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRy1VUmpjeHkwckJ4U1JpM3JxY3RPUHhQZkoteWdjWXg2OFlUbm5LcjVyZy1Fa1lmQVVJWjlYdlVZSEIzQ2pNbFdqcFdnXzN3VHpEOFJHbEdHaFBock02N0p4azF3WlZwaUVLYkFpLTJBMk45ekk3bkdtcmRLMXhWWVNCQ2xEeld3cnJaYWMtajJaUGt5R0VCOGY4RGJFeUx1MGFDUHFkVDNBajA4cGZpeWJOMFkybURKbGZrenRHaDBJNHBMdnprblkwZzk2UHNqWnR5ZzFoOTU?oc=5",
+   "fecha": "2026-12-18T22:50:19+00:00",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "id": "284f3880363ac7ed",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T23:38:51.905451+00:00",
+   "grupo": "284f3880363ac7ed"
+  },
   {
    "titulo": "Anglo American afirma que bajó el manganeso en el Mapocho tras visita de la PDI a Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc0gxemloQi02WVc3X1RoTDRueVUtOTQzdkM3OUJwdXBuaTdielFPMkNhUjZjNXVRVlZMN2tqYW5BcWJGRTJ5QllGV1M1UGxBZkRnU0ZPM2lzLV95MjVGUlhBQUVfdU9hbkNqdEQ1RFhzZ3F5cktEUWtQeThCNlNpcTVJMGczT3drdS1YajgxUzhheDJEdGVSMXBhOHZ5Wmp2bDJmRW5FZ1JFdWYxTWc4Ry1DdG9xaGpuZjE5OTBKVFBRcGVoTm95N3JBSzMxblJHVVpUanlfRQ?oc=5",
