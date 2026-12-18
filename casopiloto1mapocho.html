@@ -78,6 +78,8 @@ a { color: #e8a46a; }
 .ix-hist-line { fill: none; stroke: #e8a46a; stroke-width: 2; }
 .ix-hist-dot { fill: #e8a46a; stroke: var(--color-panel); stroke-width: 2; }
 .ix-hist-hit { fill: transparent; }
+.ix-hist-rec { stroke-dasharray: 3 3; opacity: .8; }
+.ix-hist-dot-rec { fill: var(--color-panel); stroke: #e8a46a; stroke-width: 1.5; }
 .ix-hist-pt:hover .ix-hist-dot { r: 5; }
 .mp-chip { display: inline-block; border-radius: 999px; padding: 1px 8px; font-size: var(--cds-font-size-caption); border: 1px solid var(--color-border-line); white-space: nowrap; }
 .mp-chip.mp-st-no { color: var(--color-bad); border-color: currentColor; }
@@ -206,7 +208,7 @@ a { color: #e8a46a; }
         <p class="ix-hist-t">Tendencia del índice y su nivel</p>
         <div data-draw="ix-hist" data-source="historial"></div>
         <p class="mp-sub" id="ix-hist-lista"></p>
-        <p class="mp-sub">Un registro por día desde el 17 de diciembre, cuando se publicó el índice. Sube o baja cuando se conocen datos nuevos del caso, no por una evaluación de los actores.</p>
+        <p class="mp-sub">Desde el 17 de diciembre (línea continua) se registra el valor publicado cada día. Del 25 de noviembre al 16 de diciembre (línea punteada) es una reconstrucción: se calculó con las mismas reglas, contando cada dato desde la fecha en que lo publicó la fuente citada en esta página. Algunos datos pudieron conocerse antes por otras vías. El índice sube o baja cuando se conocen datos nuevos, no por una evaluación de los actores.</p>
       </div>
       <div class="mp-table-wrap">
         <table class="mp-table" data-source="indice" data-row-key="id">
@@ -1261,12 +1263,12 @@ dash.draw('ch-mn', function (el) {
     try { hoy = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Santiago', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); }
     catch (e) { hoy = new Date().toISOString().slice(0, 10); }
     var pts = h.data.filter(function (r) { return r.fecha && r.puntos !== ''; })
-      .map(function (r) { return { fecha: r.fecha, puntos: +r.puntos, nota: r.nota || '' }; });
+      .map(function (r) { return { fecha: r.fecha, puntos: +r.puntos, nota: r.nota || '', rec: r.tipo === 'reconstruido' }; });
     var actual = t.status === 'ok' && t.data && t.data.length ? t.data[0].puntos : null;
     if (actual != null) {
       var u = pts[pts.length - 1];
       if (u && u.fecha === hoy) u.puntos = actual;
-      else if (!u || u.fecha < hoy) pts.push({ fecha: hoy, puntos: actual, nota: '' });
+      else if (!u || u.fecha < hoy) pts.push({ fecha: hoy, puntos: actual, nota: '', rec: false });
     }
     var dia = function (s) { var p = s.split('-'); return (+p[2]) + ' ' + ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'][+p[1] - 1]; };
     var W = 340, H = 80, m = { l: 26, r: 66, t: 8, b: 18 };
@@ -1290,19 +1292,24 @@ dash.draw('ch-mn', function (el) {
       svg.append('text').attr('x', W - m.r + 6).attr('y', (y(v) + y(v + 20)) / 2 + 3).attr('class', 'ix-hist-nivel').text(nv + '. ' + NOMBRES[nv - 1]);
     });
     var linea = d3.line().x(function (p) { return x(new Date(p.fecha + 'T12:00:00Z')); }).y(function (p) { return y(p.puntos); });
-    svg.append('path').datum(pts).attr('d', linea).attr('class', 'ix-hist-line');
+    /* Tramo reconstruido (punteado) hasta el primer registro diario; desde ahí, línea continua. */
+    var iReg = pts.findIndex(function (p) { return !p.rec; });
+    if (iReg === -1) iReg = pts.length - 1;
+    if (iReg > 0) svg.append('path').datum(pts.slice(0, iReg + 1)).attr('d', linea).attr('class', 'ix-hist-line ix-hist-rec');
+    svg.append('path').datum(pts.slice(iReg)).attr('d', linea).attr('class', 'ix-hist-line');
+    var cambios = pts.filter(function (p, i) { return i === 0 || i === pts.length - 1 || p.puntos !== pts[i - 1].puntos; });
     pts.forEach(function (p, i) {
       var cx = x(new Date(p.fecha + 'T12:00:00Z')), cy = y(p.puntos);
       var g = svg.append('g').attr('class', 'ix-hist-pt');
-      g.append('circle').attr('cx', cx).attr('cy', cy).attr('r', 10).attr('class', 'ix-hist-hit');
-      g.append('circle').attr('cx', cx).attr('cy', cy).attr('r', 4).attr('class', 'ix-hist-dot');
-      g.append('title').text(dia(p.fecha) + ': ' + p.puntos + ' de 100' + (p.nota ? '. ' + p.nota : ''));
+      g.append('circle').attr('cx', cx).attr('cy', cy).attr('r', 6).attr('class', 'ix-hist-hit');
+      if (cambios.indexOf(p) >= 0) g.append('circle').attr('cx', cx).attr('cy', cy).attr('r', 3.5).attr('class', 'ix-hist-dot' + (p.rec ? ' ix-hist-dot-rec' : ''));
+      g.append('title').text(dia(p.fecha) + ': ' + p.puntos + ' de 100' + (p.rec ? ' (reconstruido)' : '') + (p.nota ? '. ' + p.nota : ''));
       if (i === 0 || i === pts.length - 1) {
         svg.append('text').attr('x', cx).attr('y', H - 4).attr('text-anchor', i === 0 ? 'start' : 'end').attr('class', 'ix-hist-ax').text(dia(p.fecha));
         if (i === pts.length - 1) svg.append('text').attr('x', cx).attr('y', cy - 8).attr('text-anchor', 'end').attr('class', 'ix-hist-val').text(p.puntos);
       }
     });
-    if (lista) lista.textContent = pts.map(function (p) { return dia(p.fecha) + ': ' + p.puntos; }).join(' · ');
+    if (lista) lista.textContent = cambios.map(function (p) { return dia(p.fecha) + ': ' + p.puntos; }).join(' · ');
   });
   dash.draw('tabla-indice', function (tb) {
     var d = dash.data('indice');
