@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-18T03:38:48.456502+00:00",
- "total": 297,
+ "actualizado": "2026-12-18T04:38:38.637394+00:00",
+ "total": 298,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -81,7 +81,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-18T03:38:48.456502+00:00",
-   "grupo": "d5e490408e09d243"
+   "grupo": "1fc66f1a5e336fa9"
   },
   {
    "titulo": "La Justicia tramita una querella de Modatima contra Anglo American por un derrame en Los Bronces",
@@ -226,6 +226,22 @@
    ],
    "recolectada": "2026-12-17T23:38:45.619073+00:00",
    "grupo": "8495a77af997085d"
+  },
+  {
+   "titulo": "Anglo American enfrenta tres cargos por las descargas de aguas contaminadas en Chile y arriesga una multa de casi U$S14 millones o la clausura de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQYV83NFFCWHE5Qno2dS1tbi1Ga2IyZDdXa0t3Z0o4VWlya3VLeXJqQThJbzhEWVlQMllSc0RFdHBVaG5VZUgtR2pjaUgxT2lxeVBlNGl5NTJMMlRyV1ROZGtpNndrUDc1Nm8wM2tPNHFhaUlDcjkyb1BjQ3JVUVZBdUZoUUlXTDNZWG5YOHZXNkxuRTVWZ3lGbWlKdXppTGRJQXcxX3VOVjZ0djVWYXBnUTdOcWh6dm45M1hZaTFwY3UzZ3NNOEpZNExtSUlYYlNxN0Q0VnE5Y244OE5oUWpsT2xWbGhxMEJmTEpDbkVEVk43REVVUkpTb3hiaEx6bG5LVHVCMHNRZ0dyaVRWX1ZyWmM0QjVGR3ZPVkhDaDNYZ0w4eDVIZE1Wam9VMjFzUURaUXhHWnhUbzZGcGxBOWfSAcMCQVVfeXFMTUZaR3k1cmM3eVR3WVJrbmMxbjQ5a190MkUtcW1vWDhIa0hmZnliOG54SHZsVGcyMkJkcm9lU1J1NjRrb21Na2lUa1dNOFp6SXhBZkZZMThSVW9MdVV5Zk5BMlg2VzNmem1PLTRGTjltc3dzdUFhLVpmX2VGdjZaWm5rUnNrWl9xWEhZYmJUaHJYb2hZQjJsTXc0NjhDQlFwOXhUdWlfejVMSllZR2Y3TW40YjBlRFhhQUZEb3RaZW5TdkdYOGNLelVwclRQOGwyS0dtcnU4YXk1ckk0SGVHOHgyYV9ONU9TNVFzWWVKdlUwaHhMRm8xem43N2VTWS1aT2pYQVRqMnA3aEh5SlIyLXRRNlFZQVl1cHZJQ0t5c2tNdXVWMVBMc1pWLTNXdm4tbnNQWXVDcTZoME5ZSzVJbmdLNE0?oc=5",
+   "fecha": "2026-12-17T21:27:15+00:00",
+   "medio": "Minería & Desarrollo",
+   "id": "1fc66f1a5e336fa9",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T04:38:38.637394+00:00",
+   "grupo": "1fc66f1a5e336fa9"
   },
   {
    "titulo": "SMA formula cargos a Anglo American Los Bronces por descargas al estero San Francisco y río Mapocho",
