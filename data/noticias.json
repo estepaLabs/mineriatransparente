@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-18T00:38:40.919475+00:00",
- "total": 289,
+ "actualizado": "2026-12-18T01:38:52.497775+00:00",
+ "total": 290,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -114,6 +114,22 @@
    ],
    "recolectada": "2026-12-17T23:38:45.619073+00:00",
    "grupo": "84df93428b5a87d7"
+  },
+  {
+   "titulo": "Rau sale de Trabajo por diferencias con Hacienda; SMA acusa a Anglo American de impedir deliberadamente la fiscalización en Los Bronces, y oposición insistirá con IFE para cesantes",
+   "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42MDRXaV9vd2hXbU5pdUNXNlN6cnFCRGxSY0MxTUFReWlEWjRVUUdOdnhLZFV5WW5BTHFISGtTd1Z2M3hQRHR5djduY0RwcUxkT3lFLTdZakx0emZZZ2NfajF4b1M?oc=5",
+   "fecha": "2026-12-17T22:59:22+00:00",
+   "medio": "- CIPER Chile",
+   "id": "a2fe3fe6ac35054b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T01:38:52.497775+00:00",
+   "grupo": "a2fe3fe6ac35054b"
   },
   {
    "titulo": "El Mapocho antes de la crisis con Los Bronces: ​Estudio reveló severo deterioro ambiental en cuenca del río Maipo",
