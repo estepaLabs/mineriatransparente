@@ -1,8 +1,56 @@
 {
- "actualizado": "2026-12-17T23:38:45.619073+00:00",
- "total": 285,
+ "actualizado": "2026-12-18T00:27:22.360004+00:00",
+ "total": 289,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "La Justicia tramita una querella de Modatima contra Anglo American por un derrame en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQU1zTzFac0Y0YTM1NlpiNFhONjEtOTBoRm1BTlBhcXFtbThscWhDNy14b2NPUnU1bXJCbENtZU5GRlBieEtHdFJQMzR1ajNDODZwR3pLRTZzYmd5LU85andJMmxKNDVnVFVma0dkOHF5R0VOQkZJSkpVVHFxS0hwOE13aHBSSWJiZzJKSVFpUjZZQzEzX1NzajdLTV9SaDVQa3BjaGl1ZXFwcmstSFYyZTNGNjRYVndiSVhuVzYyUlJhQk9HTW9aUzRLd1ZLc3BTa2FQSQ?oc=5",
+   "fecha": "2026-12-18T00:21:33+00:00",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "id": "f670d2199d80ca03",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T00:27:22.360004+00:00",
+   "grupo": "16eef23cdb8f2e7b"
+  },
+  {
+   "titulo": "Justicia admite a trámite querella de Modatima contra Anglo American por derrame en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmtBZGtKLV91U0JLbC1zV0diSjlMN1NfcHM3R01hV21UMEJMUE1rNnhibW5YaHlheFhDbjRIYVNudXo1Mm9ValpxRDhmdV9XcF9ZRDRQaVh0dHJCQlBZUXNPSFZlYldfaHhsV090dDB1RnJwQUh3NjlBVk5pYWlsTDdRVXUwWHF0cXNoTTNzejlJVmxGTW5BZ2lncXdOeENKck1EWFlvbVRvOHQ2bm1ZZURhUldKQTFwTHluS2dRenlpSG5Yd0QzcWU1M0MtcFZzY0hCWFBueHhRZnZSMzBrOXdGMzljbFF1QW1BQUkxNDZvTERUWkE?oc=5",
+   "fecha": "2026-12-18T00:06:59+00:00",
+   "medio": "BioBioChile",
+   "id": "16eef23cdb8f2e7b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T00:27:22.360004+00:00",
+   "grupo": "16eef23cdb8f2e7b"
+  },
+  {
+   "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
+   "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPamJZWmZTVVA0LWZHWG9hMUhWUzk0c2lNdkFUSlRHclE1ZmkxVlBpMmp5Ym41Yl84dEgzZkRWMUE4U2pKVVdhUGdFV1J5ZUF6bzRoZnAxX0JMc2Ffd2g2VnF6cVpZMnlJbkxsNURjVDJYMUFzdV9qc2hlYU9SRnRNczJFNTF0OFpWMDlMdGU0a2U4eFdmVXRJZExMX2NneXVGZjJoMm5vZjhqRHJmYWhCTUkzZ2dvRWtYNURyWDhNUm5ndVFzdUxvbERpTjVlaXlkV1Iwc1Ntcnp2Mk1UTXJTdF9feHlIRERtNU5UdnBBU0xHQURoUzNfVzZFdzjSAZ4CQVVfeXFMTTM0M0oyQVVkOFA4RTJVcW9HZzBCNVhLM2MzM2VzWVY0V1E0Y1REVWJRZGVqQWpsb2FiZzZ1Q2d4RnVCV1JCNGdQam1IVVhJVXRpRU93UkVLbFdCTWgyRHFnUGRXMnU5SzQwOGpmOFllOE52SEFfa1dlNHRIclFDbTZmcU5QcWU1XzUtd25SOS1SQjZhT3p5TTF0ckNhZ1dqaHpLX0laN0RvdGlQTl9RU0k4SU5taVYtRTlpMkNXcU5WTWpWVVR5UVM2R3VYWklqbWhaMWhlV2tWdXRIWVZWTEdnYnNxUUZqa01Gc2h4SEpDMnI4Y0RSdnI3ZGV1WlUzS284VDNBbHA4em1iLUV3eTl1T3VlR1NLXzhUUjJ6QQ?oc=5",
+   "fecha": "2026-12-17T23:44:57+00:00",
+   "medio": "La Tercera",
+   "id": "f1ebac602a1d49fa",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T00:27:22.360004+00:00",
+   "grupo": "f1ebac602a1d49fa"
+  },
   {
    "titulo": "Anglo American responde a la SMA y defiende su gestión en Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbE9DVVN2OVV0dWlXZ3FDazVpS3BWaE9SdEdKYmthZzdaYmthNkZyc3NGRjhRb1QySGU0Y0x2N3FWLXNKeVNrVlF0U0c3Q0xtczVtb2xibHdyY2hCRlV1b3MxRkMzNWV5RFBnblh5STg4NkpfdVU3S2I2NXJGcHphLVdQcUdaSHFFOVQ3blVacXEtLWY4ZUJ4SGxaUEdTYVR3akkxdGx2YjIxcFU?oc=5",
@@ -18,6 +66,22 @@
    ],
    "recolectada": "2026-12-17T23:38:45.619073+00:00",
    "grupo": "84df93428b5a87d7"
+  },
+  {
+   "titulo": "Delitos ambientales y obstrucción a la fiscalización: Anglo American arriesga el cierre de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQ0hENk03dDlfMDRnRzRLdkNxQUZyckgwOWR0OWFFa2gteDFnRWw0U2l2Yk40NTh6ZkJRd0ZnaVIyellVaTdBME1DcVZXUzk3aVpGTTJLUmdTbmg5WnBzMTRVSDdQWmhLUU9Ba05BWm8xT0JMOHZoS2dpdTYyQ1JreHR6NTdSellXUVg3VjRnQ21RTy16dkJUZVlUSjA1V3pSbHh3djE0aFN2c1VEVmwyQktlTUNsWmxRc3dzbjVYUlh5YXJCZDdwR3VydkV1b2V4ZXBDaUd4TzY0UQ?oc=5",
+   "fecha": "2026-12-17T23:35:55+00:00",
+   "medio": "El Dínamo",
+   "id": "38e64d144173647c",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T00:27:22.360004+00:00",
+   "grupo": "38e64d144173647c"
   },
   {
    "titulo": "Caso Anglo American Los Bronces",
