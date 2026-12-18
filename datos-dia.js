@@ -94,7 +94,8 @@
         /* Fuera del rango por menos de 5 %: se marca como leve, para no alarmar por diferencias mínimas. */
         var leve = (v > ma && v - ma < 0.05 * ma) || (v < mi && mi - v < 0.05 * mi);
         if (v > ma) est = leve ? ['dd-bajo', 'levemente sobre lo normal' + rango] : ['dd-alto', 'sobre lo normal' + rango];
-        else if (v < mi) est = leve ? ['dd-bajo', 'levemente bajo lo normal' + rango] : ['dd-alto', 'bajo lo normal' + rango];
+        /* En turbiedad y conductividad, un valor bajo no es una alerta: se muestra sin color. */
+        else if (v < mi) est = (p.campo === 'turb' || p.campo === 'ce') ? ['dd-neutro', 'bajo el rango habitual' + rango] : (leve ? ['dd-bajo', 'levemente bajo lo normal' + rango] : ['dd-alto', 'bajo lo normal' + rango]);
         else est = ['dd-ok', 'dentro de lo normal'];
       }
       if (antes && !isNaN(parseFloat(antes[p.campo]))) {
@@ -182,7 +183,7 @@
       c.appendChild(el('p', 'dd-big', 'Hay indicadores que volvieron a lo normal, pero todavía no un día completo con los tres dentro de lo normal.'));
     }
     c.appendChild(ul);
-    c.appendChild(el('p', 'mp-sub', 'Estos indicadores muestran que el agua dejó de estar ácida y cargada de sales y barro, pero no miden metales: no aseguran que el manganeso haya bajado del límite. La DGA no mide manganeso en esta estación.'));
+    c.appendChild(el('p', 'mp-sub', 'Estos indicadores volvieron a valores normales, pero no miden metales: no dicen si el manganeso bajó del límite. La DGA no mide manganeso en esta estación.'));
     return c;
   }
 
