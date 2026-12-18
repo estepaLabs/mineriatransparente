@@ -115,6 +115,77 @@
     return c;
   }
 
+  /* 1b. Señales de mejora: el peor valor del episodio frente a las últimas 24 horas,
+     con los mismos datos de la DGA y los mismos rangos normales. Se calcula solo. */
+  var PARAMS_MEJORA = [
+    { campo: 'ph', nombre: 'pH (acidez)', dec: 2, peor: 'min' },
+    { campo: 'ce', nombre: 'Conductividad (sales)', unidad: 'µS/cm', dec: 0, peor: 'max' },
+    { campo: 'turb', nombre: 'Turbiedad (barro)', unidad: 'NTU', dec: 0, peor: 'max' }
+  ];
+  /* Misma tolerancia de 5 % que la tarjeta del río. En sales y barro, estar bajo lo normal es agua más limpia: solo cuenta el máximo. */
+  function dentro(v, mi, ma, p) { return v <= ma * 1.05 && (p.peor === 'max' || v >= mi * 0.95); }
+  function mejoras(filas, normales) {
+    var c = tarjeta('Lo que ha mejorado', 'Compara el peor valor registrado por la DGA desde el ' + diaTxt(INICIO_EVENTO) + ' con las últimas 24 horas, en la misma estación de Los Almendros.');
+    c.classList.add('dd-ancho');
+    if (!filas || !filas.length) { c.appendChild(el('p', 'mp-sub', 'No se pudieron cargar los datos de la estación.')); return c; }
+    var norm = {}; (normales || []).forEach(function (n) { if (n.campo && n.min !== '' && n.max !== '') norm[n.campo] = { mi: parseFloat(n.min), ma: parseFloat(n.max) }; });
+    var evento = filas.filter(function (f) { return f.fecha.slice(0, 10) >= INICIO_EVENTO; });
+    var tUlt = new Date(filas[filas.length - 1].fecha.replace(' ', 'T')).getTime();
+    var recientes = evento.filter(function (f) { return new Date(f.fecha.replace(' ', 'T')).getTime() > tUlt - 24 * 3600e3; });
+    var ul = el('ul', 'dd-lista'), hayMejora = false;
+    PARAMS_MEJORA.forEach(function (p) {
+      var conDato = evento.filter(function (f) { return !isNaN(parseFloat(f[p.campo])); });
+      var rec = recientes.map(function (f) { return parseFloat(f[p.campo]); }).filter(function (v) { return !isNaN(v); });
+      if (!conDato.length || !rec.length || !norm[p.campo]) return;
+      var peor = conDato.reduce(function (a, f) {
+        var v = parseFloat(f[p.campo]), va = parseFloat(a[p.campo]);
+        return (p.peor === 'min' ? v < va : v > va) ? f : a;
+      });
+      var vPeor = parseFloat(peor[p.campo]);
+      var rMin = Math.min.apply(null, rec), rMax = Math.max.apply(null, rec);
+      var n = norm[p.campo];
+      var ok = dentro(rMin, n.mi, n.ma, p) && dentro(rMax, n.mi, n.ma, p);
+      var u = p.unidad ? ' ' + p.unidad : '';
+      var li = el('li');
+      li.appendChild(el('span', 'dd-nom', p.nombre));
+      li.appendChild(el('span', 'dd-val mp-num', num(vPeor, p.dec) + ' → ' + (rMin === rMax ? num(rMin, p.dec) : num(rMin, p.dec) + ' a ' + num(rMax, p.dec)) + u));
+      var det = el('span', 'dd-det');
+      det.appendChild(document.createTextNode('Peor valor: ' + diaTxt(peor.fecha) + ' a las ' + peor.fecha.slice(11, 16) + '. Últimas 24 horas: '));
+      det.appendChild(el('span', ok ? 'dd-ok' : 'dd-bajo', ok ? 'dentro de lo normal' : 'todavía fuera de lo normal'));
+      det.appendChild(document.createTextNode((p.peor === 'max' ? ' (normal: hasta ' + num(n.ma, p.dec) + u + ').' : ' (normal: ' + num(n.mi, p.dec) + ' a ' + num(n.ma, p.dec) + u + ').')));
+      li.appendChild(det);
+      ul.appendChild(li);
+      if (ok) hayMejora = true;
+    });
+    if (!ul.children.length) { c.appendChild(el('p', 'mp-sub', 'Sin datos suficientes para comparar.')); return c; }
+
+    /* Días completos seguidos con los tres indicadores dentro de lo normal (sin contar el día en curso). */
+    var porDia = {};
+    evento.forEach(function (f) { (porDia[f.fecha.slice(0, 10)] = porDia[f.fecha.slice(0, 10)] || []).push(f); });
+    var dias = Object.keys(porDia).sort(), hoyDato = filas[filas.length - 1].fecha.slice(0, 10), racha = 0;
+    for (var i = dias.length - 1; i >= 0; i--) {
+      if (dias[i] === hoyDato) continue;
+      var bien = PARAMS_MEJORA.every(function (p) {
+        var vs = porDia[dias[i]].map(function (f) { return parseFloat(f[p.campo]); }).filter(function (v) { return !isNaN(v); });
+        var n = norm[p.campo];
+        return vs.length && n && vs.every(function (v) { return dentro(v, n.mi, n.ma, p); });
+      });
+      if (!bien) break;
+      racha++;
+    }
+    if (racha > 0) {
+      var big = el('p', 'dd-big');
+      big.appendChild(el('span', 'dd-ok', racha === 1 ? 'El último día completo' : 'Los últimos ' + racha + ' días completos'));
+      big.appendChild(document.createTextNode(' tuvieron el pH, la conductividad y la turbiedad dentro de lo normal todo el día.'));
+      c.appendChild(big);
+    } else if (hayMejora) {
+      c.appendChild(el('p', 'dd-big', 'Hay indicadores que volvieron a lo normal, pero todavía no un día completo con los tres dentro de lo normal.'));
+    }
+    c.appendChild(ul);
+    c.appendChild(el('p', 'mp-sub', 'Estos indicadores muestran que el agua dejó de estar ácida y cargada de sales y barro, pero no miden metales: no aseguran que el manganeso haya bajado del límite. La DGA no mide manganeso en esta estación.'));
+    return c;
+  }
+
   /* 2. Últimas mediciones de manganeso publicadas (todas las del día más reciente). */
   function manganeso(meds) {
     var lista = (meds || []).filter(function (m) { return m.fecha && /manganeso/i.test(m.parametro) && !isNaN(parseFloat(m.valor)); });
@@ -296,6 +367,7 @@
       var grid = el('div', 'dd-grid');
       grid.appendChild(rio(r[0], r[1]));
       grid.appendChild(manganeso(r[2]));
+      grid.appendChild(mejoras(r[0], r[1]));
       grid.appendChild(noticias(r[4]));
       grid.appendChild(hechos(r[3], hoy));
       grid.appendChild(contador(r[4], hoy));
