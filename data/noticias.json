@@ -1,8 +1,56 @@
 {
- "actualizado": "2026-12-18T16:38:52.057286+00:00",
- "total": 355,
+ "actualizado": "2026-12-18T17:38:52.234632+00:00",
+ "total": 358,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Crisis del Mapocho: Gobernador Orrego y Consejo Regional exigen al Gobierno revisar la RCA de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSnl5TDB1c1ZmVlcxY2VVeUZxZUhKVnBGcl84UDBpLWFLY1lhUG9pa0lKSlp3MmdWU2dQSkdnNy13MG9mLV9OeFdZTzdDaW91R2FUOXp6YVZmWXBDc0VQRExEWWwxendXQkJNTUozblBlZkgwSWFGR0hTV0xKRlpFOExFcHFlblBIbHRGemRmOTNfMWYzaDBack8zVGk1MzAyZnFOZUVHZzZBQTJ4cHJocGY5TWlVMklSc3pzc3RHZnZBVGttZjlKRk56dmpkRmZnNHZqdWdMbTUybUJybTIwM2N3?oc=5",
+   "fecha": "2026-12-18T17:15:42+00:00",
+   "medio": "Gobierno de Santiago",
+   "id": "43a3321e7f3f0231",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T17:38:52.234632+00:00",
+   "grupo": "43a3321e7f3f0231"
+  },
+  {
+   "titulo": "Fiscalía y PDI realizan peritajes en minera Los Bronces por contaminación del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQREctdTV6eVdRLUduQTBGOXVfZzdSSVhxNzdXUTlob1pYbnNkVkRlcjhvT3pMbXhQeWN2bm1jbnI4M1BFWGVJcXNFWm5UbjdWQWZTNUgxNVVFRjVxUVItRFhjRkJiMmtTejFhcDFnWHQxaFI3RG1lRU5wZVBnei1NbXdCc2RQZHlGNHNzZkxSOFBpbHFRN1FOQWxOX0JSRVE?oc=5",
+   "fecha": "2026-12-18T17:08:29+00:00",
+   "medio": "CNN Chile",
+   "id": "176036ba340edf7c",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T17:38:52.234632+00:00",
+   "grupo": "d67a9df16f8408ec"
+  },
+  {
+   "titulo": "Por contaminación del río Mapocho: Orrego advierte que paralización de Los Bronces debe ser una opción que “esté sobre la mesa”",
+   "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRHJWM29xdTc3eWEtU2FVcjhtMEJIQ3lCN05jUkgxRzEyZ08tN3hfTGhjc1hRLURtckhna3FJcldVd25fTERJZVFjU1AyS0xKaFo3S3VRbTAxbkdlX1ppZkVRNWNJaVFYeWRsOVBXX0tnUzlUa2JIbHZ1LUVSdzZOcEFjTjhFQU9SWGdiMFRpa082cXZDel9KbGoxc3NHUGZ0N0dSa0ZYYk41LTFyYlJGNjVyTFItb3FfLS1LMTJQSEJtRkNScFlGVTVKUlBNTV85UGlTUkxyTU5ob242SjhEMnkyc3hLUzJqNjlWT2pIVDVRZkIwaXlFVkloNXTSAZ4CQVVfeXFMTXNuVV9PT1dIQ0lLRlZzYWdURzhiS3UzTThnZVJsZTVwTndKZmp1NWVFV1B4cFEzMENsX0ZYeVpYMjBZQU9nbHBYVzhmdmMzWG16UVlVaGFlTnBmdGtXNVBPeVE5MmNwVDUxQ2hFVzhXdnpub2RJcklqSmwwYk1uQWZ0TG1kbmFjdGk2ZnE0cDducndFTFJzZFZDN2dteUpLUjZabi03eF9MT3E4VWxZVkhmT0Nvakk3LS1oQmtHOUhtb1R3d3pfcTNyMnlGazNwUFl1T3FsZzlTZk1NMEthbzRScXlRdDRLRUdLMWRKRzlNcEtMM3lBVUxPZ216Ny1uVGw5Rkdhd0p5UWctcEh4MEZEM1J5S0VucEpMY1F4dw?oc=5",
+   "fecha": "2026-12-18T16:50:26+00:00",
+   "medio": "La Tercera",
+   "id": "1ef93cb677edee39",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T17:38:52.234632+00:00",
+   "grupo": "1ef93cb677edee39"
+  },
   {
    "titulo": "Anglo American afirma que su mina Los Bronces sigue operando pese a derrame de agua en Chile",
    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLVlwY3BxMG1fblNjZm1SajFOT1pTQ2RhVkdvNlNXRTlnQ21mYXIybFRSTF82T183LXBkcjZyTnNKd1NPY0NHOVc3TjdfZWNiVXRUb0V2NGY5dVlUNlFzTXlwUXJUb0ROeTI5MHFjZERSaHVmR3Z4cUROdWxDTjB1U1dHVXlhcmJVN01Sd3FLN2toTnpmNlNCaFlnaTIwbXd4ZElJMUJOS3dnY2hqbnFVMVg1LTJmNE5zSm84M1ZXV0RBc2lyUl9yNFhpZUo1QVNpbnp2STFBaWkxX01P0gHwAUFVX3lxTE13MmFaTW02WHdBYUZCaEljdW5uWnAyTHdZNjBtU0ZJRi1UckdKYnFSR2JUVEs1aXhaTDdNRmI0UkJRYVdFNHZrQTBLdE16RmNpbl81SEprV0VZaTFlRElTUWZzaWpEcWJQLXZaV2J1bm0wemg3LS1mUU5vNkwtOU9ZQkV5SWZmbjQ4d1ZzNDUxQk4zNkZWQWRWVlNCQkwzR1N3WjdTYlFSNTFJRXhNQlljT2o0ZWtTeWN3VDZ0dlk0ZHY2NWZOV2tvTk9nR2ZnMHJtSGttZ0NhbjgxSTI1Z0paOVVZdnhzZFJqUmFuNzF2NA?oc=5",
