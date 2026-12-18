@@ -1,8 +1,40 @@
 {
- "actualizado": "2026-12-18T19:39:00.909487+00:00",
- "total": 366,
+ "actualizado": "2026-12-18T20:38:49.225665+00:00",
+ "total": 368,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Fiscalía, PDI y SMA realizan diligencias en Los Bronces por contaminación del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUJ6STlLLUdpTmNsNXhtV3cxSlg5SktMeU1oOXA5ZnpIUms3X1JpelBMd1cwWHd6N0w0cnU4OW5tel8zR2UzckFZeHZtbmx2Qm54c2ZZclpvb1poY2pDNUd1Z0k4WHVyV1hoSWNyb045RTAxY2JyWnQwR3IwaG9YZU1nNHlZeTIxWDN0S3phSG10M1lFVzI1dXZkM2VGS21mOTBYUjcwM3R6UGVGMDVuOQ?oc=5",
+   "fecha": "2026-12-18T20:27:37+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "e34c742212991af9",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T20:38:49.225665+00:00",
+   "grupo": "d67a9df16f8408ec"
+  },
+  {
+   "titulo": "Los Bronces no podrá presentar un programa de cumplimiento tras los cargos de la SMA",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWlQWExHcnpKT2JzT3FJXzI5UTVyVnF1RTdaZjFlVXYxN3pLMnVlVlF3ZE1DbnprcURBSnA0LUotQmZ1WWFFRUgzdWlDaHhQUnBWeGZwbjcxUlRWUVNhMks3SlpuYkdvakFINU9hblNLQ0liMFBONU12OTVpZWJadmthS1lsWTY0SlNRR19qdUNGTnV4SHdPTXEtOGNUU2Q2Q25iV0FsRlJScVE?oc=5",
+   "fecha": "2026-12-18T20:03:39+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "95bb51a981f4d654",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T20:38:49.225665+00:00",
+   "grupo": "95bb51a981f4d654"
+  },
   {
    "titulo": "Gobernador de Santiago plantea paralizar mina Los Bronces por contaminación del río Mapocho",
    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUkZDYnF0Qi1LYWJ6cUx5c3U1Tnd5ZUd0NUxGNldyVHNhVnZ1NmxmWFlOM3hsOVU3NFJDTDAxZTRPM21xMDZBdHljVjl6ZURYWnFrUUVxb3BjeFE4X3I5THpCVDlMRDMwTEpLNFVQdEwzLXF5TDUwRThiSEN4X0Fid1I2eEFjTUY2NjVVYjJadWRaVHhjM3RTNmhRdzFiT2xGT25lMkZmb3o2aENTT1VUMWNPUlNOSTVKTzgtLXg3SHhPSkxLWlFVeg?oc=5",
