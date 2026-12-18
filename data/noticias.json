@@ -1,8 +1,56 @@
 {
- "actualizado": "2026-12-18T21:39:12.948718+00:00",
- "total": 369,
+ "actualizado": "2026-12-18T22:38:48.434934+00:00",
+ "total": 374,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Anglo American afirma que bajó el manganeso en el Mapocho tras visita de la PDI a Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc0gxemloQi02WVc3X1RoTDRueVUtOTQzdkM3OUJwdXBuaTdielFPMkNhUjZjNXVRVlZMN2tqYW5BcWJGRTJ5QllGV1M1UGxBZkRnU0ZPM2lzLV95MjVGUlhBQUVfdU9hbkNqdEQ1RFhzZ3F5cktEUWtQeThCNlNpcTVJMGczT3drdS1YajgxUzhheDJEdGVSMXBhOHZ5Wmp2bDJmRW5FZ1JFdWYxTWc4Ry1DdG9xaGpuZjE5OTBKVFBRcGVoTm95N3JBSzMxblJHVVpUanlfRQ?oc=5",
+   "fecha": "2026-12-18T22:12:05+00:00",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "id": "f32c7721b23e248b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T22:38:48.434934+00:00",
+   "grupo": "f32c7721b23e248b"
+  },
+  {
+   "titulo": "Anglo American tras fiscalización en Los Bronces: Asegura haber actuado “de buena fe” y reporta “mejora consistente” en el Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM0I1dnlVS1l4YVktdjZjX2NscDNGWDZPbWZFbFZRT1Zyc0ZTN3kwbFllOGRQODlfZVBYMXp6eFNDU1lna1JrbW0xenRFdXgzMkcwdGRvQTJ5R3oyOHU1RklDSDBIVDdfYUR3bEhiei02TXlHUHM5eXRBNGNvTVZiZTltdjE0VkdfLWJZcWMxNHQtMmxpb0FrYzBMSTkzTkRiU0IxSmZaNDZ2OW5QZjRIcGt3?oc=5",
+   "fecha": "2026-12-18T21:12:38+00:00",
+   "medio": "CNN Chile",
+   "id": "63e9c051eb962174",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T22:38:48.434934+00:00",
+   "grupo": "63e9c051eb962174"
+  },
+  {
+   "titulo": "Orrego exige al Gobierno revisar la RCA de Los Bronces tras Cogrid por emergencia en el río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQd0pQY0NhdjJOcTFtamhrbWhvUXV6NjgyTUNneFgxWTAwWmxnMmNFbURaWlNpZjVmem5aNVZneHFyZ0lvQy0tZGFyTHQtTlV1d1hkMXhCZUk4S1FxSzBwTzQ3YlBRbFZ5eWczVnFyTm5PTVlMX3QxMHk4SERzQU9RTVhhcmhYazFZTEZpeVo1X0U5R19iTmNlMEpaRVZUcWNaMnRwaWpiVktJZ1Z1NWtfQkEwM0NpeFlUVGNxT3h1aUpSdzJxMURMbTRZOGJOLWU4a3NxbVdTRGdPalFNSk0zY0lmSV8wWktVVUNfUGs2OFJKRkhCdGltbHl0bThnSlczRGhrS29uS3kxajJtNWlN?oc=5",
+   "fecha": "2026-12-18T20:57:32+00:00",
+   "medio": "BioBioChile",
+   "id": "f11b5b8a21b06888",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T22:38:48.434934+00:00",
+   "grupo": "43a3321e7f3f0231"
+  },
   {
    "titulo": "“Ha actuado de buena fe”: Anglo American se pronuncia tras diligencias investigativas en Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSHpGOE1sbEdWTzE1YXBRVFN0NFRWYUR3OEVTY0xGY1pCTXhRWGwyUC00LXVNWVZWLXgtNzRXSnM4T2dSN0x3M1ZZRlVhRXFvTVFqU1l2dlJIYXRQQkpLMURfaEJGb3hvOUFRMWR2a1ZYX3d0QUZsZGdZYUhGMC1CWGpKX2YzMGpQa09mZXQzazQ4TmtyOERHdl90MUtOZWI1SjhGOENlRlZFcWotS0h4TGN4TDlsVlBHcGtBdDBEYmwyd0xOSEIwZUtlMzdVUTFVODlWaWNtekR5N2FJQ1Fkb1poVE83RmZXa1V4ZnVR?oc=5",
@@ -81,6 +129,22 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-18T19:39:00.909487+00:00",
+   "grupo": "93a2eb85bc03aed3"
+  },
+  {
+   "titulo": "Funcionarios de la PDI llegan a Los Bronces para hacer peritajes e incautan equipos de Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRGJWV1FBUFNTekw5LV9ZeTFET0VWeVAtd1ZCU0luVlg2VGFCSld0dV9USFZMZnhBZGllTkk4Rm1ZYW9GQmplZVQxTGo0SnVMS0ZadTdKdzQzVEw4SVVzM2FTZGpVUkVJRnZFNlQ0RG5nV290SjhqLUtIVk9pUXB6cWpaWjd5ZS04cTNiUG5yQWNyM3NmMzY5V0xKUXNwSVJ6TGhreDhLUlRiSW1XSXJrNzVXdkVjWmhw?oc=5",
+   "fecha": "2026-12-18T18:33:00+00:00",
+   "medio": "Diario Financiero",
+   "id": "42c9ba0f065c4787",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T22:38:48.434934+00:00",
    "grupo": "93a2eb85bc03aed3"
   },
   {
@@ -913,6 +977,22 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-17T23:38:45.619073+00:00",
+   "grupo": "9baa8de74fa29b64"
+  },
+  {
+   "titulo": "SMA formula cargos a Anglo American Los Bronces por descargas al estero San Francisco y río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb293bUUyeDJwdXdnUGkwVktOMW5CRURCNHU5LUpnOHQ5WWVUQkszODN3VXl4WlQydUFFcWlrWXB3azRtN2VnNmJXTmQzSHh1UjlsTEEwQnVYVGE5TTVIalNFQkFhcFVfODc3Nlh2N0Q0c2RZT3E3WlU0cXBpeVVpa0x2Rk45eHVrWTR1SW1kenl5QjM3dk9hRERmTENnbHg0ZEY0NjZ5aUNiQlIyR1lTS2k3OVdzalRvZEE?oc=5",
+   "fecha": "2026-12-17T20:35:00+00:00",
+   "medio": "infogate",
+   "id": "27fb234aa6544c6e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-18T22:38:48.434934+00:00",
    "grupo": "9baa8de74fa29b64"
   },
   {
