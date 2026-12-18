@@ -21,7 +21,7 @@ from zoneinfo import ZoneInfo
 RAIZ = Path(__file__).resolve().parent.parent
 CASO = RAIZ / "data" / "los-bronces"
 HISTORIAL = CASO / "indice_historial.csv"
-CAMPOS = ["fecha", "puntos", "nivel", "nota"]
+CAMPOS = ["fecha", "puntos", "nivel", "tipo", "nota"]
 
 
 def leer(nombre):
@@ -60,11 +60,13 @@ def main():
         with open(HISTORIAL, encoding="utf-8", newline="") as f:
             filas = list(csv.DictReader(f))
     for f in filas:
+        f.setdefault("tipo", "registrado")
+    for f in filas:
         if f["fecha"] == hoy:
-            f["puntos"], f["nivel"] = str(puntos), str(nivel)
+            f["puntos"], f["nivel"], f["tipo"] = str(puntos), str(nivel), "registrado"
             break
     else:
-        filas.append({"fecha": hoy, "puntos": str(puntos), "nivel": str(nivel), "nota": ""})
+        filas.append({"fecha": hoy, "puntos": str(puntos), "nivel": str(nivel), "tipo": "registrado", "nota": ""})
     filas.sort(key=lambda f: f["fecha"])
     with open(HISTORIAL, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=CAMPOS, lineterminator="\n")
