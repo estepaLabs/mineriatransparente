@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-19T04:38:42.834467+00:00",
- "total": 390,
+ "actualizado": "2026-12-19T05:38:45.445199+00:00",
+ "total": 391,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -177,6 +177,22 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-18T23:38:51.905451+00:00",
+   "grupo": "284f3880363ac7ed"
+  },
+  {
+   "titulo": "PDI incauta equipos tras nueve horas de peritajes en Los Bronces mientras Fiscalía investiga la cadena de mando",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRy1VUmpjeHkwckJ4U1JpM3JxY3RPUHhQZkoteWdjWXg2OFlUbm5LcjVyZy1Fa1lmQVVJWjlYdlVZSEIzQ2pNbFdqcFdnXzN3VHpEOFJHbEdHaFBock02N0p4azF3WlZwaUVLYkFpLTJBMk45ekk3bkdtcmRLMXhWWVNCQ2xEeld3cnJaYWMtajJaUGt5R0VCOGY4RGJFeUx1MGFDUHFkVDNBajA4cGZpeWJOMFkybURKbGZrenRHaDBJNHBMdnprblkwZzk2UHNqWnR5ZzFoOTU?oc=5",
+   "fecha": "2026-12-18T22:50:19+00:00",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "id": "bb7e6f522f600582",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T05:38:45.445199+00:00",
    "grupo": "284f3880363ac7ed"
   },
   {
