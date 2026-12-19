@@ -195,29 +195,45 @@
     return c;
   }
 
-  /* 2. Últimas mediciones de manganeso publicadas (todas las del día más reciente). */
-  function manganeso(meds) {
-    var lista = (meds || []).filter(function (m) { return m.fecha && /manganeso/i.test(m.parametro) && !isNaN(parseFloat(m.valor)); });
+  /* 2. Manganeso en el río: los últimos datos publicados (hasta 4, de los 7 días previos al más reciente),
+     con su antigüedad y una escala para leerlos. No incluye mediciones dentro de la faena. */
+  var LIMITE_CAPTACION_MN = 0.6; /* mg/L, lo que necesita Aguas Andinas para volver a captar */
+  var LIMITE_OMS_MN = 0.08; /* mg/L, valor guía de la OMS para agua potable */
+  function nivelMn(v) {
+    if (v > LIMITE_CAPTACION_MN) return ['dd-alto', 'Sobre el límite para captar agua potable (' + num(LIMITE_CAPTACION_MN, 1) + ' mg/L): ' + veces(v / LIMITE_CAPTACION_MN)];
+    if (v > LIMITE_RIEGO_MN) return ['dd-bajo', 'Bajo el límite para captar agua potable, pero sobre el máximo para regar (' + num(LIMITE_RIEGO_MN, 1) + ' mg/L)'];
+    return ['dd-ok', 'Bajo el máximo para regar (' + num(LIMITE_RIEGO_MN, 1) + ' mg/L)'];
+  }
+  function veces(r) { return Number(r).toLocaleString('es-CL', { maximumFractionDigits: r < 10 ? 1 : 0 }) + ' veces'; }
+  function diasEntre(a, b) { return Math.round((new Date(b + 'T12:00') - new Date(a + 'T12:00')) / 864e5); }
+  function manganeso(meds, hoy) {
+    var lista = (meds || []).filter(function (m) { return m.fecha && m.zona !== 'Faena' && /^manganeso/i.test(m.parametro) && !isNaN(parseFloat(m.valor)); });
     var ultima = lista.map(function (m) { return m.fecha; }).sort().pop();
-    var del = lista.filter(function (m) { return m.fecha === ultima; })
-      .sort(function (a, b) { return parseFloat(b.valor) - parseFloat(a.valor); });
-    var c = tarjeta('Últimas mediciones publicadas', ultima ? 'Las mediciones de manganeso más recientes publicadas, del ' + diaTxt(ultima) + '. El máximo para riego es ' + num(LIMITE_RIEGO_MN, 1) + ' mg/L.' : null);
-    if (!del.length) { c.appendChild(el('p', 'mp-sub', 'Sin mediciones publicadas.')); return c; }
+    var c = tarjeta('Manganeso en el río: últimos datos publicados');
+    if (!ultima) { c.appendChild(el('p', 'mp-sub', 'Sin mediciones publicadas.')); return c; }
+    var dias = diasEntre(ultima, hoy);
+    var hace = dias <= 0 ? 'de hoy' : dias === 1 ? 'de ayer' : 'del ' + diaTxt(ultima) + ', hace ' + dias + ' días';
+    c.appendChild(el('p', 'mp-sub', 'El manganeso es el metal que más se ha medido en este episodio. La DGA no lo mide: solo hay los datos que publican la SMA, Aguas Andinas, la empresa u otros, cuando los publican. El dato más reciente es ' + hace + '.'));
+    var desde = new Date(new Date(ultima + 'T12:00') - 7 * 864e5).toISOString().slice(0, 10);
+    var sel = lista.filter(function (m) { return m.fecha >= desde; })
+      .sort(function (a, b) { return (b.fecha + (b.hora || '')) < (a.fecha + (a.hora || '')) ? -1 : 1; })
+      .slice(0, 4);
     var ul = el('ul', 'dd-lista');
-    del.forEach(function (m) {
-      var v = parseFloat(m.valor);
+    sel.forEach(function (m) {
+      var v = parseFloat(m.valor), nv = nivelMn(v);
       var li = el('li');
-      li.appendChild(el('span', 'dd-nom', m.lugar + (m.hora ? ', ' + m.hora : '')));
-      li.appendChild(el('span', 'dd-val mp-num', num(v, 2) + ' ' + (m.unidad || 'mg/L')));
+      li.appendChild(el('span', 'dd-nom', m.lugar));
+      li.appendChild(el('span', 'dd-val mp-num', Number(v).toLocaleString('es-CL', { maximumFractionDigits: v < 10 ? 2 : 1 }) + ' ' + (m.unidad || 'mg/L')));
       var det = el('span', 'dd-det');
-      det.appendChild(el('span', v > LIMITE_RIEGO_MN ? 'dd-alto' : 'dd-ok', num(v / LIMITE_RIEGO_MN, 0) + ' veces el máximo para riego'));
-      det.appendChild(document.createTextNode('. Medido por ' + m.quien + ', fuente: '));
+      det.appendChild(el('span', nv[0], nv[1]));
+      var quien = /anglo american/i.test(m.quien) ? 'Lo informó la empresa (' + m.quien + '), sin verificación publicada' : 'Lo midió ' + m.quien;
+      det.appendChild(document.createTextNode('. ' + diaTxt(m.fecha) + (m.hora ? ', ' + m.hora : '') + '. ' + quien + '; fuente: '));
       det.appendChild(enlace(m.fuente, m.url));
       li.appendChild(det);
       ul.appendChild(li);
     });
     c.appendChild(ul);
-    c.appendChild(el('p', 'mp-sub', 'Nadie publica estas mediciones todos los días: vienen de la SMA, Aguas Andinas, la empresa y otras fuentes, según se conocen.'));
+    c.appendChild(el('p', 'mp-sub', 'Para comparar: la OMS recomienda menos de ' + num(LIMITE_OMS_MN, 2) + ' mg/L en el agua potable; para regar, la norma chilena permite hasta ' + num(LIMITE_RIEGO_MN, 1) + ' mg/L, y Aguas Andinas necesita menos de ' + num(LIMITE_CAPTACION_MN, 1) + ' mg/L para volver a captar agua del río.'));
     return c;
   }
 
@@ -375,7 +391,7 @@
       cont.replaceChildren();
       var grid = el('div', 'dd-grid');
       grid.appendChild(rio(r[0], r[1]));
-      grid.appendChild(manganeso(r[2]));
+      grid.appendChild(manganeso(r[2], hoy));
       grid.appendChild(mejoras(r[0], r[1]));
       grid.appendChild(noticias(r[4]));
       grid.appendChild(hechos(r[3], hoy));
