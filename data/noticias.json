@@ -1,9 +1,91 @@
 {
- "actualizado": "2026-12-19T18:12:35.625778+00:00",
+ "actualizado": "2026-12-19T18:38:53.857171+00:00",
  "ultima_ronda_completa": "2026-12-19T18:12:35.625778+00:00",
- "total": 1232,
+ "total": 1240,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Gobierno decreta alerta sanitaria por contingencia de Los Bronces y anuncia medidas para resguardar el agua",
+   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTk5ZTkl0dEdIaE1CeFRSeW85UlBVN2d0MWdpTF90clk4eThYNXNRSEtjU0FyZ25jWWZJMmNZdFI3aEJURXkwcDFSbFRDbVBuMjdZXzh6cjAwdWM2TVlENWRzMGZpWW5iLUgzcDk3S0lvQnpGcDdWb3puWjF6OHh2ZlNJR0ZDRDFkZExhNDFidFhmUzBGdjIzOHZZVVJXR0h4cUEtaVpIMTFDVVJ5T3J6VXpnZmxNMHNPTmR0ZTRPcmswMEJwRms5ZGFRV0owbEROb1ZMSXU0WTNsNnRkcGxjSHJPLTZQNV9nRmVr?oc=5",
+   "fecha": "2026-12-19T18:22:40+00:00",
+   "medio": "Radio Pauta 100.5",
+   "id": "c6f21fc3546e1ea6",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-19T18:38:53.857171+00:00",
+   "grupo": "c6f21fc3546e1ea6"
+  },
+  {
+   "titulo": "Anglo American dice detiene mina chilena de cobre Los Bronces tras resolución de autoridades",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOENXOVNYemd0bFdpZ0NTaUlYdV92QnlQUGdxb0MtR2ZsaHgxMmVwMTRUdmF6NjliZDNtY1Jwb3N3Q3J6UnFvZE82MU1kYlRaTUFIampITk9aMDFvVWhOc0lRc1h3QWk2ajZ3cHpTVVpTWEpETUZzdVgxSU9NYTZ0MkxUcGlLc3hVNWt6ZUtVZ045T1JRWldicHB1R2h1QjFWUWdCcXN6cThmT0lMam9lT1g3RUtvWGFSeVpOTTIwTG5hYzFCcWJzakJqX19BVFRlMVU5bFlueTdpcWYxeW92bnpB?oc=5",
+   "fecha": "2026-12-19T18:15:27+00:00",
+   "medio": "MarketScreener España",
+   "id": "b56e36bca9aa2c50",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-19T18:38:53.857171+00:00",
+   "grupo": "d3cb9c939f4b73ed"
+  },
+  {
+   "titulo": "Anglo American dice que parar Los Bronces no resuelve el derrame: por qué la SMA ordenó detener la mina",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQUIwZ0RhZFFoZzdqeHFWU3B2S29mMzdmWkJfQ0lGREJCLVgtcWluajVCVVNEUWpxN2JOTkhtXzJDbnJQelFRQ2NXRkpHMnFVSGxWRHhieVE0YzNJMklHRW8yamxBcWZLZ1hZSkM1S3BQT3AxdGphN3UzeVl3ZXhqbzVHaENJRWM3LXJEcC1CSWxUTC1tYnlqRzdLRTB5ZTJySzc4UDg0X1ltbEZveE5NRjVoczFvaURiV25HUlc1NVBWSjM1b3c?oc=5",
+   "fecha": "2026-12-19T18:11:00+00:00",
+   "medio": "DUPLOS.CL",
+   "id": "570fc21b93da4382",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-19T18:38:53.857171+00:00",
+   "grupo": "842e353a1bd5bc75"
+  },
+  {
+   "titulo": "Especialista advierte sobre los graves riesgos para la salud infantil y los cultivos tras catástrofe Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPejA2WEo5QWZHUmczc3dEQkNkYXBVQmpxdEJGTTVBNHd4OFpuVGJYOFlYXzdDTnFjUFVnOXlzY1BlTE5NeHZUTjBDbmpmdmNTdEhvM0pUOVBpdXdhaVdmaUJxWS1HaHlBLTJTd1JROVFoWGJQSlVZdUtsMHJlQ0VHbWROQ2JlYzBwOFpzUnBaOFpHY3NqNVMyQjFIeU5BMm91VmVpeGQ2UlZUTXh1aGp1M1AtMHBXSzVlWFZmcW1qSW5veVhEa1JCR3JIOExHbTlPc1RrRFNFMGFwY016bW5GajZSR214U0JfYUktZEZDTQ?oc=5",
+   "fecha": "2026-12-19T18:07:36+00:00",
+   "medio": "elciudadano.com",
+   "id": "7eb27a993ad3260d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-19T18:38:53.857171+00:00",
+   "grupo": "7eb27a993ad3260d"
+  },
   {
    "titulo": "Los Bronces se detiene 10 días: Tribunal Ambiental autoriza paralización tras nueva descarga a afluente del Mapocho",
    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTGJiSkVKVWtGaWxBWWt3Y0FIQ3o4WkdIY1ZLbjhuYzVRUUl4MmRKUHFoZTBpWFpvVERpWVRXYlQ2UDkzS2ZjdWxaYTNpMDM5bjlMVDZXX18tUXRheUpab2pqMjFYOXdQSzhMSXFvZHhSbDlnTEZEaFVpQkV6WUFQbTJPZEpMSERTN2tOM3M3endyZEJXUnQycW9sWHlDN2R1VlIyT0NOc043YkViS28taVFrakxVSGZYd1lDV2t1LTVUSXVha3hFa0h6bW1OUFdVcmJhbWEwZzRaSG9nNEFLWmtwOEdqanRuRmp2NEN3?oc=5",
@@ -65,6 +147,26 @@
    "regiones": [
     "Metropolitana"
    ]
+  },
+  {
+   "titulo": "Anglo American dice detiene mina chilena de cobre Los Bronces tras resolución de autoridades",
+   "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zTEJiMmJMTENXUnQtSkFZeHdKT2dhQjhTRG5XSXFFTC13U0RMYnJQTl9rSnJiT2QtSEdKNnV2S1JGM2d2anVOeTREMFZlQTZrR2Z5dHdTTlZVblpyTFNpNUhyN3R4bmxMdy1rbm16Ql9RTXVJZ1VB?oc=5",
+   "fecha": "2026-12-19T17:30:13+00:00",
+   "medio": "TradingView",
+   "id": "d3cb9c939f4b73ed",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-19T18:38:53.857171+00:00",
+   "grupo": "d3cb9c939f4b73ed"
   },
   {
    "titulo": "SMA ordenó paralización de minera Los Bronces tras nuevo derrame",
@@ -285,6 +387,28 @@
    "regiones": [
     "Metropolitana"
    ]
+  },
+  {
+   "titulo": "Nuevo derrame en Los Bronces desata críticas parlamentarias y motiva sesión especial en Comisión de Minería",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORHpodXJza1N2U19WYzhNM3I0b2JNcENjLV91aERVYVhoQzY5dE9tYWc3emw4U0txY3daMEZuaGltS1JDcFQ5QU4wYS0xNWFYeWlwR2NOSWpQY2lZa2ZkYUtvZWUyY24yeTBGRmlBeDlDejNZY2M0enA0akttUkxOaGh5NTVaMWtSNy1BQktqaG1xYUJfRERyMjF4eGpsUnU2TlBReG01cFVoUmJJU3JoRVkxQXBjUk0ycE5XMmk2LTZPeFRWT0JvOC1yVmZJWWp2UGNuYVI2Mmp1SUNRNVFnSnNtV2hld9IBhwJBVV95cUxPNkpVal81T0Q5ZjdCSF9xcGtScW8yQ3VRcC1kU2Qza3RnVUhxMnk5NEFfcmNQMHNJV0F2TnpEcnNtOFZFNXBiS2dMUENTcVdmdFF3WG82eHIyR21lcTMwTS0yV3lINDVHdC12cWVQeXRHU1VIb19ER2N1YUY4WHdlYU5OR1V6dzFKRGs0N0lZZ1hPNk9TWEFEZnZHRXZEbkZKcnZrbnhoOFc4aC1CR1VzMGc5YWV2ZDVPbHdQSmx2WFh5SXdxTmVBMDRUb1ZBNzgyNDFfYmt3MTVkMVQ0SUZKT1hTWUxrZ2VVV3VCQlluRzF5Y0xzSXE3Sm5JUlFiUmptcjd2S1dIVQ?oc=5",
+   "fecha": "2026-12-19T16:44:29+00:00",
+   "medio": "La Tercera",
+   "id": "888b59314f8a90e6",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-19T18:38:53.857171+00:00",
+   "grupo": "888b59314f8a90e6"
   },
   {
    "titulo": "Alcaldes del sector oriente emplazan al Gobierno por nuevo derrame de Los Bronces: exigen mayor fiscalización",
@@ -757,12 +881,15 @@
    "id": "68b8804bde0294a5",
    "tipo": "prensa",
    "faenas": [
-    "general-nacional"
+    "general-nacional",
+    "los-bronces"
    ],
    "tipos": [],
-   "subcuencas": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
    "regiones": [
-    "Nacional"
+    "Metropolitana"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
    "grupo": "0659526c145afbcc"
@@ -821,7 +948,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-19T15:38:43.314930+00:00",
-   "grupo": "6e9bb07879b22467",
+   "grupo": "33192e477779afc5",
    "tipos": [
     "derrame-agua"
    ],
@@ -1209,6 +1336,28 @@
    ]
   },
   {
+   "titulo": "Diputado Mulet exige paralización inmediata de Los Bronces tras nuevo vertimiento",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU01aYjhpalFfT3ZmZEFlckR6UG84cWQwTzFlN0w2UHVaT0FqQURLNjQxeE4tTTIwaV9uNGxtYTgzb1FFQ0ZTUmpQSk9CWElhNXpZNWdkRVVDNUJrcDRoaERjSTk0WFBKX2trUWNyRS1fSC1PLW5kOWVEaV9FRzNfbVF1X0FmQ3VpSjZhR3Y2Q2xxRm5uT2MyOEg2QkVPODhMbHU5ZUNQR3c?oc=5",
+   "fecha": "2026-12-19T14:51:00+00:00",
+   "medio": "Puranoticia.cl",
+   "id": "1734edf3af7b3f2f",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-19T18:38:53.857171+00:00",
+   "grupo": "8d84385113d78ff2"
+  },
+  {
    "titulo": "SMA pide paralizar Los Bronces tras nuevo derrame tóxico",
    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQnJyVlFPWWJTSi00UDhyYWZXTm96MUdOLWFXbFE3cWtsY1dsM0pFdjNBUmpkazNrVmdoODZtaGFzZ2tKWG1zU2R1ZllxSkF3Ry1DLTdnUVczaVVOUnRnTU04NmdiUzVGLUEzUjVFQjhHY1h5LVA1X1dBMm5TSXhmRGZKcVlsTC1yS1pCeWt4UVlLc21ROXZ0NFBnVWdodw?oc=5",
    "fecha": "2026-12-19T14:47:16+00:00",
@@ -1333,7 +1482,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-19T16:38:56.390346+00:00",
-   "grupo": "389bf6a362e4a24a",
+   "grupo": "43d5f4e28f6bb4a3",
    "tipos": [
     "derrame-agua"
    ],
@@ -1393,17 +1542,20 @@
    "id": "743f90f6a68624ce",
    "tipo": "prensa",
    "faenas": [
-    "general-nacional"
+    "general-nacional",
+    "los-bronces"
    ],
    "tipos": [
     "derrame-agua"
    ],
-   "subcuencas": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
    "regiones": [
-    "Nacional"
+    "Metropolitana"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "43d5f4e28f6bb4a3"
+   "grupo": "33192e477779afc5"
   },
   {
    "titulo": "“Catástrofe medioambiental”: alcaldes del sector oriente exigen paralizar Los Bronces tras nuevo vertimiento de Anglo American",
@@ -1468,6 +1620,28 @@
    "regiones": [
     "Metropolitana"
    ]
+  },
+  {
+   "titulo": "Alcaldesa de Vitacura por descarga ácida: \"Cerrar la faena de Los Bronces no es suficiente\"",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSGJzU1VzbTBRcVZLdnZILWdwbnplUHV2enEyb2FSWGFaaXJyS0xob08wbURNT2ZFR0RtaHgzVVl0MkNRZXVXS0UxZmhrVkZuRC0wck1FX2dsLV9Gd01SeXYwRDZFQ3Nmd21oQUZiRFFqMExleDZSNkh1NG1XVVNQZ2FVbTRwYnRHQ2xraFctVQ?oc=5",
+   "fecha": "2026-12-19T14:07:00+00:00",
+   "medio": "24horas",
+   "id": "8918fa3133d91521",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-19T18:38:53.857171+00:00",
+   "grupo": "8918fa3133d91521"
   },
   {
    "titulo": "\"¿Y si pensamos en un Chile sin minería?\": La advertencia desde el Valle del Huasco a Santiago por el riesgo de convertirse en un nuevo norte contaminado",
