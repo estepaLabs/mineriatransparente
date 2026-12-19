@@ -2,15 +2,30 @@
 Recolector de noticias de Minería Transparente.
 
 Lee data/faenas.json, busca noticias en Google News (RSS, con Bing News
-como respaldo) para cada faena,
-filtra las que no mencionan la faena en el título, quita duplicados y
-guarda el resultado en data/noticias.json.
+como respaldo) para cada faena y para las búsquedas generales de minería
+(nacional y por región), filtra las que no mencionan la faena o el tema en
+el título, quita duplicados y guarda el resultado en data/noticias.json.
+
+Frecuencia: el workflow corre cada 15 minutos. Las faenas con
+"cada_15_min": true (casos excepcionales, como Los Bronces) se buscan en
+todas las rondas; el resto, solo en la primera ronda de cada hora
+(si pasaron 55 minutos o más desde la última ronda completa) o con --todas.
+
+Fecha de inicio: solo se guardan notas publicadas desde "desde" de
+faenas.json (1 de diciembre de 2026). Una faena puede tener su propio
+"desde" (Los Bronces: 25 de noviembre de 2026, inicio del episodio).
+
+Relleno: con --relleno se busca cada consulta por semanas, desde "desde"
+hasta hoy (operadores after: y before: de Google News), para traer notas
+antiguas que ya no aparecen en la búsqueda normal. Se corre una sola vez.
 
 Solo se guarda título, medio, fecha, enlace y etiquetas. No se copia el
 texto de los artículos.
 
 Uso:
     python scripts/recolectar_noticias.py
+    python scripts/recolectar_noticias.py --todas                       (busca todo, sin importar la hora)
+    python scripts/recolectar_noticias.py --relleno                     (busca por semanas desde la fecha de inicio)
     python scripts/recolectar_noticias.py --rss-local test/ejemplo.xml   (prueba sin internet)
 """
 
@@ -24,7 +39,7 @@ import unicodedata
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -189,21 +204,53 @@ def clave(noticia):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--rss-local", help="archivo RSS local para probar sin internet")
+    ap.add_argument("--todas", action="store_true", help="buscar todas las faenas, no solo las de cada 15 minutos")
+    ap.add_argument("--relleno", action="store_true", help="buscar por semanas desde la fecha de inicio")
     args = ap.parse_args()
 
     config = json.loads(FAENAS.read_text(encoding="utf-8"))
     EXCLUIR[:] = [normalizar(x) for x in config.get("excluir", [])]
     fuentes_empresa = [normalizar(f) for f in config.get("fuentes_empresa", [])]
 
-    por_id = {f["id"]: f for f in config["faenas"]}
+    objetivos = config["faenas"] + config.get("generales", [])
+    por_id = {f["id"]: f for f in objetivos}
+    # La ronda completa se decide por el tiempo desde la última, no por el minuto en que corre,
+    # porque GitHub puede atrasar las ejecuciones programadas.
+    ultima = None
+    if SALIDA.exists():
+        try:
+            ultima = datetime.fromisoformat(json.loads(SALIDA.read_text(encoding="utf-8")).get("ultima_ronda_completa") or "")
+        except ValueError:
+            ultima = None
+    desde = config.get("desde", "")
+
+    def inicio(objetivo):
+        return objetivo.get("desde") or desde
+
+    def vigente(n):
+        """Una nota se conserva si es posterior a la fecha de inicio de alguna de sus faenas."""
+        f = (n.get("fecha") or "")[:10]
+        return any(f >= inicio(por_id[x]) for x in n["faenas"])
+    ronda_completa = bool(args.todas or args.relleno or args.rss_local or ultima is None
+                          or (datetime.now(timezone.utc) - ultima).total_seconds() >= 55 * 60)
+    a_buscar = objetivos if ronda_completa else [f for f in objetivos if f.get("cada_15_min")]
+    frecuentes = {f["id"] for f in objetivos if f.get("cada_15_min")}
+
+    def etiquetar(n):
+        n["subcuencas"] = sorted({por_id[f]["subcuenca"] for f in n["faenas"] if por_id[f].get("subcuenca")})
+        regiones = {por_id[f]["region"] for f in n["faenas"] if por_id[f].get("region")}
+        if len(regiones) > 1:
+            regiones.discard("Nacional")  # si la nota ya tiene región, no se marca además como nacional
+        n["regiones"] = sorted(regiones)
+
     previas = {}
     if SALIDA.exists():
         for n in json.loads(SALIDA.read_text(encoding="utf-8")).get("noticias", []):
             # Se vuelven a aplicar los filtros por si cambiaron en faenas.json
             titulo_n = normalizar(n["titulo"])
             n["faenas"] = [f for f in n["faenas"] if f in por_id and pasa_filtros(por_id[f], titulo_n)]
-            if n["faenas"]:
-                n["subcuencas"] = sorted({por_id[f]["subcuenca"] for f in n["faenas"]})
+            if n["faenas"] and vigente(n):
+                etiquetar(n)
                 previas[n["id"]] = n
 
     ahora = datetime.now(timezone.utc).isoformat()
@@ -211,56 +258,74 @@ def main():
     errores = []
     usadas = {}
 
-    for faena in config["faenas"]:
+    consultas = []
+    for faena in a_buscar:
         for busqueda in faena["busquedas"]:
-            try:
-                if args.rss_local:
-                    fuente, items = "local", leer_rss(Path(args.rss_local).read_bytes())
-                else:
-                    fuente, items = buscar(busqueda)
-                    time.sleep(1)  # no saturar el servicio
-                usadas[fuente] = usadas.get(fuente, 0) + 1
-            except Exception as e:
-                errores.append(f"{faena['id']} / {busqueda}: {e}")
+            if args.relleno and desde:
+                ini = datetime.fromisoformat(desde).date()
+                hoy = datetime.now(timezone.utc).date()
+                while ini <= hoy:
+                    fin = min(ini + timedelta(days=7), hoy + timedelta(days=1))
+                    consultas.append((faena, f"{busqueda} after:{ini - timedelta(days=1)} before:{fin}"))
+                    ini = fin
+            else:
+                consultas.append((faena, busqueda))
+    for faena, busqueda in consultas:
+        try:
+            if args.rss_local:
+                fuente, items = "local", leer_rss(Path(args.rss_local).read_bytes())
+            else:
+                fuente, items = buscar(busqueda)
+                time.sleep(1)  # no saturar el servicio
+            usadas[fuente] = usadas.get(fuente, 0) + 1
+        except Exception as e:
+            errores.append(f"{faena['id']} / {busqueda}: {e}")
+            continue
+
+        for it in items:
+            if not it["titulo"] or not it["enlace"]:
                 continue
+            if (it.get("fecha") or "")[:10] < inicio(faena):
+                continue  # anterior a la fecha de inicio
+            titulo_n = normalizar(it["titulo"])
+            if not pasa_filtros(faena, titulo_n):
+                continue  # el título no menciona la faena o el tema
+            it["id"] = clave(it)
+            if it["id"] in previas:
+                n = previas[it["id"]]
+                if faena["id"] not in n["faenas"]:
+                    n["faenas"].append(faena["id"])
+                    etiquetar(n)
+                continue
+            medio_n = normalizar(it["medio"])
+            it["tipo"] = "comunicado" if any(f and f in medio_n for f in fuentes_empresa) else "prensa"
+            it["faenas"] = [faena["id"]]
+            etiquetar(it)
+            it["recolectada"] = ahora
+            previas[it["id"]] = it
+            nuevas += 1
 
-            for it in items:
-                if not it["titulo"] or not it["enlace"]:
-                    continue
-                titulo_n = normalizar(it["titulo"])
-                if not pasa_filtros(faena, titulo_n):
-                    continue  # el título no menciona la faena o el tema
-                it["id"] = clave(it)
-                if it["id"] in previas:
-                    n = previas[it["id"]]
-                    if faena["id"] not in n["faenas"]:
-                        n["faenas"].append(faena["id"])
-                        if faena["subcuenca"] not in n["subcuencas"]:
-                            n["subcuencas"].append(faena["subcuenca"])
-                    continue
-                medio_n = normalizar(it["medio"])
-                it["tipo"] = "comunicado" if any(f and f in medio_n for f in fuentes_empresa) else "prensa"
-                it["faenas"] = [faena["id"]]
-                it["subcuencas"] = [faena["subcuenca"]]
-                it["recolectada"] = ahora
-                previas[it["id"]] = it
-                nuevas += 1
-
-    noticias = sorted(previas.values(), key=lambda n: n.get("fecha") or "", reverse=True)[:MAX_NOTICIAS]
+    # Las notas de los casos excepcionales (cada_15_min) se guardan todas, porque las usan
+    # las páginas de cada caso; el resto se limita a las MAX_NOTICIAS más recientes.
+    ordenadas = sorted(previas.values(), key=lambda n: n.get("fecha") or "", reverse=True)
+    de_caso = [n for n in ordenadas if frecuentes & set(n["faenas"])]
+    otras = [n for n in ordenadas if not frecuentes & set(n["faenas"])][:MAX_NOTICIAS]
+    noticias = sorted(de_caso + otras, key=lambda n: n.get("fecha") or "", reverse=True)
     con_grupo = agrupar(noticias)
     salida = {
         "actualizado": ahora,
+        "ultima_ronda_completa": ahora if ronda_completa else (ultima.isoformat() if ultima else None),
         "total": len(noticias),
         "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
         "noticias": noticias,
     }
     SALIDA.write_text(json.dumps(salida, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    print(f"Noticias nuevas: {nuevas}. Total: {len(noticias)}. Grupos con varias notas: {con_grupo}. Fuentes usadas: {usadas}")
+    print(f"Ronda {'completa' if ronda_completa else 'solo casos excepcionales'}. Noticias nuevas: {nuevas}. Total: {len(noticias)}. Grupos con varias notas: {con_grupo}. Fuentes usadas: {usadas}")
     for e in errores:
         print("Error:", e, file=sys.stderr)
     # Solo falla si no funcionó ninguna búsqueda
-    total_busquedas = sum(len(f["busquedas"]) for f in config["faenas"])
+    total_busquedas = len(consultas)
     if errores and len(errores) == total_busquedas:
         sys.exit(1)
 

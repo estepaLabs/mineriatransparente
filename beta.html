@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Directorio (beta) | Minería Transparente</title>
-<meta name="description" content="Directorio de datos abiertos y públicos sobre la minería en la cuenca del río Maipo. Versión beta.">
+<meta name="description" content="Directorio de datos abiertos y públicos sobre la gran minería en Chile, ordenado por región. Versión beta.">
 <style>
   :root { --fondo:#14110f; --texto:#ece6df; --suave:#a39a90; --cobre:#c8763a; --cobre-claro:#e8a46a; --linea:rgba(255,255,255,.09); --verde:#7fb77e; }
   * { box-sizing:border-box; }
@@ -24,6 +24,13 @@
   .chip:hover { color:var(--texto); }
   .chip.activo { border-color:rgba(200,118,58,.6); color:var(--cobre-claro); background:rgba(200,118,58,.12); }
   .chip span { opacity:.7; margin-left:4px; }
+  .controles select { padding:8px 10px; border-radius:6px; border:1px solid var(--linea); background:#1f1a16; color:var(--texto); font:inherit; }
+  h2.region { font-size:1.15rem; text-transform:none; letter-spacing:0; color:var(--texto); border-bottom:1px solid rgba(200,118,58,.45); margin-top:34px; }
+  h3 { font-size:.85rem; font-weight:600; color:var(--suave); text-transform:uppercase; letter-spacing:.08em; margin:16px 0 2px; }
+  .faenas { font-size:.88rem; color:var(--suave); margin:6px 0 4px; }
+  .faenas a { text-decoration:none; border:1px solid var(--linea); border-radius:999px; padding:1px 9px; margin:2px 4px 2px 0; display:inline-block; color:var(--texto); font-size:.82rem; }
+  .faenas a:hover { border-color:rgba(200,118,58,.6); color:var(--cobre-claro); }
+  .sin { font-size:.88rem; color:var(--suave); margin-top:30px; }
   h2 { font-size:1rem; font-weight:600; color:var(--suave); text-transform:uppercase; letter-spacing:.08em; border-bottom:1px solid var(--linea); padding-bottom:6px; margin:26px 0 6px; }
   .fuente { padding:12px 0; border-bottom:1px solid var(--linea); }
   .fuente:last-child { border-bottom:none; }
@@ -53,7 +60,7 @@
 <div class="marco">
   <a class="volver" href="./">&larr; Minería Transparente</a>
   <h1>Directorio <span class="beta">Versión beta</span></h1>
-  <p class="sub">Fuentes públicas sobre la minería de montaña en la cuenca del río Maipo y sus subcuencas. <a href="noticias.html">Noticias</a></p>
+  <p class="sub">Fuentes públicas sobre la gran minería en Chile, ordenadas por región: primero las que cubren todo el país y luego cada región de norte a sur, con sus faenas. <a href="noticias.html">Noticias</a></p>
 
   <a class="caso" href="casopiloto1mapocho.html">
     <span>
@@ -66,6 +73,7 @@
 
   <div class="controles">
     <input id="texto" type="search" placeholder="Buscar fuente, institución o tema">
+    <select id="region"><option value="">Todas las regiones</option></select>
     <label><input id="solo" type="checkbox"> Solo bases de datos descargables</label>
   </div>
   <div class="chips" id="chips"></div>
@@ -84,9 +92,9 @@
 </div>
 <script>
 const $ = id => document.getElementById(id);
-const norm = s => (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const norm = s => (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const esc = s => (s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
-let datos = { categorias: [], fuentes: [] };
+let datos = { categorias: [], fuentes: [] }, faenas = [], regiones = [];
 let tipo = "";
 
 function chips() {
@@ -96,16 +104,15 @@ function chips() {
   $("chips").querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => { tipo = b.dataset.v; chips(); pintar(); }));
 }
 
-function pintar() {
-  const t = norm($("texto").value), solo = $("solo").checked;
-  const visibles = datos.fuentes.filter(f =>
-    (!tipo || f.categoria === tipo) &&
-    (!solo || f.descargable) &&
-    (!t || norm([f.nombre, f.institucion, f.descripcion, f.categoria].join(" ")).includes(t)));
-  const html = datos.categorias.map(cat => {
-    const fs = visibles.filter(f => f.categoria === cat);
-    if (!fs.length) return "";
-    return `<h2>${esc(cat)}</h2>` + fs.map(f => `
+/* Nombre oficial corto de cada región ("Región Metropolitana", "Región del Maule"...). */
+function nombreRegion(r) {
+  if (r === "Metropolitana") return "Región Metropolitana";
+  if (["Maule", "Biobío"].includes(r)) return "Región del " + r;
+  return "Región de " + r;
+}
+
+function tarjeta(f) {
+  return `
       <div class="fuente">
         <div class="fila">
           <a class="nombre" href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.nombre)}</a>
@@ -114,19 +121,49 @@ function pintar() {
         <div class="inst">${esc(f.institucion)}</div>
         <p class="desc">${esc(f.descripcion)}</p>
         <div class="formato">${esc(f.formato || "")}${f.descarga ? ` · <a href="${esc(f.descarga)}">descargar</a>` : ""}</div>
-      </div>`).join("");
-  }).join("");
-  $("lista").innerHTML = html || '<p class="vacio">No hay fuentes con ese filtro.</p>';
+      </div>`;
 }
 
-fetch("data/directorio.json", { cache: "no-store" })
-  .then(r => r.json())
-  .then(d => {
+/* Primero "Nacional" y luego cada región de norte a sur. Dentro de cada una, las fuentes por categoría. */
+function pintar() {
+  const t = norm($("texto").value), solo = $("solo").checked, rg = $("region").value;
+  const visibles = datos.fuentes.filter(f =>
+    (!tipo || f.categoria === tipo) &&
+    (!solo || f.descargable) &&
+    (!t || norm([f.nombre, f.institucion, f.descripcion, f.categoria].join(" ")).includes(t)));
+  const vacias = [];
+  const html = ["Nacional", ...regiones].filter(r => !rg || r === rg).map(r => {
+    const fs = visibles.filter(f => (f.regiones || ["Nacional"]).includes(r));
+    const fa = faenas.filter(f => f.region === r);
+    const filtrando = t || solo || tipo;
+    if (!fs.length && (!fa.length || filtrando)) { if (r !== "Nacional" && !filtrando) vacias.push(r); return ""; }
+    const titulo = r === "Nacional" ? "Nacional (todo el país)" : nombreRegion(r);
+    const lista = fa.length ? `<div class="faenas">Faenas: ${fa.map(f => `<a href="noticias.html?faena=${encodeURIComponent(f.id)}" title="Noticias de ${esc(f.nombre)}">${esc(f.nombre)}</a>`).join("")}
+        · <a href="noticias.html?region=${encodeURIComponent(r)}">Noticias de la región</a></div>` : "";
+    const cuerpo = datos.categorias.map(cat => {
+      const xs = fs.filter(f => f.categoria === cat);
+      return xs.length ? `<h3>${esc(cat)}</h3>` + xs.map(tarjeta).join("") : "";
+    }).join("");
+    return `<h2 class="region">${esc(titulo)}</h2>${lista}${cuerpo || (fa.length ? '<p class="vacio">Todavía no hay fuentes propias de esta región en el directorio.</p>' : "")}`;
+  }).join("");
+  const sin = vacias.length ? `<p class="sin">Sin gran minería activa ni fuentes propias en el directorio: ${vacias.map(esc).join(", ")}.</p>` : "";
+  $("lista").innerHTML = (html + sin) || '<p class="vacio">No hay fuentes con ese filtro.</p>';
+}
+
+Promise.all([
+  fetch("data/directorio.json", { cache: "no-store" }).then(r => r.json()),
+  fetch("data/faenas.json", { cache: "no-store" }).then(r => r.json()).catch(() => ({ faenas: [], regiones: [] }))
+]).then(([d, df]) => {
     datos = d;
-    const pedido = new URLSearchParams(location.search).get("tipo");
+    faenas = df.faenas || [];
+    regiones = df.regiones || [];
+    ["Nacional", ...regiones].forEach(r => $("region").insertAdjacentHTML("beforeend", `<option value="${esc(r)}">${esc(r === "Nacional" ? "Nacional (todo el país)" : r)}</option>`));
+    const q = new URLSearchParams(location.search);
+    const pedido = q.get("tipo");
     if (pedido && d.categorias.includes(pedido)) tipo = pedido;
+    if (q.get("region") && ["Nacional", ...regiones].includes(q.get("region"))) $("region").value = q.get("region");
     chips();
-    ["texto", "solo"].forEach(id => $(id).addEventListener("input", pintar));
+    ["texto", "solo", "region"].forEach(id => $(id).addEventListener("input", pintar));
     pintar();
   })
   .catch(() => { $("lista").innerHTML = '<p class="vacio">No se pudo cargar el directorio.</p>'; });
