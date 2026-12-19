@@ -45,6 +45,7 @@
     <input id="texto" type="search" placeholder="Buscar en títulos">
     <select id="region"><option value="">Todas las regiones</option></select>
     <select id="faena"><option value="">Todas las faenas</option></select>
+    <select id="tipoev" title="Clasificación automática según el título"><option value="">Todos los tipos de evento</option></select>
     <select id="subcuenca"><option value="">Todas las subcuencas</option></select>
     <select id="tipo">
       <option value="">Prensa y comunicados</option>
@@ -53,6 +54,7 @@
     </select>
   </div>
   <div class="estado" id="estado">Cargando...</div>
+  <p class="estado" id="nota-tipo" style="display:none">El tipo de evento se asigna automáticamente según las palabras del título; es una clasificación aproximada.</p>
   <ul id="lista"></ul>
 </main>
 <footer>
@@ -84,11 +86,13 @@ function nota(n) {
 }
 
 function pintar() {
-  const t = norm($("texto").value), f = $("faena").value, s = $("subcuenca").value, tp = $("tipo").value, rg = $("region").value;
+  const t = norm($("texto").value), f = $("faena").value, s = $("subcuenca").value, tp = $("tipo").value, rg = $("region").value, te = $("tipoev").value;
+  $("nota-tipo").style.display = te ? "" : "none";
   const res = noticias.filter(n =>
     (!t || norm(n.titulo).includes(t)) &&
     (!f || n.faenas.includes(f)) &&
     (!rg || (n.regiones || []).includes(rg)) &&
+    (!te || (n.tipos || []).includes(te)) &&
     (!s || n.subcuencas.includes(s)) &&
     (!tp || n.tipo === tp));
   // Agrupa las notas que cuentan el mismo hecho (campo "grupo")
@@ -122,10 +126,12 @@ Promise.all([
     .forEach(r => $("region").insertAdjacentHTML("beforeend", `<option value="${esc(r)}">${esc(r)}</option>`));
   opciones($("faena"), df.faenas.map(f => [f.id, f.nombre]));
   opciones($("subcuenca"), [...new Set(df.faenas.map(f => f.subcuenca).filter(Boolean))].map(s => [s, s]));
-  ["texto", "region", "faena", "subcuenca", "tipo"].forEach(id => $(id).addEventListener("input", pintar));
+  ((df.tipos_evento || {}).tipos || []).forEach(x => $("tipoev").insertAdjacentHTML("beforeend", `<option value="${esc(x.id)}">${esc(x.nombre)}</option>`));
+  ["texto", "region", "faena", "tipoev", "subcuenca", "tipo"].forEach(id => $(id).addEventListener("input", pintar));
   const q = new URLSearchParams(location.search);
   const pedida = q.get("faena");
   if (pedida && faenas[pedida]) $("faena").value = pedida;
+  if (q.get("tipo_evento")) $("tipoev").value = q.get("tipo_evento");
   if (q.get("region")) { const o = [...$("region").options].find(x => x.value === q.get("region")); if (o) $("region").value = o.value; }
   pintar();
   if (dn.actualizado) $("estado").textContent += ` · actualizado ${new Date(dn.actualizado).toLocaleString("es-CL", { timeZone:"America/Santiago" })}`;

@@ -236,7 +236,13 @@ def main():
     a_buscar = objetivos if ronda_completa else [f for f in objetivos if f.get("cada_15_min")]
     frecuentes = {f["id"] for f in objetivos if f.get("cada_15_min")}
 
+    # Tipo de evento: clasificación automática y aproximada por palabras del título.
+    tipos_evento = [(t["id"], [normalizar(w) for w in t["palabras"]])
+                    for t in config.get("tipos_evento", {}).get("tipos", [])]
+
     def etiquetar(n):
+        titulo_t = " " + normalizar(n["titulo"]) + " "
+        n["tipos"] = [tid for tid, ws in tipos_evento if any(w in titulo_t for w in ws)]
         n["subcuencas"] = sorted({por_id[f]["subcuenca"] for f in n["faenas"] if por_id[f].get("subcuenca")})
         regiones = {por_id[f]["region"] for f in n["faenas"] if por_id[f].get("region")}
         if len(regiones) > 1:

@@ -930,5 +930,98 @@
     "bitcoin",
     "cripto",
     "mineria de criptomonedas"
-  ]
+  ],
+  "tipos_evento": {
+    "nota": "Clasificación automática de noticias por palabras del título (sin tildes). Es aproximada.",
+    "tipos": [
+      {
+        "id": "derrame-agua",
+        "nombre": "Derrame o descarga a cursos de agua",
+        "palabras": [
+          "derrame",
+          "descarga",
+          "vertimiento",
+          "vertido",
+          "filtracion",
+          "rebalse"
+        ]
+      },
+      {
+        "id": "relaves",
+        "nombre": "Falla o riesgo en depósito de relaves",
+        "palabras": [
+          "relave",
+          "tranque"
+        ]
+      },
+      {
+        "id": "accidente",
+        "nombre": "Accidente laboral",
+        "palabras": [
+          "accidente",
+          "fallecido",
+          "fallece",
+          "muere",
+          "murio",
+          "muerte de",
+          "lesionado",
+          "herido"
+        ]
+      },
+      {
+        "id": "geotecnia",
+        "nombre": "Derrumbe o falla geotécnica",
+        "palabras": [
+          "derrumbe",
+          "colapso",
+          "estallido de roca",
+          "sismo minero",
+          "planchoneo",
+          "socavon"
+        ]
+      },
+      {
+        "id": "aire",
+        "nombre": "Emisiones al aire",
+        "palabras": [
+          "polvo",
+          "material particulado",
+          "emisiones",
+          "calidad del aire"
+        ]
+      },
+      {
+        "id": "agua-uso",
+        "nombre": "Uso o afectación de agua",
+        "palabras": [
+          "acuifero",
+          "extraccion de agua",
+          "derechos de agua",
+          "salmuera",
+          "bofedal",
+          "vegas",
+          "desaladora"
+        ]
+      },
+      {
+        "id": "glaciares",
+        "nombre": "Intervención de glaciares o alta montaña",
+        "palabras": [
+          "glaciar"
+        ]
+      },
+      {
+        "id": "cierre",
+        "nombre": "Cierre de faena o pasivo minero",
+        "palabras": [
+          "cierre de faena",
+          "plan de cierre",
+          "pasivo minero",
+          "pasivos mineros",
+          "faena abandonada",
+          "relave abandonado"
+        ]
+      }
+    ]
+  }
 }
