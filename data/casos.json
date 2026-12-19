@@ -1,0 +1,142 @@
+{
+  "nota": "Casos que revisa el sitio, clasificados en tres capas: qué pasó (tipo), qué se vio afectado (afecta) y qué hizo la autoridad (respuesta). Las categorías describen hechos; cómo los califica la autoridad se muestra en cada caso, atribuido a ella.",
+  "taxonomia": {
+    "tipo": {
+      "titulo": "Tipo de evento",
+      "opciones": [
+        [
+          "derrame-agua",
+          "Derrame o descarga a cursos de agua"
+        ],
+        [
+          "relaves",
+          "Falla o riesgo en depósito de relaves"
+        ],
+        [
+          "accidente",
+          "Accidente laboral"
+        ],
+        [
+          "geotecnia",
+          "Derrumbe o falla geotécnica"
+        ],
+        [
+          "aire",
+          "Emisiones al aire"
+        ],
+        [
+          "agua-uso",
+          "Uso o afectación de agua"
+        ],
+        [
+          "glaciares",
+          "Intervención de glaciares o alta montaña"
+        ],
+        [
+          "cierre",
+          "Cierre de faena o pasivo minero"
+        ]
+      ]
+    },
+    "afecta": {
+      "titulo": "Qué se vio afectado",
+      "opciones": [
+        [
+          "agua-superficial",
+          "Agua superficial"
+        ],
+        [
+          "agua-subterranea",
+          "Agua subterránea"
+        ],
+        [
+          "aire-c",
+          "Aire"
+        ],
+        [
+          "suelo",
+          "Suelo"
+        ],
+        [
+          "glaciares-c",
+          "Glaciares"
+        ],
+        [
+          "personas",
+          "Personas"
+        ],
+        [
+          "agua-potable",
+          "Agua potable"
+        ],
+        [
+          "riego",
+          "Riego"
+        ]
+      ]
+    },
+    "respuesta": {
+      "titulo": "Respuesta de la autoridad",
+      "opciones": [
+        [
+          "fiscalizacion",
+          "Fiscalización"
+        ],
+        [
+          "medidas-urgentes",
+          "Medidas urgentes"
+        ],
+        [
+          "cargos",
+          "Formulación de cargos"
+        ],
+        [
+          "sancion",
+          "Sanción"
+        ],
+        [
+          "paralizacion",
+          "Paralización"
+        ],
+        [
+          "investigacion-penal",
+          "Investigación penal"
+        ],
+        [
+          "causa-judicial",
+          "Causa judicial o ambiental"
+        ]
+      ]
+    }
+  },
+  "casos": [
+    {
+      "id": "los-bronces-2026",
+      "nombre": "Los Bronces y el río Mapocho",
+      "etiqueta": "Caso de estudio · Piloto · Primer caso en prueba",
+      "descripcion": "Las descargas de noviembre y diciembre de 2026, explicadas con datos oficiales de la DGA y fuentes públicas. Es el primer caso con el que estamos probando esta forma de revisar un episodio.",
+      "url": "casopiloto1mapocho.html",
+      "region": "Metropolitana",
+      "faenas": [
+        "los-bronces"
+      ],
+      "desde": "2026-11-25",
+      "tipo": [
+        "derrame-agua"
+      ],
+      "afecta": [
+        "agua-superficial",
+        "agua-potable",
+        "riego"
+      ],
+      "respuesta": [
+        "fiscalizacion",
+        "medidas-urgentes",
+        "cargos",
+        "paralizacion",
+        "investigacion-penal",
+        "causa-judicial"
+      ]
+    }
+  ]
+}

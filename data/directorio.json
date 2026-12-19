@@ -27,7 +27,8 @@
       "formato": "Página de noticias",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Faenas monitoreadas",
@@ -40,7 +41,8 @@
       "descarga": "data/faenas.json",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Mediciones de la DGA en el río Mapocho (caso Los Bronces)",
@@ -53,6 +55,10 @@
       "descarga": "data/los-bronces/dga/datos_dga_mapocho.xlsx",
       "regiones": [
         "Metropolitana"
+      ],
+      "temas": [
+        "derrame-agua",
+        "agua-superficial"
       ]
     },
     {
@@ -65,6 +71,10 @@
       "formato": "Bases descargables y mapa",
       "regiones": [
         "Nacional"
+      ],
+      "temas": [
+        "relaves",
+        "cierre"
       ]
     },
     {
@@ -77,6 +87,13 @@
       "formato": "Consulta en línea y documentos PDF",
       "regiones": [
         "Nacional"
+      ],
+      "temas": [
+        "fiscalizacion",
+        "medidas-urgentes",
+        "cargos",
+        "sancion",
+        "paralizacion"
       ]
     },
     {
@@ -89,7 +106,8 @@
       "formato": "Consulta en línea y documentos PDF",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Red hidrométrica y calidad de aguas",
@@ -101,6 +119,12 @@
       "formato": "Reportes y series por estación",
       "regiones": [
         "Nacional"
+      ],
+      "temas": [
+        "derrame-agua",
+        "agua-uso",
+        "agua-superficial",
+        "agua-subterranea"
       ]
     },
     {
@@ -113,7 +137,8 @@
       "formato": "Capas SIG",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Portal de datos abiertos del Estado",
@@ -125,7 +150,8 @@
       "formato": "CSV, Excel y otros",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Cartera de proyectos de inversión minera 2025-2034",
@@ -137,7 +163,8 @@
       "formato": "Informe PDF",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Segundo Tribunal Ambiental (Santiago)",
@@ -152,6 +179,10 @@
         "Metropolitana",
         "O'Higgins",
         "Maule"
+      ],
+      "temas": [
+        "causa-judicial",
+        "paralizacion"
       ]
     },
     {
@@ -164,7 +195,8 @@
       "formato": "Documentos PDF",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Evaluación de riesgo ambiental del tranque de relave Las Tórtolas (2009)",
@@ -176,6 +208,9 @@
       "formato": "Documento PDF",
       "regiones": [
         "Metropolitana"
+      ],
+      "temas": [
+        "relaves"
       ]
     },
     {
@@ -188,6 +223,10 @@
       "formato": "Documento PDF",
       "regiones": [
         "Nacional"
+      ],
+      "temas": [
+        "cierre",
+        "relaves"
       ]
     },
     {
@@ -200,7 +239,8 @@
       "formato": "Documento PDF",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Portal GeoMin",
@@ -212,7 +252,8 @@
       "formato": "Mapas y capas SIG",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Datos geológicos y mineros de Sernageomin en IDE Chile",
@@ -224,7 +265,8 @@
       "formato": "Capas SIG",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Inventario Público de Glaciares 2022 (IPG2022)",
@@ -236,6 +278,10 @@
       "formato": "Capas SIG e informe",
       "regiones": [
         "Nacional"
+      ],
+      "temas": [
+        "glaciares",
+        "glaciares-c"
       ]
     },
     {
@@ -248,6 +294,10 @@
       "formato": "Shapefile",
       "regiones": [
         "Nacional"
+      ],
+      "temas": [
+        "glaciares",
+        "glaciares-c"
       ]
     },
     {
@@ -260,6 +310,10 @@
       "formato": "Tesis",
       "regiones": [
         "Metropolitana"
+      ],
+      "temas": [
+        "derrame-agua",
+        "agua-superficial"
       ]
     },
     {
@@ -272,6 +326,9 @@
       "formato": "Tesis",
       "regiones": [
         "Metropolitana"
+      ],
+      "temas": [
+        "agua-superficial"
       ]
     },
     {
@@ -285,6 +342,10 @@
       "regiones": [
         "Metropolitana",
         "Valparaíso"
+      ],
+      "temas": [
+        "glaciares",
+        "glaciares-c"
       ]
     },
     {
@@ -297,6 +358,10 @@
       "formato": "Tesis",
       "regiones": [
         "Metropolitana"
+      ],
+      "temas": [
+        "glaciares",
+        "glaciares-c"
       ]
     },
     {
@@ -309,6 +374,10 @@
       "formato": "Tesis",
       "regiones": [
         "Metropolitana"
+      ],
+      "temas": [
+        "glaciares",
+        "glaciares-c"
       ]
     },
     {
@@ -321,7 +390,8 @@
       "formato": "Tesis",
       "regiones": [
         "Metropolitana"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Revisión bibliográfica de biorreactores para el tratamiento de aguas de la minería de la Región Metropolitana (2024)",
@@ -333,6 +403,10 @@
       "formato": "Tesis",
       "regiones": [
         "Metropolitana"
+      ],
+      "temas": [
+        "derrame-agua",
+        "agua-superficial"
       ]
     },
     {
@@ -345,6 +419,12 @@
       "formato": "Documento PDF",
       "regiones": [
         "Metropolitana"
+      ],
+      "temas": [
+        "aire",
+        "aire-c",
+        "glaciares",
+        "glaciares-c"
       ]
     },
     {
@@ -357,6 +437,10 @@
       "formato": "Documento PDF",
       "regiones": [
         "Nacional"
+      ],
+      "temas": [
+        "glaciares",
+        "glaciares-c"
       ]
     },
     {
@@ -369,6 +453,10 @@
       "formato": "Documento PDF",
       "regiones": [
         "Nacional"
+      ],
+      "temas": [
+        "glaciares",
+        "glaciares-c"
       ]
     },
     {
@@ -381,6 +469,10 @@
       "formato": "Documento PDF",
       "regiones": [
         "Metropolitana"
+      ],
+      "temas": [
+        "glaciares",
+        "glaciares-c"
       ]
     },
     {
@@ -393,7 +485,8 @@
       "formato": "Documento PDF",
       "regiones": [
         "Metropolitana"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Catastro Minero en línea",
@@ -405,7 +498,8 @@
       "formato": "Visor y consulta en línea",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Visor de instalaciones mineras",
@@ -417,7 +511,8 @@
       "formato": "Visor en línea",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "SIA Yacimientos",
@@ -429,7 +524,8 @@
       "formato": "Visor en línea",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Anuario de la Minería de Chile",
@@ -441,7 +537,8 @@
       "formato": "Informe PDF",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Consulta de concesiones mineras por rol",
@@ -453,7 +550,8 @@
       "formato": "Consulta en línea",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Visor de datos geoquímicos",
@@ -465,7 +563,8 @@
       "formato": "Visor en línea",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Catálogo digital de publicaciones geológicas",
@@ -477,7 +576,8 @@
       "formato": "Documentos y mapas",
       "regiones": [
         "Nacional"
-      ]
+      ],
+      "temas": []
     },
     {
       "nombre": "Catastro de remociones en masa (preliminar)",
@@ -489,6 +589,9 @@
       "formato": "Visor en línea",
       "regiones": [
         "Nacional"
+      ],
+      "temas": [
+        "geotecnia"
       ]
     }
   ]
