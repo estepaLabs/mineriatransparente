@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-19T03:38:56.516755+00:00",
- "total": 389,
+ "actualizado": "2026-12-19T04:38:42.834467+00:00",
+ "total": 390,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -114,6 +114,22 @@
    ],
    "recolectada": "2026-12-19T01:38:58.116130+00:00",
    "grupo": "d94a107714d8a34a"
+  },
+  {
+   "titulo": "Los Bronces y la falta de seriedad de Anglo American en Chile compromete la credibilidad de toda la industria minera",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX3p3RWpwY1h0dnQ4b1hZQ19PeXY3Y1JWT3lLazg5dHNXd3pSS2Q5V1lBbWNzc1VVUkRPb29nRUd5cmFJdXYzaUlWOXpYeGFRSEg0a2E1YkJzX2JDdDV0T3dkbTJJaUJCUlNEMG5yclg5eHhIUWloNUNiWmRTelQ3alJ1TDZvYXdCMFZEemhmNENLYnJXeVkwY0dJUi1YZHJKYnpoSFBQa19fRks3RHpJbjNTUlB3VlgtY0lCMnFhTXhaVVlYNW56V1IzZi1yZzduMEMtRUItREpOYjY0cGtTWUZOajBNblhJTnc3MnJoZGlPcEpaT2ZWeC04VjFWWFI3S3ZqdUtOdy3SAY4CQVVfeXFMTjhlWG1TSTZMOUVfYWtjazZHaGFYSkljaFQxNUFxTldfam55UmotODBuN0xTbHJKYmh3bndIQlh5SHUzYmUtQzlscGF1dDV2RS03ZS1ieXdhYi0tbzBGRF81T2FMZVVPN2xGZm5icnZYandmaF9uUUNKYjQwMDJrZXg0NUNNRnRZMENCZ1ByVnFSV0xaR0cxczc4Z1VCaUpvOXItOEY0WXc2WkxaNk8xR09pS1VwdUVwMDZWblZHOWQ5b1FqRG5NdVdqMU5aSGwzd1BBLVIwZWtsX2lkSlQ4MzZ2bjJheXJTZEVwVHVOOXVxaS05ZFNWVHpYWTJpZlhXVTFLR0JLZUY4akV1WEdB?oc=5",
+   "fecha": "2026-12-18T23:50:21+00:00",
+   "medio": "Minería & Desarrollo",
+   "id": "0244071f6b3c8612",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T04:38:42.834467+00:00",
+   "grupo": "0244071f6b3c8612"
   },
   {
    "titulo": "Contaminación del Mapocho: Fiscalía y PDI incautan equipos electrónicos en instalaciones de Los Bronces",
