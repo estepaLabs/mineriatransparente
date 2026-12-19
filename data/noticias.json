@@ -1,8 +1,24 @@
 {
- "actualizado": "2026-12-19T02:00:10.355422+00:00",
- "total": 388,
+ "actualizado": "2026-12-19T02:38:52.205937+00:00",
+ "total": 389,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Más de ocho horas de peritajes en Los Bronces: PDI incautó equipos electrónicos y muestras de agua",
+   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYWR5S0Y2QjJ0UnhZSVlaV215eTZpVjJ3ODNNT1c5X3lZV0l4N2taWHR3dUNsUkM4SHl4UXdTUUhTc3hmVU95MXl0OXdrTUtmTWJFNDRBanpQSzBKS2RPUGgwZTN3elZSX2k4UWw5eFRnWmtwenF5M1VnbzRDSDVYWDJpSjJPWWRNZmF5c3F0MlVtZ2hRUjJqaGRhWmZBaHJrNUtmdnRoTGw0RjlhZndGUXoxbFVhbzBwNGlMMVoyN3QxQmVvZEQ1WlNxUm1kbjdXNjVidy1SQkQ4Unp4amw1YldNMmlQbThZSkViRzR30gHzAUFVX3lxTE9BWl9vR1FoT01hNEhHeXhvOVROU1hxQ1ZWVWpwY285eXVHWUlpX2NxTnFjb2Eyc3RxR1BHMEJ3UzhhTTJYbEx6N01ENVNIclQ2a1h0Z0RkQm85bU1HUms2RW9mZlRpdFNkNkJYTVVuZWZhcFVEZHY0c1ZhUkhkZm4zb2g1UlhoX2RsbnZGTnRkd1hNOE5ubWJkN0pwbk9na3k3MEljWDFkYVRHalVQRUhRUGhySDdqQ2JOeHpnY0dnLVBOQlhLUjFtTkw3Z092LXVVaWg1YUxGbW9nQUdfSFdXRzVRUk5mUFloNGZWMTN1Y0xTQQ?oc=5",
+   "fecha": "2026-12-19T01:50:00+00:00",
+   "medio": "Meganoticias",
+   "id": "0e4852b1e26fb3c9",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T02:38:52.205937+00:00",
+   "grupo": "0e4852b1e26fb3c9"
+  },
   {
    "titulo": "Fiscalía y PDI incautan equipos electrónicos en Los Bronces en el marco de investigación por contaminación del río Mapocho",
    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0V1LU44WU5fNk5MM0QycktmYkRyOGNkd1FyV3dfelJrNkNONkFtTG5jVjZpVno4UmFSY2VsRzJlSW82X21jNmZkM0NPSDdWOTFKUy1fUHBQOWZ5MHBkVS11RVEwQnJvaXVQRFhZcnJEdEF6UGxlNUR4Xzd4T0tzUENZZkRnNjdxOE9XMTVBYjRlVVVVc0Y3MzNfUXR2R3pLZXZKWGFfTm5NUXU3VnpZ?oc=5",
