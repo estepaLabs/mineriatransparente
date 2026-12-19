@@ -2,7 +2,7 @@ name: Recolectar noticias
 
 on:
   schedule:
-    - cron: "7 * * * *"   # cada hora, al minuto 7 (hora UTC)
+    - cron: "7,22,37,52 * * * *"   # cada 15 minutos (hora UTC)
   workflow_dispatch:       # permite correrlo a mano desde la pestaña Actions
 
 permissions:
