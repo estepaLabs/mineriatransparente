@@ -113,7 +113,99 @@
     c.appendChild(el('p', 'mp-sub', 'La DGA no mide manganeso en esta estación. Sus datos en línea son preliminares hasta que los valida.'));
     var dl = el('p', 'mp-sub'); var a = el('a', null, 'Descargar todas las mediciones en Excel');
     a.href = 'data/los-bronces/dga/datos_dga_mapocho.xlsx'; a.setAttribute('download', ''); dl.appendChild(a); c.appendChild(dl);
+    var bt = el('button', 'dd-boton', 'Ver pH y conductividad de las últimas 24 horas');
+    bt.type = 'button';
+    bt.addEventListener('click', function () { modal24(filas, norm); });
+    c.insertBefore(bt, ul.nextSibling);
     return c;
+  }
+
+  /* 1a. Ventana con dos gráficos de las últimas 24 horas (pH y conductividad), con el rango normal. */
+  var SVGNS = 'http://www.w3.org/2000/svg';
+  function sv(tag, at, txt) {
+    var e = document.createElementNS(SVGNS, tag);
+    for (var k in at) e.setAttribute(k, at[k]);
+    if (txt != null) e.textContent = txt;
+    return e;
+  }
+  function grafico24(datos, campo, cfg, normal) {
+    var W = Math.max(300, Math.min(640, (window.innerWidth || 640) - 80)), H = W < 480 ? 190 : 220, m = { t: 14, r: 12, b: 28, l: W < 480 ? 40 : 48 };
+    var pts = datos.map(function (f) { return { t: new Date(f.fecha.replace(' ', 'T')), v: parseFloat(f[campo]) }; })
+      .filter(function (p) { return !isNaN(p.v) && !isNaN(p.t); });
+    var caja = el('div', 'dd-g24');
+    caja.appendChild(el('h3', null, cfg.titulo));
+    if (!pts.length) { caja.appendChild(el('p', 'mp-sub', 'Sin datos en las últimas 24 horas.')); return caja; }
+    var mi = normal ? parseFloat(normal.min) : NaN, ma = normal ? parseFloat(normal.max) : NaN;
+    var vals = pts.map(function (p) { return p.v; });
+    var y0 = Math.min.apply(null, vals.concat(isNaN(mi) ? [] : [mi])), y1 = Math.max.apply(null, vals.concat(isNaN(ma) ? [] : [ma]));
+    if (cfg.cero) y0 = 0;
+    var pad = (y1 - y0) * 0.08 || 1; y1 += pad; if (!cfg.cero) y0 -= pad;
+    var t0 = pts[0].t.getTime(), t1 = pts[pts.length - 1].t.getTime(); if (t1 === t0) t1 = t0 + 36e5;
+    function x(t) { return m.l + (t - t0) / (t1 - t0) * (W - m.l - m.r); }
+    function y(v) { return H - m.b - (v - y0) / (y1 - y0) * (H - m.t - m.b); }
+    var svg = sv('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': cfg.aria, class: 'dd-g24-svg' });
+    if (!isNaN(mi) && !isNaN(ma)) {
+      svg.appendChild(sv('rect', { x: m.l, y: y(ma), width: W - m.l - m.r, height: Math.max(0, y(mi) - y(ma)), fill: 'var(--color-ok,#7fb77e)', 'fill-opacity': .14 }));
+    }
+    var paso = (y1 - y0) / 4;
+    var mag = Math.pow(10, Math.floor(Math.log10(paso))); paso = Math.ceil(paso / mag) * mag;
+    for (var v = Math.ceil(y0 / paso) * paso; v <= y1; v += paso) {
+      svg.appendChild(sv('line', { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: 'rgba(255,255,255,.07)' }));
+      svg.appendChild(sv('text', { x: m.l - 6, y: y(v) + 4, 'text-anchor': 'end', class: 'dd-g24-ax' }, num(v, cfg.decEje)));
+    }
+    var h = new Date(t0); h.setMinutes(0, 0, 0);
+    while (h.getTime() <= t1) {
+      if (h.getTime() >= t0 && h.getHours() % 4 === 0) {
+        var xx = x(h.getTime());
+        svg.appendChild(sv('line', { x1: xx, x2: xx, y1: m.t, y2: H - m.b, stroke: 'rgba(255,255,255,.05)' }));
+        svg.appendChild(sv('text', { x: xx, y: H - 8, 'text-anchor': 'middle', class: 'dd-g24-ax' }, (h.getHours() < 10 ? '0' : '') + h.getHours() + ':00'));
+      }
+      h = new Date(h.getTime() + 36e5);
+    }
+    svg.appendChild(sv('line', { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: 'rgba(255,255,255,.28)' }));
+    var d = pts.map(function (p, i) { return (i ? 'L' : 'M') + x(p.t.getTime()).toFixed(1) + ',' + y(p.v).toFixed(1); }).join('');
+    svg.appendChild(sv('path', { d: d, fill: 'none', stroke: '#b5aba1', 'stroke-width': 1.6, 'stroke-linejoin': 'round' }));
+    pts.forEach(function (p) {
+      /* Igual que en la tarjeta: fuera del rango por menos de 5 % cuenta como leve. */
+      var sobre = !isNaN(ma) && p.v > ma, bajo = !isNaN(mi) && p.v < mi && !cfg.cero;
+      var leve = (sobre && p.v - ma < 0.05 * ma) || (bajo && mi - p.v < 0.05 * mi);
+      var col = !(sobre || bajo) ? '#7fb77e' : leve ? '#e0b04f' : '#ec8467';
+      var cc = sv('circle', { cx: x(p.t.getTime()), cy: y(p.v), r: col === '#ec8467' ? 3.2 : 2.6, fill: col });
+      cc.appendChild(sv('title', {}, diaTxt(p.t.getFullYear() + '-' + (p.t.getMonth() + 1) + '-' + p.t.getDate()) + ', ' + p.t.toTimeString().slice(0, 5) + ': ' + num(p.v, cfg.dec) + (cfg.unidad ? ' ' + cfg.unidad : '')));
+      svg.appendChild(cc);
+    });
+    caja.appendChild(svg);
+    var ult = pts[pts.length - 1];
+    var ext = cfg.peorEsMin ? Math.min.apply(null, vals) : Math.max.apply(null, vals);
+    var pe = pts.filter(function (p) { return p.v === ext; })[0];
+    caja.appendChild(el('p', 'mp-sub', 'Último dato: ' + num(ult.v, cfg.dec) + (cfg.unidad ? ' ' + cfg.unidad : '') + ' a las ' + ult.t.toTimeString().slice(0, 5) +
+      '. ' + (cfg.peorEsMin ? 'Mínimo' : 'Máximo') + ' en estas 24 horas: ' + num(pe.v, cfg.dec) + (cfg.unidad ? ' ' + cfg.unidad : '') + ' a las ' + pe.t.toTimeString().slice(0, 5) +
+      '. ' + (normal ? 'La franja verde es el rango normal: ' + normal.normal.charAt(0).toLowerCase() + normal.normal.slice(1) + '.' : '')));
+    return caja;
+  }
+  function modal24(filas, norm) {
+    var ult = filas[filas.length - 1];
+    var fin = new Date(ult.fecha.replace(' ', 'T')).getTime(), ini = fin - 24 * 36e5;
+    var datos = filas.filter(function (f) { var t = new Date(f.fecha.replace(' ', 'T')).getTime(); return t >= ini && t <= fin; });
+    var dlg = el('dialog', 'dd-modal');
+    dlg.setAttribute('aria-labelledby', 'dd-modal-tit');
+    var cab = el('div', 'dd-modal-cab');
+    var tit = el('h2', null, 'El río en las últimas 24 horas'); tit.id = 'dd-modal-tit';
+    var x = el('button', 'dd-modal-x', '×'); x.type = 'button'; x.setAttribute('aria-label', 'Cerrar');
+    cab.appendChild(tit); cab.appendChild(x); dlg.appendChild(cab);
+    dlg.appendChild(el('p', 'mp-sub', 'Estación Río Mapocho en Los Almendros (DGA), una medición cada 30 minutos, hasta el ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + '. Puntos verdes: dentro de lo normal; amarillos: levemente fuera; rojos: fuera de lo normal. Datos preliminares de la DGA.'));
+    dlg.appendChild(grafico24(datos, 'ph', { titulo: 'pH (acidez)', aria: 'Gráfico del pH del río en las últimas 24 horas', dec: 2, decEje: 1, unidad: '', peorEsMin: true }, norm.ph));
+    dlg.appendChild(grafico24(datos, 'ce', { titulo: 'Conductividad (sales)', aria: 'Gráfico de la conductividad del río en las últimas 24 horas', dec: 0, decEje: 0, unidad: 'µS/cm', cero: true }, norm.ce));
+    dlg.appendChild(el('p', 'mp-sub', 'Un pH más bajo es agua más ácida. Más conductividad es más sales disueltas en el agua. La estación no mide metales.'));
+    document.body.appendChild(dlg);
+    var overflow = document.body.style.overflow;
+    function cerrar() { if (dlg.open) dlg.close(); }
+    dlg.addEventListener('close', function () { document.body.style.overflow = overflow; dlg.remove(); });
+    x.addEventListener('click', cerrar);
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) cerrar(); });
+    document.body.style.overflow = 'hidden';
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+    x.focus();
   }
 
   /* 1b. Señales de mejora: el peor valor del episodio frente a las últimas 24 horas,
@@ -378,6 +470,17 @@
       '.dd-actor{display:block;font-size:var(--cds-font-size-caption,.82rem);color:#e8a46a}' +
       '.dd-fuente{font-size:var(--cds-font-size-caption,.82rem)}' +
       '.dd-ancho{grid-column:1/-1}' +
+      '.dd-boton{margin:4px 0 10px;background:transparent;color:#e8a46a;border:1px solid rgba(232,164,106,.6);border-radius:var(--cds-radius,8px);padding:7px 12px;font:inherit;font-size:.92rem;cursor:pointer}' +
+      '.dd-boton:hover{background:rgba(232,164,106,.1)}.dd-boton:focus-visible,.dd-modal-x:focus-visible{outline:2px solid #ece6df;outline-offset:2px}' +
+      '.dd-modal{width:min(720px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;background:var(--color-panel,#1f1a16);color:var(--color-fg,#ece6df);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:18px 20px;box-shadow:0 12px 40px rgba(0,0,0,.5)}' +
+      '.dd-modal::backdrop{background:rgba(10,8,6,.72)}' +
+      '.dd-modal-cab{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}' +
+      '.dd-modal h2{font-size:1.2rem;font-weight:600;margin:0 0 6px}' +
+      '.dd-modal-x{background:transparent;border:0;color:var(--color-fg-muted,#a39a90);font-size:1.6rem;line-height:1;cursor:pointer;padding:0 4px}' +
+      '.dd-modal p{margin:0 0 10px}' +
+      '.dd-g24{margin:14px 0 6px}.dd-g24 h3{font-size:1rem;margin:0 0 6px}' +
+      '.dd-g24-svg{display:block;width:100%;height:auto}' +
+      '.dd-g24-ax{font-size:11px;fill:var(--color-fg-muted,#a39a90);font-variant-numeric:tabular-nums}' +
       '.dd-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:6px 0 14px}' +
       '.dd-kpi .mp-sub{display:block;margin:0}' +
       '.dd-graf{margin:0 0 8px}' +
