@@ -1,0 +1,799 @@
+<table border="1" cellpadding="2" cellspacing="2" id="datos">
+            <thead>
+              <tr bgcolor="#CCCCCC">
+                <th bgcolor="#CCCCCC" class="txt_form" scope="col">Nro.</th>
+                <th nowrap="" bgcolor="#CCCCCC" class="txt_form" scope="col">Fecha-Hora de Medicion</th>
+				
+                <th class="txt_form" nowrap="">RIO MAPOCHO <br>Temp.del Agua
+(ºC)</th>
+                
+                <th class="txt_form" nowrap="">RIO MAPOCHO <br>Caudal
+(m3/seg)</th>
+                
+                <th class="txt_form" nowrap="">RIO MAPOCHO <br>Pptación Instantánea
+(mm)</th>
+                
+                <th class="txt_form" nowrap="">RIO MAPOCHO <br>Conductividad especif.25°
+(us/cm)</th>
+                
+                <th class="txt_form" nowrap="">RIO MAPOCHO <br>PH
+(ph)</th>
+                
+                <th class="txt_form" nowrap="">RIO MAPOCHO <br>Turbiedad
+(NTU)</th>
+                
+             </tr></thead>
+
+          <tbody>
+            
+				            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">1</td>
+				  <td class="txt">18/12/2026 00:14&nbsp;</td>
+				  <td class="txt" align="right">11.200</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">257.600</td>
+  				  <td class="txt" align="right">7.520</td>
+				  <td class="txt" align="right">66.300</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">2</td>
+				  <td class="txt">18/12/2026 00:44&nbsp;</td>
+				  <td class="txt" align="right">11.200</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">253.300</td>
+  				  <td class="txt" align="right">7.520</td>
+				  <td class="txt" align="right">63.800</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">3</td>
+				  <td class="txt">18/12/2026 01:14&nbsp;</td>
+				  <td class="txt" align="right">11.100</td>
+				  <td class="txt" align="right">18.843</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">246.200</td>
+  				  <td class="txt" align="right">7.520</td>
+				  <td class="txt" align="right">62.300</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">4</td>
+				  <td class="txt">18/12/2026 01:44&nbsp;</td>
+				  <td class="txt" align="right">11.000</td>
+				  <td class="txt" align="right">18.843</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">242.600</td>
+  				  <td class="txt" align="right">7.530</td>
+				  <td class="txt" align="right">88.300</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">5</td>
+				  <td class="txt">18/12/2026 02:14&nbsp;</td>
+				  <td class="txt" align="right">10.900</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">239.100</td>
+  				  <td class="txt" align="right">7.530</td>
+				  <td class="txt" align="right">72.400</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">6</td>
+				  <td class="txt">18/12/2026 02:44&nbsp;</td>
+				  <td class="txt" align="right">10.900</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">237.600</td>
+  				  <td class="txt" align="right">7.550</td>
+				  <td class="txt" align="right">69.300</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">7</td>
+				  <td class="txt">18/12/2026 03:14&nbsp;</td>
+				  <td class="txt" align="right">10.800</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">236.800</td>
+  				  <td class="txt" align="right">7.560</td>
+				  <td class="txt" align="right">96.700</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">8</td>
+				  <td class="txt">18/12/2026 03:44&nbsp;</td>
+				  <td class="txt" align="right">10.800</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">236.900</td>
+  				  <td class="txt" align="right">7.570</td>
+				  <td class="txt" align="right">92.200</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">9</td>
+				  <td class="txt">18/12/2026 04:14&nbsp;</td>
+				  <td class="txt" align="right">10.700</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">234.600</td>
+  				  <td class="txt" align="right">7.570</td>
+				  <td class="txt" align="right">67.800</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">10</td>
+				  <td class="txt">18/12/2026 04:44&nbsp;</td>
+				  <td class="txt" align="right">10.700</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">234.800</td>
+  				  <td class="txt" align="right">7.560</td>
+				  <td class="txt" align="right">59.600</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">11</td>
+				  <td class="txt">18/12/2026 05:14&nbsp;</td>
+				  <td class="txt" align="right">10.600</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">234.400</td>
+  				  <td class="txt" align="right">7.560</td>
+				  <td class="txt" align="right">60.300</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">12</td>
+				  <td class="txt">18/12/2026 05:44&nbsp;</td>
+				  <td class="txt" align="right">10.600</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">234.400</td>
+  				  <td class="txt" align="right">7.550</td>
+				  <td class="txt" align="right">54.700</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">13</td>
+				  <td class="txt">18/12/2026 06:14&nbsp;</td>
+				  <td class="txt" align="right">10.500</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">234.800</td>
+  				  <td class="txt" align="right">7.560</td>
+				  <td class="txt" align="right">58.700</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">14</td>
+				  <td class="txt">18/12/2026 06:44&nbsp;</td>
+				  <td class="txt" align="right">10.500</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">234.800</td>
+  				  <td class="txt" align="right">7.570</td>
+				  <td class="txt" align="right">52.400</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">15</td>
+				  <td class="txt">18/12/2026 07:14&nbsp;</td>
+				  <td class="txt" align="right">10.500</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">235.200</td>
+  				  <td class="txt" align="right">7.560</td>
+				  <td class="txt" align="right">50.800</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">16</td>
+				  <td class="txt">18/12/2026 07:44&nbsp;</td>
+				  <td class="txt" align="right">10.500</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">235.600</td>
+  				  <td class="txt" align="right">7.570</td>
+				  <td class="txt" align="right">53.800</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">17</td>
+				  <td class="txt">18/12/2026 08:14&nbsp;</td>
+				  <td class="txt" align="right">10.400</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">236.000</td>
+  				  <td class="txt" align="right">7.560</td>
+				  <td class="txt" align="right">52.900</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">18</td>
+				  <td class="txt">18/12/2026 08:44&nbsp;</td>
+				  <td class="txt" align="right">10.400</td>
+				  <td class="txt" align="right">18.843</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">236.200</td>
+  				  <td class="txt" align="right">7.570</td>
+				  <td class="txt" align="right">51.500</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">19</td>
+				  <td class="txt">18/12/2026 09:14&nbsp;</td>
+				  <td class="txt" align="right">10.400</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">236.600</td>
+  				  <td class="txt" align="right">7.580</td>
+				  <td class="txt" align="right">49.700</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">20</td>
+				  <td class="txt">18/12/2026 09:44&nbsp;</td>
+				  <td class="txt" align="right">10.400</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">236.600</td>
+  				  <td class="txt" align="right">7.570</td>
+				  <td class="txt" align="right">52.900</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">21</td>
+				  <td class="txt">18/12/2026 10:14&nbsp;</td>
+				  <td class="txt" align="right">10.500</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">236.800</td>
+  				  <td class="txt" align="right">7.570</td>
+				  <td class="txt" align="right">47.600</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">22</td>
+				  <td class="txt">18/12/2026 10:44&nbsp;</td>
+				  <td class="txt" align="right">10.600</td>
+				  <td class="txt" align="right">18.843</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">236.500</td>
+  				  <td class="txt" align="right">7.570</td>
+				  <td class="txt" align="right">47.700</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">23</td>
+				  <td class="txt">18/12/2026 11:14&nbsp;</td>
+				  <td class="txt" align="right">10.800</td>
+				  <td class="txt" align="right">18.240</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">236.100</td>
+  				  <td class="txt" align="right">7.590</td>
+				  <td class="txt" align="right">47.800</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">24</td>
+				  <td class="txt">18/12/2026 11:44&nbsp;</td>
+				  <td class="txt" align="right">11.000</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">236.000</td>
+  				  <td class="txt" align="right">7.580</td>
+				  <td class="txt" align="right">46.300</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">25</td>
+				  <td class="txt">18/12/2026 12:14&nbsp;</td>
+				  <td class="txt" align="right">11.100</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">234.600</td>
+  				  <td class="txt" align="right">7.580</td>
+				  <td class="txt" align="right">46.700</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">26</td>
+				  <td class="txt">18/12/2026 12:44&nbsp;</td>
+				  <td class="txt" align="right">11.200</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">233.100</td>
+  				  <td class="txt" align="right">7.590</td>
+				  <td class="txt" align="right">44.400</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">27</td>
+				  <td class="txt">18/12/2026 13:14&nbsp;</td>
+				  <td class="txt" align="right">11.400</td>
+				  <td class="txt" align="right">18.240</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">231.800</td>
+  				  <td class="txt" align="right">7.600</td>
+				  <td class="txt" align="right">47.800</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">28</td>
+				  <td class="txt">18/12/2026 13:44&nbsp;</td>
+				  <td class="txt" align="right">11.500</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">232.800</td>
+  				  <td class="txt" align="right">7.620</td>
+				  <td class="txt" align="right">45.200</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">29</td>
+				  <td class="txt">18/12/2026 14:14&nbsp;</td>
+				  <td class="txt" align="right">11.700</td>
+				  <td class="txt" align="right">18.240</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">234.300</td>
+  				  <td class="txt" align="right">7.620</td>
+				  <td class="txt" align="right">47.400</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">30</td>
+				  <td class="txt">18/12/2026 14:44&nbsp;</td>
+				  <td class="txt" align="right">12.300</td>
+				  <td class="txt" align="right">18.391</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">235.800</td>
+  				  <td class="txt" align="right">7.600</td>
+				  <td class="txt" align="right">43.900</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">31</td>
+				  <td class="txt">18/12/2026 15:14&nbsp;</td>
+				  <td class="txt" align="right">12.700</td>
+				  <td class="txt" align="right">18.391</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">236.600</td>
+  				  <td class="txt" align="right">7.620</td>
+				  <td class="txt" align="right">41.700</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">32</td>
+				  <td class="txt">18/12/2026 15:44&nbsp;</td>
+				  <td class="txt" align="right">12.800</td>
+				  <td class="txt" align="right">18.391</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">239.600</td>
+  				  <td class="txt" align="right">7.620</td>
+				  <td class="txt" align="right">46.100</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">33</td>
+				  <td class="txt">18/12/2026 16:14&nbsp;</td>
+				  <td class="txt" align="right">13.200</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">242.600</td>
+  				  <td class="txt" align="right">7.620</td>
+				  <td class="txt" align="right">42.900</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">34</td>
+				  <td class="txt">18/12/2026 16:44&nbsp;</td>
+				  <td class="txt" align="right">13.400</td>
+				  <td class="txt" align="right">18.240</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">243.500</td>
+  				  <td class="txt" align="right">7.610</td>
+				  <td class="txt" align="right">41.200</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">35</td>
+				  <td class="txt">18/12/2026 17:14&nbsp;</td>
+				  <td class="txt" align="right">13.600</td>
+				  <td class="txt" align="right">18.240</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">245.300</td>
+  				  <td class="txt" align="right">7.630</td>
+				  <td class="txt" align="right">41.200</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">36</td>
+				  <td class="txt">18/12/2026 17:44&nbsp;</td>
+				  <td class="txt" align="right">13.900</td>
+				  <td class="txt" align="right">18.240</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">246.500</td>
+  				  <td class="txt" align="right">7.630</td>
+				  <td class="txt" align="right">41.100</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">37</td>
+				  <td class="txt">18/12/2026 18:14&nbsp;</td>
+				  <td class="txt" align="right">14.100</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">247.900</td>
+  				  <td class="txt" align="right">7.630</td>
+				  <td class="txt" align="right">38.700</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">38</td>
+				  <td class="txt">18/12/2026 18:44&nbsp;</td>
+				  <td class="txt" align="right">14.300</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">249.700</td>
+  				  <td class="txt" align="right">7.620</td>
+				  <td class="txt" align="right">41.100</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">39</td>
+				  <td class="txt">18/12/2026 19:14&nbsp;</td>
+				  <td class="txt" align="right">14.400</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">249.900</td>
+  				  <td class="txt" align="right">7.630</td>
+				  <td class="txt" align="right">42.800</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">40</td>
+				  <td class="txt">18/12/2026 19:44&nbsp;</td>
+				  <td class="txt" align="right">14.300</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">247.700</td>
+  				  <td class="txt" align="right">7.640</td>
+				  <td class="txt" align="right">43.600</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">41</td>
+				  <td class="txt">18/12/2026 20:14&nbsp;</td>
+				  <td class="txt" align="right">14.100</td>
+				  <td class="txt" align="right">18.391</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">245.900</td>
+  				  <td class="txt" align="right">7.630</td>
+				  <td class="txt" align="right">43.700</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">42</td>
+				  <td class="txt">18/12/2026 20:44&nbsp;</td>
+				  <td class="txt" align="right">14.200</td>
+				  <td class="txt" align="right">18.391</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">243.000</td>
+  				  <td class="txt" align="right">7.630</td>
+				  <td class="txt" align="right">44.500</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">43</td>
+				  <td class="txt">18/12/2026 21:14&nbsp;</td>
+				  <td class="txt" align="right">14.100</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">240.500</td>
+  				  <td class="txt" align="right">7.640</td>
+				  <td class="txt" align="right">48.300</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">44</td>
+				  <td class="txt">18/12/2026 21:44&nbsp;</td>
+				  <td class="txt" align="right">14.000</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">240.000</td>
+  				  <td class="txt" align="right">7.630</td>
+				  <td class="txt" align="right">47.400</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">45</td>
+				  <td class="txt">18/12/2026 22:14&nbsp;</td>
+				  <td class="txt" align="right">13.800</td>
+				  <td class="txt" align="right">18.240</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">239.900</td>
+  				  <td class="txt" align="right">7.610</td>
+				  <td class="txt" align="right">52.500</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">46</td>
+				  <td class="txt">18/12/2026 22:44&nbsp;</td>
+				  <td class="txt" align="right">13.600</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">239.600</td>
+  				  <td class="txt" align="right">7.620</td>
+				  <td class="txt" align="right">53.700</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">47</td>
+				  <td class="txt">18/12/2026 23:14&nbsp;</td>
+				  <td class="txt" align="right">13.400</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">239.200</td>
+  				  <td class="txt" align="right">7.600</td>
+				  <td class="txt" align="right">62.300</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">48</td>
+				  <td class="txt">18/12/2026 23:44&nbsp;</td>
+				  <td class="txt" align="right">13.200</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">237.900</td>
+  				  <td class="txt" align="right">7.610</td>
+				  <td class="txt" align="right">73.700</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">49</td>
+				  <td class="txt">19/12/2026 00:14&nbsp;</td>
+				  <td class="txt" align="right">12.900</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">236.300</td>
+  				  <td class="txt" align="right">7.600</td>
+				  <td class="txt" align="right">67.600</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">50</td>
+				  <td class="txt">19/12/2026 00:44&nbsp;</td>
+				  <td class="txt" align="right">12.700</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">235.200</td>
+  				  <td class="txt" align="right">7.600</td>
+				  <td class="txt" align="right">67.100</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">51</td>
+				  <td class="txt">19/12/2026 01:14&nbsp;</td>
+				  <td class="txt" align="right">12.500</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">233.100</td>
+  				  <td class="txt" align="right">7.590</td>
+				  <td class="txt" align="right">64.900</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">52</td>
+				  <td class="txt">19/12/2026 01:44&nbsp;</td>
+				  <td class="txt" align="right">12.400</td>
+				  <td class="txt" align="right">18.692</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">233.200</td>
+  				  <td class="txt" align="right">7.580</td>
+				  <td class="txt" align="right">59.900</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">53</td>
+				  <td class="txt">19/12/2026 02:14&nbsp;</td>
+				  <td class="txt" align="right">12.200</td>
+				  <td class="txt" align="right">18.391</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">232.600</td>
+  				  <td class="txt" align="right">7.580</td>
+				  <td class="txt" align="right">59.300</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">54</td>
+				  <td class="txt">19/12/2026 02:44&nbsp;</td>
+				  <td class="txt" align="right">12.000</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">232.300</td>
+  				  <td class="txt" align="right">7.570</td>
+				  <td class="txt" align="right">57.900</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">55</td>
+				  <td class="txt">19/12/2026 03:14&nbsp;</td>
+				  <td class="txt" align="right">11.800</td>
+				  <td class="txt" align="right">18.240</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">229.000</td>
+  				  <td class="txt" align="right">7.570</td>
+				  <td class="txt" align="right">56.300</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">56</td>
+				  <td class="txt">19/12/2026 03:44&nbsp;</td>
+				  <td class="txt" align="right">11.700</td>
+				  <td class="txt" align="right">18.391</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">226.400</td>
+  				  <td class="txt" align="right">7.580</td>
+				  <td class="txt" align="right">53.500</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">57</td>
+				  <td class="txt">19/12/2026 04:14&nbsp;</td>
+				  <td class="txt" align="right">11.500</td>
+				  <td class="txt" align="right">18.391</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">225.300</td>
+  				  <td class="txt" align="right">7.580</td>
+				  <td class="txt" align="right">49.900</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">58</td>
+				  <td class="txt">19/12/2026 04:44&nbsp;</td>
+				  <td class="txt" align="right">11.400</td>
+				  <td class="txt" align="right">18.240</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">228.500</td>
+  				  <td class="txt" align="right">7.570</td>
+				  <td class="txt" align="right">51.000</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">59</td>
+				  <td class="txt">19/12/2026 05:14&nbsp;</td>
+				  <td class="txt" align="right">11.300</td>
+				  <td class="txt" align="right">18.391</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">241.400</td>
+  				  <td class="txt" align="right">7.570</td>
+				  <td class="txt" align="right">54.200</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">60</td>
+				  <td class="txt">19/12/2026 05:44&nbsp;</td>
+				  <td class="txt" align="right">11.200</td>
+				  <td class="txt" align="right">18.240</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">239.300</td>
+  				  <td class="txt" align="right">7.560</td>
+				  <td class="txt" align="right">47.300</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">61</td>
+				  <td class="txt">19/12/2026 06:14&nbsp;</td>
+				  <td class="txt" align="right">11.100</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">244.400</td>
+  				  <td class="txt" align="right">7.570</td>
+				  <td class="txt" align="right">46.000</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">62</td>
+				  <td class="txt">19/12/2026 06:44&nbsp;</td>
+				  <td class="txt" align="right">11.000</td>
+				  <td class="txt" align="right">18.542</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">249.300</td>
+  				  <td class="txt" align="right">7.550</td>
+				  <td class="txt" align="right">51.600</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#E4E2E1">
+				  <td class="txt">63</td>
+				  <td class="txt">19/12/2026 07:14&nbsp;</td>
+				  <td class="txt" align="right">10.900</td>
+				  <td class="txt" align="right">18.391</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">251.500</td>
+  				  <td class="txt" align="right">7.550</td>
+				  <td class="txt" align="right">44.700</td>
+			  </tr>
+
+                            
+              	<tr bgcolor="#F3F2F2">
+				  <td class="txt">64</td>
+				  <td class="txt">19/12/2026 07:44&nbsp;</td>
+				  <td class="txt" align="right">10.800</td>
+				  <td class="txt" align="right">18.391</td>
+  				  <td class="txt" align="right">0.000</td>
+  				  <td class="txt" align="right">368.200</td>
+  				  <td class="txt" align="right">7.260</td>
+				  <td class="txt" align="right">114.800</td>
+			  </tr>
+
+                			  
+	 </tbody>
+    </table>
