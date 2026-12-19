@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registro de cambios | Minería Transparente</title>
+<meta name="description" content="Registro de los cambios del sitio Minería Transparente: contenido, datos, índice de transparencia y diseño, con su fecha.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><polygon points='16,3 29,27 3,27' fill='%23c8763a'/></svg>">
+<style>
+  :root {
+    --fondo: #14110f;
+    --fondo2: #1f1a16;
+    --cobre: #c8763a;
+    --cobre-claro: #e8a46a;
+    --texto: #ece6df;
+    --suave: #a39a90;
+    --linea: rgba(255, 255, 255, .10);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  a { color: var(--cobre-claro); }
+  main { max-width: 760px; margin: 0 auto; padding: 2rem 16px 1rem; }
+  .volver { display: inline-block; font-size: .9rem; text-decoration: none; margin-bottom: 1.2rem; }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: clamp(1.9rem, 5vw, 2.6rem);
+    line-height: 1.15;
+    margin-bottom: .8rem;
+  }
+  .intro { color: #d8ccc0; font-size: 1.08rem; margin-bottom: .6rem; }
+  .fecha { color: var(--suave); font-size: .85rem; margin-bottom: 1.2rem; }
+  nav.indice {
+    background: var(--fondo2);
+    border: 1px solid var(--linea);
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    margin-bottom: .6rem;
+  }
+  nav.indice p { color: var(--suave); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: .4rem; }
+  nav.indice ol { margin-left: 1.2rem; columns: 2; column-gap: 2rem; }
+  nav.indice li { margin-bottom: .25rem; break-inside: avoid; }
+  nav.indice a { text-decoration: none; }
+  nav.indice a:hover { text-decoration: underline; }
+  section { padding: 1.6rem 0; border-bottom: 1px solid var(--linea); scroll-margin-top: 1rem; }
+  section:last-of-type { border-bottom: 0; }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 1.45rem;
+    margin-bottom: .7rem;
+  }
+  h2 .num { color: var(--cobre); margin-right: .4rem; }
+  section p { color: #d8ccc0; margin-bottom: .8rem; }
+  section ul { list-style: none; margin: 0 0 .8rem; }
+  section li { position: relative; padding-left: 1.2rem; margin-bottom: .6rem; color: #d8ccc0; }
+  section li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: .62em;
+    width: 7px; height: 7px;
+    background: var(--cobre);
+    transform: rotate(45deg);
+  }
+  .nota {
+    background: var(--fondo2);
+    border-left: 3px solid var(--cobre);
+    border-radius: 0 8px 8px 0;
+    padding: .8rem 1rem;
+    color: #d8ccc0;
+    margin: .4rem 0 .8rem;
+  }
+  footer {
+    text-align: center;
+    padding: 1.5rem 1rem 2rem;
+    font-size: .8rem;
+    color: var(--suave);
+    line-height: 1.6;
+    border-top: 1px solid var(--linea);
+    margin-top: 1rem;
+  }
+  footer a { color: var(--cobre-claro); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    nav.indice ol { columns: 1; }
+  }
+  .cambio-dia { margin: 1.6rem 0 0; }
+  .cambio-dia h2 { font-size: 1.1rem; border-bottom: 1px solid var(--linea); padding-bottom: .3rem; margin-bottom: .6rem; }
+  .cambio-dia h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--suave); margin: .9rem 0 .3rem; }
+  .cambio-dia ul { padding-left: 1.2rem; }
+  .cambio-dia li { margin: .25rem 0; }
+  .indice-nota { border-left: 3px solid var(--cobre); background: rgba(200,118,58,.10); padding: .5rem .8rem; border-radius: 4px; margin: .4rem 0; }
+</style>
+<script src="aviso.js" defer></script>
+<script src="estado.js" defer></script>
+<script src="visitas.js" defer></script>
+</head>
+<body>
+
+<main>
+  <a class="volver" href="index.html">&larr; Minería Transparente</a>
+
+  <h1>Registro de cambios</h1>
+  <p class="intro">Mientras el sitio está en versión beta, el directorio, el índice de transparencia y el diseño pueden cambiar. Esta página informa esos cambios, del más reciente al más antiguo. Los cambios en las reglas del índice se destacan aparte. El detalle técnico de cada cambio queda registrado en el repositorio público del sitio.</p>
+  <p class="fecha">Última actualización: 19 de diciembre de 2026.</p>
+
+  <section class="cambio-dia">
+    <h2>19 de diciembre de 2026</h2>
+    <h3>Alcance del sitio</h3>
+    <ul>
+      <li>El directorio y las noticias pasan de la cuenca del río Maipo a la gran minería en Chile (cobre, oro, hierro y litio, incluidos los salares), ordenados por región.</li>
+      <li>Las noticias de todo Chile se recolectan desde el 1 de diciembre de 2026 y las del caso Los Bronces desde el 25 de noviembre de 2026. Se buscan una vez por hora.</li>
+    </ul>
+    <h3>Directorio y noticias</h3>
+    <ul>
+      <li>El directorio se organiza en una sección nacional y una por región, de norte a sur, con sus faenas. Cada región se despliega al seleccionarla.</li>
+      <li>Se incorporan categorías para clasificar los casos y las fuentes: tipo de evento, qué se vio afectado y respuesta de la autoridad. Funcionan como filtros en el directorio.</li>
+      <li>La página de noticias incorpora filtros por región y por tipo de evento. El tipo de evento se asigna de forma automática según el título.</li>
+    </ul>
+    <h3>Índice de transparencia</h3>
+    <ul>
+      <li>Se agrega el historial reconstruido del 25 de noviembre al 16 de diciembre, calculado con las mismas reglas y contando cada dato desde la fecha de publicación de su fuente.</li>
+      <li>Valor del 19 de diciembre: 40 de 100, nivel 3 (media).</li>
+    </ul>
+    <p class="indice-nota">Las reglas del índice no cambiaron.</p>
+    <h3>Caso Los Bronces</h3>
+    <ul>
+      <li>Datos de la DGA actualizados tres veces en el día, hasta las 13:44. Incluyen el aumento de conductividad y el descenso del pH registrados desde las 07:44.</li>
+      <li>Se agregan los hechos del 19 de diciembre: antecedentes de la SMA, autorización del Segundo Tribunal Ambiental para paralizar la faena por 10 días y alerta sanitaria del Gobierno.</li>
+      <li>Se completan las mediciones de la DGA del 15 de diciembre, que faltaban entre las 08:14 y las 23:44.</li>
+      <li>Corrección: la estación DGA Río San Francisco figuraba como "no transmitió en el período revisado". Se corrige a "no registra pH, conductividad ni turbiedad; solo transmite caudal, temperatura y lluvia".</li>
+    </ul>
+    <h3>Textos y diseño</h3>
+    <ul>
+      <li>Todo el sitio queda redactado en vocabulario formal.</li>
+      <li>El aviso de inicio recomienda acceder desde un computador.</li>
+      <li>Se publica este registro de cambios.</li>
+    </ul>
+  </section>
+
+  <section class="cambio-dia">
+    <h2>18 de diciembre de 2026</h2>
+    <h3>Índice de transparencia</h3>
+    <ul>
+      <li>El índice sube de 36 a 40 de 100 y pasa del nivel 2 (baja) al nivel 3 (media), porque tres datos pasan de "no publicado" a "público en parte": el monitoreo en Puente Ñilhue, las muestras de agua para riego y el detalle de la descarga del 11 de diciembre.</li>
+      <li>Corrección: durante parte del día el índice se mostró como 39 por un error de formato en los datos. Se corrigió el mismo día.</li>
+      <li>Se agrega un gráfico con la tendencia del índice y su nivel.</li>
+    </ul>
+    <p class="indice-nota">Las reglas del índice no cambiaron.</p>
+    <h3>Caso Los Bronces</h3>
+    <ul>
+      <li>Revisión de neutralidad de toda la página: se quitan conclusiones y lenguaje valorativo, y cada afirmación se atribuye a su fuente.</li>
+      <li>La sección "Qué datos faltan" pasa a llamarse "Qué datos ayudarían a entender mejor el episodio".</li>
+      <li>Se agregan la tarjeta "Lo que ha mejorado", la etapa "Las mejoras" en los datos clave y el comunicado de Anglo American del 16 de diciembre.</li>
+      <li>Datos de la DGA actualizados hasta las 08:44.</li>
+    </ul>
+  </section>
+
+  <section class="cambio-dia">
+    <h2>17 de diciembre de 2026</h2>
+    <ul>
+      <li>Publicación del caso piloto Los Bronces y el río Mapocho, con el índice de transparencia en versión piloto (36 de 100, nivel 2).</li>
+      <li>Se agregan la sección "Datos relevantes del día", la descarga en Excel de las mediciones de la DGA, el estudio de la Municipalidad de Lo Barnechea y los cargos formulados por la SMA.</li>
+      <li>Se publican el marco legal y política editorial, el aviso de entrada sobre la versión beta y las estadísticas de visitas.</li>
+    </ul>
+  </section>
+
+  <p class="nota">Para informar un error o sugerir un cambio, puede escribir a <a href="mailto:estepalabs@gmail.com">estepalabs@gmail.com</a>.</p>
+</main>
+
+<footer>
+  Sitio de carácter solo informativo.<br>
+  Sitio independiente, sin relación con Chile Transparente ni con otras organizaciones.<br>
+  &copy; <span id="anio">2026</span> mineriatransparente.cl<br>
+  <a href="beta.html">Directorio</a> · <a href="casopiloto1mapocho.html">Caso Los Bronces</a> · <a href="noticias.html">Noticias</a> · <a href="marco-legal.html">Marco legal y política editorial</a> · <a href="cambios.html">Registro de cambios</a><br>
+  <span class="contacto" style="font-size:.8em;opacity:.8">Contacto: <a href="mailto:estepalabs@gmail.com">estepalabs@gmail.com</a></span>
+</footer>
+
+<script>
+  document.getElementById("anio").textContent = new Date().getFullYear();
+</script>
+<script src="conteo.js" defer></script>
+</body>
+</html>
