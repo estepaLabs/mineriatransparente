@@ -12,6 +12,7 @@
       '.mt-av h2{font-size:1.15rem;font-weight:400;margin:0 0 10px}' +
       '.mt-av p{margin:0 0 10px;color:#d8ccc0}' +
       '.mt-av a{color:#e0a172}' +
+      '.mt-av p.mt-av-pc{background:rgba(200,118,58,.12);border-left:3px solid #c8763a;border-radius:4px;padding:8px 10px;color:#efe6dc}' +
       '.mt-av button{margin-top:6px;background:#c8763a;color:#1a1410;border:0;border-radius:8px;padding:9px 18px;font:inherit;cursor:pointer}' +
       '.mt-av button:focus-visible{outline:2px solid #efe6dc;outline-offset:2px}';
     document.head.appendChild(css);
@@ -26,6 +27,7 @@
       '<p>Reunimos en un directorio las fuentes públicas sobre la minería y, a partir de ellas, armamos casos sobre sucesos relevantes, cada uno con un índice de transparencia. Lo revisa una persona con apoyo de inteligencia artificial, y puede tener errores u omisiones.</p>' +
       '<p>Solo reúne información que ya es pública y siempre indica su fuente. No representa a ningún partido, empresa, organización ni posición política.</p>' +
       '<p>No reemplaza a las fuentes oficiales ni las indicaciones de la autoridad. Mientras estemos en beta, el directorio, el índice y el diseño pueden cambiar, y cualquier cambio se informará.</p>' +
+      '<p class="mt-av-pc">Para una mejor experiencia, se recomienda acceder desde un computador. En dispositivos móviles el sitio es funcional, aunque los gráficos y las tablas de los casos pueden visualizarse con menor detalle.</p>' +
       '</div>' +
       '<button type="button">Entendido</button>' +
       '</div>';
