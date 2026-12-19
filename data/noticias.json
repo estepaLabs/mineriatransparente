@@ -1,8 +1,88 @@
 {
- "actualizado": "2026-12-19T14:02:50.210783+00:00",
- "total": 426,
+ "actualizado": "2026-12-19T14:38:54.115045+00:00",
+ "total": 434,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Colegio Médico pide plan de vigilancia sanitaria por contaminación del río Mapocho tras vertimientos de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdWJKYVZFMVoxRUk5TGwxdzZzd0RyT2Z0WWt0bW94VVJydXdBbGdhYklILTVqd2hHMWVnbVhMR19IRzRvdTlkek9oNE9aSXp5a3RUTnA4ZlVVRmlkUnJFRXV0eXlnUWhrT3EzRDIxR2F0VDBWdzRJaFZyWDJVUnZWdnVEaFlkTDJMOXlfclcxRzhtZnBDN243cWhrckFRMVFpc2JJRENJYnlTakxYSmpndmNPNEo2Q2NFemRSMnNSVdIBxAFBVV95cUxNdkRtSXhrVXl6NU1mbUEzYTNoMmozb0JHZVkxS1UtM2I1Si01YmJDdjhvLXZObS1uUjZfVkY1Wm5TY2pZLXNwOVZUcU5pZ0RfdWRtVnp3elpQYXJES2V6TGN2TzBoUTZYNHlHcVNubnkyQXlvNDl6eVphMXVlMXRpOWFwNE5VU2tSTXptOHZadWlmbUtjYnlNZ2JkUTNtRUFvQmRPd1NxOFZvbVlyR1BMeHhlQTNLU0dyc1NoV2F3eGg0ZUFF?oc=5",
+   "fecha": "2026-12-19T14:30:00+00:00",
+   "medio": "24horas",
+   "id": "9f981c98398b1be2",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T14:38:54.115045+00:00",
+   "grupo": "9f981c98398b1be2"
+  },
+  {
+   "titulo": "\"Eso no es normal\": caudal del río Mapocho luce verde tras nueva descarga de metales en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX1JPQ3NQSXFOZFZrU3Q4MkQ5NF9FVENXVHFIWlR2M0VDVnY4LWotSUdmX290YTRmSEJYRHAyb3ZVa2t4WGc1T0pRdnd4NlpnRlZKcHBiMlM0ei0xNzhuZ1RnV1ZSdUdrX2w2UmJ2cndidTQ1Y2VIOXJvOUhwTHFmdHIyaUs4clo5bDE3QXJJc3dDbFdVUmxHMkRQc010djZFOUI5VmhxTGt6a1NJc01NTzFBQVNTLWtCRzZ2dWtFeW00bEtCM2RHUy1FbnprR0U?oc=5",
+   "fecha": "2026-12-19T14:29:41+00:00",
+   "medio": "La Hora",
+   "id": "761a01cfae72faa4",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T14:38:54.115045+00:00",
+   "grupo": "761a01cfae72faa4"
+  },
+  {
+   "titulo": "Tras nuevo derrame SMA solicita paralizar operaciones en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc2hKMzhlejI0OXFiNDlaLXAza29GZUxiZi02ZmNGbWszNzdhbHdGSmhtLXhGZ1NoQUhQYmZtTmF6Z3RqajhPNWNaYmNfWjUzOE03alZpS0d4RVNTUzctZW5sQ2dCMVNxbExMVWw1eDBKNUtJQWhvMWxRSlJhQlFPS09za21JNG5VZUJEeE5LS2NsWjVQVHYxRElCMEpIM1pkQllj?oc=5",
+   "fecha": "2026-12-19T14:19:48+00:00",
+   "medio": "https://estapasando.cl/",
+   "id": "ecdd26639ae52aaa",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T14:38:54.115045+00:00",
+   "grupo": "33192e477779afc5"
+  },
+  {
+   "titulo": "“Catástrofe medioambiental”: alcaldes del sector oriente exigen paralizar Los Bronces tras nuevo vertimiento de Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWXBxZGFTdjJqRUtkeVFtcTFvZGRaajB6aVFBdzZVTi1hcVhGdDhpRjNzSWd4Z3hUM09ndU9OeTl1RE9ndlo0eXJkdVAtbmxNRmpFLVBpNEh1WFB6NjUxQW9MYjIwTUcxVHU1NnVqdFE0M2haUzlKVkJCMFZ5N1pKT2lIMTNDTTRMR1M3bzNBTWVqU0R0MUd4TDYtSTBnM3pwVk1kbzZqNzlzZTFObG5PYkJmVHNwWVNCRkhmS1hOSUNmLU5tZk1KNER5a21CUHZhNEhQWW45YUY5ZkJwRnhSZHg3Y1ZvSlZrdzBzaUFJU1poZw?oc=5",
+   "fecha": "2026-12-19T14:15:25+00:00",
+   "medio": "El Periodista",
+   "id": "4e57d55618fb8bd8",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T14:38:54.115045+00:00",
+   "grupo": "5a49875d329af3bd"
+  },
+  {
+   "titulo": "Alerta crítica en la cuenca del Mapocho: Nuevo derrame en Los Bronces pone a prueba los protocolos de seguridad industrial y respuesta ante emergencias",
+   "enlace": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPOFRTY1NZN0NpdW9BRzNpZlp4YVVxVnJFeXBaX3pGNDN0Vm9wX214VGdIYl9UY1h3cV90TFlSbjBTczlocU9hM00xR3JYWHdfRG10MzhlV2dZY2R1cWNFeWI1TmNWRDVoQVRraTlYRkZnX2hUalRwQ0xTODBpa05fZ2E5MTdJdmNPLTRXaW1CYjZ6S0g3TThrMkVOWXl0V0VZV1ZDM1BuZGJMUWRrOWVyTzhTdDE1NFRMUlFPU01CYkdfYWFDaWNKbVM4cGswZm5OMzlUblEwRktoQ19zRE1Wdmk4bmFaTjdoeERTNFlJUkRJemludTNfTm5GZERiNmthTU1fYUdXSmxsdV90bEpZZ3AtaFIwd1hKQnc?oc=5",
+   "fecha": "2026-12-19T14:14:57+00:00",
+   "medio": "Revista Seguridad",
+   "id": "97e333bd5cecd061",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T14:38:54.115045+00:00",
+   "grupo": "97e333bd5cecd061"
+  },
   {
    "titulo": "SMA pide paralizar Los Bronces tras nuevo derrame de Anglo American en Lo Barnechea",
    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb3c4NWcxazN1MV91UzNXUTN6ZjBSTTB6NkV0bUlnMGlkWnZCRVluaG9ZWGNGXzNkRU1CR3NYOGZEcmFGV3dmZTFGUWtpb2hoX0U5YUR5YVdBSmx0Z3dyRHp1Z2RMM2RISHB5OGZSSWxqbW5QZkdkV0h3b2pXYWw4OWlpYzZNMHVvX0NlZTlJNFNlVmhuZURVcjRVWk5RbllVMDA1ZVFDS3pNV29QWjhoWVYzSGlaVHFaWWR3ck5ib3ZFdw?oc=5",
@@ -17,7 +97,23 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-19T14:02:50.210783+00:00",
-   "grupo": "23b00ac271150d68"
+   "grupo": "5db7678b05cb9639"
+  },
+  {
+   "titulo": "Diputado Mulet exige el cierre inmediato de Los Bronces por vertimiento",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYTB1T1VSOWVLNjhnWXVjck5FM0ZBZXI2ZGFYRkQ3VEhaV1RmekZuTHJkdVVTeDBZMlZlc1RIdHNpM0FrSFI4S0pvTDhNMGZLekhSRzNfQlZET1MxQzJRaUtZeEtWTUdkd1k0WTRTNkFXSUZ5N2U1WjNNWTBsQUxaRFdSUlU5MURFNmQ3bzlKNUM4ak8xbUEtc29SUHhIWEhnN1dhYmdoUkxkRVQtaWJ3ZlBkTFM?oc=5",
+   "fecha": "2026-12-19T13:53:00+00:00",
+   "medio": "24horas",
+   "id": "f3a2763dd1c79ab3",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T14:38:54.115045+00:00",
+   "grupo": "8d84385113d78ff2"
   },
   {
    "titulo": "Superintendencia del Medio Ambiente solicita al Segundo Tribunal Ambiental paralizar faena Los Bronces de Anglo American tras nuevo derrame",
@@ -65,7 +161,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-19T14:02:50.210783+00:00",
-   "grupo": "23b00ac271150d68"
+   "grupo": "5db7678b05cb9639"
   },
   {
    "titulo": "Superintendencia de Medio Ambiente pide paralizar faena minera Anglo American Los Bronces",
@@ -97,7 +193,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-19T14:02:50.210783+00:00",
-   "grupo": "c9491ebd2f9bdacf"
+   "grupo": "33192e477779afc5"
   },
   {
    "titulo": "SMA pide paralizar Los Bronces tras nuevo vertimiento de material peligroso hacia afluente del río Mapocho",
@@ -113,7 +209,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-19T13:38:55.345644+00:00",
-   "grupo": "23b00ac271150d68"
+   "grupo": "66dadf01886a3115"
   },
   {
    "titulo": "Superintendencia del Medio Ambiente pide paralizar Los Bronces tras nuevos derrames que afectan a afluente del río Mapocho",
@@ -193,7 +289,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-19T13:38:55.345644+00:00",
-   "grupo": "c9491ebd2f9bdacf"
+   "grupo": "5db7678b05cb9639"
   },
   {
    "titulo": "Nuevo derrame al Mapocho: SMA da giro y pide paralizar Los Bronces de Anglo American",
@@ -209,7 +305,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-19T13:38:55.345644+00:00",
-   "grupo": "23b00ac271150d68"
+   "grupo": "5db7678b05cb9639"
   },
   {
    "titulo": "“Esto es una negligencia inexcusable”: alcaldes exigen paralizar minera Los Bronces tras nuevo derrame",
@@ -241,7 +337,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-19T13:38:55.345644+00:00",
-   "grupo": "0709c55a0073103e"
+   "grupo": "33192e477779afc5"
   },
   {
    "titulo": "“Esto no puede seguir ocurriendo”: Alcalde de Lo Barnechea exige paralizar Los Bronces tras nuevo derrame de Anglo American",
@@ -274,6 +370,22 @@
    ],
    "recolectada": "2026-12-19T13:38:55.345644+00:00",
    "grupo": "2c248998f1aad2b5"
+  },
+  {
+   "titulo": "SMA pide paralizar por 30 días operaciones de Los Bronces tras nuevo derrame al San Fco.",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY2xMajJxXzdSTEZaSlpyUlhxbzVBNTFQMFM5ZW4zb0lxSWNLR1lBeGN2RU9SZDVkY0FIT0FLaWdOeENHdV9nWGlKZFNIb3dCSnVKMUdJbWlBZ0hzNEJRRzZsamI4Zi1wMG1ubTE5WG9iNDNJLVowMlJsRGl1NGJyZGwzMkxUR0tQYzJCMl9MNWFITzh3MkdQLVNfSG15VTNIYWV5N3hoRDR5RHM0VTM5ZVQ4Skk?oc=5",
+   "fecha": "2026-12-19T13:00:00+00:00",
+   "medio": "Nuevo Poder",
+   "id": "5db7678b05cb9639",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T14:38:54.115045+00:00",
+   "grupo": "5db7678b05cb9639"
   },
   {
    "titulo": "SMA solicita paralizar Anglo American Los Bronces: \"La empresa no ha sido capaz de controlar la situación\"",
@@ -321,7 +433,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-19T13:38:55.345644+00:00",
-   "grupo": "0709c55a0073103e"
+   "grupo": "33192e477779afc5"
   },
   {
    "titulo": "Orrego y Consejo Regional exigen al Gobierno revisar la RCA de Los Bronces",
@@ -402,6 +514,22 @@
    ],
    "recolectada": "2026-12-19T13:38:55.345644+00:00",
    "grupo": "e4575c26907464c5"
+  },
+  {
+   "titulo": "SMA solicita autorización para paralizar Los Bronces de Anglo American tras nueva descarga al río San Francisco",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObm9aQWVwRHVHMlBJbldYbTVhVmFyd0VkM2RWSktLU0MxeGRWRW16VnVZRjRjajh4SnlBSDBwR1loYmxQVFQ2VGJvRF92dmFxUndOdllubjh6S0tJZEV2cElIZ3BSVmFWdnNXMEd3OTlFV2tHQmF2MExpX0FvdXdIT1cwUjcwMllDdVJQMGJ2N3YzZUN4cXRZMkFyeUdjQWNNWHBxSUFmRlQ?oc=5",
+   "fecha": "2026-12-19T12:30:00+00:00",
+   "medio": "Diario Financiero",
+   "id": "33192e477779afc5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T14:38:54.115045+00:00",
+   "grupo": "33192e477779afc5"
   },
   {
    "titulo": "Alcalde de Lo Barnechea exige paralizar operaciones de Los Bronces tras nuevo derrame: “Esto no puede seguir ocurriendo”",
