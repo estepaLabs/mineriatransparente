@@ -1,5 +1,5 @@
 {
-  "nota": "Directorio de fuentes para la cuenca del río Maipo. descargable = true cuando la fuente entrega una base de datos que se puede bajar (CSV, Excel, JSON, capas SIG).",
+  "nota": "Directorio de fuentes públicas sobre la gran minería en Chile, ordenado por región. regiones = [\"Nacional\"] cuando la fuente cubre todo el país. descargable = true cuando la fuente entrega una base de datos que se puede bajar (CSV, Excel, JSON, capas SIG).",
   "categorias": [
     "Noticias",
     "Inventario minero",
@@ -18,23 +18,29 @@
   ],
   "fuentes": [
     {
-      "nombre": "Noticias de minería en la cuenca del Maipo",
+      "nombre": "Noticias de minería en Chile",
       "institucion": "Minería Transparente",
       "categoria": "Noticias",
-      "descripcion": "Notas de prensa y comunicados de empresas sobre la minería de montaña en la cuenca, agrupadas por hecho. Se actualiza cada 15 minutos.",
+      "descripcion": "Notas de prensa y comunicados de empresas sobre la gran minería en Chile, por región y faena, agrupadas por hecho. Se actualiza cada hora; las del caso Los Bronces, cada 15 minutos.",
       "url": "noticias.html",
       "descargable": false,
-      "formato": "Página de noticias"
+      "formato": "Página de noticias",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Faenas monitoreadas",
       "institucion": "Minería Transparente",
       "categoria": "Monitoreo propio",
-      "descripcion": "Lista de faenas, depósitos de relaves y zonas que sigue el sitio, con comuna y subcuenca.",
+      "descripcion": "Lista de faenas de gran minería y salares de litio que sigue el sitio, con su región, y las búsquedas de noticias que usa.",
       "url": "data/faenas.json",
       "descargable": true,
       "formato": "JSON",
-      "descarga": "data/faenas.json"
+      "descarga": "data/faenas.json",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Mediciones de la DGA en el río Mapocho (caso Los Bronces)",
@@ -44,7 +50,10 @@
       "url": "data/los-bronces/dga/datos_dga_mapocho.xlsx",
       "descargable": true,
       "formato": "Excel",
-      "descarga": "data/los-bronces/dga/datos_dga_mapocho.xlsx"
+      "descarga": "data/los-bronces/dga/datos_dga_mapocho.xlsx",
+      "regiones": [
+        "Metropolitana"
+      ]
     },
     {
       "nombre": "Plataforma Pública de Relaves",
@@ -53,7 +62,10 @@
       "descripcion": "Catastro Nacional de Relaves 2026 con 839 depósitos: ubicación, estado, fichas técnicas y antecedentes geoquímicos, con mapa interactivo y bases descargables.",
       "url": "https://www.sernageomin.cl/catastro-relaves.html",
       "descargable": true,
-      "formato": "Bases descargables y mapa"
+      "formato": "Bases descargables y mapa",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "SNIFA, Sistema Nacional de Información de Fiscalización Ambiental",
@@ -62,7 +74,10 @@
       "descripcion": "Historial de fiscalizaciones, procedimientos sancionatorios y medidas urgentes por unidad fiscalizable (por ejemplo, Los Bronces o Relaves Ovejería). Los informes se descargan uno a uno en PDF.",
       "url": "https://snifa.sma.gob.cl/",
       "descargable": false,
-      "formato": "Consulta en línea y documentos PDF"
+      "formato": "Consulta en línea y documentos PDF",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "SEIA, Sistema de Evaluación de Impacto Ambiental",
@@ -71,7 +86,10 @@
       "descripcion": "Proyectos en evaluación y aprobados, resoluciones de calificación ambiental (RCA) y procesos de participación ciudadana.",
       "url": "https://seia.sea.gob.cl/",
       "descargable": false,
-      "formato": "Consulta en línea y documentos PDF"
+      "formato": "Consulta en línea y documentos PDF",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Red hidrométrica y calidad de aguas",
@@ -80,7 +98,10 @@
       "descripcion": "Datos de estaciones fluviométricas, meteorológicas y de calidad de aguas superficiales y subterráneas del Banco Nacional de Aguas.",
       "url": "https://dga.mop.gob.cl/",
       "descargable": true,
-      "formato": "Reportes y series por estación"
+      "formato": "Reportes y series por estación",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "IDE Chile, Infraestructura de Datos Geoespaciales",
@@ -89,7 +110,10 @@
       "descripcion": "Capas geoespaciales del Estado. Sernageomin publicó ahí 25 conjuntos de datos geológicos y mineros.",
       "url": "https://www.ide.cl/",
       "descargable": true,
-      "formato": "Capas SIG"
+      "formato": "Capas SIG",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Portal de datos abiertos del Estado",
@@ -98,7 +122,10 @@
       "descripcion": "Catálogo de conjuntos de datos publicados por organismos públicos.",
       "url": "https://datos.gob.cl/",
       "descargable": true,
-      "formato": "CSV, Excel y otros"
+      "formato": "CSV, Excel y otros",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Cartera de proyectos de inversión minera 2025-2034",
@@ -107,16 +134,25 @@
       "descripcion": "Informe con los proyectos mineros que las empresas planean desarrollar en la próxima década.",
       "url": "https://www.cochilco.cl/web/download/1004/2025/15198/informe-cartera-de-proyectos-de-inversion-minera-en-chile-2025-2034.pdf",
       "descargable": false,
-      "formato": "Informe PDF"
+      "formato": "Informe PDF",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Segundo Tribunal Ambiental (Santiago)",
       "institucion": "Tribunales Ambientales",
       "categoria": "Justicia",
-      "descripcion": "Causas y sentencias por reclamaciones y demandas por daño ambiental en la zona centro, que incluye la Región Metropolitana.",
+      "descripcion": "Causas y sentencias por reclamaciones y demandas por daño ambiental de las regiones de Valparaíso, Metropolitana, O'Higgins y Maule.",
       "url": "https://tribunalambiental.cl/",
       "descargable": false,
-      "formato": "Consulta en línea"
+      "formato": "Consulta en línea",
+      "regiones": [
+        "Valparaíso",
+        "Metropolitana",
+        "O'Higgins",
+        "Maule"
+      ]
     },
     {
       "nombre": "Repositorio Académico de la Universidad de Chile",
@@ -125,7 +161,10 @@
       "descripcion": "Tesis y memorias de grado. Buscar por faena o tema (relaves, Mapocho, Til Til).",
       "url": "https://repositorio.uchile.cl/",
       "descargable": false,
-      "formato": "Documentos PDF"
+      "formato": "Documentos PDF",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Evaluación de riesgo ambiental del tranque de relave Las Tórtolas (2009)",
@@ -134,7 +173,10 @@
       "descripcion": "Tesis sobre el riesgo ambiental del tranque Las Tórtolas, en Colina.",
       "url": "https://repositorio.uchile.cl/handle/2250/100117",
       "descargable": false,
-      "formato": "Documento PDF"
+      "formato": "Documento PDF",
+      "regiones": [
+        "Metropolitana"
+      ]
     },
     {
       "nombre": "La minería y su pasivo ambiental",
@@ -143,7 +185,10 @@
       "descripcion": "Análisis de políticas públicas sobre pasivos ambientales mineros, con ejemplos como Ovejería y Las Tórtolas.",
       "url": "https://www.terram.cl/descargar/recursos_naturales/mineria/app_-_analisis_de_politicas_publicas/APP-24-La-mineria-y-su-pasivo-ambiental.pdf",
       "descargable": false,
-      "formato": "Documento PDF"
+      "formato": "Documento PDF",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Indicadores de transparencia en la minería chilena",
@@ -152,7 +197,10 @@
       "descripcion": "Revisión de qué información pública existe sobre la minería en Chile y dónde está.",
       "url": "https://www.terram.cl/descargar/recursos_naturales/mineria/app_-_analisis_de_politicas_publicas/APP-60-Indicadores-de-transparencia-en-la-mineria-chilena.pdf",
       "descargable": false,
-      "formato": "Documento PDF"
+      "formato": "Documento PDF",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Portal GeoMin",
@@ -161,7 +209,10 @@
       "descripcion": "Catálogo nacional de información geológica y minera de Sernageomin: cartografía geológica, peligros geológicos, volcanes, recursos minerales y proyectos de exploración, con mapas y descarga de datos oficiales.",
       "url": "https://arcgisawa.sernageomin.cl/portal/apps/experiencebuilder/experience/?id=fbb9b3b9acf6492783362fc2682e2084",
       "descargable": true,
-      "formato": "Mapas y capas SIG"
+      "formato": "Mapas y capas SIG",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Datos geológicos y mineros de Sernageomin en IDE Chile",
@@ -170,7 +221,10 @@
       "descripcion": "25 conjuntos de datos geoespaciales del Portal GeoMin (cartografía geológica, peligros geológicos, volcanes activos, relaves, concesiones, minerales críticos) publicados con estándares abiertos.",
       "url": "https://www.geoportal.cl",
       "descargable": true,
-      "formato": "Capas SIG"
+      "formato": "Capas SIG",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Inventario Público de Glaciares 2022 (IPG2022)",
@@ -179,7 +233,10 @@
       "descripcion": "Segundo inventario nacional de glaciares, con 26.169 glaciares registrados en Chile. Incluye los glaciares de la cordillera de la cuenca del Maipo. Se accede desde el sitio de la DGA.",
       "url": "https://dga.mop.gob.cl/",
       "descargable": true,
-      "formato": "Capas SIG e informe"
+      "formato": "Capas SIG e informe",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Randolph Glacier Inventory (RGI)",
@@ -188,7 +245,10 @@
       "descripcion": "Inventario mundial de contornos de glaciares, útil para comparar con el inventario de la DGA.",
       "url": "https://www.glims.org/RGI/",
       "descargable": true,
-      "formato": "Shapefile"
+      "formato": "Shapefile",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Water quality in the upper Mapocho river basin (Santiago, Chile): implications for environmental management in the overlap between a natural protected area and the world's greatest known copper deposit (2019)",
@@ -197,7 +257,10 @@
       "descripcion": "Calidad del agua en las tres subcuencas del Mapocho alto (Yerba Loca, San Francisco, Molina), su sensibilidad a la sequía y comparación de 23 estándares ambientales para metales.",
       "url": "https://repositorio.uchile.cl/handle/2250/170252",
       "descargable": false,
-      "formato": "Tesis"
+      "formato": "Tesis",
+      "regiones": [
+        "Metropolitana"
+      ]
     },
     {
       "nombre": "Modelación numérica de calidad de aguas en un río de alta montaña con drenaje ácido natural y efecto antrópico: cuenca río Mapocho alto (2019)",
@@ -206,7 +269,10 @@
       "descripcion": "Modelo de calidad de aguas del estero Yerba Loca y los ríos San Francisco y Molina hasta Mapocho en Los Almendros.",
       "url": "https://repositorio.uchile.cl/handle/2250/171809",
       "descargable": false,
-      "formato": "Tesis"
+      "formato": "Tesis",
+      "regiones": [
+        "Metropolitana"
+      ]
     },
     {
       "nombre": "Glaciares en las áreas operativas de Los Bronces y Andina (2022)",
@@ -215,7 +281,11 @@
       "descripcion": "Catastro del número, superficie y equivalente en agua de los glaciares, incluidos los rocosos, dentro de las faenas Los Bronces (Anglo American) y Andina (Codelco). Tesis de Ingeniería Civil en Minas.",
       "url": "https://repositorio.unab.cl/xmlui/handle/ria/47706",
       "descargable": false,
-      "formato": "Tesis"
+      "formato": "Tesis",
+      "regiones": [
+        "Metropolitana",
+        "Valparaíso"
+      ]
     },
     {
       "nombre": "Análisis espacio temporal del retroceso glaciar entre 1986-2020 en la subcuenca alta del río Mapocho (2020)",
@@ -224,7 +294,10 @@
       "descripcion": "Variación de la superficie glaciar y su relación con los caudales en el Mapocho alto, con imágenes satelitales. El repositorio solo muestra los datos de la tesis.",
       "url": "https://repositorio.uchile.cl/handle/2250/184089",
       "descargable": false,
-      "formato": "Tesis"
+      "formato": "Tesis",
+      "regiones": [
+        "Metropolitana"
+      ]
     },
     {
       "nombre": "Los glaciares rocosos del Santuario de la Naturaleza Yerba Loca (2020)",
@@ -233,7 +306,10 @@
       "descripcion": "Inventario y clasificación de glaciares rocosos en la cuenca del estero Yerba Loca, cabecera del Mapocho.",
       "url": "https://repositorio.uchile.cl/handle/2250/181134",
       "descargable": false,
-      "formato": "Tesis"
+      "formato": "Tesis",
+      "regiones": [
+        "Metropolitana"
+      ]
     },
     {
       "nombre": "Evaluación, análisis y gestión del programa de control de riesgos ambientales en operación Los Bronces (2018)",
@@ -242,7 +318,10 @@
       "descripcion": "Revisión del programa interno con que Los Bronces controla sus compromisos ambientales (RCA) y sectoriales.",
       "url": "https://repositorio.usm.cl/handle/123456789/70758",
       "descargable": false,
-      "formato": "Tesis"
+      "formato": "Tesis",
+      "regiones": [
+        "Metropolitana"
+      ]
     },
     {
       "nombre": "Revisión bibliográfica de biorreactores para el tratamiento de aguas de la minería de la Región Metropolitana (2024)",
@@ -251,7 +330,10 @@
       "descripcion": "Opciones de tratamiento para aguas mineras con exceso de sulfatos y molibdeno en faenas de la Región Metropolitana.",
       "url": "https://repositorio.uchile.cl/handle/2250/207440",
       "descargable": false,
-      "formato": "Tesis"
+      "formato": "Tesis",
+      "regiones": [
+        "Metropolitana"
+      ]
     },
     {
       "nombre": "Antecedentes científicos para la incorporación de la medición de polvo en glaciares en el SEA: minería y seguridad hídrica de Santiago (2025)",
@@ -260,7 +342,10 @@
       "descripcion": "Artículo sobre cómo el polvo de la minería y de la ciudad acelera el derretimiento de los glaciares de la cuenca del Maipo, y por qué el SEA no lo exige medir.",
       "url": "https://investigacionesgeograficas.uchile.cl/index.php/IG/article/download/78855/80008/320029",
       "descargable": false,
-      "formato": "Documento PDF"
+      "formato": "Documento PDF",
+      "regiones": [
+        "Metropolitana"
+      ]
     },
     {
       "nombre": "Minería y glaciares rocosos: impactos ambientales, antecedentes políticos y legales, y perspectivas futuras (2010)",
@@ -269,7 +354,10 @@
       "descripcion": "Artículo de Brenning y Azócar sobre la intervención minera en glaciares rocosos en Chile.",
       "url": "https://www.redalyc.org/pdf/300/30015379008.pdf",
       "descargable": false,
-      "formato": "Documento PDF"
+      "formato": "Documento PDF",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Glaciares de la cordillera de los Andes: impactos de la industria minera (2023)",
@@ -278,7 +366,10 @@
       "descripcion": "Informe con un caso de estudio sobre los glaciares de la cuenca del Maipo y el proyecto Los Bronces Integrado.",
       "url": "https://greenpeace.org/static/planet4-chile-stateless/2024/05/e6125348-informe-glaciares-de-la-cordillera-de-los-andes-impactos-de-la-industria-minera-diciembre-2023-greenpeace.pdf",
       "descargable": false,
-      "formato": "Documento PDF"
+      "formato": "Documento PDF",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Análisis crítico del EIA del proyecto Los Bronces Integrado",
@@ -287,7 +378,10 @@
       "descripcion": "Revisión de los estudios de criósfera y recursos hídricos que Anglo American presentó al SEA.",
       "url": "https://www.greenpeace.org/static/planet4-chile-stateless/2024/12/3433f95b-c.-analisis-criticp-del-eia-del-proyecto-los-bronces-integrado.pdf",
       "descargable": false,
-      "formato": "Documento PDF"
+      "formato": "Documento PDF",
+      "regiones": [
+        "Metropolitana"
+      ]
     },
     {
       "nombre": "Geomorfología de la cuenca alta del río Mapocho",
@@ -296,7 +390,10 @@
       "descripcion": "Lámina con la geomorfología, subcuencas y glaciares del Mapocho alto.",
       "url": "https://hemera.umayor.cl/descargas/Geomorfologia-de-la-cuenca-alta-del-rio-Mapocho-Region-Metropolitana.pdf",
       "descargable": false,
-      "formato": "Documento PDF"
+      "formato": "Documento PDF",
+      "regiones": [
+        "Metropolitana"
+      ]
     },
     {
       "nombre": "Catastro Minero en línea",
@@ -305,7 +402,10 @@
       "descripcion": "Concesiones mineras de exploración y explotación y faenas, con datos del territorio (áreas protegidas, recursos hídricos, infraestructura). Permite buscar por zona, titular o rol.",
       "url": "https://appsngmaz.sernageomin.cl/catastro_SNGM/home/index",
       "descargable": false,
-      "formato": "Visor y consulta en línea"
+      "formato": "Visor y consulta en línea",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Visor de instalaciones mineras",
@@ -314,7 +414,10 @@
       "descripcion": "Faenas e instalaciones mineras catastradas por Sernageomin (minas, plantas, depósitos), con su ubicación y estado.",
       "url": "https://sernageomin.maps.arcgis.com/apps/dashboards/41c2c1f639c14421a6202d2891265a55",
       "descargable": false,
-      "formato": "Visor en línea"
+      "formato": "Visor en línea",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "SIA Yacimientos",
@@ -323,7 +426,10 @@
       "descripcion": "Sistema de información de yacimientos minerales de Chile.",
       "url": "https://experience.arcgis.com/template/4d3b698b6c2a44d382135620a59964ff",
       "descargable": false,
-      "formato": "Visor en línea"
+      "formato": "Visor en línea",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Anuario de la Minería de Chile",
@@ -332,7 +438,10 @@
       "descripcion": "Publicación anual oficial con producción por mineral, empleo, accidentabilidad, proyectos evaluados y cierre de faenas. La edición 2025 ya está publicada.",
       "url": "https://www.sernageomin.cl/anuarios-mineria-chile/",
       "descargable": false,
-      "formato": "Informe PDF"
+      "formato": "Informe PDF",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Consulta de concesiones mineras por rol",
@@ -341,7 +450,10 @@
       "descripcion": "Trámite gratuito para obtener el titular, la individualización y las coordenadas UTM de una concesión a partir de su rol.",
       "url": "https://www.chileatiende.gob.cl/fichas/2797-consulta-por-rol-individualizacion-y-ubicacion-de-concesiones-mineras",
       "descargable": false,
-      "formato": "Consulta en línea"
+      "formato": "Consulta en línea",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Visor de datos geoquímicos",
@@ -350,7 +462,10 @@
       "descripcion": "Resultados de análisis geoquímicos de muestras de Sernageomin.",
       "url": "https://experience.arcgis.com/experience/90cc3e3cef914166a8b92a8322c0417b",
       "descargable": false,
-      "formato": "Visor en línea"
+      "formato": "Visor en línea",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Catálogo digital de publicaciones geológicas",
@@ -359,7 +474,10 @@
       "descripcion": "Mapas geológicos, cartas y publicaciones de Sernageomin, incluidas las hojas de la zona central.",
       "url": "https://portalsdnmext.sernageomin.cl/publicacionesgeologicas",
       "descargable": false,
-      "formato": "Documentos y mapas"
+      "formato": "Documentos y mapas",
+      "regiones": [
+        "Nacional"
+      ]
     },
     {
       "nombre": "Catastro de remociones en masa (preliminar)",
@@ -368,7 +486,10 @@
       "descripcion": "Versión preliminar en revisión: Sernageomin advierte que puede tener inconsistencias y que es solo referencial.",
       "url": "https://sernageomin.maps.arcgis.com/apps/mapviewer/index.html?layers=eb81fafaa7304d1c835c67b0585dce0e",
       "descargable": false,
-      "formato": "Visor en línea"
+      "formato": "Visor en línea",
+      "regiones": [
+        "Nacional"
+      ]
     }
   ]
 }

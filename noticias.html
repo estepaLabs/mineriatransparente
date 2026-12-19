@@ -38,11 +38,12 @@
 <header>
   <p class="sub"><a href="./" style="color:var(--acento);text-decoration:none">Minería Transparente</a></p>
   <h1>Noticias</h1>
-  <p class="sub">Minería en la cuenca del río Maipo. Se actualiza cada 15 minutos.</p>
+  <p class="sub">Gran minería en Chile, por región y faena. Se actualiza cada hora; las del caso Los Bronces, cada 15 minutos.</p>
 </header>
 <main>
   <div class="filtros">
     <input id="texto" type="search" placeholder="Buscar en títulos">
+    <select id="region"><option value="">Todas las regiones</option></select>
     <select id="faena"><option value="">Todas las faenas</option></select>
     <select id="subcuenca"><option value="">Todas las subcuencas</option></select>
     <select id="tipo">
@@ -77,15 +78,17 @@ function nota(n) {
       <div class="meta">
         <span>${esc(n.medio)}</span><span>${fecha(n.fecha)}</span>
         ${n.tipo === "comunicado" ? '<span class="etq comunicado">Comunicado de empresa</span>' : ""}
-        ${n.faenas.map(id => `<span class="etq">${esc(faenas[id]?.nombre || id)}</span>`).join("")}
+        ${n.faenas.filter(id => faenas[id] && !faenas[id].general).map(id => `<span class="etq">${esc(faenas[id].nombre)}</span>`).join("")}
+        ${(n.regiones || []).map(r => `<span class="etq">${esc(r === "Nacional" ? "Nacional" : r)}</span>`).join("")}
       </div>`;
 }
 
 function pintar() {
-  const t = norm($("texto").value), f = $("faena").value, s = $("subcuenca").value, tp = $("tipo").value;
+  const t = norm($("texto").value), f = $("faena").value, s = $("subcuenca").value, tp = $("tipo").value, rg = $("region").value;
   const res = noticias.filter(n =>
     (!t || norm(n.titulo).includes(t)) &&
     (!f || n.faenas.includes(f)) &&
+    (!rg || (n.regiones || []).includes(rg)) &&
     (!s || n.subcuencas.includes(s)) &&
     (!tp || n.tipo === tp));
   // Agrupa las notas que cuentan el mismo hecho (campo "grupo")
@@ -113,11 +116,17 @@ Promise.all([
 ]).then(([dn, df]) => {
   noticias = dn.noticias || [];
   df.faenas.forEach(f => faenas[f.id] = f);
+  (df.generales || []).forEach(f => faenas[f.id] = f);
+  // Regiones en orden norte a sur (no alfabético), con "Nacional" primero
+  ["Nacional", ...(df.regiones || [])].filter(r => noticias.some(n => (n.regiones || []).includes(r)))
+    .forEach(r => $("region").insertAdjacentHTML("beforeend", `<option value="${esc(r)}">${esc(r)}</option>`));
   opciones($("faena"), df.faenas.map(f => [f.id, f.nombre]));
-  opciones($("subcuenca"), [...new Set(df.faenas.map(f => f.subcuenca))].map(s => [s, s]));
-  ["texto", "faena", "subcuenca", "tipo"].forEach(id => $(id).addEventListener("input", pintar));
-  const pedida = new URLSearchParams(location.search).get("faena");
+  opciones($("subcuenca"), [...new Set(df.faenas.map(f => f.subcuenca).filter(Boolean))].map(s => [s, s]));
+  ["texto", "region", "faena", "subcuenca", "tipo"].forEach(id => $(id).addEventListener("input", pintar));
+  const q = new URLSearchParams(location.search);
+  const pedida = q.get("faena");
   if (pedida && faenas[pedida]) $("faena").value = pedida;
+  if (q.get("region")) { const o = [...$("region").options].find(x => x.value === q.get("region")); if (o) $("region").value = o.value; }
   pintar();
   if (dn.actualizado) $("estado").textContent += ` · actualizado ${new Date(dn.actualizado).toLocaleString("es-CL", { timeZone:"America/Santiago" })}`;
 }).catch(() => { $("estado").textContent = "No se pudieron cargar las noticias."; });

@@ -1,5 +1,25 @@
 {
-  "cuenca": "Cuenca del río Maipo",
+  "pais": "Chile",
+  "regiones": [
+    "Arica y Parinacota",
+    "Tarapacá",
+    "Antofagasta",
+    "Atacama",
+    "Coquimbo",
+    "Valparaíso",
+    "Metropolitana",
+    "O'Higgins",
+    "Maule",
+    "Ñuble",
+    "Biobío",
+    "La Araucanía",
+    "Los Ríos",
+    "Los Lagos",
+    "Aysén",
+    "Magallanes"
+  ],
+  "alcance": "Gran minería en Chile (cobre, oro, hierro y litio, incluidos los salares) y sus depósitos de relaves, ordenada por región.",
+  "desde": "2026-12-01",
   "faenas": [
     {
       "id": "los-bronces",
@@ -18,7 +38,10 @@
       ],
       "lat": -33.152,
       "lon": -70.283,
-      "ubicacion_aproximada": true
+      "ubicacion_aproximada": true,
+      "region": "Metropolitana",
+      "cada_15_min": true,
+      "desde": "2026-11-25"
     },
     {
       "id": "las-tortolas",
@@ -36,7 +59,8 @@
       ],
       "lat": -33.105,
       "lon": -70.705,
-      "ubicacion_aproximada": true
+      "ubicacion_aproximada": true,
+      "region": "Metropolitana"
     },
     {
       "id": "perez-caldera",
@@ -53,7 +77,8 @@
       ],
       "lat": -33.17,
       "lon": -70.33,
-      "ubicacion_aproximada": true
+      "ubicacion_aproximada": true,
+      "region": "Metropolitana"
     },
     {
       "id": "ovejeria",
@@ -71,20 +96,839 @@
       ],
       "lat": -33.06,
       "lon": -70.79,
-      "ubicacion_aproximada": true
+      "ubicacion_aproximada": true,
+      "region": "Metropolitana"
+    },
+    {
+      "id": "collahuasi",
+      "nombre": "Collahuasi",
+      "empresa": "Compañía Minera Doña Inés de Collahuasi",
+      "tipo": "Mina de cobre",
+      "region": "Tarapacá",
+      "comuna": "Pica",
+      "busquedas": [
+        "Collahuasi"
+      ],
+      "debe_contener": [
+        "collahuasi"
+      ]
+    },
+    {
+      "id": "quebrada-blanca",
+      "nombre": "Quebrada Blanca",
+      "empresa": "",
+      "tipo": "Mina de cobre",
+      "region": "Tarapacá",
+      "comuna": "Pica",
+      "busquedas": [
+        "\"Quebrada Blanca\" minera"
+      ],
+      "debe_contener": [
+        "quebrada blanca"
+      ]
+    },
+    {
+      "id": "escondida",
+      "nombre": "Escondida",
+      "empresa": "BHP",
+      "tipo": "Mina de cobre",
+      "region": "Antofagasta",
+      "comuna": "Antofagasta",
+      "busquedas": [
+        "\"Minera Escondida\"",
+        "Escondida BHP"
+      ],
+      "debe_contener": [
+        "escondida"
+      ],
+      "tambien_contiene": [
+        "mina",
+        "minera",
+        "minero",
+        "faena",
+        "cobre",
+        "trabajadores",
+        "sindicato",
+        "huelga",
+        "produccion",
+        "codelco",
+        "division",
+        "bhp"
+      ]
+    },
+    {
+      "id": "spence",
+      "nombre": "Spence",
+      "empresa": "BHP",
+      "tipo": "Mina de cobre",
+      "region": "Antofagasta",
+      "comuna": "Sierra Gorda",
+      "busquedas": [
+        "Spence BHP"
+      ],
+      "debe_contener": [
+        "spence"
+      ],
+      "tambien_contiene": [
+        "mina",
+        "minera",
+        "minero",
+        "faena",
+        "cobre",
+        "trabajadores",
+        "sindicato",
+        "huelga",
+        "produccion",
+        "codelco",
+        "division",
+        "bhp"
+      ]
+    },
+    {
+      "id": "chuquicamata",
+      "nombre": "Chuquicamata",
+      "empresa": "Codelco",
+      "tipo": "Mina de cobre",
+      "region": "Antofagasta",
+      "comuna": "Calama",
+      "busquedas": [
+        "Chuquicamata"
+      ],
+      "debe_contener": [
+        "chuquicamata"
+      ]
+    },
+    {
+      "id": "radomiro-tomic",
+      "nombre": "Radomiro Tomic",
+      "empresa": "Codelco",
+      "tipo": "Mina de cobre",
+      "region": "Antofagasta",
+      "comuna": "Calama",
+      "busquedas": [
+        "\"Radomiro Tomic\" Codelco"
+      ],
+      "debe_contener": [
+        "radomiro tomic"
+      ]
+    },
+    {
+      "id": "ministro-hales",
+      "nombre": "Ministro Hales",
+      "empresa": "Codelco",
+      "tipo": "Mina de cobre",
+      "region": "Antofagasta",
+      "comuna": "Calama",
+      "busquedas": [
+        "\"Ministro Hales\" Codelco"
+      ],
+      "debe_contener": [
+        "ministro hales"
+      ]
+    },
+    {
+      "id": "gabriela-mistral",
+      "nombre": "Gabriela Mistral (Gaby)",
+      "empresa": "Codelco",
+      "tipo": "Mina de cobre",
+      "region": "Antofagasta",
+      "comuna": "Sierra Gorda",
+      "busquedas": [
+        "\"Gabriela Mistral\" Codelco"
+      ],
+      "debe_contener": [
+        "gabriela mistral"
+      ],
+      "tambien_contiene": [
+        "codelco",
+        "division",
+        "mina",
+        "minera"
+      ]
+    },
+    {
+      "id": "centinela",
+      "nombre": "Centinela",
+      "empresa": "Antofagasta Minerals",
+      "tipo": "Mina de cobre",
+      "region": "Antofagasta",
+      "comuna": "Sierra Gorda",
+      "busquedas": [
+        "\"Minera Centinela\""
+      ],
+      "debe_contener": [
+        "centinela"
+      ],
+      "tambien_contiene": [
+        "mina",
+        "minera",
+        "minero",
+        "faena",
+        "cobre",
+        "trabajadores",
+        "sindicato",
+        "huelga",
+        "produccion",
+        "codelco",
+        "division",
+        "antofagasta minerals"
+      ]
+    },
+    {
+      "id": "zaldivar",
+      "nombre": "Zaldívar",
+      "empresa": "Antofagasta Minerals",
+      "tipo": "Mina de cobre",
+      "region": "Antofagasta",
+      "comuna": "Antofagasta",
+      "busquedas": [
+        "\"Minera Zaldívar\""
+      ],
+      "debe_contener": [
+        "zaldivar"
+      ],
+      "tambien_contiene": [
+        "mina",
+        "minera",
+        "minero",
+        "faena",
+        "cobre",
+        "trabajadores",
+        "sindicato",
+        "huelga",
+        "produccion",
+        "codelco",
+        "division",
+        "antofagasta minerals"
+      ]
+    },
+    {
+      "id": "sierra-gorda",
+      "nombre": "Sierra Gorda",
+      "empresa": "Sierra Gorda SCM",
+      "tipo": "Mina de cobre",
+      "region": "Antofagasta",
+      "comuna": "Sierra Gorda",
+      "busquedas": [
+        "\"Sierra Gorda SCM\"",
+        "\"Minera Sierra Gorda\""
+      ],
+      "debe_contener": [
+        "sierra gorda"
+      ],
+      "tambien_contiene": [
+        "mina",
+        "minera",
+        "minero",
+        "faena",
+        "cobre",
+        "trabajadores",
+        "sindicato",
+        "huelga",
+        "produccion",
+        "codelco",
+        "division",
+        "kghm",
+        "scm",
+        "south32"
+      ]
+    },
+    {
+      "id": "el-abra",
+      "nombre": "El Abra",
+      "empresa": "Freeport-McMoRan y Codelco",
+      "tipo": "Mina de cobre",
+      "region": "Antofagasta",
+      "comuna": "Calama",
+      "busquedas": [
+        "\"El Abra\" minera"
+      ],
+      "debe_contener": [
+        "el abra"
+      ],
+      "tambien_contiene": [
+        "mina",
+        "minera",
+        "minero",
+        "faena",
+        "cobre",
+        "trabajadores",
+        "sindicato",
+        "huelga",
+        "produccion",
+        "codelco",
+        "division",
+        "freeport"
+      ]
+    },
+    {
+      "id": "lomas-bayas",
+      "nombre": "Lomas Bayas",
+      "empresa": "Glencore",
+      "tipo": "Mina de cobre",
+      "region": "Antofagasta",
+      "comuna": "Sierra Gorda",
+      "busquedas": [
+        "\"Lomas Bayas\""
+      ],
+      "debe_contener": [
+        "lomas bayas"
+      ]
+    },
+    {
+      "id": "mantos-blancos",
+      "nombre": "Mantos Blancos",
+      "empresa": "Capstone Copper",
+      "tipo": "Mina de cobre",
+      "region": "Antofagasta",
+      "comuna": "Antofagasta",
+      "busquedas": [
+        "\"Mantos Blancos\""
+      ],
+      "debe_contener": [
+        "mantos blancos"
+      ]
+    },
+    {
+      "id": "salar-de-atacama",
+      "nombre": "Salar de Atacama (litio)",
+      "empresa": "",
+      "tipo": "Salar de litio",
+      "region": "Antofagasta",
+      "comuna": "San Pedro de Atacama",
+      "busquedas": [
+        "\"Salar de Atacama\" litio"
+      ],
+      "debe_contener": [
+        "salar de atacama"
+      ],
+      "tambien_contiene": [
+        "litio",
+        "sqm",
+        "albemarle",
+        "codelco",
+        "novandino",
+        "salmuera",
+        "extraccion"
+      ]
+    },
+    {
+      "id": "salares-norte",
+      "nombre": "Salares Norte",
+      "empresa": "Gold Fields",
+      "tipo": "Mina de oro",
+      "region": "Atacama",
+      "comuna": "Diego de Almagro",
+      "busquedas": [
+        "\"Salares Norte\""
+      ],
+      "debe_contener": [
+        "salares norte"
+      ]
+    },
+    {
+      "id": "la-coipa",
+      "nombre": "La Coipa",
+      "empresa": "Kinross",
+      "tipo": "Mina de oro",
+      "region": "Atacama",
+      "comuna": "",
+      "busquedas": [
+        "\"La Coipa\" Kinross"
+      ],
+      "debe_contener": [
+        "la coipa"
+      ]
+    },
+    {
+      "id": "candelaria",
+      "nombre": "Candelaria",
+      "empresa": "Lundin Mining",
+      "tipo": "Mina de cobre",
+      "region": "Atacama",
+      "comuna": "Tierra Amarilla",
+      "busquedas": [
+        "\"Minera Candelaria\"",
+        "Candelaria Lundin"
+      ],
+      "debe_contener": [
+        "candelaria"
+      ],
+      "tambien_contiene": [
+        "mina",
+        "minera",
+        "minero",
+        "faena",
+        "cobre",
+        "trabajadores",
+        "sindicato",
+        "huelga",
+        "produccion",
+        "codelco",
+        "division",
+        "lundin",
+        "tierra amarilla",
+        "copiapo"
+      ]
+    },
+    {
+      "id": "caserones",
+      "nombre": "Caserones",
+      "empresa": "Lundin Mining",
+      "tipo": "Mina de cobre",
+      "region": "Atacama",
+      "comuna": "Tierra Amarilla",
+      "busquedas": [
+        "\"Caserones\" minera"
+      ],
+      "debe_contener": [
+        "caserones"
+      ]
+    },
+    {
+      "id": "el-salvador",
+      "nombre": "El Salvador (División Salvador)",
+      "empresa": "Codelco",
+      "tipo": "Mina de cobre",
+      "region": "Atacama",
+      "comuna": "Diego de Almagro",
+      "busquedas": [
+        "\"División Salvador\" Codelco",
+        "\"El Salvador\" Codelco"
+      ],
+      "debe_contener": [
+        "salvador"
+      ],
+      "tambien_contiene": [
+        "codelco",
+        "division",
+        "mina",
+        "minera"
+      ]
+    },
+    {
+      "id": "mantoverde",
+      "nombre": "Mantoverde",
+      "empresa": "Capstone Copper",
+      "tipo": "Mina de cobre",
+      "region": "Atacama",
+      "comuna": "Chañaral",
+      "busquedas": [
+        "Mantoverde"
+      ],
+      "debe_contener": [
+        "mantoverde"
+      ]
+    },
+    {
+      "id": "cerro-negro-norte",
+      "nombre": "Cerro Negro Norte",
+      "empresa": "CAP Minería",
+      "tipo": "Mina de hierro",
+      "region": "Atacama",
+      "comuna": "Copiapó",
+      "busquedas": [
+        "\"Cerro Negro Norte\""
+      ],
+      "debe_contener": [
+        "cerro negro norte"
+      ]
+    },
+    {
+      "id": "los-colorados",
+      "nombre": "Los Colorados",
+      "empresa": "CAP Minería",
+      "tipo": "Mina de hierro",
+      "region": "Atacama",
+      "comuna": "Vallenar",
+      "busquedas": [
+        "\"Los Colorados\" CAP hierro"
+      ],
+      "debe_contener": [
+        "los colorados"
+      ],
+      "tambien_contiene": [
+        "cap",
+        "hierro",
+        "mina",
+        "minera"
+      ]
+    },
+    {
+      "id": "maricunga",
+      "nombre": "Salar de Maricunga (litio, proyecto)",
+      "empresa": "Codelco y Rio Tinto",
+      "tipo": "Salar de litio",
+      "region": "Atacama",
+      "comuna": "",
+      "busquedas": [
+        "Maricunga litio"
+      ],
+      "debe_contener": [
+        "maricunga"
+      ]
+    },
+    {
+      "id": "los-pelambres",
+      "nombre": "Los Pelambres",
+      "empresa": "Antofagasta Minerals",
+      "tipo": "Mina de cobre",
+      "region": "Coquimbo",
+      "comuna": "Salamanca",
+      "busquedas": [
+        "\"Los Pelambres\""
+      ],
+      "debe_contener": [
+        "los pelambres"
+      ]
+    },
+    {
+      "id": "carmen-de-andacollo",
+      "nombre": "Carmen de Andacollo",
+      "empresa": "",
+      "tipo": "Mina de cobre",
+      "region": "Coquimbo",
+      "comuna": "Andacollo",
+      "busquedas": [
+        "\"Carmen de Andacollo\"",
+        "Andacollo minera"
+      ],
+      "debe_contener": [
+        "andacollo"
+      ],
+      "tambien_contiene": [
+        "mina",
+        "minera",
+        "minero",
+        "faena",
+        "cobre",
+        "trabajadores",
+        "sindicato",
+        "huelga",
+        "produccion",
+        "codelco",
+        "division",
+        "teck",
+        "relave"
+      ]
+    },
+    {
+      "id": "el-romeral",
+      "nombre": "El Romeral",
+      "empresa": "CAP Minería",
+      "tipo": "Mina de hierro",
+      "region": "Coquimbo",
+      "comuna": "La Serena",
+      "busquedas": [
+        "\"El Romeral\" CAP"
+      ],
+      "debe_contener": [
+        "el romeral"
+      ],
+      "tambien_contiene": [
+        "cap",
+        "hierro",
+        "mina",
+        "minera"
+      ]
+    },
+    {
+      "id": "andina",
+      "nombre": "Andina (División Andina)",
+      "empresa": "Codelco",
+      "tipo": "Mina de cobre",
+      "region": "Valparaíso",
+      "comuna": "Los Andes",
+      "busquedas": [
+        "\"División Andina\" Codelco",
+        "\"Codelco Andina\""
+      ],
+      "debe_contener": [
+        "andina"
+      ],
+      "tambien_contiene": [
+        "codelco",
+        "division"
+      ]
+    },
+    {
+      "id": "el-soldado",
+      "nombre": "El Soldado",
+      "empresa": "Anglo American",
+      "tipo": "Mina de cobre",
+      "region": "Valparaíso",
+      "comuna": "Nogales",
+      "busquedas": [
+        "\"El Soldado\" minera Anglo"
+      ],
+      "debe_contener": [
+        "el soldado"
+      ],
+      "tambien_contiene": [
+        "anglo",
+        "mina",
+        "minera",
+        "nogales",
+        "cobre"
+      ]
+    },
+    {
+      "id": "el-teniente",
+      "nombre": "El Teniente",
+      "empresa": "Codelco",
+      "tipo": "Mina de cobre",
+      "region": "O'Higgins",
+      "comuna": "Machalí",
+      "busquedas": [
+        "\"El Teniente\" Codelco"
+      ],
+      "debe_contener": [
+        "el teniente"
+      ],
+      "tambien_contiene": [
+        "codelco",
+        "division",
+        "mina",
+        "minera",
+        "rancagua"
+      ]
+    }
+  ],
+  "generales": [
+    {
+      "id": "general-nacional",
+      "nombre": "Minería en Chile (general)",
+      "region": "Nacional",
+      "general": true,
+      "busquedas": [
+        "minería Chile",
+        "Sernageomin minería",
+        "Superintendencia del Medio Ambiente minera",
+        "Cochilco cobre"
+      ],
+      "debe_contener": [
+        "miner",
+        "codelco",
+        "cobre",
+        "litio",
+        "relave",
+        "sernageomin",
+        "faena"
+      ]
+    },
+    {
+      "id": "general-tarapaca",
+      "nombre": "Minería en Tarapacá (general)",
+      "region": "Tarapacá",
+      "general": true,
+      "busquedas": [
+        "minería Tarapacá"
+      ],
+      "debe_contener": [
+        "miner",
+        "codelco",
+        "cobre",
+        "litio",
+        "relave",
+        "sernageomin",
+        "faena"
+      ],
+      "tambien_contiene": [
+        "tarapaca",
+        "iquique",
+        "pica",
+        "alto hospicio",
+        "pozo almonte"
+      ]
+    },
+    {
+      "id": "general-antofagasta",
+      "nombre": "Minería en Antofagasta (general)",
+      "region": "Antofagasta",
+      "general": true,
+      "busquedas": [
+        "minería Antofagasta"
+      ],
+      "debe_contener": [
+        "miner",
+        "codelco",
+        "cobre",
+        "litio",
+        "relave",
+        "sernageomin",
+        "faena"
+      ],
+      "tambien_contiene": [
+        "antofagasta",
+        "calama",
+        "mejillones",
+        "taltal",
+        "tocopilla",
+        "sierra gorda",
+        "san pedro de atacama"
+      ]
+    },
+    {
+      "id": "general-atacama",
+      "nombre": "Minería en Atacama (general)",
+      "region": "Atacama",
+      "general": true,
+      "busquedas": [
+        "minería Atacama"
+      ],
+      "debe_contener": [
+        "miner",
+        "codelco",
+        "cobre",
+        "litio",
+        "relave",
+        "sernageomin",
+        "faena"
+      ],
+      "tambien_contiene": [
+        "atacama",
+        "copiapo",
+        "vallenar",
+        "chanaral",
+        "diego de almagro",
+        "tierra amarilla",
+        "caldera"
+      ]
+    },
+    {
+      "id": "general-coquimbo",
+      "nombre": "Minería en Coquimbo (general)",
+      "region": "Coquimbo",
+      "general": true,
+      "busquedas": [
+        "minería Coquimbo"
+      ],
+      "debe_contener": [
+        "miner",
+        "codelco",
+        "cobre",
+        "litio",
+        "relave",
+        "sernageomin",
+        "faena"
+      ],
+      "tambien_contiene": [
+        "coquimbo",
+        "la serena",
+        "ovalle",
+        "illapel",
+        "salamanca",
+        "andacollo",
+        "choapa"
+      ]
+    },
+    {
+      "id": "general-valparaiso",
+      "nombre": "Minería en Valparaíso (general)",
+      "region": "Valparaíso",
+      "general": true,
+      "busquedas": [
+        "minería Valparaíso"
+      ],
+      "debe_contener": [
+        "miner",
+        "codelco",
+        "cobre",
+        "litio",
+        "relave",
+        "sernageomin",
+        "faena"
+      ],
+      "tambien_contiene": [
+        "valparaiso",
+        "los andes",
+        "quillota",
+        "san felipe",
+        "nogales",
+        "aconcagua"
+      ]
+    },
+    {
+      "id": "general-metropolitana",
+      "nombre": "Minería en Metropolitana (general)",
+      "region": "Metropolitana",
+      "general": true,
+      "busquedas": [
+        "minería Metropolitana"
+      ],
+      "debe_contener": [
+        "miner",
+        "codelco",
+        "cobre",
+        "litio",
+        "relave",
+        "sernageomin",
+        "faena"
+      ],
+      "tambien_contiene": [
+        "region metropolitana",
+        "santiago",
+        "lo barnechea",
+        "colina",
+        "til til",
+        "maipo",
+        "mapocho"
+      ]
+    },
+    {
+      "id": "general-ohiggins",
+      "nombre": "Minería en O'Higgins (general)",
+      "region": "O'Higgins",
+      "general": true,
+      "busquedas": [
+        "minería O'Higgins"
+      ],
+      "debe_contener": [
+        "miner",
+        "codelco",
+        "cobre",
+        "litio",
+        "relave",
+        "sernageomin",
+        "faena"
+      ],
+      "tambien_contiene": [
+        "o higgins",
+        "ohiggins",
+        "rancagua",
+        "machali",
+        "cachapoal"
+      ]
     }
   ],
   "fuentes_empresa": [
     "Anglo American",
-    "Codelco"
+    "Codelco",
+    "BHP",
+    "Antofagasta Minerals",
+    "Lundin Mining",
+    "Capstone Copper",
+    "Glencore",
+    "Freeport-McMoRan",
+    "Gold Fields",
+    "Kinross",
+    "CAP Minería",
+    "SQM",
+    "Albemarle",
+    "Teck",
+    "KGHM"
   ],
-  "alcance": "Solo minería de montaña (gran minería cordillerana) y sus depósitos de relaves dentro de la cuenca del Maipo.",
   "excluir": [
     "relleno sanitario",
     "vertedero",
     "basural",
     "residuos domiciliarios",
     "residuos industriales",
-    "rellenos sanitarios"
+    "rellenos sanitarios",
+    "mineria de datos",
+    "minería de datos",
+    "bitcoin",
+    "cripto",
+    "mineria de criptomonedas"
   ]
 }

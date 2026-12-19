@@ -2,8 +2,15 @@ name: Recolectar noticias
 
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"   # cada 15 minutos (hora UTC)
+    # Corre cada 15 minutos (hora UTC). El script decide qué buscar: Los Bronces en cada
+    # ronda y el resto de las faenas una vez por hora (ver scripts/recolectar_noticias.py).
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:       # permite correrlo a mano desde la pestaña Actions
+    inputs:
+      modo:
+        description: "normal, todas (busca todas las faenas ahora) o relleno (busca por semanas desde la fecha de inicio)"
+        required: false
+        default: "normal"
 
 permissions:
   contents: write
@@ -23,7 +30,14 @@ jobs:
           python-version: "3.12"
 
       - name: Recolectar
-        run: python scripts/recolectar_noticias.py
+        env:
+          MODO: ${{ github.event.inputs.modo || 'normal' }}
+        run: |
+          case "$MODO" in
+            todas) python scripts/recolectar_noticias.py --todas ;;
+            relleno) python scripts/recolectar_noticias.py --relleno ;;
+            *) python scripts/recolectar_noticias.py ;;
+          esac
 
       - name: Guardar cambios
         run: |
