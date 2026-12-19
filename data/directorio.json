@@ -21,7 +21,7 @@
       "nombre": "Noticias de minería en Chile",
       "institucion": "Minería Transparente",
       "categoria": "Noticias",
-      "descripcion": "Notas de prensa y comunicados de empresas sobre la gran minería en Chile, por región y faena, agrupadas por hecho. Se actualiza cada hora; las del caso Los Bronces, cada 15 minutos.",
+      "descripcion": "Notas de prensa y comunicados de empresas sobre la gran minería en Chile, por región y faena, agrupadas por hecho. Se actualiza cada hora.",
       "url": "noticias.html",
       "descargable": false,
       "formato": "Página de noticias",
