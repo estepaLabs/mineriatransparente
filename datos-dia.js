@@ -76,7 +76,7 @@
     var antes = null, lim = new Date(new Date(t).getTime() - 24 * 3600e3);
     for (var i = filas.length - 1; i >= 0; i--) { if (new Date(filas[i].fecha.replace(' ', 'T')) <= lim) { antes = filas[i]; break; } }
     c.querySelector('h3').insertAdjacentElement('afterend', el('p', 'mp-sub',
-      'Estación Río Mapocho en Los Almendros. Último dato: ' + diaTxt(t) + ' a las ' + ult.fecha.slice(11, 16) + '. Se actualiza manualmente una vez al día, en la mañana.'));
+      'Estación Río Mapocho en Los Almendros. Último dato: ' + diaTxt(t) + ' a las ' + ult.fecha.slice(11, 16) + '. Se actualiza manualmente, por lo general una vez al día en la mañana y más veces en días con novedades.'));
     var norm = {}; (normales || []).forEach(function (n) { if (n.campo) norm[n.campo] = n; });
     var ul = el('ul', 'dd-lista');
     PARAMS.forEach(function (p) {
@@ -133,7 +133,8 @@
     var evento = filas.filter(function (f) { return f.fecha.slice(0, 10) >= INICIO_EVENTO; });
     var tUlt = new Date(filas[filas.length - 1].fecha.replace(' ', 'T')).getTime();
     var recientes = evento.filter(function (f) { return new Date(f.fecha.replace(' ', 'T')).getTime() > tUlt - 24 * 3600e3; });
-    var ul = el('ul', 'dd-lista'), hayMejora = false, fuera = [];
+    var ul = el('ul', 'dd-lista'), hayMejora = false, fuera = [], peorHoy = [];
+    var tRec = tUlt - 24 * 3600e3;
     PARAMS_MEJORA.forEach(function (p) {
       var conDato = evento.filter(function (f) { return !isNaN(parseFloat(f[p.campo])); });
       var rec = recientes.map(function (f) { return parseFloat(f[p.campo]); }).filter(function (v) { return !isNaN(v); });
@@ -149,9 +150,13 @@
       var u = p.unidad ? ' ' + p.unidad : '';
       var li = el('li');
       li.appendChild(el('span', 'dd-nom', p.nombre));
-      li.appendChild(el('span', 'dd-val mp-num', num(vPeor, p.dec) + ' → ' + (rMin === rMax ? num(rMin, p.dec) : num(rMin, p.dec) + ' a ' + num(rMax, p.dec)) + u));
+      /* Si el valor más desfavorable del episodio es de las últimas 24 horas, no hay mejora que mostrar en ese indicador. */
+      var esHoy = new Date(peor.fecha.replace(' ', 'T')).getTime() > tRec;
+      if (esHoy) peorHoy.push({ ph: 'el pH', ce: 'la conductividad', turb: 'la turbiedad' }[p.campo] || p.nombre);
+      var rango = rMin === rMax ? num(rMin, p.dec) : num(rMin, p.dec) + ' a ' + num(rMax, p.dec);
+      li.appendChild(el('span', 'dd-val mp-num', (esHoy ? rango : num(vPeor, p.dec) + ' → ' + rango) + u));
       var det = el('span', 'dd-det');
-      det.appendChild(document.createTextNode('Peor valor: ' + diaTxt(peor.fecha) + ' a las ' + peor.fecha.slice(11, 16) + '. Últimas 24 horas: '));
+      det.appendChild(document.createTextNode((esHoy ? 'El valor más desfavorable desde el ' + diaTxt(INICIO_EVENTO) + ' es de las últimas 24 horas: ' + num(vPeor, p.dec) + u + ', el ' + diaTxt(peor.fecha) + ' a las ' + peor.fecha.slice(11, 16) : 'Peor valor: ' + diaTxt(peor.fecha) + ' a las ' + peor.fecha.slice(11, 16)) + '. Últimas 24 horas: '));
       det.appendChild(el('span', ok ? 'dd-ok' : 'dd-bajo', ok ? 'dentro de lo normal' : 'todavía fuera de lo normal'));
       det.appendChild(document.createTextNode((p.peor === 'max' ? ' (normal: hasta ' + num(n.ma, p.dec) + u + ').' : ' (normal: ' + num(n.mi, p.dec) + ' a ' + num(n.ma, p.dec) + u + ').')));
       li.appendChild(det);
@@ -177,7 +182,7 @@
     if (racha > 0) {
       var big = el('p', 'dd-big');
       big.appendChild(el('span', 'dd-ok', racha === 1 ? 'El último día completo' : 'Los últimos ' + racha + ' días completos'));
-      big.appendChild(document.createTextNode(' tuvieron el pH, la conductividad y la turbiedad dentro de lo normal todo el día.'));
+      big.appendChild(document.createTextNode(' tuvieron el pH, la conductividad y la turbiedad dentro de lo normal todo el día' + (fuera.length ? ', antes de los cambios de las últimas 24 horas.' : '.')));
       c.appendChild(big);
     } else if (hayMejora) {
       c.appendChild(el('p', 'dd-big', 'Hay indicadores que volvieron a lo normal, pero todavía no un día completo con los tres dentro de lo normal.'));
@@ -191,6 +196,7 @@
       nota = (fuera.length === 1 ? 'En las últimas 24 horas, ' + nombres + ' estuvo' : 'En las últimas 24 horas, ' + nombres + ' estuvieron') +
         ' fuera de lo normal en al menos una medición. Además, estos indicadores ' + nota;
     }
+    if (peorHoy.length) nota = 'En las últimas 24 horas ' + (peorHoy.length === 1 ? peorHoy[0] + ' llegó a su valor' : peorHoy.slice(0, -1).join(', ') + ' y ' + peorHoy[peorHoy.length - 1] + ' llegaron a sus valores') + ' más desfavorables desde el ' + diaTxt(INICIO_EVENTO) + '. ' + nota.charAt(0).toUpperCase() + nota.slice(1);
     c.appendChild(el('p', 'mp-sub', nota));
     return c;
   }
