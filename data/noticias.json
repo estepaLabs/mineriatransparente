@@ -1,9 +1,69 @@
 {
- "actualizado": "2026-12-19T18:38:53.857171+00:00",
+ "actualizado": "2026-12-19T19:04:58.846857+00:00",
  "ultima_ronda_completa": "2026-12-19T18:12:35.625778+00:00",
- "total": 1240,
+ "total": 1245,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Acata pero no cede: Anglo American paraliza Los Bronces pero niega que tenga efecto directo",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQajVEcXRUbkMyTHMydDFmZ0xsazRYa1ZJdU94S1pRbkc1Z1pUNGFFZVlwdjQtTDJNV0lJdDBneFBvU2pKVVJVLXY2NGJnaC1UR1N2Q2dQbHVYZUowMGw1eGY4S3pNT1cwT21XbFEtbkxqZGNMVExtSDNpVWxXSUdMVG5lLTBhRUlLRENvOHpPMHRkdXJlN2YxN1pzQQ?oc=5",
+   "fecha": "2026-12-19T18:49:10+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "f9dbd3e1b186df15",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-19T19:04:58.846857+00:00",
+   "grupo": "f9dbd3e1b186df15"
+  },
+  {
+   "titulo": "Ministra del Medio Ambiente y Mapocho: 24 días hasta paralizar Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOTh1RERPMi1EbU5rVHNuVlhLcGJQOHNzRkg2dFYtWXVJYVN5SU9selhkWklxWTMtcE1COUQyVXg5VjhWOFYyM1NyZHJxSlNBamctdlY4aHVoeTc3YmUyMGpvTlV4S0JmTWFpRjBpcDQ2UlI4QUpKdng0TTlKQS1QT2UydGxUZDNMR0dHbDJWeTl6SmFSRzd6UThSQVZDaXZGMXVSNHVPYWhlejQ2NGxOcXMta2FFSHEyRWpB?oc=5",
+   "fecha": "2026-12-19T18:41:42+00:00",
+   "medio": "DUPLOS.CL",
+   "id": "f3744a1d703b21f0",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-19T19:04:58.846857+00:00",
+   "grupo": "f3744a1d703b21f0"
+  },
+  {
+   "titulo": "EXCLUSIVO | “Rebasó al río”: Los WhatsApp y la cronología del desastre ambiental que terminó en la paralización de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOHM0cWF1V2g1NHJjRHdVQ3ZvcVBVSzFvOVJUTUFlVFJUZzJRdU5zLWVodk1fNkUwdlN1QW9KZ0ktSHpjdWZsRTZhQ3hzNWh5NW5taDc1ejlfYWNYS2dBbWxsWUx4ZVlOX0ZzQ2VtajN6RVFIVEh5djY5U2MtSnlqNG1TcVpxR0dZNkZjRVA4aUNJVjY5dlNyRmxoM0lNbXhMMks5NEFJRVRKYjYyYzdlOWtFeExUTjc3aHV0ajhzMFJMMGF0b055YjhjWi1JZkIteU9lYQ?oc=5",
+   "fecha": "2026-12-19T18:41:00+00:00",
+   "medio": "Teletrece",
+   "id": "827fc31b30621055",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-19T19:04:58.846857+00:00",
+   "grupo": "827fc31b30621055"
+  },
   {
    "titulo": "Gobierno decreta alerta sanitaria por contingencia de Los Bronces y anuncia medidas para resguardar el agua",
    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTk5ZTkl0dEdIaE1CeFRSeW85UlBVN2d0MWdpTF90clk4eThYNXNRSEtjU0FyZ25jWWZJMmNZdFI3aEJURXkwcDFSbFRDbVBuMjdZXzh6cjAwdWM2TVlENWRzMGZpWW5iLUgzcDk3S0lvQnpGcDdWb3puWjF6OHh2ZlNJR0ZDRDFkZExhNDFidFhmUzBGdjIzOHZZVVJXR0h4cUEtaVpIMTFDVVJ5T3J6VXpnZmxNMHNPTmR0ZTRPcmswMEJwRms5ZGFRV0owbEROb1ZMSXU0WTNsNnRkcGxjSHJPLTZQNV9nRmVr?oc=5",
@@ -785,6 +845,28 @@
    "regiones": [
     "Metropolitana"
    ]
+  },
+  {
+   "titulo": "Reportan 'color anómalo' en afluente del río Mapocho tras nueva descarga desde Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcHBBRU0tOG5ZRnRmeldpZG9ndVhNMl9JZ3hVUFJobExHN0U4TmFMZFZDUkJRSFlhdkhOZXFFWW1kUjVWcm9GZjI4M1JoZmlpRW1HSTNfc2VGZy1EZ2xjRW8zLXpNLWhJb1lRRnV4T1c0cENOMzZNbXZ3RHJWdTVBR0VYVEw4SDZXakZMVUlvbEV0b0VHUkZ3U2lYRWhuN01xUGgwNWZPOTBzcUhaWS1iLXJyVTVkdnJ5MTE5WjBtc0ZzTlR4S3pIWFpoaVBhNzFCU3pmVGo1UHRHVUVabUVqMUpEdjR0VGp0azRCa1RwT0pxcTlkN0o00gH8AUFVX3lxTE1lMlBOUXItaXZuU3FhbjdPMW9HTmhia0dCVVFDM2dkSi1WZDZEZDBDcWxkd0Ywb1F4Zm5INjdqdHktQ2luSXljb3Uxc1gzdWlMajl2bi1EM1ZwVXpnSG9QODdKMTlMR2FwcEV6eEpFblFzQ3VVZDJCTzA1ekFDODliQ3Rwb1lFbS1OWW1HWTk4emlNd2FfbE1LMVpvX2owZl9PVXVHQkhUc3FGZUlnWlVBR2RxOUF0QU0tZ2t5NHFRNVBXZ0kwa2IybVhXbnNQSnA2cWZTYVRuZU1Qc0RlR1BuRjJiUkdvdzJKYXdBS01YUTQ2Wlp6VWYtNENUdg?oc=5",
+   "fecha": "2026-12-19T15:59:00+00:00",
+   "medio": "Meganoticias",
+   "id": "2fafc2b8cb3e01e0",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-19T19:04:58.846857+00:00",
+   "grupo": "43f365c188f79066"
   },
   {
    "titulo": "SMA ordena paralización de Los Bronces por 10 días tras nuevo derrame de material peligroso",
@@ -2388,7 +2470,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-19T13:38:55.345644+00:00",
-   "grupo": "63136962862ce4ad",
+   "grupo": "4f3040c7a23b9e2a",
    "tipos": [
     "derrame-agua"
    ],
@@ -2480,6 +2562,28 @@
    "regiones": [
     "Metropolitana"
    ]
+  },
+  {
+   "titulo": "Nuevo derrame de Los Bronces en Lo Barnechea: la descarga llegó a un afluente del Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUEpBdGZFazdaZXl1MGVQWjNlN3NYM0JTRWcyOEpHUk1wVURJZV9od1FLRnJHaGE2azhLMmRldU1xdFAyVTVXcEdXejRnM1VFVUtkek1WSU1SeFZ6R0p4dWhhX3pQYlczN0dsM29uWlVmNFVtRTZoVjc0SXczU0lWdTBnb1JKdmktWWdDeC15TkpNOXhOUENtRFc0eld4NmE4a19GdDRyYjRSYWo5QmdhZUMtazhyOTh6ay1zYkNaS01mc056Yl96WHpB?oc=5",
+   "fecha": "2026-12-19T12:46:04+00:00",
+   "medio": "DUPLOS.CL",
+   "id": "d33947f98c93499b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-19T19:04:58.846857+00:00",
+   "grupo": "63136962862ce4ad"
   },
   {
    "titulo": "Milei profundiza su acercamiento a Trump en el G20: el impacto en energía y minería que mira Chile",
