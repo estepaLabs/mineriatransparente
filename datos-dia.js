@@ -76,7 +76,7 @@
     var antes = null, lim = new Date(new Date(t).getTime() - 24 * 3600e3);
     for (var i = filas.length - 1; i >= 0; i--) { if (new Date(filas[i].fecha.replace(' ', 'T')) <= lim) { antes = filas[i]; break; } }
     c.querySelector('h3').insertAdjacentElement('afterend', el('p', 'mp-sub',
-      'Estación Río Mapocho en Los Almendros. Último dato: ' + diaTxt(t) + ' a las ' + ult.fecha.slice(11, 16) + '. Se actualiza a mano una vez al día, en la mañana.'));
+      'Estación Río Mapocho en Los Almendros. Último dato: ' + diaTxt(t) + ' a las ' + ult.fecha.slice(11, 16) + '. Se actualiza manualmente una vez al día, en la mañana.'));
     var norm = {}; (normales || []).forEach(function (n) { if (n.campo) norm[n.campo] = n; });
     var ul = el('ul', 'dd-lista');
     PARAMS.forEach(function (p) {
