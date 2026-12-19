@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-19T01:38:58.116130+00:00",
- "total": 387,
+ "actualizado": "2026-12-19T02:00:10.355422+00:00",
+ "total": 388,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -66,6 +66,22 @@
    ],
    "recolectada": "2026-12-19T00:39:00.212472+00:00",
    "grupo": "d94a107714d8a34a"
+  },
+  {
+   "titulo": "Los Bronces: Lo Barnechea, Las Condes y Vitacura evalúan acciones legales tras daño ambiental al Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjIzVUI4QnlZUXozcFBnWFZnZ194MElySlVjVGUxb1drWFQ2R2M0TWFsanY0Tk9XbzExQzhaUmUzbFU3WllWQ0xHYjZmVm9lYlBxRDNMTlZEalFXTk83dzdTYVJ1LUhXUkxQUm15eE5ZR2lScGlMbmE2ajduOW1YdzNjQThnUHVsQ1hyajJMYVpTVUtILUhsVHR2VGhNUHF1eFFB?oc=5",
+   "fecha": "2026-12-19T00:12:03+00:00",
+   "medio": "SoyChile.cl",
+   "id": "579941945a81e44f",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T02:00:10.355422+00:00",
+   "grupo": "579941945a81e44f"
   },
   {
    "titulo": "Contaminación del Mapocho: Fiscalía y PDI incautan equipos electrónicos en Los Bronces",
