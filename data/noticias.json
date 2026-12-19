@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-19T07:38:59.106361+00:00",
- "total": 391,
+ "actualizado": "2026-12-19T07:47:15.722123+00:00",
+ "total": 392,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -177,7 +177,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-18T23:38:51.905451+00:00",
-   "grupo": "284f3880363ac7ed"
+   "grupo": "991e685db7a22731"
   },
   {
    "titulo": "PDI incauta equipos tras nueve horas de peritajes en Los Bronces mientras Fiscalía investiga la cadena de mando",
@@ -193,7 +193,23 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-19T05:38:45.445199+00:00",
-   "grupo": "284f3880363ac7ed"
+   "grupo": "991e685db7a22731"
+  },
+  {
+   "titulo": "Nueve horas de peritajes en Los Bronces: PDI incauta equipos y Fiscalía apunta a la cadena de mando",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd3JldG96a3dLZ0F1WWlhQXBSRm1LbXg4SlJtc1NsekFuemFOOVVDNVJfZUtiOHdnUmRIMzgzNmFZbnVFMWRVeDZZZ3FsbFEzRVVvZ1NTTkliMWswMklQMm5vaG5odXNYZEsxd3paU1JfaXZxdnhnSXBsWVZITWhlYWIyc3lnTDl6NkJzVGhpUjJ3VkZLUTZxYldOOXJJN1hNQ0NhRndGM1JYUEZCWDYzWGZhYTR0QXhoYy1ReWlMcG9YcG5YN2s1RmlNamhhMWhYOHdwNF91WUM?oc=5",
+   "fecha": "2026-12-18T22:33:12+00:00",
+   "medio": "Atacama Noticias",
+   "id": "991e685db7a22731",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T07:47:15.722123+00:00",
+   "grupo": "991e685db7a22731"
   },
   {
    "titulo": "Anglo American afirma que bajó el manganeso en el Mapocho tras visita de la PDI a Los Bronces",
