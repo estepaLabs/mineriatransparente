@@ -25,6 +25,16 @@
   .chip.activo { border-color:rgba(200,118,58,.6); color:var(--cobre-claro); background:rgba(200,118,58,.12); }
   .chip span { opacity:.7; margin-left:4px; }
   .controles select { padding:8px 10px; border-radius:6px; border:1px solid var(--linea); background:#1f1a16; color:var(--texto); font:inherit; }
+  details.reg { border:1px solid var(--linea); border-radius:8px; margin:10px 0; background:#1a1613; }
+  details.reg[open] { border-color:rgba(200,118,58,.45); }
+  details.reg > summary { list-style:none; cursor:pointer; padding:12px 14px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+  details.reg > summary::-webkit-details-marker { display:none; }
+  details.reg > summary:hover { background:rgba(200,118,58,.08); border-radius:8px; }
+  details.reg > summary .rt { font-size:1.05rem; font-weight:600; }
+  details.reg > summary .rc { font-size:.82rem; color:var(--suave); white-space:nowrap; }
+  details.reg > summary .rc::after { content:" ▾"; color:var(--cobre-claro); }
+  details.reg[open] > summary .rc::after { content:" ▴"; }
+  details.reg .cuerpo { padding:0 14px 12px; }
   h2.region { font-size:1.15rem; text-transform:none; letter-spacing:0; color:var(--texto); border-bottom:1px solid rgba(200,118,58,.45); margin-top:34px; }
   h3 { font-size:.85rem; font-weight:600; color:var(--suave); text-transform:uppercase; letter-spacing:.08em; margin:16px 0 2px; }
   .faenas { font-size:.88rem; color:var(--suave); margin:6px 0 4px; }
@@ -144,7 +154,11 @@ function pintar() {
       const xs = fs.filter(f => f.categoria === cat);
       return xs.length ? `<h3>${esc(cat)}</h3>` + xs.map(tarjeta).join("") : "";
     }).join("");
-    return `<h2 class="region">${esc(titulo)}</h2>${lista}${cuerpo || (fa.length ? '<p class="vacio">Todavía no hay fuentes propias de esta región en el directorio.</p>' : "")}`;
+    const cuenta = [fa.length ? fa.length + (fa.length === 1 ? " faena" : " faenas") : "", fs.length ? fs.length + (fs.length === 1 ? " fuente" : " fuentes") : ""].filter(Boolean).join(" · ");
+    /* Cada región es un botón que se abre hacia abajo. Se abre sola si hay un filtro activo. */
+    const abierta = filtrando || rg ? " open" : "";
+    return `<details class="reg"${abierta}><summary><span class="rt">${esc(titulo)}</span><span class="rc">${cuenta}</span></summary>
+      <div class="cuerpo">${lista}${cuerpo || (fa.length ? '<p class="vacio">Todavía no hay fuentes propias de esta región en el directorio.</p>' : "")}</div></details>`;
   }).join("");
   const sin = vacias.length ? `<p class="sin">Sin gran minería activa ni fuentes propias en el directorio: ${vacias.map(esc).join(", ")}.</p>` : "";
   $("lista").innerHTML = (html + sin) || '<p class="vacio">No hay fuentes con ese filtro.</p>';
