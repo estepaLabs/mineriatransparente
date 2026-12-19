@@ -295,7 +295,7 @@
       });
     var c = tarjeta('Las noticias con más información',
       lista.length ? 'Últimas 24 horas. Las notas que cuentan lo mismo se juntan en una sola historia; primero van las que cubrieron más medios y las que traen cifras.' : null);
-    if (!lista.length) { c.appendChild(el('p', 'mp-sub', 'No hay noticias en las últimas 24 horas. Se buscan automáticamente cada hora.')); return c; }
+    if (!lista.length) { c.appendChild(el('p', 'mp-sub', 'No hay noticias en las últimas 24 horas. Se buscan automáticamente cada 15 minutos.')); return c; }
     var ul = el('ul', 'nr-lista');
     lista.slice(0, 6).forEach(function (h) {
       var li = el('li');
@@ -350,7 +350,7 @@
     var ej = el('div', 'dd-eje'); ej.appendChild(el('span', null, diaTxt(INICIO_EVENTO))); ej.appendChild(el('span', null, 'Más notas: ' + diaTxt(pico) + ' (' + (porDia[pico] || 0) + ')')); ej.appendChild(el('span', null, 'Hoy'));
     caja.appendChild(ej);
     c.appendChild(caja);
-    c.appendChild(el('p', 'mp-sub', 'Cuenta las notas que el sitio recolecta cada hora desde Google News y Bing News; algunas notas de los primeros días pueden no estar. Una historia junta las notas de distintos medios que cuentan el mismo hecho.'));
+    c.appendChild(el('p', 'mp-sub', 'Cuenta las notas que el sitio recolecta cada 15 minutos desde Google News y Bing News; algunas notas de los primeros días pueden no estar. Una historia junta las notas de distintos medios que cuentan el mismo hecho.'));
     return c;
   }
 

@@ -21,7 +21,7 @@
       "nombre": "Noticias de minería en la cuenca del Maipo",
       "institucion": "Minería Transparente",
       "categoria": "Noticias",
-      "descripcion": "Notas de prensa y comunicados de empresas sobre la minería de montaña en la cuenca, agrupadas por hecho. Se actualiza cada hora.",
+      "descripcion": "Notas de prensa y comunicados de empresas sobre la minería de montaña en la cuenca, agrupadas por hecho. Se actualiza cada 15 minutos.",
       "url": "noticias.html",
       "descargable": false,
       "formato": "Página de noticias"

@@ -37,7 +37,7 @@
     barra.innerHTML =
       '<span><span class="mt-et">Sitio actualizado:</span> <span id="mt-est-sitio" style="margin:0">cargando...</span></span>' +
       '<span class="mt-sep">·</span>' +
-      '<span><span class="mt-et">Noticias:</span> se buscan automáticamente cada hora</span>' +
+      '<span><span class="mt-et">Noticias:</span> se buscan automáticamente cada 15 minutos</span>' +
       '<span class="mt-sep">·</span>' +
       '<span><span class="mt-et">Datos de la DGA:</span> se actualizan a mano una vez al día, en la mañana<span id="mt-est-dga" style="margin:0"></span></span>';
     document.body.insertBefore(barra, document.body.firstChild);
