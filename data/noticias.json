@@ -1,8 +1,56 @@
 {
- "actualizado": "2026-12-19T00:39:00.212472+00:00",
- "total": 379,
+ "actualizado": "2026-12-19T01:38:58.116130+00:00",
+ "total": 387,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Fiscalía y PDI incautan equipos electrónicos en Los Bronces en el marco de investigación por contaminación del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0V1LU44WU5fNk5MM0QycktmYkRyOGNkd1FyV3dfelJrNkNONkFtTG5jVjZpVno4UmFSY2VsRzJlSW82X21jNmZkM0NPSDdWOTFKUy1fUHBQOWZ5MHBkVS11RVEwQnJvaXVQRFhZcnJEdEF6UGxlNUR4Xzd4T0tzUENZZkRnNjdxOE9XMTVBYjRlVVVVc0Y3MzNfUXR2R3pLZXZKWGFfTm5NUXU3VnpZ?oc=5",
+   "fecha": "2026-12-19T01:04:00+00:00",
+   "medio": "Puranoticia.cl",
+   "id": "b4031f8ada2263ac",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T01:38:58.116130+00:00",
+   "grupo": "d94a107714d8a34a"
+  },
+  {
+   "titulo": "Contaminación en río Mapocho: Fiscalía y PDI concretan allanamiento en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3RSdTRVS1JLX1pIbGdUbDE4WTFIVUwyWXU1ZkEwZkdsMkRseS1rRFh4elNMR3pZTWhKdlVQWE5UOFNMV25tVGpZb1RUenQ1WmhZNXo1U2lNZndLMlBuNl9fUmRJRjk0ZzJWVzdqNlNNOXQzUWZuZU96UXJ6M2VTV0xxVlBVZzBzTUdoNWxRNTJONnNocmxsWmE0SWotU0tqcVVCb1VPU2QxSE96YngwM3hrV2w3ZTJmS1QyeU53QQ?oc=5",
+   "fecha": "2026-12-19T01:00:58+00:00",
+   "medio": "El Dínamo",
+   "id": "666beba6ebdb4d60",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T01:38:58.116130+00:00",
+   "grupo": "666beba6ebdb4d60"
+  },
+  {
+   "titulo": "Tras operativo de la PDI en Los Bronces: Incautan equipos electrónicos y toman muestras de agua por descargas en el río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa3JGWUd6SkZHRzZqaEgtdERyOVZubGFoeTdlUnhqejVSSnRESVQ5bS1tWUtOWmVJN19nb3Zpbmgxa2d3SlZtRWdRczExTEV3NWdZVHNrY1VBYnNDcHFya01jQjhXN0lndFQxNHBfNnRhQ2VmZ25HcjcyMk5uNWRLZnlYYkdHV3RWdEZ3LUNtYVBad1dhSlJubjdtVE9nYzRUV3IwLW45N0htUzN5TVY2UDJvQlZrMHFVZW1tTnFnQUxjWE9MMF8yQmp3?oc=5",
+   "fecha": "2026-12-19T00:39:37+00:00",
+   "medio": "CNN Chile",
+   "id": "9bebdadc8fb89c2c",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T01:38:58.116130+00:00",
+   "grupo": "d94a107714d8a34a"
+  },
   {
    "titulo": "Fiscalía y PDI incautan equipos en Los Bronces por contaminación del río Mapocho",
    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXU1Q0NwWHJaQVZPaVhTNW1nZC1vaVZQUVVMT1BheXVRWjZRbDRhQzBGcEQ4eUk4RklPMUNORmNjRHhaZU9xSk1XN3AxMWl5M0g5YXkxdmFWMGJtc3lKNDVLaGNadmRGOTJBYXd2b2w0eUpZRHBaMUxmc2c4ajFFWTB3azJJdGZvS1RGUksydXlHNjhtejJaRHpZQWtVbzJHNGpRVWl4Smg4R2Zkdm1TeUZKaEtvaEJ1aWlV?oc=5",
@@ -20,6 +68,22 @@
    "grupo": "d94a107714d8a34a"
   },
   {
+   "titulo": "Contaminación del Mapocho: Fiscalía y PDI incautan equipos electrónicos en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWUQ3dUR1NzRkeVllSDFRcnRVdTljVEJXdUJJekR5c1ZIWkZ3YmxHLXBYNWtTVThveTJkN1BBMDJreFBaTlJZU0F5eHN6Sl9GeWw0MVI1Ym53S3BQUzRNRk1kTXJBWUJTWlUwQk9fTDdkQkV6M3ZkeV9KQURYUjNyMDRobWRzb1dYVV8ycGdJSjNhWUhaX2FrbVE0SHk2eGxHcldqLVA1OXN3MlVhYXZHNFNnRmp0eUpER0Z0M0lQWm8wZDNZM3I3S2k4ME05OHJ4UU5hdA?oc=5",
+   "fecha": "2026-12-18T23:55:00+00:00",
+   "medio": "El Mostrador",
+   "id": "979a463a30a6ed91",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T01:38:58.116130+00:00",
+   "grupo": "d94a107714d8a34a"
+  },
+  {
    "titulo": "Contaminación del Mapocho: Fiscalía y PDI incautan equipos electrónicos en instalaciones de Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZjZmTmZzQmlOODNaaGYwNFkwOUJodzV4MGtrRHU3T2xUZXVkenFDSFZ5Wkl0NUxHNzgyUmpnYl9iTXk2c3JZWktxOElLeHRYYWdnY0M3ZTRnUG91YVZ3V0JxbEJxMWs3YlNEQTBacE1SM0tIa1E1SlA1LWRWOU81b0NKN19XZG5hVjEtSHFIWDlkMkhfMEJPLVdVT3FwNjczamNxaWRpTms1QzduZlMyaG9oMXJPSU9BUUw3NjRsVmYxZS1ubEs3UDFNLVdrSTdhYzNSU3J5Ry1udTZDMy1F0gGAAkFVX3lxTFBKWEJvODVrT2Q4TndkMXlmUVppdUhjZUEtdmhrTmgwT1hteGdPc1ZDc0dmUTRiUXB5aXRITENTdDhXOTRRa0FyX214WUU1UFhTV1FoRk8yaXp6UjJ3SXp4MENwZFI0ZU0xRFcxWHlBb1RWVk5tVVd6M1lSbUtSQVZPbXlwY0FQUS1QbkdqRDM0Y3JIQm04YXphTS1WUnU1R21LZ0dodzgtUFI3R2ZQX1hBTnB1WkN2QjlCY0dMTXdYWVBxcGxkWE9GVklsRVZWLXRSaGJoV1ZZdGs2cXVfSHVHdldxeE00ZFU5RWJyem83NE1UcTM2akk1dGhhY05HelM?oc=5",
    "fecha": "2026-12-18T23:12:38+00:00",
@@ -34,6 +98,22 @@
    ],
    "recolectada": "2026-12-18T23:38:51.905451+00:00",
    "grupo": "d94a107714d8a34a"
+  },
+  {
+   "titulo": "¿Qué pasó en el Mapocho? La irresponsabilidad y negligencia de la minera Los Bronces que puso en riesgo el agua que tomamos en Santiago",
+   "enlace": "https://news.google.com/rss/articles/CBMingJBVV95cUxOSFdhSTlXenNpMjZfYXhEdFA5dGN3UDBwZmdVckJOVEJId2k5MUFsRF9idzNGa2Z1Zk9MYk5zNzBfMEZWWVY3RkczQS1MTWNKZjQ3b0lncERiSWpXR0ExcTZxNW5mNWphV2dLUjVwQmFENDRXLUlFWkxWb1BzODZjellCVnN2MTB0c2pYOWVmZlJjMjFoSkhzbXc2TTNHbmNGVjV2bDJkZm5NeUtRVGJnQmIwLUJWb0J3akJ3LUNhUFBSeHhTRldKRnhpcUtmeXdHeFhpSDh3Z1VtT0NtVFZkWlNZdXFHNGQ0R1NXbXh6TzVXQTNGZWd2V1R6WEJKS1lnLXlValVhUkZSNW9lYUQ5U2xkWVo3Z3ZwM1lkR2tn?oc=5",
+   "fecha": "2026-12-18T23:02:54+00:00",
+   "medio": "Greenpeace",
+   "id": "219bf3d9c3b439a0",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T01:38:58.116130+00:00",
+   "grupo": "219bf3d9c3b439a0"
   },
   {
    "titulo": "PDI incauta equipos tras nueve horas de peritajes en Los Bronces: Fiscalía indaga la cadena de mando",
@@ -65,7 +145,23 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-18T22:38:48.434934+00:00",
-   "grupo": "f32c7721b23e248b"
+   "grupo": "1637227e2e390625"
+  },
+  {
+   "titulo": "Tras visita de PDI a Los Bronces: Anglo American asegura que manganeso disminuyó en el río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUmhnRFVXXzluVjRfYTllMmZfNGlTRHlBZWUwSG5LOFNGRWQ3ZlY1WlNIN25fNzJZS3ctb09XeVB6Yk9hSTYxRnB6NlNpaWZOX1ltYW5uUEZ1c1VRR2d2aVlBekVYSTFkMXE3WmpjeFI1NllQa1hlQmdjaXpiekZSTnA3MFg3RDc5ejFWMjhrYkZrbWFrTGFOQ1R4VElYSHlCQXJOVEdvZ25STmJ4N1I0YzIwZEFNTVpPOVdaZHVFUHh6SmxsWEVJS0V6N1o2VFNzZEhxakQ0VTJRTGIxWWQyT0hoc2N2czIybjItUXdMQ2lCeVQ0U21NMVRoZG92X193R29aa3lyRUtBZ2h4?oc=5",
+   "fecha": "2026-12-18T21:59:56+00:00",
+   "medio": "BioBioChile",
+   "id": "1637227e2e390625",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T01:38:58.116130+00:00",
+   "grupo": "1637227e2e390625"
   },
   {
    "titulo": "Anglo American tras fiscalización en Los Bronces: Asegura haber actuado “de buena fe” y reporta “mejora consistente” en el Mapocho",
@@ -81,6 +177,22 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-18T22:38:48.434934+00:00",
+   "grupo": "63e9c051eb962174"
+  },
+  {
+   "titulo": "Anglo American tras fiscalización en Los Bronces: Defiende actuar “de buena fe” y asegura “mejora consistente” en el Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMnhEdTAtLUZkZVJQU2cyY2NvUXVPNWIxbkVZVTdCQ2lxeThLLXkwcUw4V3BNekJadi04OGRZLW9Oa2NlUGtjVWs1TVhTMHdLNVZfNFVxWFpUMHhrQnJRb2dWWGx2djhSSWlXcFZESTBsVzFNemJkUGJXb1FrWnZwVVJHeUFJRmhPVVNTT0VkUkpvX3FlTXJrMnpheVRUa254VU1RSmhYYlNvVC1YdEV5T2M4anBsYVhkQTVlQmVIUzZqT294NXRLUnJGUzVJMkhQMXBWbkdSdFBRTUpYd051X0JBclk?oc=5",
+   "fecha": "2026-12-18T21:12:38+00:00",
+   "medio": "CNN Chile",
+   "id": "a67b70aa832eeefb",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T01:38:58.116130+00:00",
    "grupo": "63e9c051eb962174"
   },
   {
@@ -545,6 +657,22 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-18T15:38:46.487006+00:00",
+   "grupo": "2e43a4a487f1d108"
+  },
+  {
+   "titulo": "Anglo confirma que Los Bronces sigue operando pese a crisis ambiental en Santiago",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNVFxa1pUeFBCcXp4UmNhaWxWQ1EtdGlyamM1ampPS0U4VkhpdTFTeloxV2dfUkEyYU9NYXQzR3ZiWm9kSVo5S2UtN0hqeWVMcDdXelJyX0dvWXdhLUV1N2w0NnVXVmZmRlN4N2p2Q1BLajlFekM2VEU2by13SzhWeTBkV0ZIbEwxUVJKY1BNSEdzVlZySWtZZG10U3l1QVdYM2VYOXZWSng3ZTd0T1QxMQ?oc=5",
+   "fecha": "2026-12-18T13:19:02+00:00",
+   "medio": "Bloomberg.com",
+   "id": "73d75e95ab183cb4",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T01:38:58.116130+00:00",
    "grupo": "2e43a4a487f1d108"
   },
   {
