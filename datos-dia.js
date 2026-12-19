@@ -133,7 +133,7 @@
     var evento = filas.filter(function (f) { return f.fecha.slice(0, 10) >= INICIO_EVENTO; });
     var tUlt = new Date(filas[filas.length - 1].fecha.replace(' ', 'T')).getTime();
     var recientes = evento.filter(function (f) { return new Date(f.fecha.replace(' ', 'T')).getTime() > tUlt - 24 * 3600e3; });
-    var ul = el('ul', 'dd-lista'), hayMejora = false;
+    var ul = el('ul', 'dd-lista'), hayMejora = false, fuera = [];
     PARAMS_MEJORA.forEach(function (p) {
       var conDato = evento.filter(function (f) { return !isNaN(parseFloat(f[p.campo])); });
       var rec = recientes.map(function (f) { return parseFloat(f[p.campo]); }).filter(function (v) { return !isNaN(v); });
@@ -156,7 +156,7 @@
       det.appendChild(document.createTextNode((p.peor === 'max' ? ' (normal: hasta ' + num(n.ma, p.dec) + u + ').' : ' (normal: ' + num(n.mi, p.dec) + ' a ' + num(n.ma, p.dec) + u + ').')));
       li.appendChild(det);
       ul.appendChild(li);
-      if (ok) hayMejora = true;
+      if (ok) hayMejora = true; else fuera.push({ ph: 'el pH', ce: 'la conductividad', turb: 'la turbiedad' }[p.campo] || p.nombre);
     });
     if (!ul.children.length) { c.appendChild(el('p', 'mp-sub', 'Sin datos suficientes para comparar.')); return c; }
 
@@ -183,7 +183,15 @@
       c.appendChild(el('p', 'dd-big', 'Hay indicadores que volvieron a lo normal, pero todavía no un día completo con los tres dentro de lo normal.'));
     }
     c.appendChild(ul);
-    c.appendChild(el('p', 'mp-sub', 'Estos indicadores volvieron a valores normales, pero no miden metales: no dicen si el manganeso bajó del límite. La DGA no mide manganeso en esta estación.'));
+    /* El cierre depende del último dato: no afirma que todo volvió a lo normal si algo sigue fuera. */
+    var nota = 'no miden metales: no dicen si el manganeso bajó del límite. La DGA no mide manganeso en esta estación.';
+    if (!fuera.length) nota = 'Estos indicadores volvieron a valores normales, pero ' + nota;
+    else {
+      var nombres = fuera.length === 1 ? fuera[0] : fuera.slice(0, -1).join(', ') + ' y ' + fuera[fuera.length - 1];
+      nota = (fuera.length === 1 ? 'En las últimas 24 horas, ' + nombres + ' estuvo' : 'En las últimas 24 horas, ' + nombres + ' estuvieron') +
+        ' fuera de lo normal en al menos una medición. Además, estos indicadores ' + nota;
+    }
+    c.appendChild(el('p', 'mp-sub', nota));
     return c;
   }
 
