@@ -1,8 +1,216 @@
 {
- "actualizado": "2026-12-19T15:38:43.314930+00:00",
- "total": 457,
+ "actualizado": "2026-12-19T16:38:56.390346+00:00",
+ "total": 478,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "VIDEO: Reportan coloración verde en estero San Francisco en medio de nueva emergencia por derrame de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXFKVmMxaFAtbEUxOTB4TlE0cUpRczhGcWhpdzBYWGlLdy1xNlo5Mk9neUN2MTFET3I4YjlWMENCQzBLTTVlbjVjLWFFNkZBWnZvLWZySzZCbWpOeUNWNUZCMXZDRndhaGFzNGpVVDIzR3JnRDh1ejBWVDlaVzcxRHlDS1piWjM3SDI4ckhFWHJxMFdyUXYzSHY0MVNhX1pNNW1RMUctYXN4Q2huZlHSAbMBQVVfeXFMUFlIdGphOXBxT09fWGR1cW5fUEVIbU04OGFpTmZteG9FZ0tjbW9LcmhTTmswbnVUejA5NWVqOWtDWHl6TnNtbVpCTUVkVXZSTl8xM2NqVmJCdEFXWk5Qc21SeUdwekxYa3FWSkhtUTFuTmxONXBCUHNvT2I5MFhmTWhPME54a1VfbGY1UG91MEhVVHRnTGFhTTd2LUxSd2JOY0h4WVREeUVlQ2RNTTF0T3NzaHM?oc=5",
+   "fecha": "2026-12-19T16:24:00+00:00",
+   "medio": "24horas",
+   "id": "78bd1d9332e32019",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "27fe954ecf2d4d0c"
+  },
+  {
+   "titulo": "Anglo American acata paralización de Los Bronces por 10 días, pero cuestiona su efecto sobre la contingencia",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTWZsWXJ5Q0RCamxIM1gyUXc4WkV4VkR6WFdiZ2RVSWtFemV2SktWY3ctZDN5QlZCaHJqNVQtdWRZQVdubGQydFlHVHJ3T0lEVXlndFBHME1selhDa3pWSUZkWkJXVlMtamtHcWVNclVLUkJ1MDRTYmZtTVV1cXF4M3NOZkxOdXVabXhISjRJZkVrNUs0QVdodGcxVHRBMWNWcS1ib0tlXzRoV3lUd0tnVFBIdzF5eDZEbFhQN3J2NTE1U3VNc3dSU1hUMHdkcXJWa0xmcGU4a2RpRnA4UXc?oc=5",
+   "fecha": "2026-12-19T16:17:25+00:00",
+   "medio": "Revista Nueva Minería",
+   "id": "aefb143b98a38c26",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "a43c97caaf702b32"
+  },
+  {
+   "titulo": "Anglo American por detención de faena en Los Bronces: \"No tiene efecto directo en superar la contingencia\"",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeUFKWmdnbHR6Y2I4ZEVHN2xBa0l3amIxX2NkbVBxdE95ZzVCZ1pmSFVnR2xSUno4R21PUXJRb01ubXo4MV9vWDY4ckVzMUQxblJWbG9ycDJFX3Z1R3lOSHljTFFGRExvOWNWRnNMWjhpM2dpVFZpeEdXRWVHR3pCN1dsU1ZSVHQwdXpTQkhxMkdGdmVwbUh4cXJ5TXNLc01lR2piOHdfMEZuNWRWMUZFNDY2X2VxUnZJTndCbzRodklEQUxx?oc=5",
+   "fecha": "2026-12-19T16:14:53+00:00",
+   "medio": "Teletrece",
+   "id": "9746a7050b7a2efd",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "9746a7050b7a2efd"
+  },
+  {
+   "titulo": "Crisis del río Mapocho: cronología de los 24 días que pasaron hasta la paralización de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYXFrRy03ZWlhZjVJSHR5RTJzSG1aNE56MHhFLThhbnhaaDlEWW1HbUNLU2NQUExibVBzMFpGck9NNjlYbElrNzA1aHFldnpMMHdadXQ5TjZQUFp5cFUxWWlKYzg3SFprMy1IYnhXTTE5eXFWZmFJcGEwNzZMVmpVVTZmU3RCR1pfeWthZ0hjeDRlSjRKTE9KYzFOc2xPWmdhcGV1bXZXVFVfeXRqVmZsTTczaWhvRmdaVHd1ZTJuekZWTDg?oc=5",
+   "fecha": "2026-12-19T16:10:00+00:00",
+   "medio": "DUPLOS.CL",
+   "id": "a43c97caaf702b32",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "a43c97caaf702b32"
+  },
+  {
+   "titulo": "Descarga de minera Los Bronces reaviva fanstama de racionamiento de agua",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN1Y4WVBCbGNqeDBDa1Z2MUZ1UXItTUNwQ2FUMUxzWWh1aFJZLWxaUTJ6ekpMYXdHYzJfdE1vaXIzV1cteEdpdzg4X2IyUkJSOWNrcUp5cmxpNVRGeGtCSUpjcjhTVzhrTDV5M2F3cFpjUEJkdXYwcV9ncVF4YWFjVy1ZR19XWXJObmZrZjI3MHBLd0doZHhCcWlGRG50NVk1M2VQcUhyQ3I?oc=5",
+   "fecha": "2026-12-19T16:07:08+00:00",
+   "medio": "estapasando.cl",
+   "id": "1ece0d78c442f07d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "1ece0d78c442f07d"
+  },
+  {
+   "titulo": "Difunden video de Los Bronces tras nuevo derrame al Mapocho: imágenes muestran líquido verdoso entre las instalaciones",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMGJwVXR4Vi1yNnFOOHQxemotWFVXNC1vZ3NLUUF6c294MWlTOGZkTGJHdWxPMDhWVHRYUGEwLUdJZ01lN01XTmx3UEs0Y21XbUNhMmpzUHFaSHdjbVdoMmdvZzctV3BGMXNheEpOZmdNdUlXd2JxUFVKbTJUYkhQcWI2VkVTTXhjYzVCYVl6cWtQdWRmdHF3bTJZSlQ1YXo4V1E?oc=5",
+   "fecha": "2026-12-19T16:05:00+00:00",
+   "medio": "DUPLOS.CL",
+   "id": "5ce9bd5bfcdfde06",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "5ce9bd5bfcdfde06"
+  },
+  {
+   "titulo": "Tribunal Ambiental autoriza paralización de Los Bronces por 10 días tras nueva contaminación del río San Francisco",
+   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNN0YtdkVzeHViRXNWZ3plV1FtcjRQOU5kcGdjVWRNSzJCNUxoTTltT3JLbHBWWUNtWGVQWGZ5ODVVUFZSb3RGZW9uaTBMQW1XMUFEQldTRzctZXg5d19lOTlwUVVweVNoNzhkajlwNHR5dFZfelAzZl9LRTVpRDRqN0E2Z0x5WFUxbGMzNlFuc2xJU2lkRVhJcjBObnV0dDZMYzdkdHBKWjlOMThtYUI2RzdtY293eXZ6NFpTVlZ3blhkdUtGTklnblo4aTh4RXllODJZUnQ3VWhFWVpmNHU4d1lURW9VRU5BYkdpYVdR?oc=5",
+   "fecha": "2026-12-19T16:01:15+00:00",
+   "medio": "Epicentro Chile",
+   "id": "22b8032af50cbc6c",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "b91bf8cd5112eb73"
+  },
+  {
+   "titulo": "Reportan 'color anómalo' en afluente de río Mapocho tras nueva descarga desde Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcHBBRU0tOG5ZRnRmeldpZG9ndVhNMl9JZ3hVUFJobExHN0U4TmFMZFZDUkJRSFlhdkhOZXFFWW1kUjVWcm9GZjI4M1JoZmlpRW1HSTNfc2VGZy1EZ2xjRW8zLXpNLWhJb1lRRnV4T1c0cENOMzZNbXZ3RHJWdTVBR0VYVEw4SDZXakZMVUlvbEV0b0VHUkZ3U2lYRWhuN01xUGgwNWZPOTBzcUhaWS1iLXJyVTVkdnJ5MTE5WjBtc0ZzTlR4S3pIWFpoaVBhNzFCU3pmVGo1UHRHVUVabUVqMUpEdjR0VGp0azRCa1RwT0pxcTlkN0o00gH8AUFVX3lxTE1lMlBOUXItaXZuU3FhbjdPMW9HTmhia0dCVVFDM2dkSi1WZDZEZDBDcWxkd0Ywb1F4Zm5INjdqdHktQ2luSXljb3Uxc1gzdWlMajl2bi1EM1ZwVXpnSG9QODdKMTlMR2FwcEV6eEpFblFzQ3VVZDJCTzA1ekFDODliQ3Rwb1lFbS1OWW1HWTk4emlNd2FfbE1LMVpvX2owZl9PVXVHQkhUc3FGZUlnWlVBR2RxOUF0QU0tZ2t5NHFRNVBXZ0kwa2IybVhXbnNQSnA2cWZTYVRuZU1Qc0RlR1BuRjJiUkdvdzJKYXdBS01YUTQ2Wlp6VWYtNENUdg?oc=5",
+   "fecha": "2026-12-19T15:59:00+00:00",
+   "medio": "Meganoticias",
+   "id": "43f365c188f79066",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "43f365c188f79066"
+  },
+  {
+   "titulo": "Francisca Toledo: qué dijo antes del nuevo derrame de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeUVYTTlGSEktOVh4bE5uVkpab1dGVHh0Q1BldzZqQXAwLXdxeTlkc2tidllYUWRBSTA4MExxWmFyNVE1VHBzRU0yMFNOUzRyTU5qc2gzczRuQ2ZmMFlMaUVFNlkxaFV3cXpMa1pBTWhBTU9MQzI1WGlGQjRMUS16bktzSlZyM0JiYlFsWTUwQVNxanN4eGZ3OXJUMUVWWUxZYTFxREszekxOSGt2ZWFJd0pKWl9xTlZDT2Y2X0pET2Vvb18wNVktTWJmM1c5X0QxVlE?oc=5",
+   "fecha": "2026-12-19T15:59:00+00:00",
+   "medio": "DUPLOS.CL",
+   "id": "90a4f337452b98e5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "90a4f337452b98e5"
+  },
+  {
+   "titulo": "SMA ordena paralización de Los Bronces por 10 días tras nuevo derrame de material peligroso",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc1dJZlo2eFBESkFObE9ScUI0R01TNC1uRmRRbmZrNGd5UHdvYmhxNldkeHJFbDV2Zks0Wkl5ZXdfdUE0NUlNdDVpSWN2aTFCbkh2NGdCTmY3QnplNFNfRE5GYTZ1cWFOTXBvLWtXZU5MMHA1TjhGY202eVU2bXRBdzZLNm9oQ1ZLd0RGMDJsRHNXZVF1QzVyZDVLc214RHFHa3NqY2h0NDNiZ2djTmtWVURpMjYtaGZVR0VQNkhrMHgzNFZJZUNv?oc=5",
+   "fecha": "2026-12-19T15:55:58+00:00",
+   "medio": "El Periodista",
+   "id": "3f83a42ff80a43cb",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "d90ccaf2c00774a6"
+  },
+  {
+   "titulo": "SMA ordena paralizar por 10 días la faena Los Bronces de Anglo American tras nuevo derrame",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd3ZjeUd4d01QemZqRmpMelV0cHYzXzliemI0UTV4c1ZReXB6THdQRTBXc2ZhazNrNWpKSkRQSWlMQWdxY0N1ekdjTGl6TDRHUDBjYUlPVl9pcjlKbmpnZUxzczFxeWNoNmhkVkt3c0F6MmhGc1RlcmU4RnZVd3dRemhaN29tYzRBdU83RmxVTVZpOVNTUDZZdkFOQ1U5SFlLa1VRNHl2azNTQVA3NWNNWTJDYkxtZnozaWpwYXR5NHIwNk00c0tjcHpWVElwOVHSAfABQVVfeXFMTlNqenI2blR6c2pyRk1oNmlsM1VYS0tveTQ5TnMxZHlvU3BuMVpCUk9ZS3ZBbnJNeEZlV0w5Qm1yWmUzX2hFU0NiTE9PY183azhUY2tJSHcxOGtDN2tucjlCYUJzRDlJR2s2ZG90WTd0UHJlX0pzcnNPN2I1ZWNCNDdReXVJWUQ2U09qcEFoaWp4SkdlbU9Edm11aVZHZFJUa00wWDJRMVNGU1BTMFdIYXJMLVN0OG1OR2ZQRm92c05kSDRKMk9UR09PSXowS0Vkd1JLdE93bkRaWDNQUDJPYkZhRWRZb1VZVUd4M1R2M01O?oc=5",
+   "fecha": "2026-12-19T15:55:55+00:00",
+   "medio": "La Tercera",
+   "id": "b9b8cf371cc872f2",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "d90ccaf2c00774a6"
+  },
+  {
+   "titulo": "Anglo American tras orden de paralizar por 10 días las faenas en Los Bronces: 'Acataremos de manera inmediata'",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZXQ3UjNVUkZvelFkYTZvcXg5dVJoZHpLSXBQZ1ltTkxRTTUtRFVFVWFpaE1fVHp3LU1LUjhCLTkxVlVleHJ4UHR0bGNBZnBkbTZ4ZVFZLUcxcXVFSFZIdkpTX2FTWjgxQ0tWd01nNGxuaUI0OWJUanh5VnBtT0lYbWpDbWZfNHZ2Z0VpdVI5LU8xZ1gzZENkLU9NUVV5TnVXd2hJNjBCYzBvNGhVbnBtTNIBtgFBVV95cUxOSUI1ODhZQWU4LUgzODgwYWQ0dnBhT29mZEJfQ0Y5MnZQSGJsdWMyaEVOYkFwYWN1alh5VkJzOW8wekdKMFpiLUowYnk3aXdhMkpWYUxLa2lwdnRvcUxzdkNtUmV2Ukt0azdaWnVsdzJPUjZMamFzVDlrYUJ0R3RRajU4cllCU0ZUVkdXSTU2dUh4bFJmVGk0ZDQ3Q3ljN19qdlhFMUVsSEtnZXotWXBKWGF6M2pVQQ?oc=5",
+   "fecha": "2026-12-19T15:54:00+00:00",
+   "medio": "Meganoticias",
+   "id": "549c1decc0d2133c",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "549c1decc0d2133c"
+  },
+  {
+   "titulo": "Anglo American no logra frenar derrames al Mapocho: SMA ordena paralizar Los Bronces por 10 días",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeEQ3NGQwNjdrYXRST0lGZnEtbVl2NVBHYW5DME9ZTXdDZUc5eFJUbVh4dTVrU0JmalJ1MThWLU5MUmxtRHRWSzllWUxZRGVHMTMtcXFaMTlDR2lyaktLTTVzM3pBYWhHOE9yay1UNHd4eEJpU3E5NkQ4eGw5b21HdlYyTXRGRGtuNXpUbWR0djhNWFpCSlJSYVZ4M29laVo5RHdNdWdzbGVjR3d6amZ0VmRpNjdLTGFfbWRrMldYQW9lTTFURjVfdkM5Tlh6WUdENm9CYk4tVzhmZ0tLT0daaXF3?oc=5",
+   "fecha": "2026-12-19T15:50:47+00:00",
+   "medio": "El Mostrador",
+   "id": "d90ccaf2c00774a6",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "d90ccaf2c00774a6"
+  },
   {
    "titulo": "SMA obtiene autorización judicial para paralizar Los Bronces por 10 días tras descarga contaminante",
    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMzlCaWFVVWtNTERqMlVucTB2ZENiU1l4aG02dll5WTFoQW44aUNhcHJqdTZfWkhXQ2VwVlhqaks2cUZfSXM5Unpvakp6M2M0c0x1d29pUUlmbnFsMTY2ZG8tUFFiMkdkNHo1bXJjeXFJcng0eFBBczJHaHZlWHVXRzg2MGVHSWxiUmpIUWdubTIwWjliazFoT2paRzR1ejd0Q1IyRldwRzJRVEJlRXIwMk9TSWk?oc=5",
@@ -66,6 +274,22 @@
    ],
    "recolectada": "2026-12-19T15:38:43.314930+00:00",
    "grupo": "6e6be1d7fc8b4e12"
+  },
+  {
+   "titulo": "SMA ordena paralizar Los Bronces por 10 días y exige a Anglo American garantizar la “nula descarga a cursos de agua”",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR0w4UlEydDRWMWlyUllQWkhxcndISTVwR191RHdrakE4VzI3TUd3WFF5cjRRMFNNN09aenBRUlVfTnliLWdwV2ZQald1Zk9hQkVmQXVVUmh6eURobVBiY3hIeHNPY0lkb0MtbG9nQmhGU0RvQkNaMEpGWTFMdlVNT3pnVXFlVEFqRFAyLVhfby1wZkRzeDdwYXQ4ZlNNaFljYUgwZ0lUR1U2aVFrd3FzOFhRWG9MakJUQmpSZ2I4QTdncmE1bV9HQXNnMTVwRmcyUHZFZWVTWEFEdUdfbFNBQWZiTWPSAfgBQVVfeXFMUGJNUTBESnpHZUpTdk1kQU1iUzMtcDY3ZWVDQ0JETmFiV2RXcjNCRTBHUkxfSzlBWklhUHFLUnZ4SHNINmZLTV9rYzNPVlVLUmhubjllRTBSaFQtWExHMnkwMjRwbjhCQTN1R0tlOVJoREdpZ1EtclNmT2V2OFJ6OU1senAyV1hMbE01RWNkcTkwTW9PWkh0VzJFQXVfc3dieXozRy1qNHh2eTBLckllZWM5VXZwemNLNHFITEtNTVJGWGpaVEFWaWctQVZtbDlwaHdaVVNBbHB5TnRvVHdNZlNzRE1kcURKaFdwakZXVW9aS0VCdHhSbGk?oc=5",
+   "fecha": "2026-12-19T15:26:20+00:00",
+   "medio": "ADN Radio",
+   "id": "56ff54117f67c2ba",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "56ff54117f67c2ba"
   },
   {
    "titulo": "Tribunal autoriza frenar Los Bronces por 10 días tras nuevo derrame",
@@ -132,6 +356,22 @@
    "grupo": "046462e76b7e56a3"
   },
   {
+   "titulo": "SMA ordena paralización de Los Bronces tras autorización judicial y gobierno declara alerta sanitaria en la Región Metropolitana",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObm9aQWVwRHVHMlBJbldYbTVhVmFyd0VkM2RWSktLU0MxeGRWRW16VnVZRjRjajh4SnlBSDBwR1loYmxQVFQ2VGJvRF92dmFxUndOdllubjh6S0tJZEV2cElIZ3BSVmFWdnNXMEd3OTlFV2tHQmF2MExpX0FvdXdIT1cwUjcwMllDdVJQMGJ2N3YzZUN4cXRZMkFyeUdjQWNNWHBxSUFmRlQ?oc=5",
+   "fecha": "2026-12-19T15:15:00+00:00",
+   "medio": "Diario Financiero",
+   "id": "30582754bb52eb6c",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "30582754bb52eb6c"
+  },
+  {
    "titulo": "Nuevo derrame de Anglo American: SMA pide paralizar Los Bronces y recurre al Tribunal Ambiental",
    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLWpIVWlLb1ZvV3VPVFhxUF9GSVBWeEt3VHYwLVJiUEVXRldPNmhnX2hsMW4zTUwyeWJvZ3REMU9UTGMwa1VrcGhmUTYtZjZZZ3ZheWtCOFpNU3ZybGJqZHVqa0hMV05TTzdoeXR6a2ZSMmtoMzBYc191R2xWdk1SRXR3U3Y3Q2hSMnZDcTV3R2VvY2M4UW5kVTgyak5sTm51QkdkQzlMQ21CYVBNRTY2OGdLTU11RXloZkxUcHgweFVPUEdW?oc=5",
    "fecha": "2026-12-19T15:12:37+00:00",
@@ -148,6 +388,22 @@
    "grupo": "091cd83fa1146b62"
   },
   {
+   "titulo": "Tribunal Ambiental autoriza paralizar minera Los Bronces por 10 días tras nuevo derrame de Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWHhIeE1rVXdkQ2xQUkVRdXh4Q0NRc3pKbngtblBLRXdiNTlBUEljeUNEZnBLa0lOaDZ2RF91UWNBMEk4SEg2NENaNDZhREdaUVhkdDQwOFlmTUs2dFd3bXlrb3NJQWk0ZkpUVEFYOVBpRmtsNnRkVnUwQ1YwUW9fNHVuU3U3Tm1RZHdsa05EMEZJLWxRTEZMWS0ybGZ6UWhlY0ZvRDdFQjB0dTktVHBiTlF1anJ1aUlFSzRTVHgxSFppSF9hZEpENUxWYmNuZy1KQl92VlRYdVjSAewBQVVfeXFMUDJyU2lDdmROWHJCU2RQNzEtMWZ5dnNoME1TRUdxOUdTeHh3RVlFV0Nqb1J2aVJYcExrTE55aUVlc1RzMWhVbng4NnZDaUFIQ0x5Rk9KSXBoZ3NqU0MxelFTS0ZtZUotNGlHTzI3dHREYk41NnRCSnBiSzZOTTV6SU50Zl9rNFhkT3ZDd1hjbHNlbXUtVWVDNUdjVFdZMGZjM3pmNFdGX1Q0UFdXSTBOc3B3Z3hIVnRqUWJHWFFQeUJpRHZkZFBlR1ZkbXBEV052cXU0UjY2RFJGYllCaFFiLUVjUkZnUEh2MDMtT2w?oc=5",
+   "fecha": "2026-12-19T15:12:37+00:00",
+   "medio": "ADN Radio",
+   "id": "c70050d1b598d8aa",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "b91bf8cd5112eb73"
+  },
+  {
    "titulo": "SMA solicita paralizar Los Bronces por 30 días tras nueva descarga de metales al río San Francisco",
    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNkRqXzZQU3F3ZUJTZ1k2eEM3ZUstYVFTR0doRDF2eExpaDlGLTdIbXNJb2JGMmg1b3pHd0k5R3RaXzh3NW5BVmlLVnM4TDhvSjFyMDVVbGxqYmNaclBUUnRJMVZaZThWUENHa3U5QTEydDFpU3hfYVk5a1JVcnpfWXh3UnpDdFdZcG01NENZaVI3Vk10OGtuZ0NycWhoTzZOY3hSZDd4bGNIamlfUVNrdllnWVJVUzR3d0x3R3ExV2FmS29Db25nLVQ0M0hydEljV3c?oc=5",
    "fecha": "2026-12-19T15:08:14+00:00",
@@ -162,6 +418,22 @@
    ],
    "recolectada": "2026-12-19T15:38:43.314930+00:00",
    "grupo": "33192e477779afc5"
+  },
+  {
+   "titulo": "Autorizan paralización por 10 días de faena minera de Anglo American Los Bronces tras nueva descarga a estero",
+   "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84YkRVU0pLeE5Vb254ZUtTQ1BFRDI1aGFOZk94WHJCeU1WYVNnVlptZFdhM3BvbTItZGxwV0JkZ0Q3SE9QdTBWNDRRREp4aHJ3WmRTanM2MXFTWDhRUFFQNXByU3NiVVdsLVkxRjNhdXpMRld1YnpMNw?oc=5",
+   "fecha": "2026-12-19T15:06:33+00:00",
+   "medio": "Ex-ante",
+   "id": "9909c7309255e649",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "98564f14796761ae"
   },
   {
    "titulo": "Contaminación del río Mapocho: quién es Manuel Zará, el fiscal que investiga el caso Los Bronces",
@@ -228,6 +500,22 @@
    "grupo": "091cd83fa1146b62"
   },
   {
+   "titulo": "“La población necesita respuestas”: Orrego solicita alerta sanitaria tras nuevo vertimiento de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSmZjaG5kaEVXMmtaU0hYM2JibTNWd1lnWnFMXzBkbXdqamYtSHNQV2g5REdHeTN0LWlHWFhWOUtINmh5VFdUUEk3YXlHclNodnJKV0VGdzlWZmVpN3cwZ3g3cnJPMktHRnhWSXYxbXREZ3NrVGgtdmhicFRqU2x4eWM4c0tUV29iUkxweWQ5OHZ2dWpGNk9LaVJiRjh4elhyWWY3SWpicUNJM09OWEJNWkZLSTVJX2haX1N2bFpWSjJuWTVnSDdlbWg2UkVqamhxZVFhc29faWpEWTFuM2tnMWNqNWI4Zw?oc=5",
+   "fecha": "2026-12-19T14:43:10+00:00",
+   "medio": "Radio Pauta 100.5",
+   "id": "082a856d52fd52dd",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "712921002fee4062"
+  },
+  {
    "titulo": "SMA pide paralizar por 30 días la faena Los Bronces tras nueva descarga al estero San Francisco",
    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcjJwczh5SWYzVlhhaE9jekdzVGstYkpsczh2SEZEelBxaGhORFNUUUNENVlVLUhacVFvQ2ZWVjJGa0RrYUFoMFUzN0F5aGIwc1VIXzZqdVdvdUVSZzNOVVNuQUxkaGdDVDlMczh0YzM4UVU3b2FuNmRoRkx2LUZDdU5DZnB6dzQ4NldLQVlHdi1lSFFUU1dFX0x1bTduaTZwV2lGQmpSd2dRX0V6WHptU0J1cFRJTW9kOTFZcnl3?oc=5",
    "fecha": "2026-12-19T14:31:25+00:00",
@@ -274,6 +562,22 @@
    ],
    "recolectada": "2026-12-19T14:38:54.115045+00:00",
    "grupo": "761a01cfae72faa4"
+  },
+  {
+   "titulo": "Oposición pide paralizar faenas de Los Bronces tras nuevo derrame de metales e iniciar acciones judiciales",
+   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUVFoV2ZmX29tcDY5SjRxel9mSTVlbEFRUkoyUHEybm1uNXJYa19GN2J0M1dVOVd2Y2dpcmxvTGY0azE5M1ZHang4M1NYVmRrbjFKSHRSSjVjUnFDdndfbjhBT2FzNmxNaGkwOXViYVZIVkQxTWszdEdESTk0Y3M0WDVlUWhvOUZVUjdfdzNTNkFKTFhwY04xVVBDWUNYSDBmdW9lbkt0eDdwVlAtU0JmY3N2ZmxKemlNdXhKX0F6UWVSRmQ5bzNPOEhjcThCaVdkNEVqT3JR?oc=5",
+   "fecha": "2026-12-19T14:25:00+00:00",
+   "medio": "infogate",
+   "id": "389bf6a362e4a24a",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "389bf6a362e4a24a"
   },
   {
    "titulo": "Tras nuevo derrame SMA solicita paralizar operaciones en Los Bronces",
@@ -545,7 +849,7 @@
     "Mapocho alto (río San Francisco)"
    ],
    "recolectada": "2026-12-19T13:38:55.345644+00:00",
-   "grupo": "7b9de743b9897cfe"
+   "grupo": "712921002fee4062"
   },
   {
    "titulo": "SMA solicita paralizar faena minera de Anglo American Los Bronces tras constatar nuevo derrame en el estero San Francisco",
@@ -594,6 +898,22 @@
    ],
    "recolectada": "2026-12-19T13:38:55.345644+00:00",
    "grupo": "5db7678b05cb9639"
+  },
+  {
+   "titulo": "Orrego exige alerta sanitaria y paralizar Los Bronces tras tercer derrame de Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTGRSQmZLNGtPZE1PMHB6RWV4cThPczZLdjhzNHlmU2lhVmFUYUtwTV9BZjB3RHlKblpJUVZtLWM1VmlRZC1QQ3N2dEhMM2JtcDFmazktRXNOMUZjX0hlb0JDMkVjVFdZbjNNcVpEWjdpOG5ZWi1hTVJvbTVBcXcycUxXSVNEc1NYV1JKX1VMc3VMRWVaaHd4Q3ZzM0taYUw2WFlSN3pIUmNDQWR0Tk5IY1NpTklqaTYwdkE?oc=5",
+   "fecha": "2026-12-19T13:21:00+00:00",
+   "medio": "Nuevo Poder",
+   "id": "712921002fee4062",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "712921002fee4062"
   },
   {
    "titulo": "Nuevo derrame de Anglo American al río San Francisco: SMA pide autorización judicial para paralizar Los Bronces",
@@ -1426,6 +1746,22 @@
    ],
    "recolectada": "2026-12-18T18:39:02.319427+00:00",
    "grupo": "8495a77af997085d"
+  },
+  {
+   "titulo": "Orrego planteó paralizar faena de Los Bronces si persiste contaminación del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZFVvblJYYlJBbTZoU19wTU5jWWVZTDdYaFRLLXBCMW5Ud1RTcUtndXdMc0pBQURERS02WTVUZXl0TnZYby05clV1bjVaVjA4NGNIb2ZfWjBTOVh3U1RVWTJrRVppVG1FbV9mUkVTclc4NktOdUZybnp5REQzQ1lsTE1sWWR0UVR1WHQ5MlMtVDlSWGVlcV9tNUJJUG5SQkpCWHp6VHVOcDRZTmUtbHBQYnVReDgzYzVZYWVNMnl6RjBKeTYyNENQSlhJOFdQNURUUDlnRTM4M2U2NmVac2poR2NqQlJUOUVnZ1M5ZmdnVdIBjAFBVV95cUxORHZES0JPYjBJXzc1cTM2aFdXeHN5ZlRkS0xVYkFGcktlN19oTXk3RXpOYVVWVXZZa2l4OXdNSHd5bVhIMXBuQnhpdkI0ZXRTNlliWWZTWXhxV3VVUEVYRkRSMUJCT0lxd0JZcVFfNDhjcXU1THBTTDV4aHpkNnNBbFJteWZqelU3aWtKVQ?oc=5",
+   "fecha": "2026-12-18T18:26:00+00:00",
+   "medio": "Cooperativa",
+   "id": "65de351e0448f387",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T16:38:56.390346+00:00",
+   "grupo": "65de351e0448f387"
   },
   {
    "titulo": "Investigación por contaminación del río Mapocho: Fiscalía realiza peritajes en la faena Los Bronces",
