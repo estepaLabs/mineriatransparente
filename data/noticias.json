@@ -1,8 +1,72 @@
 {
- "actualizado": "2026-12-19T11:38:56.139248+00:00",
- "total": 394,
+ "actualizado": "2026-12-19T12:38:45.691462+00:00",
+ "total": 398,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Alcalde de Lo Barnechea exige paralizar operaciones de Los Bronces tras nuevo derrame: “Esto no puede seguir ocurriendo”",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFkzdEIweVIxdl9BUnl6aW45WkRmQ3lJS293bWh4UHktdVR1U1A3blhFR0hlRU5zdHd1Qm1nMHdvM01WRmdzREszQ0YtY3NNaWZ5cjFwSFRHX0NIUGlxYjNiT1E0cTB1OC05S0t3el9FYzV5b2V5TTJkeUk3OE1vZE9wYnZ6QUVYeEpkbXAwd04zaXN2YXZlREFKTjY5c3ozZHEzVWhuaE9uVWFJN3lOcjl6clhOeVJucVl4WndWWEh4VjdX?oc=5",
+   "fecha": "2026-12-19T12:27:54+00:00",
+   "medio": "Teletrece",
+   "id": "0d00275688cf5295",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T12:38:45.691462+00:00",
+   "grupo": "c0dfa9072e16fde5"
+  },
+  {
+   "titulo": "Alcalde de Lo Barnechea exige paralizar Los Bronces por derrames que ponen en riesgo al río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObEFsbUlwSXB3NXlHOTFXMW1qMXN6VVFod0RIOFR6b3pya2dQREFuM2pINjEwZkN6ZG5FaHotbVg4WkgtbVJDYWJCQWUzb3ZwOEUtcm9DXzJKZjg0eXpqNGFfS2cwcjY2c0I3UVZyOGlQN0FpUVc4bkdzZnpfZGdKNDkxWFFfVjZIVXhTUUc4WUZuV3FTV0FVeHRWZXhVZ1BYdXVjaGtuZURjbHQ3OVI3VjFEc3h4UmN4SEx2bXpVN2FKVDBFWmJWclNSd244elhObVA1Q0gteFZzUQ?oc=5",
+   "fecha": "2026-12-19T11:54:27+00:00",
+   "medio": "Atacama Noticias",
+   "id": "c0dfa9072e16fde5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T12:38:45.691462+00:00",
+   "grupo": "c0dfa9072e16fde5"
+  },
+  {
+   "titulo": "Alcalde de Lo Barnechea exige paralizar Los Bronces por derrames que ponen en riesgo al río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUS1UdmhudjczM0RhSUNhcDBvSHRfSFcxLWF5ZWZ4QXlYVGdwQ185S1BpcEtDQkw1bnRremRpNHZGNlk1bS1oOVZPVS1oTmpqaFVlSzUwQ043Z0lvclc3N2FWV0RUOG5SSVpkRzFzVk5WSFBERDByeF9jRWRUODZkZUlxTlBlRUFXRERYcEFoRWJSbUtwLUV5QllETVUwM00xa2RQYnR4bWQ2S3dtRjNpSGNhYl9NTjcxdG1Xc19PZ2dPejJXaGpPX3JJeGszeXVYT2FYQU16SEpxdHlHQ05FUFp0Z041elgzSVNBcDU0U0FqQ1Z0aFJkZ1RPQQ?oc=5",
+   "fecha": "2026-12-19T11:54:27+00:00",
+   "medio": "BioBioChile",
+   "id": "c01fe050813f4535",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T12:38:45.691462+00:00",
+   "grupo": "c0dfa9072e16fde5"
+  },
+  {
+   "titulo": "Nueva descarga de solución con metales de Los Bronces llega al río San Francisco",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObm9aQWVwRHVHMlBJbldYbTVhVmFyd0VkM2RWSktLU0MxeGRWRW16VnVZRjRjajh4SnlBSDBwR1loYmxQVFQ2VGJvRF92dmFxUndOdllubjh6S0tJZEV2cElIZ3BSVmFWdnNXMEd3OTlFV2tHQmF2MExpX0FvdXdIT1cwUjcwMllDdVJQMGJ2N3YzZUN4cXRZMkFyeUdjQWNNWHBxSUFmRlQ?oc=5",
+   "fecha": "2026-12-19T11:47:00+00:00",
+   "medio": "Diario Financiero",
+   "id": "e5490e1225423a04",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T12:38:45.691462+00:00",
+   "grupo": "e5490e1225423a04"
+  },
   {
    "titulo": "Nuevo incidente en Los Bronces: investigan descarga de material peligroso en río San Francisco",
    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQlY3RFQ2Rkd4OGRlU3g0WXFWUnRvZTRhamZpeUJHWW1GTnd5TE9UWUN1UUhYYmVXM0J0NlpHcE1jSlNCek9HalBGQy1MNlpFaWx3UnJwUThuTFhKdjB3WExRUkJBVlhXX2RxQk5lSmRrS25EdTVfMjQtQ3RmZWZ4SjV5QlRvVTE4VW9JNWpvS2xaZDEwUWg2UzBMdUNZRE44bnQ3N0lVVHVkNjdYd0VVMjFpVlV6bk1UZnIzZUhFcko1Rmg3MDN0NzNHeWNEaE0tUHc?oc=5",
