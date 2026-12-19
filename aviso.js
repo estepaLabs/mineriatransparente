@@ -27,7 +27,7 @@
       '<p>Reunimos en un directorio las fuentes públicas sobre la minería y, a partir de ellas, armamos casos sobre sucesos relevantes, cada uno con un índice de transparencia. Lo revisa una persona con apoyo de inteligencia artificial, y puede tener errores u omisiones.</p>' +
       '<p>Solo reúne información que ya es pública y siempre indica su fuente. No representa a ningún partido, empresa, organización ni posición política.</p>' +
       '<p>No reemplaza a las fuentes oficiales ni las indicaciones de la autoridad. Mientras estemos en beta, el directorio, el índice y el diseño pueden cambiar, y cualquier cambio se informará.</p>' +
-      '<p class="mt-av-pc">Se ve mejor en la pantalla de un computador. En el celular funciona, pero los gráficos y las tablas de los casos se ven más apretados.</p>' +
+      '<p class="mt-av-pc">Para una mejor experiencia, se recomienda acceder desde un computador. En dispositivos móviles el sitio es funcional, aunque los gráficos y las tablas de los casos pueden visualizarse con menor detalle.</p>' +
       '</div>' +
       '<button type="button">Entendido</button>' +
       '</div>';
