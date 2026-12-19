@@ -7,7 +7,7 @@
   var LIMITE_RIEGO_MN = 0.2; /* mg/L, norma de riego NCh 1333 */
   var PARAMS = [
     { campo: 'Q', nombre: 'Caudal', unidad: 'm³/s', dec: 1 },
-    { campo: 'turb', nombre: 'Turbiedad (barro)', unidad: 'NTU', dec: 0 },
+    { campo: 'turb', nombre: 'Turbiedad', unidad: 'NTU', dec: 0 },
     { campo: 'ph', nombre: 'pH (acidez)', unidad: '', dec: 2 },
     { campo: 'ce', nombre: 'Conductividad (sales)', unidad: 'µS/cm', dec: 0 }
   ];
@@ -69,7 +69,7 @@
 
   /* 1. El río según la DGA: último dato, comparado con lo normal y con 24 horas antes. */
   function rio(filas, normales) {
-    var c = tarjeta('El río ahora, según la DGA');
+    var c = tarjeta('Estado actual del río según la DGA');
     if (!filas || !filas.length) { c.appendChild(el('p', 'mp-sub', 'No se pudieron cargar los datos de la estación.')); return c; }
     var ult = filas[filas.length - 1];
     var t = ult.fecha.replace(' ', 'T');
@@ -213,9 +213,9 @@
   var PARAMS_MEJORA = [
     { campo: 'ph', nombre: 'pH (acidez)', dec: 2, peor: 'min' },
     { campo: 'ce', nombre: 'Conductividad (sales)', unidad: 'µS/cm', dec: 0, peor: 'max' },
-    { campo: 'turb', nombre: 'Turbiedad (barro)', unidad: 'NTU', dec: 0, peor: 'max' }
+    { campo: 'turb', nombre: 'Turbiedad', unidad: 'NTU', dec: 0, peor: 'max' }
   ];
-  /* Misma tolerancia de 5 % que la tarjeta del río. En sales y barro, estar bajo lo normal es agua más limpia: solo cuenta el máximo. */
+  /* Misma tolerancia de 5 % que la tarjeta del río. En sales y turbiedad, un valor bajo lo normal no es una alerta: solo cuenta el máximo. */
   function dentro(v, mi, ma, p) { return v <= ma * 1.05 && (p.peor === 'max' || v >= mi * 0.95); }
   function mejoras(filas, normales) {
     var c = tarjeta('Lo que ha mejorado', 'Compara el peor valor registrado por la DGA desde el ' + diaTxt(INICIO_EVENTO) + ' con las últimas 24 horas, en la misma estación de Los Almendros.');
