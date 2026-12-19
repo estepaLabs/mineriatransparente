@@ -1,8 +1,24 @@
 {
- "actualizado": "2026-12-19T10:39:09.280979+00:00",
- "total": 393,
+ "actualizado": "2026-12-19T11:38:56.139248+00:00",
+ "total": 394,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Nuevo incidente en Los Bronces: investigan descarga de material peligroso en río San Francisco",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQlY3RFQ2Rkd4OGRlU3g0WXFWUnRvZTRhamZpeUJHWW1GTnd5TE9UWUN1UUhYYmVXM0J0NlpHcE1jSlNCek9HalBGQy1MNlpFaWx3UnJwUThuTFhKdjB3WExRUkJBVlhXX2RxQk5lSmRrS25EdTVfMjQtQ3RmZWZ4SjV5QlRvVTE4VW9JNWpvS2xaZDEwUWg2UzBMdUNZRE44bnQ3N0lVVHVkNjdYd0VVMjFpVlV6bk1UZnIzZUhFcko1Rmg3MDN0NzNHeWNEaE0tUHc?oc=5",
+   "fecha": "2026-12-19T11:36:48+00:00",
+   "medio": "Epicentro Chile",
+   "id": "2c248998f1aad2b5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "recolectada": "2026-12-19T11:38:56.139248+00:00",
+   "grupo": "2c248998f1aad2b5"
+  },
   {
    "titulo": "Contaminación del río Mapocho: todo lo que necesitas saber sobre lo sucedido con Los Bronces de Anglo American",
    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNFZwWGxXQlNUNG83TnZFTGpPTXBfMWxVN0M3ZGd2NGJBV2Zzb2QyWVhkR01oT1hLZ1IzdXgzR0NncldmTk1KNXBUeDNMYm1zdnYtd3pSMTdncVppNXplczlzVllhWXp2Q2Y2aEdxLVk5YVBFZEJ1YVZhUk1oNkw3Und0bjZRWTYtZS0xaXJxdmV4VUg4Q2xhZzhOdFVrZXNjbkdsejR3bVRFLWg3YnRqM0FqTUxsd0xyQURpM2RLNDBlMy1BUG1PVXRCYjdCa3RKbW85TU50WXhZanN0SmZF?oc=5",
