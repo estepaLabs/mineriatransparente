@@ -1,9 +1,31 @@
 {
- "actualizado": "2026-12-20T03:39:04.168606+00:00",
- "ultima_ronda_completa": "2026-12-20T03:39:04.168606+00:00",
- "total": 1519,
+ "actualizado": "2026-12-20T04:38:57.399305+00:00",
+ "ultima_ronda_completa": "2026-12-20T04:38:57.399305+00:00",
+ "total": 1528,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Río Mapocho cambia de color: aguas verdosas llegan desde Los Bronces tras nuevo derrame minero",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR3hhRkxpQTRobFI5VmRBNG1aZlkyOXdfcFdCMEg2UG9JYXliSUZQLUVkblNFclo3d2xUTGdiTkpINmUxMnBMWFkteW1tNng0OHNSZktCZFg3WkVDRUNnZ0NzUXF3LXkxSktOS0RKZDBkTWpxdzFPUDJDRDFQM1VzZlZRN1FVamU4NE0zRDd4aXRJZ21HUkU5UTh3V3NHZ0c5NnpxNG5tbjRTSDJMWEd0clFMWi12QXhJWFNFN1lxeXRjTnRCaDU5MzdR?oc=5",
+   "fecha": "2026-12-20T03:45:05+00:00",
+   "medio": "tropicalisima.cl",
+   "id": "549f6de24d267ae7",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T04:38:57.399305+00:00",
+   "grupo": "83df8a94350c5300"
+  },
   {
    "titulo": "Ministerio de Agricultura declara emergencia agrícola en la Región Metropolitana por derrame de Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbWpZeW9oakZ0ZnQ0dWpwUks3TGFRZTRSNVVrX2o0c2hYMk5odjZkQ1EtYkpFdmlTeVdCMzRfa0s4aGZvSEZlZ2NFMHpNNktweDVXNlV4R0xfb19hRG9MT2FDTFhDTVdleTRJYzhMd0RUNXF0NlBHY09LU2IwN202R1dqRXl4R0FmSUFVdDFzd3ZtWnhFVExDcWxpZFFYTFhCREI1VEdNdHAwN2xlRWgwOUZxQXU1RV9vUGJYZlE3Q2prZ19jSDd5UWRDdl85SXFYbnJVWnlLQkJZR0tGbUVVTTkyTzRmQdIBhwJBVV95cUxQU3hJMDdyQk9tWGZYRWo2RDNtWjM4ZEZaYWNVSTFRZFZ5bmhmcTVmblF0TzloeHpBSG5LWFZaRU5ISTNRWUlVSDJ2U0RGVGs3OThUN0dMdmdtYWVVOWcyb2F4Ymw4SGhjeEJzOVBzdVhmVXFGRnc5RzJnLXVCc25rVkw2SnVGUGZXU3dRM1hkaXJBeE5VQzBqN09OcTdMUmhHTVhpRnRkdnNSRUFyaGlOWG8tRXFLeE1WbTF3eGVMUW9IZm82SVYzOVhwOTdHZlZtRTN1Y1JURjFDZ05rYWFsS00tLXh2aWwxRWlIQ0U1enM2UlhJNWFINzNiUU1tT01nTm9NOXRabw?oc=5",
@@ -645,6 +667,24 @@
     "Nacional"
    ],
    "recolectada": "2026-12-19T22:38:41.858275+00:00",
+   "grupo": "8560ebebe9f78e43"
+  },
+  {
+   "titulo": "Ministerio de Minería y Sernageomin dan plazo a Los Bronces hasta el 22 de diciembre para cumplir medidas",
+   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGRLbVZ0cVoyc0JSZWZwNktfdjZSNkR3S2hMY1Q2bTdTSFFUOU05UTh6TlNHalJJUWhDcHFLdjRRbm81eGJaYlZoMXlDZXZhNkpiZGd3WEhoOTlqSThxdFJReG9pT3BrRUFNYmZqMG5oRk1WTkJPa0tIVnFWbmhwVzU2WQ?oc=5",
+   "fecha": "2026-12-19T22:00:39+00:00",
+   "medio": "Electrominería",
+   "id": "450a846643355a57",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-20T04:38:57.399305+00:00",
    "grupo": "8560ebebe9f78e43"
   },
   {
@@ -1765,7 +1805,27 @@
     "Nacional"
    ],
    "recolectada": "2026-12-19T19:38:55.792869+00:00",
-   "grupo": "a9d64ebc47659027"
+   "grupo": "6135cbc7ee5921ab"
+  },
+  {
+   "titulo": "Suspenden faena en una de las mayores minas de cobre de Chile por vertido contaminante",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORmZjbUpVbjIybmpLVFdtMTRyVVlBWFdCOEVXRnhfNWppZnRsNmV6R2hyUDNJR2x3N0dkOVhwa0FSN3hjYktYUkh0UmtvU0VoTEs2ZWpqZmwyRlR3WjBvb043aDNHRnczenpWVnBsTmpmQUJ4dWhUZ3VjYWVpQ0tGRnZvWGRtS240dlVieVVYN1JHZ3N2dmpmNkRsTWo0bXZWMzZ2MXBneHBRTGZabHk5OHNoOE9FY01ZNVVyLXhlOUFhMWFITGZBRkZOT0pzNjlqQ1NYY1hTaWluMDBWNHfSAfIBQVVfeXFMT2dPX0JKdmVZNVgwZDgyUTdkTmUyM2FFdlVzeVNabEhXdk1DT2RXRGhsV2x2bmdoRHc2eVB4ZGdPc3VqZ3RXNm1qWjA3VEJCRWhFRTRBNm5DS194OGh4QkNucno3RTdwdlVnb3NzOXVKaHY0MEQtQnNRa3RFdlhaNDZ0Q0ViSXpoRktrR296OWtTMldjRUtZdHRRbjBDSzktLU1PZEZjUzQycklfTUd5eGlTZ1ZxaGRyZkJTUC1yZkxVcWhSZTViOFhSU090dmQ1WHRuQVZScGRYb3JsZjdpdUhETm5oVF83UHdEZlR0emxQbGc?oc=5",
+   "fecha": "2026-12-19T18:28:33+00:00",
+   "medio": "El Comercio Perú",
+   "id": "6135cbc7ee5921ab",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-20T04:38:57.399305+00:00",
+   "grupo": "6135cbc7ee5921ab"
   },
   {
    "titulo": "Río Mapocho cambia de color: aguas verdosas llegan desde Los Bronces tras nuevo derrame minero",
@@ -5409,6 +5469,27 @@
    "regiones": [
     "Metropolitana"
    ]
+  },
+  {
+   "titulo": "La irresponsabilidad y negligencia de la minera Los Bronces que pone en riesgo el agua que tomamos en Santiago.",
+   "enlace": "https://news.google.com/rss/articles/CBMingJBVV95cUxOSFdhSTlXenNpMjZfYXhEdFA5dGN3UDBwZmdVckJOVEJId2k5MUFsRF9idzNGa2Z1Zk9MYk5zNzBfMEZWWVY3RkczQS1MTWNKZjQ3b0lncERiSWpXR0ExcTZxNW5mNWphV2dLUjVwQmFENDRXLUlFWkxWb1BzODZjellCVnN2MTB0c2pYOWVmZlJjMjFoSkhzbXc2TTNHbmNGVjV2bDJkZm5NeUtRVGJnQmIwLUJWb0J3akJ3LUNhUFBSeHhTRldKRnhpcUtmeXdHeFhpSDh3Z1VtT0NtVFZkWlNZdXFHNGQ0R1NXbXh6TzVXQTNGZWd2V1R6WEJKS1lnLXlValVhUkZSNW9lYUQ5U2xkWVo3Z3ZwM1lkR2tn?oc=5",
+   "fecha": "2026-12-18T23:02:54+00:00",
+   "medio": "Greenpeace",
+   "id": "11074464ff7581db",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces",
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T04:38:57.399305+00:00",
+   "grupo": "219bf3d9c3b439a0"
   },
   {
    "titulo": "Proveedores mineros chilenos exportan el 5,9% de lo que producen frente al 30% de sus pares australianos",
@@ -17464,6 +17545,24 @@
    ]
   },
   {
+   "titulo": "ENAMI identifica nuevas oportunidades para reactivar la pequeña minería tras estudiar 26 faenas en Tarapacá",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSzJrcEcyT3RicFpHQnlnaXNNUTB5R2thZzVmQjN1Qm1mU1lTRG9BTW5MTEtaLWFEMHppbFNQay1LQTBiMUhzRjhKVzhyQlVJc1lzNWJER2VFZElscFJKVEJ1WExGVmlnVEJYc3pXR1BHZUdiaGo1NWliSE50cXBVN3J0bXJQZ1Y2bEVNbjVtU0pleDNoSUNhMVZTZFFnTktkQkRYcmJGcEVDUjF1NW9ENVVQNmV5UlVQR055QXRtRC1WaXBRb3JSMWJB?oc=5",
+   "fecha": "2026-12-12T16:58:48+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "018a006767b85976",
+   "tipo": "prensa",
+   "faenas": [
+    "general-tarapaca"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Tarapacá"
+   ],
+   "recolectada": "2026-12-20T04:38:57.399305+00:00",
+   "grupo": "e5e36b97a4bd9d7d"
+  },
+  {
    "titulo": "Contingencia en Los Bronces: SMA tomó declaración a tres ejecutivos de Anglo American y refuerza monitoreo en terreno por lluvias",
    "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONHJSSnc0Q042Y29CM2VCSGw3YnNkaXVJM0h3UXFrQWdSQmVmNkxSb3RLdEQzU01kOThPRWNCQS1ySlJIZEZma0Z1R0hqMEdRVjJLLWlvOXU1M0dJSVVRbmtVcDl3QW1qemlJLXluSmFIV2JYOF81bXJoX0FGbGt6eGxtQnBIVmNwR09sYi0wemk3YjVpQVRYYWRVTWFsN2piUjhhZHdZSGI3aWFaM0FpOTR6b3UxV2ZXWnE5UjEyTk1NV0NNS1VsdFd2R1ptcTk3N3BFZkRTcWZmNDNVSTJBT0l4Y3BCd053Wm9YUEdOYlo?oc=5",
    "fecha": "2026-12-12T16:07:39+00:00",
@@ -18822,6 +18921,26 @@
    ],
    "recolectada": "2026-12-20T01:38:46.417131+00:00",
    "grupo": "1becbf3c1257e01d"
+  },
+  {
+   "titulo": "Seminario Relaves 360°: Sernageomin despliega nuevas tecnologías para monitorear riesgos en la minería",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHJrMEhnQ2p2RWJjYks1Z0YyZmFQNklzbVQ5b0Z1X2pxSkZYbmUwRk94SUFIbDYydEl2cElTY29tQUhZb1RPcUZRdldscmU1Tm0yYUN0LW1WaFpGWGVSbDZBbFNEY0RjTTdTUTFmMkpHMFl3ODVYZFRxanRxNkE2cnhmZzQwR1VnRGlnTlhfVjVvT2lwY2pENjZjYVEzcFQ4eG9TMHE4ak8xUDNhVVFFYVZqYXdpcDRGQzNDag?oc=5",
+   "fecha": "2026-12-11T01:41:44+00:00",
+   "medio": "Minería Chilena",
+   "id": "574529e9802bd006",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [
+    "relaves"
+   ],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-20T04:38:57.399305+00:00",
+   "grupo": "574529e9802bd006"
   },
   {
    "titulo": "Expo de fotografía submarina en Sala Collahuasi",
@@ -20652,6 +20771,24 @@
     "Antofagasta"
    ],
    "recolectada": "2026-12-20T02:38:44.719072+00:00",
+   "grupo": "c71bef6a8ab55c8e"
+  },
+  {
+   "titulo": "Antofagasta Minerals reúne 6 ofertas laborales para Minera Zaldívar: revisa los cargos disponibles",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbVc1SU1Nc0E1SlV6WkFxRzN6UDJxdGN4WjJZczVFMjAtMWRsX0Q5ME12ZTVHSkRlbEt0YTk0NnlyQ3Q4SmpicG04SWJZZHlSRmJLZFMwM3hsVldiSDZ0VTJXczZCZzlsZnEwOHJDZHZKVUFOZjhNTjZYLVNGVENOUjhkYkp2SXM0WnB4YjVtV19Zc2VzOTJTbXVmeGZPNWpncXRzQ1JGSU9yMzcydGxuT3gtNXIza2ozS2V6QXVfV3lYX1huamFrYw?oc=5",
+   "fecha": "2026-12-09T15:54:38+00:00",
+   "medio": "elobservatodo.cl",
+   "id": "9adec4329e360228",
+   "tipo": "prensa",
+   "faenas": [
+    "general-antofagasta"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2026-12-20T04:38:57.399305+00:00",
    "grupo": "c71bef6a8ab55c8e"
   },
   {
@@ -26309,6 +26446,26 @@
    "grupo": "b4fdfff241c64912"
   },
   {
+   "titulo": "SEA ratifica la aprobación ambiental de planta desaladora de Collahuasi",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFJsbDBHNmZrUW12Nk5PSFk0NVFWbGdlMC1Lano4ZEN2Rktoa2dwNW1NODhsZ2RLWXZkRUdHTlY1VzRRTlY2elcwenN2dGlLbUZNckFqT0hoV1FUbU8zdHJXN3kwb3ZpMVZhNkFzUkxSZ3hPb0dIalJRSC03NVg0SlBXdHdvV21wNUNObUItVElFUUtDeWNEUTNPLTB3aW9SdksyQzBDRmhLOWNjMHc5ZnM1eVNEczNaOEJJbEQ0OUJnWEtDVWJaaVNlcw?oc=5",
+   "fecha": "2026-12-03T12:30:41+00:00",
+   "medio": "Radio Agricultura",
+   "id": "29558b8834f3b62e",
+   "tipo": "prensa",
+   "faenas": [
+    "collahuasi"
+   ],
+   "tipos": [
+    "agua-uso"
+   ],
+   "subcuencas": [],
+   "regiones": [
+    "Tarapacá"
+   ],
+   "recolectada": "2026-12-20T04:38:57.399305+00:00",
+   "grupo": "c35c9f48a9e54b8f"
+  },
+  {
    "titulo": "Programa de Minera Los Pelambres impulsa más de 400 emprendimientos en la Provincia de Choapa durante 2026",
    "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT242bUN5R000a3BrSDc4OE1MdERUeEtobHFicTZjd3BoYV9FYl9oc216U0xJUk9seS1nNFk1ZGItdHR6OGNvRHA3Y1JoOXJjb3lIYkFjZkVKVWcybGVYU09RRVZPa3pKWGtVbFQ3N21ZMlExWno2eXNZRGlJMDZ5Yk1LR3ItNjNoLVBJZEhNdDQtSTIxZ0R2STRENE9aYVk0M09STEJHX1hvQWdXTG5KVE1pcWRCbVl2dk9ZSzdkdnQzZ0pFeU1STnZtTkJNM3E1U0o4OVd2N3VmZm8?oc=5",
    "fecha": "2026-12-03T11:59:22+00:00",
@@ -27825,6 +27982,24 @@
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
    "grupo": "e52296570335ff8c"
+  },
+  {
+   "titulo": "Estadio Tierra de Campeones: Gran final de la Copa Collahuasi entre CODE e Instituto del Mar",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTRyUzI2QnYxMjBaMHZSUVJNdDFndHA3NDZmdzEyd0RmcVpMR2xaQ1Mzb1VxTVdUNGY5bjdicTRQUVJXNmM3RWtKeXE2WV93SXlLRW9NNHV3bXRTcXR6Slk3c0tsNjZxTlU4Qkw5RWFFRmoxRWNadjRrM2dGQVUtN0d5TjM5NlBfbDlCajVtVTVmNW9paG1RRmtlNWNBOXgtVjU3eHF5eVFZaXZSbk5VVnVELTN1MUR3QjlRUjNGV1BISGM?oc=5",
+   "fecha": "2026-12-02T10:13:43+00:00",
+   "medio": "El Reportero de Iquique",
+   "id": "de0c56904b2d5d4f",
+   "tipo": "prensa",
+   "faenas": [
+    "collahuasi"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Tarapacá"
+   ],
+   "recolectada": "2026-12-20T04:38:57.399305+00:00",
+   "grupo": "8206f3f762c04c96"
   },
   {
    "titulo": "Anglo American atribuye a deshielos históricos contingencia en Los Bronces",
