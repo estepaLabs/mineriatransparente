@@ -1,9 +1,53 @@
 {
- "actualizado": "2026-12-20T00:48:06.568472+00:00",
- "ultima_ronda_completa": "2026-12-20T00:39:03.751121+00:00",
- "total": 1499,
+ "actualizado": "2026-12-20T01:38:46.417131+00:00",
+ "ultima_ronda_completa": "2026-12-20T01:38:46.417131+00:00",
+ "total": 1505,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "VIDEO | Registro muestra la magnitud de la contaminación en el Mapocho tras derrame de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNa0pLaG5VQmotN1ZvVF9Rck5hcDNCc1dkVkxreFR6NmYyenlLby1rN1c3UmpMNTZKYmh3bU00OEdoZ1NIY3hCUkIyTE42bDd6SjJkN1I2UWdESk12OENrd3VQQXc4aHp2d1RCbVRkeEpXZmZXcVpvQ09uT3dnRXd2YWg3VGgtZkNQUVRkYWtRQ2EyYng5bjFmT3QzdjU1NUU5QUJkTEdJdDFMMTM4aWMzcFpsVzU2OHUxalRXT1V6MFVRdmNVWldNNkdUc3N4ckF1VmREZDVOXzZtREk4VFc2dFFxVDNsWUQ5Q2ZOUlEtMVk5bXBTQ3Z3?oc=5",
+   "fecha": "2026-12-20T00:57:55+00:00",
+   "medio": "BioBioChile",
+   "id": "ae57cb4008e3675e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T01:38:46.417131+00:00",
+   "grupo": "ae57cb4008e3675e"
+  },
+  {
+   "titulo": "Decretan alerta sanitaria y paralizan Los Bronces tras nuevo derrame contaminante",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQajVEcXRUbkMyTHMydDFmZ0xsazRYa1ZJdU94S1pRbkc1Z1pUNGFFZVlwdjQtTDJNV0lJdDBneFBvU2pKVVJVLXY2NGJnaC1UR1N2Q2dQbHVYZUowMGw1eGY4S3pNT1cwT21XbFEtbkxqZGNMVExtSDNpVWxXSUdMVG5lLTBhRUlLRENvOHpPMHRkdXJlN2YxN1pzQQ?oc=5",
+   "fecha": "2026-12-20T00:45:00+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "ecc848aeb2582974",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T01:38:46.417131+00:00",
+   "grupo": "61241e3c01c26983"
+  },
   {
    "titulo": "[Fotos] Se tiñó de verde: las imágenes de la grave contaminación en el Río Mapocho tras la descarga en Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OLWJKUXlpeG1taXpCcl9mWmZLQkhDalBuM0lSUXNBT1BlTGRNdmVkTHJudWlKVnk3OEJhYXFXY1kzVWd5OHFtQzJ1ajBwWlF1WUtQVXoyeE9SbnlYaFlMbmJmVTNWakptdktXdGhHRUxHNE5Oc1NsWGlB?oc=5",
@@ -45,6 +89,24 @@
    ],
    "recolectada": "2026-12-20T00:39:03.751121+00:00",
    "grupo": "d6aab97b16e233c0"
+  },
+  {
+   "titulo": "José Antonio Díaz deja Fundación Minera Escondida: “La mejor herencia es que las cosas se sigan haciendo sin la presencia de quien las originó”",
+   "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNGxxMUVhYWlWN0oyVlFvMHdfOWl3b1liQ20zY2RHUHF5UXl4LWZrOUlERTIwQTB6VHFoVXgybVc3TmxQYUpEeTVWc3h4R3NkSkNjcGFTd3RkYnBpUzEwYUFvaWk3N1NubF9XM2pTN3J6SGtGNEFCTndYb0MyM2dkYnpTSl82aGMzTm1nS0lkYXA0dHJzcDIzU0ZfRUh6RGtlUHdWQUVKOWVIMEpiT1pxbXY5Y2FrM291ZHUyR25uMUsxdnNzUy1HYmtqR0JoZ3J3cEc2OUlpOXFxWExsMmRkYWhYdy1aenFxNWdaZVNMcnllaGxUanZNbg?oc=5",
+   "fecha": "2026-12-20T00:00:14+00:00",
+   "medio": "Timeline.cl",
+   "id": "e97b2516889368c4",
+   "tipo": "prensa",
+   "faenas": [
+    "escondida"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2026-12-20T01:38:46.417131+00:00",
+   "grupo": "e97b2516889368c4"
   },
   {
    "titulo": "Sernageomin entregó plazo para frenar vertimientos y reparar bombas en Los Bronces",
@@ -1178,7 +1240,8 @@
    "id": "966a68bb1e6cfe24",
    "tipo": "prensa",
    "faenas": [
-    "general-metropolitana"
+    "general-metropolitana",
+    "general-nacional"
    ],
    "tipos": [
     "derrame-agua"
@@ -2063,7 +2126,8 @@
    "id": "1fb44b15fcb0bbd1",
    "tipo": "prensa",
    "faenas": [
-    "los-bronces"
+    "los-bronces",
+    "general-nacional"
    ],
    "subcuencas": [
     "Mapocho alto (río San Francisco)"
@@ -10310,7 +10374,7 @@
     "Nacional"
    ],
    "recolectada": "2026-12-19T19:38:55.792869+00:00",
-   "grupo": "5c5f065241e75335"
+   "grupo": "9d1bdd2684168b0e"
   },
   {
    "titulo": "Alcalde Alessandri pide revisar permiso ambiental de Los Bronces y pone foco en el riego con agua del Mapocho",
@@ -14186,6 +14250,24 @@
    "regiones": [
     "Metropolitana"
    ]
+  },
+  {
+   "titulo": "La producción de concentrados explica el 99,4% de la caída del cobre chileno en 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlRMel81R2NCUzFWa1l6Z0plc25sNTVUaHJadVVickJqcGZ2RGlhc1BpcXN6QWNobHpsTVVBbU1YYlA4ZjhFY3BCdGh3SlJXYXNtOHFGQXBjY1FBdERCSEk3Z1lCZEZWblVFamlneWNVNXpfUnFrLUpLTlBSalF6cEx6d3l6LVJINGZ6cTljdGxIWmVteC1qOEpRMk1neVdxeVA3bjBBODV4dw?oc=5",
+   "fecha": "2026-12-15T12:50:00+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "9d1bdd2684168b0e",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-20T01:38:46.417131+00:00",
+   "grupo": "9d1bdd2684168b0e"
   },
   {
    "titulo": "Anglo American expone ante el Senado antecedentes y medidas adoptadas para abordar la contingencia de Los Bronces",
@@ -18531,6 +18613,24 @@
    ],
    "recolectada": "2026-12-19T19:38:55.792869+00:00",
    "grupo": "6ba64d93b345eca5"
+  },
+  {
+   "titulo": "Chile mantiene US$28.462 millones en proyectos mineros bajo evaluación ambiental: Antofagasta concentra casi el 75%",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSWZnWVZ5cUNVcnRlRGt0enl3Zy1XSEhRVnA5dGFXQXZkeDdNZWNLOVE5ZElXN2xaVmo1Qkl5N18xN21PM0Y1dHRrTnYwMGZKejlPTEJLcDk1c0dHLWtfRzJxVVpxaDVJcHJWTFcwS2dpNjZkVFFlN0k0RXZYaUgySXBkZ192ZTMyemdSYk5yU3lqZlFaOEQ1WDZhaVJkcmd3bFhoRThMQU1yaWJ2NDFKeERaWDlpZDRJUTAyd25RZ1ZoZWJmRmNMaGxNa2tuTWx4d0E?oc=5",
+   "fecha": "2026-12-11T08:00:00+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "39e91c326b71dc37",
+   "tipo": "prensa",
+   "faenas": [
+    "general-antofagasta"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2026-12-20T01:38:46.417131+00:00",
+   "grupo": "1becbf3c1257e01d"
   },
   {
    "titulo": "Expo de fotografía submarina en Sala Collahuasi",
@@ -28306,6 +28406,25 @@
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
    "grupo": "0e835f8f837295ba"
+  },
+  {
+   "titulo": "Cochilco resalta el potencial de Atacama y los desafíos de la industria minera chilena",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcklYYjNvbEM2WnhJb3U0RC14SkFXMzBqMlJpMGFudGpIeklMZFZLdGZZZ214TUpaRjY2MkU5RmJqcUxLYnNaTHBiaTZ5amY5R1QxSFNYNlJKQnJQSmp4QkthLVlWa013X0UyaFYtZnJCRy1hWDZHRzhyTmV4aEd2MnRTUzlWeW1vWTNPTGEzSUhrU2V6c193ZzZVRFhlbGhoWG0yZUYzY010Zw?oc=5",
+   "fecha": "2026-12-01T15:11:19+00:00",
+   "medio": "Minería Chilena",
+   "id": "b3e9dacccd70ba9f",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional",
+    "general-atacama"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Atacama"
+   ],
+   "recolectada": "2026-12-20T01:38:46.417131+00:00",
+   "grupo": "b3e9dacccd70ba9f"
   },
   {
    "titulo": "Sobreextracción en el Salar de Atacama: se encienden las alarmas respecto a las nuevas tecnologías en la minería del litio",
