@@ -1,9 +1,68 @@
 {
- "actualizado": "2026-12-20T11:38:59.370805+00:00",
- "ultima_ronda_completa": "2026-12-20T11:38:59.370805+00:00",
- "total": 1562,
+ "actualizado": "2026-12-20T12:38:46.787683+00:00",
+ "ultima_ronda_completa": "2026-12-20T12:38:46.787683+00:00",
+ "total": 1566,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Sernageomin fija plazo hasta el 22 de diciembre a Anglo American para una solución en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkRDdGFONGgzWXBTX3pQX0ZFb3BPVUVYYTRzc1pFWDY3RzNaSEhDdzlTSHNZV3pRSlZ3WktFZ3JSTmEzdVNrd29kcXdMTnQ4VXo3TUN3aU5rVF9HVzlSdUNjSDVSUExYNDhfZm52OUJNMXp2djJYQ2R0WEZzLXNfWWdfdy0zdzdyRlpudmNabG5RdzRtZ0lBZHk0Um1jckcxRkprdGQxWGRzaDUxWllF?oc=5",
+   "fecha": "2026-12-20T12:26:00+00:00",
+   "medio": "Puranoticia.cl",
+   "id": "b7d2a7f1e426fc7f",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces",
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T12:38:46.787683+00:00",
+   "grupo": "8560ebebe9f78e43"
+  },
+  {
+   "titulo": "¿Qué sucede en Los Bronces?",
+   "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ETVh0YXAyR2xDLWhfWVl6RTVUaEQ5TjNfN21Edl9kaElvUEdsQ29GVU5VRHVBQ3daa2tFd185TnVyUm9QTnk0OTU1Y0Z4dVloXy1vMVFabUx0M3JUZmVMYzZIaF9SRjBrdmkw?oc=5",
+   "fecha": "2026-12-20T12:25:44+00:00",
+   "medio": "Radio45Sur.cl",
+   "id": "490a31ddc7097d8b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T12:38:46.787683+00:00",
+   "grupo": "490a31ddc7097d8b"
+  },
+  {
+   "titulo": "Ordenan en Chile paralizar operaciones de minera Anglo American por contaminación de río",
+   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdHJPb3JIRUczSF9MbF92UVVuYmV3Q3MwWTNoUVFOS2M4eVk0NnBibGNzSVFHaHpFX0JaSjJjVnNZM1h0VjU0alNHRzRhSXBKMzRBZ3RrSzlBMDcxNG16ZXlsdDM5bWJFUzJlZXItZ2g5MGtkNHFPMVRqLVpnNFQ5NDdFdHNvUThxYXVDSXdJbG5GeVFxT3I2S1NYR1VYVkRVSmlGZGdZWFVwa3lfc1lXMkZyY3pQUFhMRWZaOTlSS09UYnhVSEg4MUEtU2tMVDJCM1p0YUd3UHVpODgyNXh3S0FmaTI0WW9XeWw5V2U1b0RZdVnSAYICQVVfeXFMT081RWUyOER3VUpBanJIbGItVjJ0bkNTcDlYOHJ4Y1doWWZkREtGMHoxaGxHWkxVblFUeS11TnJHQV9wai1HTUhrZEtTT3VBR0NxQWNpMmtJb051OFNpS2RUTkwyWmVZenZMZjJsVGpmMTFSQWVqMkRTZnVhM0JjRlMwYm40TDNFMEZtSlVsb0YzenBPaGRRNHNPUWFSNS1QQlQ4Sll3aENpWHlDdjFhQ1pKN2dQTEhVZkZ0SGFnSV9JWFpNVVJmNkszMWE5aU5iUkt4RXBnVGJGMkQySGNRVXZ6TlNyMUlLS0ZJSlBwYk1QVUdpNHB6NzlWSzRRZXV6dXZR?oc=5",
+   "fecha": "2026-12-20T11:30:00+00:00",
+   "medio": "Agencia Noticias Argentinas",
+   "id": "0a96b974e6d30ecf",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-20T12:38:46.787683+00:00",
+   "grupo": "0a96b974e6d30ecf"
+  },
   {
    "titulo": "Diputados exigen respuestas a Anglo American tras nuevo derrame en minera Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVngybkVOQ05WcGo1MVg1QVd4X0xBaW9PUmNRazNBVEZJcTFmeHF0NVZjNHAzNVg3SlNvTzRIcWRRcHR4WXdkTVJGV1g4ODdaNFk4S0RpaVhBZXhWcHJwa0lnNzVFTjA5QmEtcFlUMl92QXVWYzRlc1dnamhnaVF3aEVuaDB0ZnoxRmVZNThYN1UxOEswMzlJVEpPOHJoYThLU2lOdFJydlNvOUJ2MHA1aGJtUHpDV3l1eng3RV92d05YZnFhZS0zRno4TWVpQmx3Ty00NTNtMm0zXzM1M1FBVGJOdUkyd05DVVp5dExocHh6MjBWemNnZmhhNms?oc=5",
@@ -12,14 +71,17 @@
    "id": "e6f42983236f7e0b",
    "tipo": "prensa",
    "faenas": [
-    "general-nacional"
+    "general-nacional",
+    "los-bronces"
    ],
    "tipos": [
     "derrame-agua"
    ],
-   "subcuencas": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
    "regiones": [
-    "Nacional"
+    "Metropolitana"
    ],
    "recolectada": "2026-12-20T11:38:59.370805+00:00",
    "grupo": "e6f42983236f7e0b"
@@ -17866,6 +17928,24 @@
    "regiones": [
     "Metropolitana"
    ]
+  },
+  {
+   "titulo": "Chile mantiene US$28.462 millones en proyectos mineros bajo evaluación ambiental: Antofagasta concentra la mayor inversión",
+   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQktyaDlDYXpIQjhQSFp2dkFJdGsxcks0RG1wTTBVd3AwRlAwTTlPdHM5Wm9oRXZZR3BaZTlSeHZaTnJ3MGpwWTRxUkdDUEZTaVFfYlp0SmJuajlvODdvb2FKUkhKRHFubkkxc09PM3IzWTFQMGU4TTU1cjQyN0t4dEU1Mk43Y1dvNmNuc2NCbUZYZ1lMUFNJTmRqaVhpZXBZYzRmNllzTUFQS01pcktNSlJ4OTlzQzAzSTlrWTdpZ1M0elRIUGlpb19WTGVNZjZxOVRqWGh3?oc=5",
+   "fecha": "2026-12-12T20:16:28+00:00",
+   "medio": "Madero CL",
+   "id": "50a92ed102df5d39",
+   "tipo": "prensa",
+   "faenas": [
+    "general-antofagasta"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2026-12-20T12:38:46.787683+00:00",
+   "grupo": "1becbf3c1257e01d"
   },
   {
    "titulo": "Los Bronces: SMA avanza hacia el cierre de la investigación sobre las responsabilidades de Anglo American",
