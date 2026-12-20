@@ -1,9 +1,51 @@
 {
- "actualizado": "2026-12-20T08:39:05.701477+00:00",
- "ultima_ronda_completa": "2026-12-20T08:39:05.701477+00:00",
- "total": 1542,
+ "actualizado": "2026-12-20T09:38:42.819155+00:00",
+ "ultima_ronda_completa": "2026-12-20T09:38:42.819155+00:00",
+ "total": 1549,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "El daño ambiental que dejó Los Bronces en el Mapocho, de un derrame ácido a una mina paralizada tras tres episodios de contaminación",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUUpVNjlRU2Uya1pVZ0xZS1BKdXZOczVRTEFrOWhzcW1YTDl1aS1mWUFxQllMTi0ybDFoZG83REtnSDJyNnFLVmNIbjg1dXZzZ1lpZWd6Ykd0X3ZSQTlYcjNYeEhwRDFBMDRVZGZyZjM0Z0JuLVVZeEMzbEFkdWdfYk1FZmZZWHhXMlNUY2xKRW9RTnJ6bVJIQXhjcGY3RWdaUzBJWnB4NEZneFdhTWhENGRPLXNJSzA?oc=5",
+   "fecha": "2026-12-20T09:00:00+00:00",
+   "medio": "Interferencia |",
+   "id": "75b2e4e587db571d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T09:38:42.819155+00:00",
+   "grupo": "75b2e4e587db571d"
+  },
+  {
+   "titulo": "El daño ambiental que dejó Los Bronces en el Mapocho: tres episodios de contaminación con metales que podrían tardar años o décadas en desaparecer",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUV3UU16VS10a3FyR1N1eXdjQ3JQRlVTbmt5aDJFUUNnWXZ0R2lnVDY1N28wbWQyZUx1ekdEN0tfbUFNQ0NpTE1QYjdxelI2U3dVSm9TUGoxR2dPWE16R2lSOUhGT1Y1dlQyTk54d1BaRjBlS2ZydnpkM1NNZ0hZX3g2bTFjSTZFVG9adkJMbjQ1aDFLUFlibTgxWnh5SHV1SzdEb2ZpZVB4TEJCSWc2ZERqUXdNdnZFOXhCZWhYUnI?oc=5",
+   "fecha": "2026-12-20T09:00:00+00:00",
+   "medio": "Interferencia |",
+   "id": "c74fbaac3018fa17",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T09:38:42.819155+00:00",
+   "grupo": "75b2e4e587db571d"
+  },
   {
    "titulo": "Nuevo registro evidencia la magnitud de la contaminación en el río Mapocho tras reiterados derrames desde Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbzdfYkZrSmdablRiVlZtYlhwX0FfelVJaFFqSHZ6U0hZSXkyaUtjb3R6RzBIdzZvRm92VzNRTmNMZ05jREFkZF9WVmlSNVlWOE1YMjZyNDhXSWdWUEE5WVJzN3J4ekpfMUhzbzJmZGxuQmpRZFdsVmtZMlpEdUJ6bkk2aHNWYXBNLWR6QkVsbHFIMEUzUTRueEdQSG9SaEpjWW10QnZTVkFMOENwdTE4NFFHcjk4VmRsZ2JBSGs3dWNEc09ma0sxY042WG9abFlKQjE5cVhGdw?oc=5",
@@ -6365,7 +6407,7 @@
     "Nacional"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "c890308ac6e327fc"
+   "grupo": "8d13bc91e2161cc4"
   },
   {
    "titulo": "Fiscalía y PDI realizan peritajes en minera Los Bronces por contaminación del río Mapocho",
@@ -10889,7 +10931,7 @@
     "Nacional"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "c890308ac6e327fc"
+   "grupo": "8d13bc91e2161cc4"
   },
   {
    "titulo": "Valparaíso busca ampliar las oportunidades de formación, empleo y liderazgo femenino en la minería",
@@ -11038,6 +11080,24 @@
    "grupo": "4d0cd7f9bfdb2379"
   },
   {
+   "titulo": "Diagnóstico de 2026 y proyecciones a futuro de la minería chilena Cobre a seis dólares y un país en rojo",
+   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVm16R0NWSGZXTU1WaDdVYzRDQzdtemEtN1pEY2t3OVAyWXJ6bXU4Tjk0dVJ4anVXaThyVHdPc1E5UVR1Q05TcEZhc3hlNDZ2dGl3allFVFI4YkhWTmVpTnRtVGplcGd5RkZ6bUc1LTUwemU2S0xwQzZDZDBQQkJNYUF2SGl4OV9ZaXQ3SlYwVVlnaWxuMHdFRkItQXJjRzlVTVJWb1E4RE55N1k4RDVmV2FtVjRJN2k0Y0tPamZVSlJ2SXhuOWhWM1ZWNVRTWjd1YTFXbTdjUlZTQzA?oc=5",
+   "fecha": "2026-12-17T10:29:49+00:00",
+   "medio": "Tierramarillano",
+   "id": "dd05cf7b0d6138e2",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-20T09:38:42.819155+00:00",
+   "grupo": "4f49f8a0eb525afb"
+  },
+  {
    "titulo": "Salar de Maricunga: Una vista al refugio del flamenco andino",
    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0p2TWVwTC1QeFppQ2ZYTUxaYVNONUc5M0JBR0JEbjVGYlU3UXc4bk9mcUkyaTV2VkxmaHlRNVZMVXpoems1bFVCYmp6UzRLdnJQYXNDREFxR2s2SndsekpORUV6RXVyanBVYVlNaWFidGdRbVdDLVhYLVhKMG54bjJ6ZFNxaXdSMlNJMHdCamZuVVExUkF2Y3Q0bEhmZGJNY01Yb0lOa3Ywdw?oc=5",
    "fecha": "2026-12-17T09:52:00+00:00",
@@ -11176,7 +11236,7 @@
     "Nacional"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "c890308ac6e327fc"
+   "grupo": "8d13bc91e2161cc4"
   },
   {
    "titulo": "Mundaca alerta por contaminación asociada a derrame de Los Bronces y exige tomar muestras en río Maipo",
@@ -12135,6 +12195,24 @@
    "grupo": "a9d77ad189124303"
   },
   {
+   "titulo": "Robótica avanza en minería chilena: seguridad y eficiencia operacional",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUkdjbElkTmtJMG5TMnlkNUJJTW1vZ2p3eWhXTVdLNmJvZi1jeXZYXzBXV2N4ZmtaMExhOFFQZFN3UUFXcm5yek9sdHd5TkhkTzc5YnR4WUpKakMyaXhnaTlPUXVGV2lDRFFEQ3BIajdIcDJrLU9LaE02ZFZrWUlYOGFnNE5oR1RBVzR3bmtVYTh0Rmlwbzc4LV92WmxLLWVsaU9Tb0dPSWpkNVUtenVMcA?oc=5",
+   "fecha": "2026-12-16T18:12:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "8d13bc91e2161cc4",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-20T09:38:42.819155+00:00",
+   "grupo": "8d13bc91e2161cc4"
+  },
+  {
    "titulo": "Proyecto de expansión de minera Centinela ya superó el 90% de avance y realizó exitosas pruebas a equipos claves",
    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNN29rbHFyamctSjd3b2pDcDBMa0EwVDZWZmFPRGl0ZUZSTU51Yy0tZGRGY1hOeklLSWtWQWRaZkNnYmlSRkplV3R2QURzc3FEU2E0UU9PVUJkRmFpdlVVZW9OamV5N1pzTmZVdE4xUl9fZjd4VzJaelNkY01URUlkRjRRaExsZHNqdURmdHJUdldKbVZfRl9LQkFFdTlreWhVZzZmTkdOWjctOUphNFlIMHRVX0V1UGtfbjM4VUg3cFZiTE44cjBQU2J2eVgxaF8ya1E?oc=5",
    "fecha": "2026-12-16T18:10:13+00:00",
@@ -12551,6 +12629,42 @@
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
    "grupo": "9798f62aebb77b40"
+  },
+  {
+   "titulo": "Liceo Jorge Alessandri Rodríguez de Tierra Amarilla inaugura Laboratorio de Metalurgia Extractiva con apoyo de Lundin Mining Candelaria",
+   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZ18tTk1NWDkxSW9GWk9QZnBOc0hLaHNhYWpXSVBzeXpJZHhGUkRLdlBLLW9vT2JGdDZoUkJRUU9CZjhLOTlsV1hoOGhMVUVQdVdlZGtacEluU0ZTVkxxS3ZsWGJCUi0yN2VyZWJleTJ1c1cwR2RCNzFUdVhHX3ZNb21WRXl4QVVscm9FSTIxNkl4RUM5cUxRUERGTDdqanAwalJpNXdSTTI4VWFoQ1hhTFhFMWdUSUczc2liNG16X1JMaVdQMGtYZjVBdW9BUl9ISE1ReEhRcko4dm9SMVZodW42dDBHTWJ3MUFsX0JpNXQ?oc=5",
+   "fecha": "2026-12-16T15:25:00+00:00",
+   "medio": "Radio Atacama",
+   "id": "20c9f0bb7cadf974",
+   "tipo": "prensa",
+   "faenas": [
+    "candelaria"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Atacama"
+   ],
+   "recolectada": "2026-12-20T09:38:42.819155+00:00",
+   "grupo": "93ea3b20821970a8"
+  },
+  {
+   "titulo": "Biministro Daniel Mas destaca impacto de megaproyecto minero Nueva Centinela: «El empleo lo crea la inversión",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObzNfeXpzeEYyWGp4Si16WVFtWGlndFF5Tk9FclRYalo3U2JWeHVnTjJ2NEMyUTRNTHROcEFlRlBSaFIxSFV2ellkQ1dIWXBpUnM5czcwb1o3Q1FsQWpkUzJ1NHdfeG5EWXVjdVl6bjd4b2V1YjBobEVqSTdwNndfb2xMSFJLWEd2Z29DWFlxcjdhSVJTMnllZFlUd2FnSkdpQ3NjSFh5cGEwaDBvS0F5aUM4aDFCVENUYTJWQ2N4WHpKMXVBbXJaazM3WEloTmNPcVEyNDYzcEU?oc=5",
+   "fecha": "2026-12-16T15:21:10+00:00",
+   "medio": "G5noticias",
+   "id": "4c60adc967795954",
+   "tipo": "prensa",
+   "faenas": [
+    "centinela"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2026-12-20T09:38:42.819155+00:00",
+   "grupo": "5d896aaa682b7605"
   },
   {
    "titulo": "Corfo impulsa nuevas oportunidades de negocio para proveedores locales de la minería en Valparaíso",
@@ -23958,6 +24072,24 @@
    "regiones": [
     "Metropolitana"
    ]
+  },
+  {
+   "titulo": "Colegio Deportivo Elena Duvauchelle se quedó con la “Copa Collahuasi 2026”",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0NHSEhhc1pPcnFxeW9MTktJU0Y1WHdMZ3JvOEFhWDlDMzd6bmhHRmNtVER6NlFlYnhDb2xESV84NjV1TlZiSDB4ZWhiNFZJLXkybVhxbVgwc0F2YWFZMWl5aG5OZUpqUW8yUGJrTzJHSk1SUlNpNjVsU1Rtelp5MFVNRU5pSUd5a3p2ajhTVWs1bFlRTlJrdDJRMkRYRkhkYVpXY0lJMkdLWTQzc01V?oc=5",
+   "fecha": "2026-12-07T01:24:30+00:00",
+   "medio": "tarapacaonline.cl",
+   "id": "90d7bed6bbfb4d08",
+   "tipo": "prensa",
+   "faenas": [
+    "collahuasi"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Tarapacá"
+   ],
+   "recolectada": "2026-12-20T09:38:42.819155+00:00",
+   "grupo": "aa99ac4891454781"
   },
   {
    "titulo": "Anglo American aseguró avances en contención de deshielos en Los Bronces",
