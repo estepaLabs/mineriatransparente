@@ -183,6 +183,95 @@
       '. ' + (normal ? 'La franja verde es el rango normal: ' + normal.normal.charAt(0).toLowerCase() + normal.normal.slice(1) + '.' : '')));
     return caja;
   }
+  /* Botones para compartir el gráfico de 24 horas. El texto solo informa el último dato y la fuente. */
+  function compartir24(dlg, datos, ult) {
+    var url = location.origin + location.pathname + '#datos-dia';
+    var fv = function (c, dec) { for (var i = datos.length - 1; i >= 0; i--) { var v = parseFloat(datos[i][c]); if (!isNaN(v)) return num(v, dec); } return 's/d'; };
+    var texto = 'Río Mapocho en Los Almendros, ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + ': pH ' + fv('ph', 2) +
+      ' y conductividad ' + fv('ce', 0) + ' µS/cm (datos preliminares de la DGA).';
+    var caja = el('div', 'dd-compartir');
+    caja.appendChild(el('span', 'dd-comp-t', 'Compartir:'));
+    function boton(nombre, href) {
+      var a = el('a', 'dd-comp-b', nombre); a.href = href; a.target = '_blank'; a.rel = 'noopener';
+      caja.appendChild(a);
+    }
+    var t = encodeURIComponent(texto), u = encodeURIComponent(url);
+    if (navigator.share) {
+      var nb = el('button', 'dd-comp-b', 'Compartir…'); nb.type = 'button';
+      nb.addEventListener('click', function () {
+        imagen24(dlg, ult).then(function (blob) {
+          var f = blob && window.File ? new File([blob], 'rio-mapocho-24-horas.png', { type: 'image/png' }) : null;
+          var d = { title: 'El río en las últimas 24 horas', text: texto, url: url };
+          if (f && navigator.canShare && navigator.canShare({ files: [f] })) d.files = [f];
+          return navigator.share(d);
+        }).catch(function () {});
+      });
+      caja.appendChild(nb);
+    }
+    boton('WhatsApp', 'https://wa.me/?text=' + encodeURIComponent(texto + ' ' + url));
+    boton('X', 'https://twitter.com/intent/tweet?text=' + t + '&url=' + u);
+    boton('Facebook', 'https://www.facebook.com/sharer/sharer.php?u=' + u);
+    boton('LinkedIn', 'https://www.linkedin.com/sharing/share-offsite/?url=' + u);
+    var cp = el('button', 'dd-comp-b', 'Copiar enlace'); cp.type = 'button';
+    cp.addEventListener('click', function () {
+      var ok = function () { cp.textContent = 'Enlace copiado'; setTimeout(function () { cp.textContent = 'Copiar enlace'; }, 2000); };
+      if (navigator.clipboard) navigator.clipboard.writeText(texto + ' ' + url).then(ok, function () {}); else { window.prompt('Copie el enlace:', url); }
+    });
+    caja.appendChild(cp);
+    var im = el('button', 'dd-comp-b', 'Descargar imagen'); im.type = 'button';
+    im.addEventListener('click', function () {
+      imagen24(dlg, ult).then(function (blob) {
+        if (!blob) return;
+        var a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+        a.download = 'rio-mapocho-24-horas-' + ult.fecha.slice(0, 10) + '.png';
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+      });
+    });
+    caja.appendChild(im);
+    return caja;
+  }
+
+  /* Imagen PNG con los dos gráficos, el título, la fuente y la fecha, para redes sociales. */
+  function imagen24(dlg, ult) {
+    var svgs = [].slice.call(dlg.querySelectorAll('svg.dd-g24-svg'));
+    var titulos = [].slice.call(dlg.querySelectorAll('.dd-g24 h3')).map(function (h) { return h.textContent; });
+    var esc = 2, W = 720, pad = 28, cab = 92, pie = 56;
+    var dims = svgs.map(function (sg) { var vb = sg.getAttribute('viewBox').split(' ').map(Number); return { w: vb[2], h: vb[3] }; });
+    var alto = cab + pie + dims.reduce(function (a, d) { return a + 34 + d.h * ((W - 2 * pad) / d.w) + 10; }, 0);
+    var cv = document.createElement('canvas'); cv.width = W * esc; cv.height = alto * esc;
+    var cx = cv.getContext('2d'); cx.scale(esc, esc);
+    cx.fillStyle = '#1f1a16'; cx.fillRect(0, 0, W, alto);
+    cx.fillStyle = '#ece6df'; cx.font = '600 22px system-ui, sans-serif'; cx.fillText('El río en las últimas 24 horas', pad, 40);
+    cx.fillStyle = '#a39a90'; cx.font = '14px system-ui, sans-serif';
+    cx.fillText('Río Mapocho en Los Almendros (DGA), hasta el ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + '.', pad, 64);
+    var cargas = svgs.map(function (sg) {
+      var c = sg.cloneNode(true);
+      c.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+      [].slice.call(c.querySelectorAll('[fill^="var("]')).forEach(function (n) { n.setAttribute('fill', '#7fb77e'); });
+      [].slice.call(c.querySelectorAll('text')).forEach(function (n) { n.setAttribute('fill', '#a39a90'); n.setAttribute('font-size', '11'); n.setAttribute('font-family', 'system-ui, sans-serif'); });
+      [].slice.call(c.querySelectorAll('title')).forEach(function (n) { n.remove(); });
+      var img = new Image();
+      return new Promise(function (ok) {
+        img.onload = function () { ok(img); }; img.onerror = function () { ok(null); };
+        img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(c));
+      });
+    });
+    return Promise.all(cargas).then(function (imgs) {
+      var yy = cab;
+      imgs.forEach(function (img, i) {
+        var d = dims[i], w = W - 2 * pad, h = d.h * (w / d.w);
+        cx.fillStyle = '#ece6df'; cx.font = '600 16px system-ui, sans-serif'; cx.fillText(titulos[i] || '', pad, yy + 20);
+        if (img) cx.drawImage(img, pad, yy + 30, w, h);
+        yy += 34 + h + 10;
+      });
+      cx.fillStyle = '#a39a90'; cx.font = '13px system-ui, sans-serif';
+      cx.fillText('Fuente: DGA, Sistema Hidrométrico en Línea (datos preliminares). La estación no mide metales.', pad, alto - 30);
+      cx.fillStyle = '#e8a46a'; cx.fillText('mineriatransparente.cl', pad, alto - 12);
+      return new Promise(function (ok) { cv.toBlob(ok, 'image/png'); });
+    }).catch(function () { return null; });
+  }
+
   function modal24(filas, norm) {
     var ult = filas[filas.length - 1];
     var fin = new Date(ult.fecha.replace(' ', 'T')).getTime(), ini = fin - 24 * 36e5;
@@ -197,6 +286,7 @@
     dlg.appendChild(grafico24(datos, 'ph', { titulo: 'pH (acidez)', aria: 'Gráfico del pH del río en las últimas 24 horas', dec: 2, decEje: 1, unidad: '', peorEsMin: true }, norm.ph));
     dlg.appendChild(grafico24(datos, 'ce', { titulo: 'Conductividad (sales)', aria: 'Gráfico de la conductividad del río en las últimas 24 horas', dec: 0, decEje: 0, unidad: 'µS/cm', cero: true }, norm.ce));
     dlg.appendChild(el('p', 'mp-sub', 'Un pH más bajo es agua más ácida. Más conductividad es más sales disueltas en el agua. La estación no mide metales.'));
+    dlg.appendChild(compartir24(dlg, datos, ult));
     document.body.appendChild(dlg);
     var overflow = document.body.style.overflow;
     function cerrar() { if (dlg.open) dlg.close(); }
@@ -474,6 +564,10 @@
       '.dd-boton:hover{background:rgba(232,164,106,.1)}.dd-boton:focus-visible,.dd-modal-x:focus-visible{outline:2px solid #ece6df;outline-offset:2px}' +
       '.dd-modal{width:min(720px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;background:var(--color-panel,#1f1a16);color:var(--color-fg,#ece6df);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:18px 20px;box-shadow:0 12px 40px rgba(0,0,0,.5)}' +
       '.dd-modal::backdrop{background:rgba(10,8,6,.72)}' +
+      '.dd-compartir{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.1)}' +
+      '.dd-comp-t{font-size:.85rem;color:var(--color-fg-muted,#a39a90);margin-right:4px}' +
+      '.dd-comp-b{font:inherit;font-size:.82rem;padding:4px 11px;border-radius:999px;border:1px solid rgba(232,164,106,.5);background:transparent;color:#e8a46a;text-decoration:none;cursor:pointer}' +
+      '.dd-comp-b:hover{background:rgba(232,164,106,.12)}.dd-comp-b:focus-visible{outline:2px solid #ece6df;outline-offset:2px}' +
       '.dd-modal-cab{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}' +
       '.dd-modal h2{font-size:1.2rem;font-weight:600;margin:0 0 6px}' +
       '.dd-modal-x{background:transparent;border:0;color:var(--color-fg-muted,#a39a90);font-size:1.6rem;line-height:1;cursor:pointer;padding:0 4px}' +
