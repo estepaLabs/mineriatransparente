@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-20T05:44:08.295767+00:00",
- "ultima_ronda_completa": "2026-12-20T05:39:26.660797+00:00",
- "total": 1533,
+ "actualizado": "2026-12-20T06:38:58.703010+00:00",
+ "ultima_ronda_completa": "2026-12-20T06:38:58.703010+00:00",
+ "total": 1536,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -46,6 +46,28 @@
     "Metropolitana"
    ],
    "recolectada": "2026-12-20T04:38:57.399305+00:00",
+   "grupo": "83df8a94350c5300"
+  },
+  {
+   "titulo": "Río Mapocho cambia de color: aguas verdosas llegan desde Los Bronces tras nuevo derrame minero",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR3hhRkxpQTRobFI5VmRBNG1aZlkyOXdfcFdCMEg2UG9JYXliSUZQLUVkblNFclo3d2xUTGdiTkpINmUxMnBMWFkteW1tNng0OHNSZktCZFg3WkVDRUNnZ0NzUXF3LXkxSktOS0RKZDBkTWpxdzFPUDJDRDFQM1VzZlZRN1FVamU4NE0zRDd4aXRJZ21HUkU5UTh3V3NHZ0c5NnpxNG5tbjRTSDJMWEd0clFMWi12QXhJWFNFN1lxeXRjTnRCaDU5MzdR?oc=5",
+   "fecha": "2026-12-20T03:45:05+00:00",
+   "medio": "https://tropicalisima.cl/",
+   "id": "11874b9cde23d2c1",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T06:38:58.703010+00:00",
    "grupo": "83df8a94350c5300"
   },
   {
@@ -7311,7 +7333,8 @@
    "id": "eb301b259697926f",
    "tipo": "prensa",
    "faenas": [
-    "chuquicamata"
+    "chuquicamata",
+    "general-nacional"
    ],
    "tipos": [],
    "subcuencas": [],
@@ -10493,6 +10516,24 @@
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
    "grupo": "65da4b0eb2b4e3fa"
+  },
+  {
+   "titulo": "El Mapocho no es un rebosadero. Por Manuel Viera, Presidente de la Cámara Minera de Chile",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOFJOVnZ5YllhSUJsMkxrbzZJYzJibm5qSlQxQkpPOXpuZTBfSlEwMG5vQllnd05PdjNyclRXMHB4Ti1zbDA5eVc2Z2lsaGRsT2dNUV9zdlBRblV4dl9hSXhESUpnRHhTczZhc21Rem43ZnFDb3VBNEdqWGw3enJIckRFOG9yNmNoRHcxOUdNVUhRV002VUVzVjZwUnRFeXpWQ3R5cTlobFQ1Sjk3MHFkOFB2OFpVUDZLYl84RGNR?oc=5",
+   "fecha": "2026-12-17T14:29:38+00:00",
+   "medio": "G5noticias",
+   "id": "041599e34fcce6c5",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-20T06:38:58.703010+00:00",
+   "grupo": "041599e34fcce6c5"
   },
   {
    "titulo": "Chilena Codelco dice descarta cierre de división Chuquicamata",
@@ -19238,6 +19279,24 @@
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
    "grupo": "eb7b72e4a3ec6131"
+  },
+  {
+   "titulo": "Teck busca trabajadores en Coquimbo: abrió 3 vacantes para Carmen de Andacollo hasta el 13 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPanBqTW1fX0RBajV4TlNIY1V1NWpoTDFpRmZGbWpiRVVPR0YxTllTeS1sRFhYaVdtb0c1SHV5UXY5cVA5S3h5MGd6RFhtYVQ2V0FzX21xUnlrNUdsYVpFaUpfVmVnZnJqTTRHdmNIM0lfQklWX2t6Skc5dXRDRnVvOThXY2pvSnNzXzJWcmI2RUtCbmdTYXRXX0FyUmdMa0pjWVFMQl8xdXlVdWZMeldlTzd5a0VLbTlyTl85WlpPM2NPOU50?oc=5",
+   "fecha": "2026-12-10T17:39:59+00:00",
+   "medio": "El Vacanudo",
+   "id": "50c3822189b3fbb2",
+   "tipo": "prensa",
+   "faenas": [
+    "carmen-de-andacollo"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2026-12-20T06:38:58.703010+00:00",
+   "grupo": "8835c6a8f9a43ee5"
   },
   {
    "titulo": "Cómo convertirse en experto Sernageomin: las tres categorías que permiten especializarse profesionalmente en seguridad minera",
