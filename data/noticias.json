@@ -1,9 +1,31 @@
 {
- "actualizado": "2026-12-20T04:38:57.399305+00:00",
- "ultima_ronda_completa": "2026-12-20T04:38:57.399305+00:00",
- "total": 1528,
+ "actualizado": "2026-12-20T05:39:26.660797+00:00",
+ "ultima_ronda_completa": "2026-12-20T05:39:26.660797+00:00",
+ "total": 1533,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Nuevo registro evidencia la magnitud de la contaminación en el río Mapocho tras reiterados derrames desde Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbzdfYkZrSmdablRiVlZtYlhwX0FfelVJaFFqSHZ6U0hZSXkyaUtjb3R6RzBIdzZvRm92VzNRTmNMZ05jREFkZF9WVmlSNVlWOE1YMjZyNDhXSWdWUEE5WVJzN3J4ekpfMUhzbzJmZGxuQmpRZFdsVmtZMlpEdUJ6bkk2aHNWYXBNLWR6QkVsbHFIMEUzUTRueEdQSG9SaEpjWW10QnZTVkFMOENwdTE4NFFHcjk4VmRsZ2JBSGs3dWNEc09ma0sxY042WG9abFlKQjE5cVhGdw?oc=5",
+   "fecha": "2026-12-20T04:41:57+00:00",
+   "medio": "laconexion.cl",
+   "id": "0b442a3bc5ce4bde",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T05:39:26.660797+00:00",
+   "grupo": "ae57cb4008e3675e"
+  },
   {
    "titulo": "Río Mapocho cambia de color: aguas verdosas llegan desde Los Bronces tras nuevo derrame minero",
    "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR3hhRkxpQTRobFI5VmRBNG1aZlkyOXdfcFdCMEg2UG9JYXliSUZQLUVkblNFclo3d2xUTGdiTkpINmUxMnBMWFkteW1tNng0OHNSZktCZFg3WkVDRUNnZ0NzUXF3LXkxSktOS0RKZDBkTWpxdzFPUDJDRDFQM1VzZlZRN1FVamU4NE0zRDd4aXRJZ21HUkU5UTh3V3NHZ0c5NnpxNG5tbjRTSDJMWEd0clFMWi12QXhJWFNFN1lxeXRjTnRCaDU5MzdR?oc=5",
@@ -25,6 +47,28 @@
    ],
    "recolectada": "2026-12-20T04:38:57.399305+00:00",
    "grupo": "83df8a94350c5300"
+  },
+  {
+   "titulo": "Emergencia agrícola en toda la RM por derrame de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc2dEeklhQmotWGFLanh3cm9ya2ZrRHU2eWI5eWVjMmREa09RYmdhb2VpWVpYWU84QTRfRGUwUzZGV3kyZUtaYzg0U2VOdG5pRnlkYTdQaWFtN3hvajNQaUtzS21tQVNYaWNOVkFWZmJDVXVpNFdvc2dUaldKdy1wUWVmQWozalp4WkM2RW9YYWNiYlo0WUZnNXZKRnkzTklTbGI0b1EtTWhVcm9pTzZFZkhhR0FtVHRsQ0RiOQ?oc=5",
+   "fecha": "2026-12-20T03:40:49+00:00",
+   "medio": "Radio Agricultura",
+   "id": "f8f42c2eaa9ff65a",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T05:39:26.660797+00:00",
+   "grupo": "de44d77e4f16aa71"
   },
   {
    "titulo": "Ministerio de Agricultura declara emergencia agrícola en la Región Metropolitana por derrame de Los Bronces",
@@ -91,6 +135,28 @@
    ],
    "recolectada": "2026-12-20T03:39:04.168606+00:00",
    "grupo": "e5541e8ff435d0e9"
+  },
+  {
+   "titulo": "Gobierno anuncia alerta sanitaria en Región Metropolitana por nuevo derrame de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONF9CZ3c4OHNILUp6QzAwNDhQMUxQdjBBT2hob0ltUDAzYWZHV3NabF9zZlgyVzNDWXFBQ0lGaC1nRTJESVVTanhaQklnemduS1ZhLWRrTkF4R0ExT3VIX2tuZjdjT2RVOUwwbWNqQUdZUi1rWjRlbVZQUk9IX05IVEozLTRkQlZRX3NPVHVUcmQ5b1l1c3ZfSWlHamJ6Zll2RnRCY3J6MkdzdXBBdEFHbWRxS2xVMENfOG9DRGJkaVVzbFpnNnFjTWpfR3Q?oc=5",
+   "fecha": "2026-12-20T02:34:39+00:00",
+   "medio": "El Periodista",
+   "id": "c18fcb31c561b966",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T05:39:26.660797+00:00",
+   "grupo": "30582754bb52eb6c"
   },
   {
    "titulo": "VIDEO | Imágenes evidencian el impacto ambiental en el Mapocho tras el derrame de Los Bronces",
@@ -302,7 +368,29 @@
     "Metropolitana"
    ],
    "recolectada": "2026-12-19T23:39:02.953792+00:00",
-   "grupo": "6b38cfdb6fa35dd4"
+   "grupo": "62d108ccc7422203"
+  },
+  {
+   "titulo": "Anglo American reconoce que no logra controlar derrames en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR2ZTaHlOWTNOdWdpN0VzYXkycGMwUF9KT3Nfb19SSGxnZ0NmY3dqOEtCNEY0clNhTnVsRkptb244Z0Z3UkphRmpoekZGSjFlTjJ0N2RnbEd6OThCdTJlTzhEMnBQUkRtQ2dHbXM0QUllSnBiNkxfdjFvdEwyQVBqMWNQQUJZNHZxcG5nMXBmTmMwWllvblJraElNLV94QkVoTGFfQzZkdHNzR052?oc=5",
+   "fecha": "2026-12-19T23:33:44+00:00",
+   "medio": "https://auroranoticias.cl/",
+   "id": "62d108ccc7422203",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T05:39:26.660797+00:00",
+   "grupo": "62d108ccc7422203"
   },
   {
    "titulo": "10 claves para entender el caso de la contaminación de río que provocó la paralización de faenas en Los Bronces",
@@ -383,7 +471,7 @@
     "Nacional"
    ],
    "recolectada": "2026-12-19T23:39:02.953792+00:00",
-   "grupo": "a15f3599e2814cda"
+   "grupo": "931e91c4c7b7ec3f"
   },
   {
    "titulo": "Anglo American pide disculpas tras la orden de paralizar Los Bronces: qué le reprocha la SMA",
@@ -404,6 +492,24 @@
    ],
    "recolectada": "2026-12-19T23:39:02.953792+00:00",
    "grupo": "3eefdc9c9733c233"
+  },
+  {
+   "titulo": "¿Qué está pasando en el río Mapocho? Cronología y consecuencias de la crisis por contaminación minera",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONDdmOGdpU2l0X2hhZlBpSzlDdlFqWDVVTlRKUG5KUTVBZG5XcU9HTnhXeEN5NkE2aHpWZEVQUHc4blVveWxjRVViY3JOeTB0OHA1LUU2S0VHYXQxUU1Wblg0SFo2LWZlUUEtRHRiWDRLQk9RaW1Hdy00U2tIbWdRc1k2Y2FxX3hyYXgyQXloLXY2R1lXdHBhelhwY0paZnpvR2xFTTNodHFHU0x2d19RbDRPWXRFYUZncnlHWVdXbjJJUQ?oc=5",
+   "fecha": "2026-12-19T23:05:20+00:00",
+   "medio": "www.elamaule.cl",
+   "id": "931e91c4c7b7ec3f",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-20T05:39:26.660797+00:00",
+   "grupo": "931e91c4c7b7ec3f"
   },
   {
    "titulo": "Alerta Sanitaria en la Región Metropolitana por derrame en minera Los Bronces",
@@ -20615,14 +20721,16 @@
    "id": "e5bcc6e86b912e4a",
    "tipo": "prensa",
    "faenas": [
-    "general-coquimbo"
+    "general-coquimbo",
+    "general-tarapaca"
    ],
    "tipos": [
     "relaves"
    ],
    "subcuencas": [],
    "regiones": [
-    "Coquimbo"
+    "Coquimbo",
+    "Tarapacá"
    ],
    "recolectada": "2026-12-20T00:39:03.751121+00:00",
    "grupo": "23a7987d7be59a12"
