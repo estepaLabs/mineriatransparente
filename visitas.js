@@ -14,7 +14,7 @@
         var linea = document.createElement('span');
         linea.className = 'visitas';
         linea.style.display = 'block';
-        linea.textContent = 'Visitas al sitio desde el 17 de diciembre de 2026: ' + n.toLocaleString('es-CL');
+        linea.textContent = 'Visitas al sitio: ' + n.toLocaleString('es-CL');
         pie.appendChild(linea);
       })
       .catch(function () {});
