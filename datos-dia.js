@@ -113,12 +113,17 @@
     c.appendChild(el('p', 'mp-sub', 'La DGA no mide manganeso en esta estación. Sus datos en línea son preliminares hasta que los valida.'));
     var dl = el('p', 'mp-sub'); var a = el('a', null, 'Descargar todas las mediciones en Excel');
     a.href = 'data/los-bronces/dga/datos_dga_mapocho.xlsx'; a.setAttribute('download', ''); dl.appendChild(a); c.appendChild(dl);
-    var gi = el('p', 'mp-sub'); var ag = el('a', null, 'Ver todas las mediciones en un gráfico interactivo');
-    ag.href = 'rio-mapocho-datos.html'; gi.appendChild(ag); c.appendChild(gi);
-    var bt = el('button', 'dd-boton', 'Ver pH y conductividad de las últimas 24 horas');
-    bt.type = 'button';
-    bt.addEventListener('click', function () { modal24(filas, norm); });
-    c.insertBefore(bt, ul.nextSibling);
+    /* Botones: pH y conductividad en 24 o 48 horas, y el gráfico interactivo con todos los datos. */
+    var bts = el('div', 'dd-botones');
+    [24, 48].forEach(function (hh) {
+      var bt = el('button', 'dd-boton', 'Ver pH y conductividad de las últimas ' + hh + ' horas');
+      bt.type = 'button';
+      bt.addEventListener('click', function () { modal24(filas, norm, hh); });
+      bts.appendChild(bt);
+    });
+    var ag = el('a', 'dd-boton', 'Gráfico interactivo con todos los datos');
+    ag.href = 'rio-mapocho-datos.html'; bts.appendChild(ag);
+    c.insertBefore(bts, ul.nextSibling);
     return c;
   }
 
@@ -130,13 +135,14 @@
     if (txt != null) e.textContent = txt;
     return e;
   }
-  function grafico24(datos, campo, cfg, normal) {
+  function grafico24(datos, campo, cfg, normal, hh) {
+    hh = hh || 24;
     var W = Math.max(300, Math.min(640, (window.innerWidth || 640) - 80)), H = W < 480 ? 190 : 220, m = { t: 14, r: 12, b: 28, l: W < 480 ? 40 : 48 };
     var pts = datos.map(function (f) { return { t: new Date(f.fecha.replace(' ', 'T')), v: parseFloat(f[campo]) }; })
       .filter(function (p) { return !isNaN(p.v) && !isNaN(p.t); });
     var caja = el('div', 'dd-g24');
     caja.appendChild(el('h3', null, cfg.titulo));
-    if (!pts.length) { caja.appendChild(el('p', 'mp-sub', 'Sin datos en las últimas 24 horas.')); return caja; }
+    if (!pts.length) { caja.appendChild(el('p', 'mp-sub', 'Sin datos en las últimas ' + hh + ' horas.')); return caja; }
     var mi = normal ? parseFloat(normal.min) : NaN, ma = normal ? parseFloat(normal.max) : NaN;
     var vals = pts.map(function (p) { return p.v; });
     var y0 = Math.min.apply(null, vals.concat(isNaN(mi) ? [] : [mi])), y1 = Math.max.apply(null, vals.concat(isNaN(ma) ? [] : [ma]));
@@ -157,10 +163,11 @@
     }
     var h = new Date(t0); h.setMinutes(0, 0, 0);
     while (h.getTime() <= t1) {
-      if (h.getTime() >= t0 && h.getHours() % 4 === 0) {
+      if (h.getTime() >= t0 && h.getHours() % (hh > 24 ? 8 : 4) === 0) {
         var xx = x(h.getTime());
+        var etq = hh > 24 && h.getHours() === 0 ? h.getDate() + ' ' + MESES[h.getMonth()].slice(0, 3) : (h.getHours() < 10 ? '0' : '') + h.getHours() + ':00';
         svg.appendChild(sv('line', { x1: xx, x2: xx, y1: m.t, y2: H - m.b, stroke: 'rgba(255,255,255,.05)' }));
-        svg.appendChild(sv('text', { x: xx, y: H - 8, 'text-anchor': 'middle', class: 'dd-g24-ax' }, (h.getHours() < 10 ? '0' : '') + h.getHours() + ':00'));
+        svg.appendChild(sv('text', { x: xx, y: H - 8, 'text-anchor': 'middle', class: 'dd-g24-ax' }, etq));
       }
       h = new Date(h.getTime() + 36e5);
     }
@@ -172,7 +179,7 @@
       var sobre = !isNaN(ma) && p.v > ma, bajo = !isNaN(mi) && p.v < mi && !cfg.cero;
       var leve = (sobre && p.v - ma < 0.05 * ma) || (bajo && mi - p.v < 0.05 * mi);
       var col = !(sobre || bajo) ? '#7fb77e' : leve ? '#e0b04f' : '#ec8467';
-      var cc = sv('circle', { cx: x(p.t.getTime()), cy: y(p.v), r: col === '#ec8467' ? 3.2 : 2.6, fill: col });
+      var cc = sv('circle', { cx: x(p.t.getTime()), cy: y(p.v), r: (col === '#ec8467' ? 3.2 : 2.6) * (hh > 24 ? 0.8 : 1), fill: col });
       cc.appendChild(sv('title', {}, diaTxt(p.t.getFullYear() + '-' + (p.t.getMonth() + 1) + '-' + p.t.getDate()) + ', ' + p.t.toTimeString().slice(0, 5) + ': ' + num(p.v, cfg.dec) + (cfg.unidad ? ' ' + cfg.unidad : '')));
       svg.appendChild(cc);
     });
@@ -180,8 +187,9 @@
     var ult = pts[pts.length - 1];
     var ext = cfg.peorEsMin ? Math.min.apply(null, vals) : Math.max.apply(null, vals);
     var pe = pts.filter(function (p) { return p.v === ext; })[0];
-    caja.appendChild(el('p', 'mp-sub', 'Último dato: ' + num(ult.v, cfg.dec) + (cfg.unidad ? ' ' + cfg.unidad : '') + ' a las ' + ult.t.toTimeString().slice(0, 5) +
-      '. ' + (cfg.peorEsMin ? 'Mínimo' : 'Máximo') + ' en estas 24 horas: ' + num(pe.v, cfg.dec) + (cfg.unidad ? ' ' + cfg.unidad : '') + ' a las ' + pe.t.toTimeString().slice(0, 5) +
+    var cuando = function (t) { return (hh > 24 ? 'el ' + diaTxt(t.getFullYear() + '-' + (t.getMonth() + 1) + '-' + t.getDate()) + ' ' : '') + 'a las ' + t.toTimeString().slice(0, 5); };
+    caja.appendChild(el('p', 'mp-sub', 'Último dato: ' + num(ult.v, cfg.dec) + (cfg.unidad ? ' ' + cfg.unidad : '') + ' ' + cuando(ult.t) +
+      '. ' + (cfg.peorEsMin ? 'Mínimo' : 'Máximo') + ' en estas ' + hh + ' horas: ' + num(pe.v, cfg.dec) + (cfg.unidad ? ' ' + cfg.unidad : '') + ' ' + cuando(pe.t) +
       '. ' + (normal ? 'La franja verde es el rango normal: ' + normal.normal.charAt(0).toLowerCase() + normal.normal.slice(1) + '.' : '')));
     return caja;
   }
@@ -192,7 +200,8 @@
   }
 
   /* Botones para compartir el gráfico de 24 horas. El texto solo informa el último dato y la fuente. */
-  function compartir24(dlg, datos, ult) {
+  function compartir24(dlg, datos, ult, hh) {
+    hh = hh || 24;
     var url = location.origin + location.pathname + '#datos-dia';
     var fv = function (c, dec) { for (var i = datos.length - 1; i >= 0; i--) { var v = parseFloat(datos[i][c]); if (!isNaN(v)) return num(v, dec); } return 's/d'; };
     var texto = 'Río Mapocho en Los Almendros, ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + ': pH ' + fv('ph', 2) +
@@ -207,9 +216,9 @@
     if (navigator.share) {
       var nb = el('button', 'dd-comp-b', 'Compartir…'); nb.type = 'button';
       nb.addEventListener('click', function () {
-        imagen24(dlg, ult).then(function (blob) {
-          var f = blob && window.File ? new File([blob], 'rio-mapocho-24-horas.png', { type: 'image/png' }) : null;
-          var d = { title: 'El río en las últimas 24 horas', text: texto, url: url };
+        imagen24(dlg, ult, null, hh).then(function (blob) {
+          var f = blob && window.File ? new File([blob], 'rio-mapocho-' + hh + '-horas.png', { type: 'image/png' }) : null;
+          var d = { title: 'El río en las últimas ' + hh + ' horas', text: texto, url: url };
           if (f && navigator.canShare && navigator.canShare({ files: [f] })) d.files = [f];
           return navigator.share(d);
         }).catch(function () {});
@@ -224,7 +233,7 @@
        (se elige Instagram y luego "Historia"); en el computador se descarga para subirla después. */
     var ig = el('button', 'dd-comp-b', 'Instagram (historia)'); ig.type = 'button';
     ig.addEventListener('click', function () {
-      imagen24(dlg, ult, 'historia').then(function (blob) {
+      imagen24(dlg, ult, 'historia', hh).then(function (blob) {
         if (!blob) return;
         var nombre = 'rio-mapocho-historia-' + ult.fecha.slice(0, 10) + '.png';
         var f = window.File ? new File([blob], nombre, { type: 'image/png' }) : null;
@@ -244,7 +253,7 @@
     caja.appendChild(cp);
     var im = el('button', 'dd-comp-b', 'Descargar imagen'); im.type = 'button';
     im.addEventListener('click', function () {
-      imagen24(dlg, ult).then(function (blob) { if (blob) descargar(blob, 'rio-mapocho-24-horas-' + ult.fecha.slice(0, 10) + '.png'); });
+      imagen24(dlg, ult, null, hh).then(function (blob) { if (blob) descargar(blob, 'rio-mapocho-' + hh + '-horas-' + ult.fecha.slice(0, 10) + '.png'); });
     });
     caja.appendChild(im);
     var ayuda = el('p', 'mp-sub dd-comp-ayuda', '');
@@ -254,7 +263,8 @@
 
   /* Imagen PNG con los dos gráficos, el título, la fuente y la fecha, para redes sociales. */
   /* formato 'historia': vertical 1080 x 1920 para historias de Instagram. */
-  function imagen24(dlg, ult, formato) {
+  function imagen24(dlg, ult, formato, hh) {
+    hh = hh || 24;
     var historia = formato === 'historia';
     var svgs = [].slice.call(dlg.querySelectorAll('svg.dd-g24-svg'));
     var titulos = [].slice.call(dlg.querySelectorAll('.dd-g24 h3')).map(function (h) { return h.textContent; });
@@ -266,7 +276,7 @@
     var cv = document.createElement('canvas'); cv.width = W * esc; cv.height = alto * esc;
     var cx = cv.getContext('2d'); cx.scale(esc, esc);
     cx.fillStyle = '#1f1a16'; cx.fillRect(0, 0, W, alto);
-    cx.fillStyle = '#ece6df'; cx.font = '600 ' + (historia ? 28 : 22) + 'px system-ui, sans-serif'; cx.fillText('El río en las últimas 24 horas', pad, historia ? 84 : 40);
+    cx.fillStyle = '#ece6df'; cx.font = '600 ' + (historia ? 28 : 22) + 'px system-ui, sans-serif'; cx.fillText('El río en las últimas ' + hh + ' horas', pad, historia ? 84 : 40);
     cx.fillStyle = '#a39a90'; cx.font = (historia ? 15 : 14) + 'px system-ui, sans-serif';
     if (historia) {
       cx.fillText('Río Mapocho en Los Almendros (DGA)', pad, 112);
@@ -317,21 +327,22 @@
     }).catch(function () { return null; });
   }
 
-  function modal24(filas, norm) {
+  function modal24(filas, norm, hh) {
+    hh = hh || 24;
     var ult = filas[filas.length - 1];
-    var fin = new Date(ult.fecha.replace(' ', 'T')).getTime(), ini = fin - 24 * 36e5;
+    var fin = new Date(ult.fecha.replace(' ', 'T')).getTime(), ini = fin - hh * 36e5;
     var datos = filas.filter(function (f) { var t = new Date(f.fecha.replace(' ', 'T')).getTime(); return t >= ini && t <= fin; });
     var dlg = el('dialog', 'dd-modal');
     dlg.setAttribute('aria-labelledby', 'dd-modal-tit');
     var cab = el('div', 'dd-modal-cab');
-    var tit = el('h2', null, 'El río en las últimas 24 horas'); tit.id = 'dd-modal-tit';
+    var tit = el('h2', null, 'El río en las últimas ' + hh + ' horas'); tit.id = 'dd-modal-tit';
     var x = el('button', 'dd-modal-x', '×'); x.type = 'button'; x.setAttribute('aria-label', 'Cerrar');
     cab.appendChild(tit); cab.appendChild(x); dlg.appendChild(cab);
     dlg.appendChild(el('p', 'mp-sub', 'Estación Río Mapocho en Los Almendros (DGA), una medición cada 30 minutos, hasta el ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + '. La franja verde marca el rango normal del río. Puntos verdes: dentro de lo normal; amarillos: levemente fuera; rojos: fuera de lo normal. Datos preliminares de la DGA.'));
-    dlg.appendChild(grafico24(datos, 'ph', { titulo: 'pH (acidez)', aria: 'Gráfico del pH del río en las últimas 24 horas', dec: 2, decEje: 1, unidad: '', peorEsMin: true }, norm.ph));
-    dlg.appendChild(grafico24(datos, 'ce', { titulo: 'Conductividad (sales)', aria: 'Gráfico de la conductividad del río en las últimas 24 horas', dec: 0, decEje: 0, unidad: 'µS/cm', cero: true }, norm.ce));
+    dlg.appendChild(grafico24(datos, 'ph', { titulo: 'pH (acidez)', aria: 'Gráfico del pH del río en las últimas ' + hh + ' horas', dec: 2, decEje: 1, unidad: '', peorEsMin: true }, norm.ph, hh));
+    dlg.appendChild(grafico24(datos, 'ce', { titulo: 'Conductividad (sales)', aria: 'Gráfico de la conductividad del río en las últimas ' + hh + ' horas', dec: 0, decEje: 0, unidad: 'µS/cm', cero: true }, norm.ce, hh));
     dlg.appendChild(el('p', 'mp-sub', 'Un pH más bajo es agua más ácida. Más conductividad es más sales disueltas en el agua. La estación no mide metales.'));
-    dlg.appendChild(compartir24(dlg, datos, ult));
+    dlg.appendChild(compartir24(dlg, datos, ult, hh));
     document.body.appendChild(dlg);
     var overflow = document.body.style.overflow;
     function cerrar() { if (dlg.open) dlg.close(); }
@@ -605,6 +616,7 @@
       '.dd-actor{display:block;font-size:var(--cds-font-size-caption,.82rem);color:#e8a46a}' +
       '.dd-fuente{font-size:var(--cds-font-size-caption,.82rem)}' +
       '.dd-ancho{grid-column:1/-1}' +
+      '.dd-botones{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}.dd-botones .dd-boton{margin:0}a.dd-boton{display:inline-block;text-decoration:none}' +
       '.dd-boton{margin:4px 0 10px;background:transparent;color:#e8a46a;border:1px solid rgba(232,164,106,.6);border-radius:var(--cds-radius,8px);padding:7px 12px;font:inherit;font-size:.92rem;cursor:pointer}' +
       '.dd-boton:hover{background:rgba(232,164,106,.1)}.dd-boton:focus-visible,.dd-modal-x:focus-visible{outline:2px solid #ece6df;outline-offset:2px}' +
       '.dd-modal{width:min(720px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;background:var(--color-panel,#1f1a16);color:var(--color-fg,#ece6df);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:18px 20px;box-shadow:0 12px 40px rgba(0,0,0,.5)}' +
