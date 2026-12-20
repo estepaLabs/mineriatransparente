@@ -51,11 +51,11 @@
 <header>
   <p class="sub"><a href="./" style="text-decoration:none">Minería Transparente</a> · <a href="casopiloto1mapocho.html" style="text-decoration:none">Caso Los Bronces y el río Mapocho</a></p>
   <h1>Datos del río Mapocho</h1>
-  <p class="sub">Todas las mediciones de la DGA en la estación Río Mapocho en Los Almendros, una cada 30 minutos. Puede activar o desactivar cada indicador, elegir el período y pasar el cursor (o el dedo) sobre el gráfico para ver los valores de cada momento.</p>
+  <p class="sub">Todas las mediciones de la DGA en la estación Río Mapocho en Los Almendros, una cada 30 minutos. Las capas se pueden activar o desactivar una por una, y se puede elegir el período y pasar el cursor (o el dedo) sobre el gráfico para ver los valores de cada momento.</p>
 </header>
 <main>
   <div class="controles">
-    <div class="grupo" id="series" role="group" aria-label="Indicadores"><span>Indicadores:</span></div>
+    <div class="grupo" id="series" role="group" aria-label="Capas"><span>Capas (presione para activar o desactivar):</span></div>
     <div class="grupo"><span>Período:</span>
       <div class="seg" id="periodo" role="group" aria-label="Período">
         <button type="button" data-h="48" aria-pressed="false">48 horas</button>
@@ -65,8 +65,8 @@
     </div>
     <div class="grupo"><span>Vista:</span>
       <div class="seg" id="vista" role="group" aria-label="Vista">
-        <button type="button" data-v="paneles" aria-pressed="true">Por separado</button>
-        <button type="button" data-v="juntos" aria-pressed="false">Superpuestos</button>
+        <button type="button" data-v="juntos" aria-pressed="true">Superpuestos</button>
+        <button type="button" data-v="paneles" aria-pressed="false">Por separado</button>
       </div>
     </div>
   </div>
@@ -77,7 +77,7 @@
   </div>
   <ul class="notas">
     <li id="nota-vista">Por separado: cada indicador con sus valores reales. La franja verde marca el rango normal del río.</li>
-    <li>Superpuestos: como cada indicador tiene una unidad distinta, cada línea va de su mínimo (abajo) a su máximo (arriba) dentro del período elegido. Sirve para comparar en qué momento cambia cada uno; los valores reales aparecen al pasar el cursor.</li>
+    <li id="nota-juntos">Superpuestos: como cada indicador tiene una unidad distinta, cada línea va de su mínimo (abajo) a su máximo (arriba) dentro del período elegido. Sirve para comparar en qué momento cambia cada uno; los valores reales aparecen al pasar el cursor.</li>
     <li>Los datos en línea de la DGA son preliminares hasta que los valida. La estación no mide metales. Un tramo recto en una línea indica que en ese lapso no hay mediciones de ese indicador.</li>
     <li>Fuente: DGA, Sistema Hidrométrico en Línea. <a href="data/los-bronces/dga/datos_dga_mapocho.xlsx" download>Descargar todas las mediciones en Excel</a>.</li>
   </ul>
@@ -99,7 +99,7 @@
   var MESES_L = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
   var MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
   var NS = 'http://www.w3.org/2000/svg';
-  var estado = { activas: { ph: true, ce: true, turb: true, temp: false, Q: false, pp: true }, horas: 0, vista: 'paneles' };
+  var estado = { activas: { ph: true, ce: true, turb: true, temp: false, Q: false, pp: true }, horas: 0, vista: 'juntos' };
   var datos = [], normales = {}, geo = null;
   var svg = document.getElementById('graf'), tip = document.getElementById('tip'), lienzo = document.getElementById('lienzo');
 
@@ -198,6 +198,7 @@
       : 'Sin datos.';
     var act = SERIES.filter(function (s) { return estado.activas[s.k]; });
     document.getElementById('nota-vista').style.display = estado.vista === 'paneles' ? '' : 'none';
+    document.getElementById('nota-juntos').style.display = estado.vista === 'juntos' ? '' : 'none';
     if (!pts.length || !act.length) {
       svg.setAttribute('viewBox', '0 0 1000 120');
       svg.appendChild(sv('text', { x: 500, y: 64, 'text-anchor': 'middle', class: 'pnota' }, act.length ? 'Sin datos en este período.' : 'Active al menos un indicador.'));
