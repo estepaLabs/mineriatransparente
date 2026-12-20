@@ -1,9 +1,31 @@
 {
- "actualizado": "2026-12-20T10:38:48.963122+00:00",
+ "actualizado": "2026-12-20T11:14:15.398656+00:00",
  "ultima_ronda_completa": "2026-12-20T10:38:48.963122+00:00",
- "total": 1555,
+ "total": 1556,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Río Mapocho en Santiago se tiñó de verde oscuro tras nuevo derrame en mina Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFEzbzExQmJ4alplU2c0WV9DQ3RPaUwtSnYxR2hqMm1KT3dVZWZ3M0ptdmFEZDFBV29QSlhWRkRta1NwZWxtTkZfNmdnUmEwSFBtY194R0JCeVR5S1hEN1BPVURDUHdqLXR5UjlWRUtzWkJiZkgwVUlQczg4ZUtnOW1MT2ZfSXNWU3NhSVo3M2pzQ1lsT2ZTQVFWUWl4YW5HM2FfMnlaT3RHai13aXJtWjV4cGp1WlFrZlNyWXdPR29ZclU?oc=5",
+   "fecha": "2026-12-20T11:00:18+00:00",
+   "medio": "La Prensa Austral",
+   "id": "ddb015750ef089bf",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T11:14:15.398656+00:00",
+   "grupo": "ddb015750ef089bf"
+  },
   {
    "titulo": "La robótica gana terreno en la minería chilena",
    "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkhYM2Z5b3JnaElaUk1zY1hCcDZ6dXJ0NXhiVjdsZ1RDVFlneWxRRW9vanJsZXRhQmpNQ1dqTzBYT2MtaWNSQ2Y3V0I2ZkZ5NFJjd2dWS21NaC1mVWwwbHZaZHlCY3ZXS3JLbS0weFhnV0Fwc1Zia2JtdlVyZ01xaEpHTDV4dm9Ia0hWNDdB?oc=5",
