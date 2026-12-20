@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-20T06:38:58.703010+00:00",
- "ultima_ronda_completa": "2026-12-20T06:38:58.703010+00:00",
- "total": 1536,
+ "actualizado": "2026-12-20T07:39:07.866423+00:00",
+ "ultima_ronda_completa": "2026-12-20T07:39:07.866423+00:00",
+ "total": 1539,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -551,7 +551,7 @@
     "Metropolitana"
    ],
    "recolectada": "2026-12-19T23:39:02.953792+00:00",
-   "grupo": "966a68bb1e6cfe24"
+   "grupo": "4905ccac3a8ead35"
   },
   {
    "titulo": "PDI realiza nuevas diligencias en Los Bronces por contaminación del río Mapocho",
@@ -1548,7 +1548,7 @@
     "Metropolitana"
    ],
    "recolectada": "2026-12-19T19:38:55.792869+00:00",
-   "grupo": "966a68bb1e6cfe24"
+   "grupo": "4905ccac3a8ead35"
   },
   {
    "titulo": "SMA ordena paralizar faenas en Los Bronces tras nuevo derrame y seremía de salud declara Alerta Sanitaria en la Región Metropolitana",
@@ -1569,7 +1569,7 @@
     "Metropolitana"
    ],
    "recolectada": "2026-12-19T20:39:01.221394+00:00",
-   "grupo": "966a68bb1e6cfe24"
+   "grupo": "4905ccac3a8ead35"
   },
   {
    "titulo": "Salud decreta alerta sanitaria en la Región Metropolitana por vertimientos de minera Los Bronces",
@@ -1660,6 +1660,26 @@
    ],
    "recolectada": "2026-12-19T19:38:55.792869+00:00",
    "grupo": "04806f78542aad50"
+  },
+  {
+   "titulo": "Minsal anuncia alerta sanitaria en la Región Metropolitana tras nuevo derrame de residuos mineros de Anglo America: qué es, para qué sirve y qué implica",
+   "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQWnZJSlBmWm1VSXZHYTh6blNwVHVtdUlSR2dzb0JwZHZPUVFqNGplOHF1bEpFUHVVOFZmTV9DaGMxZTdVZV9WVml0MklUWmZ0VmI2bGV0N0paNlFKak5kYkk2cHVEOUdiSzVXYWdRaWZmczQ4bHBOYnBITlo4cERHSWYwWWVHRTM5SkhQc0JVNmVOZGF3NmFhbGV2Qko2NDNYZzE4REs3clRkQ2VWMmlUYWRPTnhRV0VDYW00c1pzYWNvd21teUJQMGh6Yks3LTcyckhJYmRNbHcyM1I3a3cwc3RCeWVycVZKTXVvSnVWbXl3ZkxtNkdWdTdtOFltV3dVUmYycU02Y1BFUTVyc1ZlclN0Zw?oc=5",
+   "fecha": "2026-12-19T19:13:37+00:00",
+   "medio": "Soy de Osorno",
+   "id": "4905ccac3a8ead35",
+   "tipo": "prensa",
+   "faenas": [
+    "general-metropolitana"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T07:39:07.866423+00:00",
+   "grupo": "4905ccac3a8ead35"
   },
   {
    "titulo": "Atacama busca mantener operativa la histórica fundición de cobre de Potrerillos",
@@ -28079,6 +28099,24 @@
    "grupo": "edcac4ebfc8517d1"
   },
   {
+   "titulo": "75ª Convención Anual: Mantoverde proyecta nuevas oportunidades de crecimiento hacia 2028",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHBDYWp6VHBGMW9YMm81YWhrYnNPZHNqc3R1anJnZWE2QWFiRHMwRVk1R2wtOGtxMHdkNGo0REE4V2twLW44M0lybVZ6Z3libnVOTWQzMDFZN3JKcm1mS2Y1d3BScnZ6SW5PYm9STFVNZm9IbmJwRzdrQVNxbTJmUVlUQWhuLXFNSDQzdWd5N1BGUlVETVRJRE55bmpHcFVzUk53blVIcTBxbEE?oc=5",
+   "fecha": "2026-12-02T12:49:25+00:00",
+   "medio": "Minería Chilena",
+   "id": "25ad52363f12ab4d",
+   "tipo": "prensa",
+   "faenas": [
+    "mantoverde"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Atacama"
+   ],
+   "recolectada": "2026-12-20T07:39:07.866423+00:00",
+   "grupo": "25ad52363f12ab4d"
+  },
+  {
    "titulo": "Desplome de 7,2% en minería hunde Imacec en octubre y acerca a Chile a primera contracción anual",
    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUFA5NFVwUG9kejVsTF94UG5oeUFRWlo5RFRlQXNJWmtHMU5OYmVBQk05SU44c19IRzFwOHY5WF9zTnJTRHhDTUpQejBScDBpOTNlY3dPUnVVbmx2Umx6S1VIdVdwemsxXzdVQWxRLTdkODdOWTdHek9PbjlsdWJtcTJ6UmVpTHNaY1o3SkNxX1RrODNBQnZmZEgzeTlWdGIyckJrVWFocjRpQXh3cUF5azY2ZnQ2bURmeHAxY2pFZw?oc=5",
    "fecha": "2026-12-02T12:46:00+00:00",
@@ -29086,6 +29124,24 @@
    ],
    "recolectada": "2026-12-19T19:38:55.792869+00:00",
    "grupo": "91cc5649195e3933"
+  },
+  {
+   "titulo": "Minera Escondida mantiene 6 convocatorias laborales: estos son los cargos para profesionales y técnicos",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOXzdGaFdPa2ZPWjlqY2lqTEhHTndYN0FHOFZwczkzdVZXMmpEMmNVOEJyY1pUTm5vTFhoRFcxbnV1TzRUbzhEalZQWF9kTGg0RzJTRDkxd21KdDNvd3VFVVNLVnFZVWVxTlpHWFZBU0ZUWndlbUIyX3NPbmtibjFCTVlSSHFjS3hzMlU5bHpYRmZRUGxEcFhzMW9rVE44bVpWbTZ6WVdWZ2lOc1RxTENpVGlCVkhIeHlPUE96NkNYWDhyWmgxWHc?oc=5",
+   "fecha": "2026-12-01T14:07:38+00:00",
+   "medio": "elmartutino.cl",
+   "id": "9f83236e0cf27f5e",
+   "tipo": "prensa",
+   "faenas": [
+    "escondida"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2026-12-20T07:39:07.866423+00:00",
+   "grupo": "c17a9a1271021bb4"
   },
   {
    "titulo": "Minera Escondida mantiene 6 convocatorias laborales: estos son los cargos para profesionales y técnicos",
