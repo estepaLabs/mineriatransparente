@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-20T00:39:03.751121+00:00",
+ "actualizado": "2026-12-20T00:48:06.568472+00:00",
  "ultima_ronda_completa": "2026-12-20T00:39:03.751121+00:00",
- "total": 1498,
+ "total": 1499,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -966,6 +966,26 @@
    ],
    "recolectada": "2026-12-19T21:38:43.469441+00:00",
    "grupo": "3ac17df279b893ba"
+  },
+  {
+   "titulo": "Desastre ambiental en Chile: Los Bronces no logra frenar la contaminación del río Mapocho y ordenan paralizar la mina",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQdkFMOVFNOHN3aHozRE1MNTlndndQNVZIb3ZhUXN1MWVNSXgyUDlyR1JVbEItX1NCdlVvdGotd0xaX1psbFlJclNHOFRSRm1hb3p6R2tYYktrNnpvYkRsYkt4bE5vNkE0b1pwbHNaTUtObDBrMW15MEpCdTZIYWpZV2YwWG9GVVlUWE9OUHFnQlkxSURQSmhwMGRIYjN3bmw4alhsSnp6SU9kTzZwbmZNQUlUVHV2RzNTbVJSTzNwYkRPWnBXLXBXRmpqVlo5YUtEenNkNml2VU8tZzhwTUlEc0plT2NlUnR5ZjlnWVBwalhYZ21EbGVBbG9pZmd5bUZJd24wa2MzSW3SAY4CQVVfeXFMTm9feTBaY3ctSHctWm94YmdWTXNHeFVWNFl4bmRzZDU3ZEVoWVZGdC1yTWhlVHRaeU9sOTJvUkpxWnVwb0xBWUFxNHRNRFVwNmR2Y0toc0lvVTE3bTFFam5sUVk1NUMwblhCZnFnYjJFS0ZFWXJUNGFya3JqbUJaWjBMMVl5YklabXR3b0RoN1lMeVZ4aFVkZGc2NExIR3BJTlJad3NULWVKYi1abERlTWNXV05VTWtZODBjSWw0a0tObFpXdWU4QTQ4bVRvNUlnRnJEQ1ZfQUlPRjR1SkwxOEUweGZuWEZMLTJDM3hwMm5hTjlUU0NaQ3FZR1htUkVvUkFZRTlmUHFfdkdjSUZR?oc=5",
+   "fecha": "2026-12-19T20:20:54+00:00",
+   "medio": "Minería & Desarrollo",
+   "id": "b3f13724a194d692",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T00:48:06.568472+00:00",
+   "grupo": "0709c55a0073103e"
   },
   {
    "titulo": "Segundo Tribunal Ambiental autorizó paralización de faenas de Anglo American por diez días seguidos",
