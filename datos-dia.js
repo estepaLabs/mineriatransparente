@@ -183,6 +183,12 @@
       '. ' + (normal ? 'La franja verde es el rango normal: ' + normal.normal.charAt(0).toLowerCase() + normal.normal.slice(1) + '.' : '')));
     return caja;
   }
+  function descargar(blob, nombre) {
+    var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = nombre;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+  }
+
   /* Botones para compartir el gráfico de 24 horas. El texto solo informa el último dato y la fuente. */
   function compartir24(dlg, datos, ult) {
     var url = location.origin + location.pathname + '#datos-dia';
@@ -212,6 +218,22 @@
     boton('X', 'https://twitter.com/intent/tweet?text=' + t + '&url=' + u);
     boton('Facebook', 'https://www.facebook.com/sharer/sharer.php?u=' + u);
     boton('LinkedIn', 'https://www.linkedin.com/sharing/share-offsite/?url=' + u);
+    /* Instagram no permite publicar desde la web: en el teléfono se comparte la imagen vertical
+       (se elige Instagram y luego "Historia"); en el computador se descarga para subirla después. */
+    var ig = el('button', 'dd-comp-b', 'Instagram (historia)'); ig.type = 'button';
+    ig.addEventListener('click', function () {
+      imagen24(dlg, ult, 'historia').then(function (blob) {
+        if (!blob) return;
+        var nombre = 'rio-mapocho-historia-' + ult.fecha.slice(0, 10) + '.png';
+        var f = window.File ? new File([blob], nombre, { type: 'image/png' }) : null;
+        if (f && navigator.share && navigator.canShare && navigator.canShare({ files: [f] })) {
+          return navigator.share({ files: [f] }).catch(function () {});
+        }
+        descargar(blob, nombre);
+        ayuda.textContent = 'Se descargó la imagen en formato de historia. Para publicarla, súbala a una historia de Instagram desde el teléfono.';
+      });
+    });
+    caja.appendChild(ig);
     var cp = el('button', 'dd-comp-b', 'Copiar enlace'); cp.type = 'button';
     cp.addEventListener('click', function () {
       var ok = function () { cp.textContent = 'Enlace copiado'; setTimeout(function () { cp.textContent = 'Copiar enlace'; }, 2000); };
@@ -220,31 +242,34 @@
     caja.appendChild(cp);
     var im = el('button', 'dd-comp-b', 'Descargar imagen'); im.type = 'button';
     im.addEventListener('click', function () {
-      imagen24(dlg, ult).then(function (blob) {
-        if (!blob) return;
-        var a = document.createElement('a'); a.href = URL.createObjectURL(blob);
-        a.download = 'rio-mapocho-24-horas-' + ult.fecha.slice(0, 10) + '.png';
-        document.body.appendChild(a); a.click(); a.remove();
-        setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
-      });
+      imagen24(dlg, ult).then(function (blob) { if (blob) descargar(blob, 'rio-mapocho-24-horas-' + ult.fecha.slice(0, 10) + '.png'); });
     });
     caja.appendChild(im);
-    return caja;
+    var ayuda = el('p', 'mp-sub dd-comp-ayuda', '');
+    var cont = el('div'); cont.appendChild(caja); cont.appendChild(ayuda);
+    return cont;
   }
 
   /* Imagen PNG con los dos gráficos, el título, la fuente y la fecha, para redes sociales. */
-  function imagen24(dlg, ult) {
+  /* formato 'historia': vertical 1080 x 1920 para historias de Instagram. */
+  function imagen24(dlg, ult, formato) {
+    var historia = formato === 'historia';
     var svgs = [].slice.call(dlg.querySelectorAll('svg.dd-g24-svg'));
     var titulos = [].slice.call(dlg.querySelectorAll('.dd-g24 h3')).map(function (h) { return h.textContent; });
-    var esc = 2, W = 720, pad = 28, cab = 92, pie = 56;
+    var esc = 2, W = historia ? 540 : 720, pad = historia ? 32 : 28, cab = historia ? 150 : 92, pie = historia ? 90 : 56;
     var dims = svgs.map(function (sg) { var vb = sg.getAttribute('viewBox').split(' ').map(Number); return { w: vb[2], h: vb[3] }; });
-    var alto = cab + pie + dims.reduce(function (a, d) { return a + 34 + d.h * ((W - 2 * pad) / d.w) + 10; }, 0);
+    var contenido = dims.reduce(function (a, d) { return a + 34 + d.h * ((W - 2 * pad) / d.w) + 10; }, 0);
+    var alto = historia ? 960 : cab + pie + contenido;
+    var arriba = historia ? Math.max(cab, (alto - contenido) / 2) : cab;
     var cv = document.createElement('canvas'); cv.width = W * esc; cv.height = alto * esc;
     var cx = cv.getContext('2d'); cx.scale(esc, esc);
     cx.fillStyle = '#1f1a16'; cx.fillRect(0, 0, W, alto);
-    cx.fillStyle = '#ece6df'; cx.font = '600 22px system-ui, sans-serif'; cx.fillText('El río en las últimas 24 horas', pad, 40);
-    cx.fillStyle = '#a39a90'; cx.font = '14px system-ui, sans-serif';
-    cx.fillText('Río Mapocho en Los Almendros (DGA), hasta el ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + '.', pad, 64);
+    cx.fillStyle = '#ece6df'; cx.font = '600 ' + (historia ? 28 : 22) + 'px system-ui, sans-serif'; cx.fillText('El río en las últimas 24 horas', pad, historia ? 84 : 40);
+    cx.fillStyle = '#a39a90'; cx.font = (historia ? 15 : 14) + 'px system-ui, sans-serif';
+    if (historia) {
+      cx.fillText('Río Mapocho en Los Almendros (DGA)', pad, 112);
+      cx.fillText('Hasta el ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + '.', pad, 134);
+    } else cx.fillText('Río Mapocho en Los Almendros (DGA), hasta el ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + '.', pad, 64);
     var cargas = svgs.map(function (sg) {
       var c = sg.cloneNode(true);
       c.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
@@ -258,7 +283,7 @@
       });
     });
     return Promise.all(cargas).then(function (imgs) {
-      var yy = cab;
+      var yy = arriba;
       imgs.forEach(function (img, i) {
         var d = dims[i], w = W - 2 * pad, h = d.h * (w / d.w);
         cx.fillStyle = '#ece6df'; cx.font = '600 16px system-ui, sans-serif'; cx.fillText(titulos[i] || '', pad, yy + 20);
@@ -266,8 +291,14 @@
         yy += 34 + h + 10;
       });
       cx.fillStyle = '#a39a90'; cx.font = '13px system-ui, sans-serif';
-      cx.fillText('Fuente: DGA, Sistema Hidrométrico en Línea (datos preliminares). La estación no mide metales.', pad, alto - 30);
-      cx.fillStyle = '#e8a46a'; cx.fillText('mineriatransparente.cl', pad, alto - 12);
+      if (historia) {
+        cx.fillText('Fuente: DGA, Sistema Hidrométrico en Línea (datos preliminares).', pad, alto - 76);
+        cx.fillText('La estación no mide metales.', pad, alto - 58);
+        cx.fillStyle = '#e8a46a'; cx.font = '600 16px system-ui, sans-serif'; cx.fillText('mineriatransparente.cl', pad, alto - 30);
+      } else {
+        cx.fillText('Fuente: DGA, Sistema Hidrométrico en Línea (datos preliminares). La estación no mide metales.', pad, alto - 30);
+        cx.fillStyle = '#e8a46a'; cx.fillText('mineriatransparente.cl', pad, alto - 12);
+      }
       return new Promise(function (ok) { cv.toBlob(ok, 'image/png'); });
     }).catch(function () { return null; });
   }
@@ -565,6 +596,7 @@
       '.dd-modal{width:min(720px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;background:var(--color-panel,#1f1a16);color:var(--color-fg,#ece6df);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:18px 20px;box-shadow:0 12px 40px rgba(0,0,0,.5)}' +
       '.dd-modal::backdrop{background:rgba(10,8,6,.72)}' +
       '.dd-compartir{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.1)}' +
+      '.dd-comp-ayuda{margin:8px 0 0}.dd-comp-ayuda:empty{display:none}' +
       '.dd-comp-t{font-size:.85rem;color:var(--color-fg-muted,#a39a90);margin-right:4px}' +
       '.dd-comp-b{font:inherit;font-size:.82rem;padding:4px 11px;border-radius:999px;border:1px solid rgba(232,164,106,.5);background:transparent;color:#e8a46a;text-decoration:none;cursor:pointer}' +
       '.dd-comp-b:hover{background:rgba(232,164,106,.12)}.dd-comp-b:focus-visible{outline:2px solid #ece6df;outline-offset:2px}' +
