@@ -121,8 +121,7 @@
       bt.addEventListener('click', function () { modal24(filas, norm, hh); });
       bts.appendChild(bt);
     });
-    var ag = el('a', 'dd-boton', 'Gráfico interactivo con todos los datos');
-    ag.href = 'rio-mapocho-datos.html'; bts.appendChild(ag);
+    /* Botón al gráfico interactivo (rio-mapocho-datos.html): apagado por ahora. */
     c.insertBefore(bts, ul.nextSibling);
     return c;
   }
