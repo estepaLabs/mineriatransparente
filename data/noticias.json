@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-20T07:39:07.866423+00:00",
- "ultima_ronda_completa": "2026-12-20T07:39:07.866423+00:00",
- "total": 1539,
+ "actualizado": "2026-12-20T08:39:05.701477+00:00",
+ "ultima_ronda_completa": "2026-12-20T08:39:05.701477+00:00",
+ "total": 1542,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -589,7 +589,7 @@
     "Nacional"
    ],
    "recolectada": "2026-12-19T22:38:41.858275+00:00",
-   "grupo": "4abc536187991140"
+   "grupo": "234612c7d462591b"
   },
   {
    "titulo": "Los Bronces: Sernageomin fija plazo al 22 de diciembre para medidas críticas y mantiene fiscalización permanente",
@@ -4391,6 +4391,26 @@
    "regiones": [
     "Metropolitana"
    ]
+  },
+  {
+   "titulo": "Nuevo derrame de Anglo American hacia el río San Francisco en Lo Barnechea: Sernageomin adelanta fiscalización",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSjJfTUNCNnl6N2loYUk1NXdZZWlGelpSRHc1bGJPM0E1NTJGdjUzS29jUFJEYmdEMThrLXoxXzdQM25yYjJwVVROUFYzLTZiVnAyOVY0UERBendGa1pkU2ZlMEpIOXJtMnNmRnZLR01mU01IMFFYa1JNUEE1TlhGdnY1QjZGYzFSeXBLanR2T2FMUDBvRnBkeGM5akVudUtGNEp4MVlnRmdseEp0TGpNUThOMG8?oc=5",
+   "fecha": "2026-12-19T13:25:56+00:00",
+   "medio": "El Conquistador FM",
+   "id": "234612c7d462591b",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-20T08:39:05.701477+00:00",
+   "grupo": "234612c7d462591b"
   },
   {
    "titulo": "SMA solicita paralizar por 30 días las operaciones de Anglo American en Los Bronces tras nuevo derrame",
@@ -10740,6 +10760,26 @@
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
    "grupo": "752172e9cb24f58a"
+  },
+  {
+   "titulo": "Los Bronces: nuevas alertas apuntan a la posible presencia de arsénico, cobre y cadmio en los vertidos de Anglo American en Chile",
+   "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNLUJJMHg1SVRHZWJrUmpSS2tXcWVSaE0wTXd2YV9ySmlQNXBoMFBnMjh1TXFBLUc5d2ZQSzd6WEVLQmxlbU9wWW1wbzFUNFVEaWRnd2U2OHpQOVczeWVJa1lOdk1SQjNoSWQ1UEdYWEhxNThaWXBjX1dIc1BQVGZqeFdlZUd4bG9qU1hoUHBOLWVIRnl6ZEctdHhIVjlBNU81eUVGaC0tMDY4VlNYYXVTbXNFQU1YeC1haU45RVlXcDA4eEZ5T3dCZnEtNGw3b1NrdG9KRnJJQk4tVmQ3Z2dnRjdCMmprQ3FIUEk2NjNCcUFRbVBIajRvclRMUll3aURFNy1XMUdRU3oyTXdRNVJUQ0dxNHpPakXSAZwCQVVfeXFMTXZYVWpzTkJzNHNMTEJ1TXlTbVRxNEltaXZ1dDRNZTV2anVYTUJ2eGE4SHVPM3pqRVY0bGlRZnRndTFsMnFSdndFX285U0VGQmFDQmNfRmM0THZDSTU1bGdpWDlKNnJnS0dfVUY5MVhjWURmZDdtay1uN1dpWVVBNGhOS1Raczh3RGhXNWpraURZNTRvZGQxbnBROGtLMUQ5RTI0WC05b3A5QVV2V2VGT0dDN3dZY1czV1BrcHI0ckhoOWxEdkZMWkNQSFA3cmgzNWozcWxsV1JMQ0pjeGxIeTBWTGl5S21fb0E5clJsQ3VqUWJLcFQ5clVUSXFHZHd6emUzQ0VTRzRMUVRZV3E1SU1BUW1IMFRtUTQwQXg?oc=5",
+   "fecha": "2026-12-17T13:39:41+00:00",
+   "medio": "Minería & Desarrollo",
+   "id": "793b23ee0b91da70",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-20T08:39:05.701477+00:00",
+   "grupo": "793b23ee0b91da70"
   },
   {
    "titulo": "Tomás Rau deja Trabajo y abre paso a separación de Economía y Minería",
@@ -24467,7 +24507,7 @@
     "Antofagasta"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "1f9a273b7effc325"
+   "grupo": "926ea67ecf98f641"
   },
   {
    "titulo": "Anglo American refuerza trabajos y monitoreo ambiental en Los Bronces",
@@ -24821,6 +24861,24 @@
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
    "grupo": "512fd90f44cb2fb1"
+  },
+  {
+   "titulo": "Minera El Abra obtiene extensión en evaluación ambiental de proyecto de continuidad operacional",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdmhxSXRGcXRLNDNZbGp4Z0lDbXJPSzRwb1JoWVVwVF9rTDZlb3dzUy16c2lEclUtWm92b1Jfel9NbHBMSS1OOFl5UDdkdXFFSk5vd280U01GTVBrN1JLZWlYNURURnZHUlAwTDNHN2FQOXZuMGtkOHRxanZMSnBZMFZUOWpEdi1sUnpYdEhtSUtNdDNRQlJYMFk3OFM2T3lSU0NqUHpPanotRmhTb3dTbnJWb0hmdThMSUxmdmxkZ2Y?oc=5",
+   "fecha": "2026-12-04T16:49:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "926ea67ecf98f641",
+   "tipo": "prensa",
+   "faenas": [
+    "el-abra"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2026-12-20T08:39:05.701477+00:00",
+   "grupo": "926ea67ecf98f641"
   },
   {
    "titulo": "75ª Convención IIMCh reconoce en Copiapó a 17 profesionales de la minería",
