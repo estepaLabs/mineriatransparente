@@ -1,9 +1,75 @@
 {
- "actualizado": "2026-12-20T02:38:44.719072+00:00",
- "ultima_ronda_completa": "2026-12-20T02:38:44.719072+00:00",
- "total": 1513,
+ "actualizado": "2026-12-20T03:39:04.168606+00:00",
+ "ultima_ronda_completa": "2026-12-20T03:39:04.168606+00:00",
+ "total": 1519,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Ministerio de Agricultura declara emergencia agrícola en la Región Metropolitana por derrame de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbWpZeW9oakZ0ZnQ0dWpwUks3TGFRZTRSNVVrX2o0c2hYMk5odjZkQ1EtYkpFdmlTeVdCMzRfa0s4aGZvSEZlZ2NFMHpNNktweDVXNlV4R0xfb19hRG9MT2FDTFhDTVdleTRJYzhMd0RUNXF0NlBHY09LU2IwN202R1dqRXl4R0FmSUFVdDFzd3ZtWnhFVExDcWxpZFFYTFhCREI1VEdNdHAwN2xlRWgwOUZxQXU1RV9vUGJYZlE3Q2prZ19jSDd5UWRDdl85SXFYbnJVWnlLQkJZR0tGbUVVTTkyTzRmQdIBhwJBVV95cUxQU3hJMDdyQk9tWGZYRWo2RDNtWjM4ZEZaYWNVSTFRZFZ5bmhmcTVmblF0TzloeHpBSG5LWFZaRU5ISTNRWUlVSDJ2U0RGVGs3OThUN0dMdmdtYWVVOWcyb2F4Ymw4SGhjeEJzOVBzdVhmVXFGRnc5RzJnLXVCc25rVkw2SnVGUGZXU3dRM1hkaXJBeE5VQzBqN09OcTdMUmhHTVhpRnRkdnNSRUFyaGlOWG8tRXFLeE1WbTF3eGVMUW9IZm82SVYzOVhwOTdHZlZtRTN1Y1JURjFDZ05rYWFsS00tLXh2aWwxRWlIQ0U1enM2UlhJNWFINzNiUU1tT01nTm9NOXRabw?oc=5",
+   "fecha": "2026-12-20T02:56:08+00:00",
+   "medio": "La Tercera",
+   "id": "de44d77e4f16aa71",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T03:39:04.168606+00:00",
+   "grupo": "de44d77e4f16aa71"
+  },
+  {
+   "titulo": "Gobierno decreta emergencia agrícola y cursa tercer sumario sanitario a Los Bronces por derrames",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPWHN0QlV1UVBzdmpQSUZkYlR3REdqUEdkVVhYMnpGczlOeS1ySWVqaFYzdnV2ci1CQ2NQeGprYlVSSm5PbjlZQTZ0c05LSExpcHBlVHE1WjdrNjNwV29iNFY2WldndzRrc0tsTUI5dEZHdzFDRzhibjZoQ0EteFNneXZfeXVWdTdLRF9KQkJGdUJfMldyWTQyMmZoZGVSakw5TjI4VG9NN2h4MjVxNHpzN25mTjNxc24xR2RjOFV6VmVpZEphYl9jVGdFeVhyamxQVW5DMjZJODFyN3FSaVZmbDE0Mlg4cHJmRHN2bFRwVDRZaS1RYlBzSV9aOWpMUVhYOE1PaEVVUzN5NUE?oc=5",
+   "fecha": "2026-12-20T02:55:47+00:00",
+   "medio": "BioBioChile",
+   "id": "a26fa4f93f2ed642",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T03:39:04.168606+00:00",
+   "grupo": "a26fa4f93f2ed642"
+  },
+  {
+   "titulo": "Anglo American suspende actividades en Los Bronces tras nuevo derrame de solución minera en Chile",
+   "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE13eVZFc2c2Q3M1dFFPRUlEWDZwd25fVzlQUVQxTThDZ0RoS25LZnk0QWx1Z1JVZkQ1VVhB?oc=5",
+   "fecha": "2026-12-20T02:42:12+00:00",
+   "medio": "Howl.link",
+   "id": "e5541e8ff435d0e9",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T03:39:04.168606+00:00",
+   "grupo": "e5541e8ff435d0e9"
+  },
   {
    "titulo": "VIDEO | Imágenes evidencian el impacto ambiental en el Mapocho tras el derrame de Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRXN0ZzUyUGlCSXIxcmJ3M3hDeHdTQXpsV2dXVG5jSlEyMnpVNGp5ZzhOY2xrbjJOWDNNcFQ1QjFNV3ZkeDBiQ3hMbi1neTg2Njc0OUF4MEdTOGxrMFJUMUtEUDJHNmFZem9iZlFnUGJaakxfbHFRT19WX2lEZC0zZTYzb0xMYmppOHd3M1p0NUtIUDBrNExSd0dUeUlCQW8tb0p4OHJCTDZ6d3lhVUo0UUJYYm04UHowalk2OHJvS0NvQlVOWU1qTGNOMWFxeGItWUx5b0ZR?oc=5",
@@ -16097,6 +16163,26 @@
    "grupo": "1ecb70259ace02c2"
   },
   {
+   "titulo": "89 depósitos de relaves figuran como abandonados en Atacama, según catastro de Sernageomin",
+   "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWmkwSktTTGl2dVNMTDBERUczbmtOa2lxMkxrTnZCMHVnUTRscWZaYWZsemw0WFBXajc5dk4zUkJpUFZ2VGcxaV9PbnctUDVDSm9QT2hzS29XYW9PQTBLMld1bUJLWUlITmZRbW5SM0FNMTJyUWt5alJLcHJFSTU4N0tWRkhXRE13TGNhaW1ZaEg?oc=5",
+   "fecha": "2026-12-14T13:19:57+00:00",
+   "medio": "SoyChile.cl",
+   "id": "6bf5f5b0c9883c80",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [
+    "relaves"
+   ],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-20T03:39:04.168606+00:00",
+   "grupo": "6bf5f5b0c9883c80"
+  },
+  {
    "titulo": "Cochilco abre Consulta Ciudadana 2026 para definir información minera prioritaria",
    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSC1Dbno0RnBkeHZ6TkpYbWdJZ1d2N19DWGpURVNTSHdmTUFNb1pGaXg0aEJsYXg4OGZiSTNFeGVDUWVJalczLW56NEhVQlFEMmp5VlJ3X0Y0cVFqQU9vdEd5WHFrLVJYakIzNmtTUEdqY0FfWm05NkRseDh0NXJ1MjBhVzZUakFVVG92Rk5XSTlZTjJVYUk4Q1JKemZkdmh4aldLeFhfbHE?oc=5",
    "fecha": "2026-12-14T13:00:00+00:00",
@@ -23924,6 +24010,24 @@
    "grupo": "5e31719450701040"
   },
   {
+   "titulo": "Cochilco revela una cifra clave: más de US$39.000 millones en proyectos mineros todavía no tienen decisión de inversión",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORlhTZkIzNVJRSHVPYUI3QmJzNGlHSjQ2bkpwUlVGYTBwNWlWMmZtb1ZUNzBuMG5xNExCclRCbUJ6eEdxaUtPWXh2UWtkRHpYcmRGYzNqMzJXc05fWVpnQ3lpVnlXZjhBY21qQV9DeVpVZU4yWldmX0RsbkZZLTdLVFZmUEFBSUxJS3lQOE1EWkxVZWFhQVZnaHViUjF0V2hmWWpwbjVTR1lEWnloc1ZSVG9Ubl9tNGdnaHk2aDZTTFZvcTVuYlpjdkZOMDJ5bjJuVzJHakQ0Qmo?oc=5",
+   "fecha": "2026-12-05T22:15:19+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "868c8e471df7214a",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-20T03:39:04.168606+00:00",
+   "grupo": "868c8e471df7214a"
+  },
+  {
    "titulo": "Incidente en Los Bronces: Gobierno descarta racionamiento de agua y Orrego exige acelerar limpieza del Mapocho",
    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOR2d5RnlXVTZSUVpUSENUQ0kzNHFBRnFtZk1aM0tzNnp6Z3JDQm01d21uN2REaDAxVXJPRkpGeExsMWJzSmRickVvd091ZWlSUDE2OWl6T1RTeGItVXZ2Rm5wWW1RYWk2UVcweVBzRWJIYmdtSHNBSFZPYTZDX2I5SktwQW4xMUJqOXhqb3NmRldtcUdVd1A1MXRVeUpVQWd6V1JuTHpKQ0VuRTliTktnUVk3WVBEQ3kxRmdhMUtSUUhRT0R1VTFKaXRkQXRqck1tb2RFbm9GdTAtR1ZTQXB1NWMzLWhJZ3BKWGs0ZUx3?oc=5",
    "fecha": "2026-12-05T22:12:45+00:00",
@@ -24504,6 +24608,24 @@
    ],
    "recolectada": "2026-12-19T19:38:55.792869+00:00",
    "grupo": "88d63cc50a25b079"
+  },
+  {
+   "titulo": "Atacama necesitará casi 6 mil trabajadores para la minería hacia 2034: ¿Por qué urge preparar el relevo?",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVUZpVHZYY2JYRElHM2dUZ195dkdxeG5WWlRVT0dtd1BpMFFpRWl4VHFuYUs0OXVzQndvcmxoSHhtb3ZaRWpBMXpKdDNLZDZ1VXJLTGdiZkV5aG12LW50X3loLXFHdldpclY5dV9BM0poVE1Bd2pPdUFrUl9ZZTFZQl95RFNiM1Q0d1ZXLXFBLXhJOFlaN1ZqZzlLNkp5R2ZMd3BhRnFBYzVTc3YxRUxPbXU2S2o5T3V6ZTBOeWR5V2ctNm1vcGdHWE5JLTI?oc=5",
+   "fecha": "2026-12-04T15:49:43+00:00",
+   "medio": "elquehaydecierto.cl",
+   "id": "0264559a7fbe8d34",
+   "tipo": "prensa",
+   "faenas": [
+    "general-atacama"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Atacama"
+   ],
+   "recolectada": "2026-12-20T03:39:04.168606+00:00",
+   "grupo": "dcf8e5e255b9d5e4"
   },
   {
    "titulo": "Operadores, eléctricos y electromecánicos: Minera San Gerónimo busca trabajadores en Coquimbo",
