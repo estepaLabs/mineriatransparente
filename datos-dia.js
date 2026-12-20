@@ -256,7 +256,7 @@
     var historia = formato === 'historia';
     var svgs = [].slice.call(dlg.querySelectorAll('svg.dd-g24-svg'));
     var titulos = [].slice.call(dlg.querySelectorAll('.dd-g24 h3')).map(function (h) { return h.textContent; });
-    var esc = 2, W = historia ? 540 : 720, pad = historia ? 32 : 28, cab = historia ? 150 : 92, pie = historia ? 90 : 56;
+    var esc = 2, W = historia ? 540 : 720, pad = historia ? 32 : 28, cab = historia ? 196 : 128, pie = historia ? 90 : 56;
     var dims = svgs.map(function (sg) { var vb = sg.getAttribute('viewBox').split(' ').map(Number); return { w: vb[2], h: vb[3] }; });
     var contenido = dims.reduce(function (a, d) { return a + 34 + d.h * ((W - 2 * pad) / d.w) + 10; }, 0);
     var alto = historia ? 960 : cab + pie + contenido;
@@ -270,6 +270,18 @@
       cx.fillText('Río Mapocho en Los Almendros (DGA)', pad, 112);
       cx.fillText('Hasta el ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + '.', pad, 134);
     } else cx.fillText('Río Mapocho en Los Almendros (DGA), hasta el ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + '.', pad, 64);
+    /* Leyenda: la franja verde es el rango normal del río; los puntos indican si cada medición está dentro o fuera. */
+    function leyenda(x0, y0) {
+      cx.font = '13px system-ui, sans-serif';
+      cx.fillStyle = 'rgba(127,183,126,.35)'; cx.fillRect(x0, y0 - 10, 22, 12);
+      cx.fillStyle = '#a39a90'; cx.fillText('Franja verde: rango normal del río', x0 + 30, y0);
+      var xs = x0, yp = y0 + 22;
+      [['#7fb77e', 'dentro de lo normal'], ['#e0b04f', 'levemente fuera'], ['#ec8467', 'fuera de lo normal']].forEach(function (c) {
+        cx.fillStyle = c[0]; cx.beginPath(); cx.arc(xs + 5, yp - 4, 4, 0, 2 * Math.PI); cx.fill();
+        cx.fillStyle = '#a39a90'; cx.fillText(c[1], xs + 14, yp); xs += 14 + cx.measureText(c[1]).width + 18;
+      });
+    }
+    leyenda(pad, historia ? 162 : 92);
     var cargas = svgs.map(function (sg) {
       var c = sg.cloneNode(true);
       c.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
@@ -313,7 +325,7 @@
     var tit = el('h2', null, 'El río en las últimas 24 horas'); tit.id = 'dd-modal-tit';
     var x = el('button', 'dd-modal-x', '×'); x.type = 'button'; x.setAttribute('aria-label', 'Cerrar');
     cab.appendChild(tit); cab.appendChild(x); dlg.appendChild(cab);
-    dlg.appendChild(el('p', 'mp-sub', 'Estación Río Mapocho en Los Almendros (DGA), una medición cada 30 minutos, hasta el ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + '. Puntos verdes: dentro de lo normal; amarillos: levemente fuera; rojos: fuera de lo normal. Datos preliminares de la DGA.'));
+    dlg.appendChild(el('p', 'mp-sub', 'Estación Río Mapocho en Los Almendros (DGA), una medición cada 30 minutos, hasta el ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + '. La franja verde marca el rango normal del río. Puntos verdes: dentro de lo normal; amarillos: levemente fuera; rojos: fuera de lo normal. Datos preliminares de la DGA.'));
     dlg.appendChild(grafico24(datos, 'ph', { titulo: 'pH (acidez)', aria: 'Gráfico del pH del río en las últimas 24 horas', dec: 2, decEje: 1, unidad: '', peorEsMin: true }, norm.ph));
     dlg.appendChild(grafico24(datos, 'ce', { titulo: 'Conductividad (sales)', aria: 'Gráfico de la conductividad del río en las últimas 24 horas', dec: 0, decEje: 0, unidad: 'µS/cm', cero: true }, norm.ce));
     dlg.appendChild(el('p', 'mp-sub', 'Un pH más bajo es agua más ácida. Más conductividad es más sales disueltas en el agua. La estación no mide metales.'));
