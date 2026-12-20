@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datos del río Mapocho | Minería Transparente</title>
+<meta name="description" content="Gráfico interactivo con todas las mediciones de la DGA en la estación Río Mapocho en Los Almendros: pH, conductividad, turbiedad, temperatura, caudal y lluvia.">
+<style>
+  :root { --tinta:#ece6df; --suave:#a39a90; --linea:rgba(255,255,255,.09); --tarjeta:rgba(255,255,255,.04); --acento:#e8a46a; --ok:#7fb77e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--tinta); background:#14110f radial-gradient(ellipse at top,#1f1a16 0%,#14110f 70%) fixed; line-height:1.45; }
+  header, main, footer { max-width:1100px; margin:auto; padding-left:20px; padding-right:20px; }
+  header { padding-top:28px; padding-bottom:8px; }
+  h1 { margin:0 0 4px; font-size:1.6rem; font-weight:600; }
+  .sub { color:var(--suave); margin:0 0 6px; }
+  a { color:var(--acento); }
+  .controles { display:flex; flex-wrap:wrap; gap:14px 22px; align-items:flex-start; margin:16px 0 10px; }
+  .grupo { display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+  .grupo > span { color:var(--suave); font-size:.85rem; margin-right:2px; }
+  .chip { display:inline-flex; align-items:center; gap:6px; border:1px solid var(--linea); background:var(--tarjeta); color:var(--tinta); border-radius:999px; padding:4px 11px; font:inherit; font-size:.88rem; cursor:pointer; }
+  .chip .pt { width:10px; height:10px; border-radius:50%; flex:none; }
+  .chip[aria-pressed="false"] { color:var(--suave); opacity:.55; }
+  .chip[aria-pressed="false"] .pt { background:transparent !important; border:1px solid currentColor; }
+  .chip:focus-visible, .seg button:focus-visible { outline:2px solid var(--acento); outline-offset:2px; }
+  .seg { display:inline-flex; border:1px solid var(--linea); border-radius:8px; overflow:hidden; }
+  .seg button { background:transparent; color:var(--suave); border:0; padding:5px 11px; font:inherit; font-size:.88rem; cursor:pointer; }
+  .seg button + button { border-left:1px solid var(--linea); }
+  .seg button[aria-pressed="true"] { background:rgba(232,164,106,.16); color:var(--acento); }
+  .lienzo { position:relative; background:var(--tarjeta); border:1px solid var(--linea); border-radius:10px; padding:10px 6px 4px; }
+  svg { display:block; width:100%; height:auto; touch-action:pan-y; }
+  text.eje { fill:var(--suave); font-size:11px; font-variant-numeric:tabular-nums; }
+  .ptit { fill:var(--tinta); font-size:13px; font-weight:600; }
+  .pnota { fill:var(--suave); font-size:11px; }
+  .tip { position:absolute; pointer-events:none; background:#2a231e; border:1px solid rgba(255,255,255,.18); border-radius:8px; padding:8px 10px; font-size:.82rem; line-height:1.5; box-shadow:0 8px 24px rgba(0,0,0,.45); min-width:190px; display:none; z-index:2; }
+  .tip b { font-weight:600; display:block; margin-bottom:2px; }
+  .tip .fila { display:flex; justify-content:space-between; gap:14px; }
+  .tip .fila span:first-child { display:inline-flex; align-items:center; gap:6px; color:var(--suave); }
+  .tip .pt { width:8px; height:8px; border-radius:50%; display:inline-block; }
+  .tip .fila span:last-child { font-variant-numeric:tabular-nums; }
+  .notas { color:var(--suave); font-size:.86rem; margin:14px 0 0; padding-left:18px; }
+  .notas li { margin-bottom:4px; }
+  .estado { color:var(--suave); font-size:.9rem; margin:8px 0; }
+  footer { padding-top:10px; padding-bottom:30px; font-size:.82rem; color:var(--suave); }
+  @media (max-width:640px) { h1 { font-size:1.3rem; } .controles { gap:10px; } }
+</style>
+<script src="aviso.js" defer></script>
+<script src="estado.js" defer></script>
+<script src="visitas.js" defer></script>
+</head>
+<body>
+<header>
+  <p class="sub"><a href="./" style="text-decoration:none">Minería Transparente</a> · <a href="casopiloto1mapocho.html" style="text-decoration:none">Caso Los Bronces y el río Mapocho</a></p>
+  <h1>Datos del río Mapocho</h1>
+  <p class="sub">Todas las mediciones de la DGA en la estación Río Mapocho en Los Almendros, una cada 30 minutos. Puede activar o desactivar cada indicador, elegir el período y pasar el cursor (o el dedo) sobre el gráfico para ver los valores de cada momento.</p>
+</header>
+<main>
+  <div class="controles">
+    <div class="grupo" id="series" role="group" aria-label="Indicadores"><span>Indicadores:</span></div>
+    <div class="grupo"><span>Período:</span>
+      <div class="seg" id="periodo" role="group" aria-label="Período">
+        <button type="button" data-h="48" aria-pressed="false">48 horas</button>
+        <button type="button" data-h="168" aria-pressed="false">7 días</button>
+        <button type="button" data-h="0" aria-pressed="true">Desde el 2 de diciembre</button>
+      </div>
+    </div>
+    <div class="grupo"><span>Vista:</span>
+      <div class="seg" id="vista" role="group" aria-label="Vista">
+        <button type="button" data-v="paneles" aria-pressed="true">Por separado</button>
+        <button type="button" data-v="juntos" aria-pressed="false">Superpuestos</button>
+      </div>
+    </div>
+  </div>
+  <p class="estado" id="estado">Cargando datos de la DGA...</p>
+  <div class="lienzo" id="lienzo">
+    <svg id="graf" role="img" aria-label="Gráfico de las mediciones de la DGA en el río Mapocho"></svg>
+    <div class="tip" id="tip" role="status" aria-live="polite"></div>
+  </div>
+  <ul class="notas">
+    <li id="nota-vista">Por separado: cada indicador con sus valores reales. La franja verde marca el rango normal del río.</li>
+    <li>Superpuestos: como cada indicador tiene una unidad distinta, cada línea va de su mínimo (abajo) a su máximo (arriba) dentro del período elegido. Sirve para comparar en qué momento cambia cada uno; los valores reales aparecen al pasar el cursor.</li>
+    <li>Los datos en línea de la DGA son preliminares hasta que los valida. La estación no mide metales. Un tramo recto en una línea indica que en ese lapso no hay mediciones de ese indicador.</li>
+    <li>Fuente: DGA, Sistema Hidrométrico en Línea. <a href="data/los-bronces/dga/datos_dga_mapocho.xlsx" download>Descargar todas las mediciones en Excel</a>.</li>
+  </ul>
+</main>
+<footer>
+  <p><a href="casopiloto1mapocho.html">Volver al caso Los Bronces y el río Mapocho</a></p>
+</footer>
+<script>
+(function () {
+  var DESDE = '2026-12-02';
+  var SERIES = [
+    { k: 'ph', nom: 'pH (acidez)', corto: 'pH', col: '#ec8467', dec: 2, u: '' },
+    { k: 'ce', nom: 'Conductividad (sales)', corto: 'Conductividad', col: '#7fb0e0', dec: 0, u: ' µS/cm' },
+    { k: 'turb', nom: 'Turbiedad', corto: 'Turbiedad', col: '#e0b04f', dec: 0, u: ' NTU' },
+    { k: 'temp', nom: 'Temperatura del agua', corto: 'Temperatura', col: '#c9a0dc', dec: 1, u: ' °C' },
+    { k: 'Q', nom: 'Caudal', corto: 'Caudal', col: '#7fb77e', dec: 1, u: ' m³/s' },
+    { k: 'pp', nom: 'Lluvia', corto: 'Lluvia', col: '#bdb5ad', dec: 1, u: ' mm', barras: true }
+  ];
+  var MESES_L = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  var MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  var NS = 'http://www.w3.org/2000/svg';
+  var estado = { activas: { ph: true, ce: true, turb: true, temp: false, Q: false, pp: true }, horas: 0, vista: 'paneles' };
+  var datos = [], normales = {}, geo = null;
+  var svg = document.getElementById('graf'), tip = document.getElementById('tip'), lienzo = document.getElementById('lienzo');
+
+  function num(v, d) {
+    if (v == null || isNaN(v)) return 'sin dato';
+    var s = v.toFixed(d).split('.');
+    s[0] = s[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+    return s.join(',');
+  }
+  function sv(tag, at, txt) {
+    var n = document.createElementNS(NS, tag);
+    for (var a in at) n.setAttribute(a, at[a]);
+    if (txt != null) n.textContent = txt;
+    return n;
+  }
+  function fecha(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})/.exec(s);
+    return m ? new Date(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]) : null;
+  }
+  function hora(d) { return (d.getHours() < 10 ? '0' : '') + d.getHours() + ':' + (d.getMinutes() < 10 ? '0' : '') + d.getMinutes(); }
+  function diaTxt(d) { return d.getDate() + ' ' + MESES[d.getMonth()]; }
+
+  /* Controles */
+  var cont = document.getElementById('series');
+  SERIES.forEach(function (s) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'chip';
+    b.setAttribute('aria-pressed', estado.activas[s.k] ? 'true' : 'false');
+    b.innerHTML = '<span class="pt" style="background:' + s.col + '"></span>' + s.corto;
+    b.addEventListener('click', function () {
+      estado.activas[s.k] = !estado.activas[s.k];
+      b.setAttribute('aria-pressed', estado.activas[s.k] ? 'true' : 'false');
+      dibujar();
+    });
+    cont.appendChild(b);
+  });
+  function segmento(id, clave, attr, conv) {
+    var bs = document.querySelectorAll('#' + id + ' button');
+    [].forEach.call(bs, function (b) {
+      b.addEventListener('click', function () {
+        [].forEach.call(bs, function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+        estado[clave] = conv(b.getAttribute(attr));
+        dibujar();
+      });
+    });
+  }
+  segmento('periodo', 'horas', 'data-h', Number);
+  segmento('vista', 'vista', 'data-v', String);
+
+  /* Datos */
+  function csv(t) {
+    var l = t.trim().split('\n'), cab = l[0].split(',');
+    return l.slice(1).map(function (x) {
+      var c = x.split(','), o = {};
+      cab.forEach(function (h, i) { o[h] = c[i]; });
+      return o;
+    });
+  }
+  Promise.all([
+    fetch('data/los-bronces/mapocho.csv', { cache: 'no-store' }).then(function (r) { return r.text(); }),
+    fetch('data/los-bronces/normales.csv', { cache: 'no-store' }).then(function (r) { return r.text(); }).catch(function () { return ''; })
+  ]).then(function (res) {
+    datos = csv(res[0]).filter(function (f) { return f.fecha >= DESDE; }).map(function (f) {
+      var o = { t: fecha(f.fecha) };
+      SERIES.forEach(function (s) { var v = parseFloat(f[s.k]); o[s.k] = (f[s.k] === '' || isNaN(v)) ? null : v; });
+      return o;
+    }).filter(function (o) { return o.t; });
+    /* Desde la primera medición de calidad del agua. */
+    var i0 = 0; while (i0 < datos.length && datos[i0].ph == null) i0++;
+    datos = datos.slice(i0);
+    if (res[1]) {
+      /* normales.csv tiene campos con comas entre comillas: se lee la fila completa con una expresión regular. */
+      res[1].trim().split('\n').slice(1).forEach(function (l) {
+        var m = /,(\w+),([\d.]+),([\d.]+)\s*$/.exec(l);
+        if (m) normales[m[1]] = { mi: +m[2], ma: +m[3] };
+      });
+    }
+    dibujar();
+  }).catch(function () {
+    document.getElementById('estado').textContent = 'No se pudieron cargar los datos de la DGA. Intente recargar la página.';
+  });
+
+  function visibles() {
+    if (!datos.length) return [];
+    if (!estado.horas) return datos;
+    var lim = datos[datos.length - 1].t.getTime() - estado.horas * 36e5;
+    return datos.filter(function (d) { return d.t.getTime() >= lim; });
+  }
+
+  function dibujar() {
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    tip.style.display = 'none';
+    var pts = visibles();
+    document.getElementById('estado').textContent = pts.length
+      ? 'Desde el ' + pts[0].t.getDate() + ' de ' + MESES_L[pts[0].t.getMonth()] + ' a las ' + hora(pts[0].t) + ' hasta el ' + pts[pts.length - 1].t.getDate() + ' de ' + MESES_L[pts[pts.length - 1].t.getMonth()] + ' a las ' + hora(pts[pts.length - 1].t) + ' (' + num(pts.length, 0) + ' mediciones).'
+      : 'Sin datos.';
+    var act = SERIES.filter(function (s) { return estado.activas[s.k]; });
+    document.getElementById('nota-vista').style.display = estado.vista === 'paneles' ? '' : 'none';
+    if (!pts.length || !act.length) {
+      svg.setAttribute('viewBox', '0 0 1000 120');
+      svg.appendChild(sv('text', { x: 500, y: 64, 'text-anchor': 'middle', class: 'pnota' }, act.length ? 'Sin datos en este período.' : 'Active al menos un indicador.'));
+      geo = null; return;
+    }
+    var W = Math.max(320, Math.min(1100, lienzo.clientWidth - 12));
+    var m = { l: estado.vista === 'paneles' ? 58 : 40, r: 14 };
+    var t0 = pts[0].t.getTime(), t1 = pts[pts.length - 1].t.getTime();
+    if (t1 === t0) t1 = t0 + 36e5;
+    function x(t) { return m.l + (t - t0) / (t1 - t0) * (W - m.l - m.r); }
+    var paneles = [];
+    var lineas = act.filter(function (s) { return !s.barras; });
+    var lluvia = act.filter(function (s) { return s.barras; })[0];
+    var y = 6, alto;
+    if (estado.vista === 'paneles') {
+      act.forEach(function (s) {
+        alto = s.barras ? 70 : (W < 600 ? 140 : 170);
+        paneles.push({ series: [s], y0: y + 34, alto: alto, real: true });
+        y += 34 + alto + 30;
+      });
+    } else {
+      alto = W < 600 ? 280 : 380;
+      paneles.push({ series: lineas, y0: y + 10, alto: alto, real: false, lluvia: lluvia });
+      y += 10 + alto + 30;
+    }
+    var H = y + 4;
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+
+    /* Marcas de tiempo: el paso más corto que deja unos 56 px entre etiquetas. */
+    var pasos = [6, 12, 24, 48, 72, 96, 168], ancho = W - m.l - m.r, paso = pasos[pasos.length - 1];
+    for (var ip = 0; ip < pasos.length; ip++) { if ((t1 - t0) / (pasos[ip] * 36e5) * 56 <= ancho) { paso = pasos[ip]; break; } }
+    function marcas() {
+      var r = [], base = new Date(2026, 11, 2).getTime(), d = new Date(t0); d.setMinutes(0, 0, 0);
+      while (d.getTime() <= t1) {
+        var hrs = Math.round((d.getTime() - base) / 36e5);
+        if (d.getTime() >= t0 && hrs % paso === 0) r.push(new Date(d));
+        d = new Date(d.getTime() + 36e5);
+      }
+      return r;
+    }
+    var mt = marcas();
+
+    paneles.forEach(function (p) {
+      var g = sv('g', {}); svg.appendChild(g);
+      var yb = p.y0 + p.alto;
+      var escala = [];
+      if (p.real) {
+        var s = p.series[0];
+        var vals = pts.map(function (d) { return d[s.k]; }).filter(function (v) { return v != null; });
+        var n = normales[s.k];
+        var lo = s.barras ? 0 : Math.min.apply(null, vals.concat(n ? [n.mi] : []));
+        var hi = Math.max.apply(null, vals.concat(n && !s.barras ? [n.ma] : []).concat(s.barras ? [1] : []));
+        var pd = (hi - lo) * 0.08 || 1; if (!s.barras) lo -= pd; hi += pd;
+        if (s.k === 'ce' || s.k === 'turb') lo = Math.max(0, lo);
+        escala.push({ s: s, lo: lo, hi: hi });
+        g.appendChild(sv('text', { x: m.l, y: p.y0 - 18, class: 'ptit' }, s.nom + (s.u ? ',' + s.u : '')));
+        g.appendChild(sv('text', { x: m.l, y: p.y0 - 4, class: 'pnota' }, n ? 'Rango normal: ' + num(n.mi, s.k === 'ph' ? 1 : 0) + ' a ' + num(n.ma, s.k === 'ph' ? 1 : 0) + s.u : (s.barras ? 'Milímetros cada 30 minutos' : '')));
+        function yv(v) { return yb - (v - lo) / (hi - lo) * p.alto; }
+        if (n && !s.barras) g.appendChild(sv('rect', { x: m.l, y: yv(n.ma), width: W - m.l - m.r, height: Math.max(0, yv(n.mi) - yv(n.ma)), fill: '#7fb77e', 'fill-opacity': .14 }));
+        var pasoY = (hi - lo) / 4, mag = Math.pow(10, Math.floor(Math.log10(pasoY))); pasoY = Math.ceil(pasoY / mag) * mag;
+        for (var v = Math.ceil(lo / pasoY) * pasoY; v <= hi; v += pasoY) {
+          g.appendChild(sv('line', { x1: m.l, x2: W - m.r, y1: yv(v), y2: yv(v), stroke: 'rgba(255,255,255,.07)' }));
+          g.appendChild(sv('text', { x: m.l - 6, y: yv(v) + 4, 'text-anchor': 'end', class: 'eje' }, num(v, pasoY < 1 ? 1 : 0)));
+        }
+        trazar(g, s, yv, yb);
+      } else {
+        g.appendChild(sv('text', { x: m.l - 6, y: p.y0 + 4, 'text-anchor': 'end', class: 'eje' }, 'máx.'));
+        g.appendChild(sv('text', { x: m.l - 6, y: yb + 4, 'text-anchor': 'end', class: 'eje' }, 'mín.'));
+        g.appendChild(sv('line', { x1: m.l, x2: W - m.r, y1: p.y0, y2: p.y0, stroke: 'rgba(255,255,255,.07)' }));
+        g.appendChild(sv('line', { x1: m.l, x2: W - m.r, y1: p.y0 + p.alto / 2, y2: p.y0 + p.alto / 2, stroke: 'rgba(255,255,255,.07)' }));
+        if (p.lluvia) {
+          var mx = Math.max.apply(null, pts.map(function (d) { return d.pp || 0; }).concat([1]));
+          trazar(g, p.lluvia, function (v) { return yb - v / mx * p.alto * 0.35; }, yb);
+        }
+        p.series.forEach(function (s) {
+          var vals = pts.map(function (d) { return d[s.k]; }).filter(function (v) { return v != null; });
+          if (!vals.length) return;
+          var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals); if (hi === lo) hi = lo + 1;
+          trazar(g, s, function (v) { return yb - (v - lo) / (hi - lo) * p.alto; }, yb);
+        });
+      }
+      mt.forEach(function (d) {
+        var xx = x(d.getTime());
+        g.appendChild(sv('line', { x1: xx, x2: xx, y1: p.y0, y2: yb, stroke: 'rgba(255,255,255,.05)' }));
+        g.appendChild(sv('text', { x: xx, y: yb + 16, 'text-anchor': 'middle', class: 'eje' }, paso >= 24 || d.getHours() === 0 ? diaTxt(d) : hora(d)));
+      });
+      g.appendChild(sv('line', { x1: m.l, x2: W - m.r, y1: yb, y2: yb, stroke: 'rgba(255,255,255,.28)' }));
+      p.yb = yb;
+    });
+
+    function trazar(g, s, yv, yb) {
+      var ancho = Math.max(1, (W - m.l - m.r) / pts.length * 0.8);
+      if (s.barras) {
+        pts.forEach(function (d) {
+          if (d.pp > 0) g.appendChild(sv('rect', { x: x(d.t.getTime()) - ancho / 2, y: yv(d.pp), width: ancho, height: Math.max(0.5, yb - yv(d.pp)), fill: s.col, 'fill-opacity': .6 }));
+        });
+        return;
+      }
+      var dd = '', antes = null;
+      pts.forEach(function (d) {
+        var v = d[s.k]; if (v == null) return;
+        dd += (dd ? 'L' : 'M') + x(d.t.getTime()).toFixed(1) + ',' + yv(v).toFixed(1);
+      });
+      g.appendChild(sv('path', { d: dd, fill: 'none', stroke: s.col, 'stroke-width': pts.length > 400 ? 1.2 : 1.7, 'stroke-linejoin': 'round' }));
+    }
+
+    var cruz = sv('line', { y1: 0, y2: H, stroke: 'rgba(255,255,255,.35)', 'stroke-dasharray': '3 3', visibility: 'hidden' });
+    svg.appendChild(cruz);
+    geo = { W: W, H: H, m: m, t0: t0, t1: t1, pts: pts, act: act, x: x, cruz: cruz };
+  }
+
+  /* Valores al pasar el cursor o el dedo. */
+  function mover(ev) {
+    if (!geo) return;
+    var r = svg.getBoundingClientRect();
+    var cx = (ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left;
+    var sx = cx * geo.W / r.width;
+    if (sx < geo.m.l || sx > geo.W - geo.m.r) { salir(); return; }
+    var t = geo.t0 + (sx - geo.m.l) / (geo.W - geo.m.l - geo.m.r) * (geo.t1 - geo.t0);
+    var lo = 0, hi = geo.pts.length - 1;
+    while (hi - lo > 1) { var md = (lo + hi) >> 1; if (geo.pts[md].t.getTime() < t) lo = md; else hi = md; }
+    var d = Math.abs(geo.pts[lo].t - t) < Math.abs(geo.pts[hi].t - t) ? geo.pts[lo] : geo.pts[hi];
+    var xx = geo.x(d.t.getTime());
+    geo.cruz.setAttribute('x1', xx); geo.cruz.setAttribute('x2', xx); geo.cruz.setAttribute('visibility', 'visible');
+    var h = '<b>' + d.t.getDate() + ' de ' + MESES_L[d.t.getMonth()] + ', ' + hora(d.t) + '</b>';
+    geo.act.forEach(function (s) {
+      h += '<div class="fila"><span><i class="pt" style="background:' + s.col + '"></i>' + s.corto + '</span><span>' + (d[s.k] == null ? 'sin dato' : num(d[s.k], s.dec) + s.u) + '</span></div>';
+    });
+    tip.innerHTML = h; tip.style.display = 'block';
+    var px = xx * r.width / geo.W + 6;
+    var ancho = tip.offsetWidth;
+    var izq = px + 14 + ancho > lienzo.clientWidth ? px - ancho - 14 : px + 14;
+    tip.style.left = Math.max(4, izq) + 'px';
+    tip.style.top = Math.max(8, (ev.touches ? ev.touches[0].clientY : ev.clientY) - lienzo.getBoundingClientRect().top - 20) + 'px';
+  }
+  function salir() { if (geo) geo.cruz.setAttribute('visibility', 'hidden'); tip.style.display = 'none'; }
+  svg.addEventListener('mousemove', mover);
+  svg.addEventListener('mouseleave', salir);
+  svg.addEventListener('touchstart', mover, { passive: true });
+  svg.addEventListener('touchmove', mover, { passive: true });
+
+  var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(dibujar, 150); });
+})();
+</script>
+</body>
+</html>

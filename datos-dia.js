@@ -113,6 +113,8 @@
     c.appendChild(el('p', 'mp-sub', 'La DGA no mide manganeso en esta estación. Sus datos en línea son preliminares hasta que los valida.'));
     var dl = el('p', 'mp-sub'); var a = el('a', null, 'Descargar todas las mediciones en Excel');
     a.href = 'data/los-bronces/dga/datos_dga_mapocho.xlsx'; a.setAttribute('download', ''); dl.appendChild(a); c.appendChild(dl);
+    var gi = el('p', 'mp-sub'); var ag = el('a', null, 'Ver todas las mediciones en un gráfico interactivo');
+    ag.href = 'rio-mapocho-datos.html'; gi.appendChild(ag); c.appendChild(gi);
     var bt = el('button', 'dd-boton', 'Ver pH y conductividad de las últimas 24 horas');
     bt.type = 'button';
     bt.addEventListener('click', function () { modal24(filas, norm); });
