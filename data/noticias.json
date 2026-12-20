@@ -1,9 +1,51 @@
 {
- "actualizado": "2026-12-20T11:14:15.398656+00:00",
- "ultima_ronda_completa": "2026-12-20T10:38:48.963122+00:00",
- "total": 1556,
+ "actualizado": "2026-12-20T11:38:59.370805+00:00",
+ "ultima_ronda_completa": "2026-12-20T11:38:59.370805+00:00",
+ "total": 1562,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Diputados exigen respuestas a Anglo American tras nuevo derrame en minera Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVngybkVOQ05WcGo1MVg1QVd4X0xBaW9PUmNRazNBVEZJcTFmeHF0NVZjNHAzNVg3SlNvTzRIcWRRcHR4WXdkTVJGV1g4ODdaNFk4S0RpaVhBZXhWcHJwa0lnNzVFTjA5QmEtcFlUMl92QXVWYzRlc1dnamhnaVF3aEVuaDB0ZnoxRmVZNThYN1UxOEswMzlJVEpPOHJoYThLU2lOdFJydlNvOUJ2MHA1aGJtUHpDV3l1eng3RV92d05YZnFhZS0zRno4TWVpQmx3Ty00NTNtMm0zXzM1M1FBVGJOdUkyd05DVVp5dExocHh6MjBWemNnZmhhNms?oc=5",
+   "fecha": "2026-12-20T11:23:49+00:00",
+   "medio": "BioBioChile",
+   "id": "e6f42983236f7e0b",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-20T11:38:59.370805+00:00",
+   "grupo": "e6f42983236f7e0b"
+  },
+  {
+   "titulo": "Gobierno declara emergencia agrícola y abre un tercer sumario sanitario contra Los Bronces por derrames",
+   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX3VscktLSHlOa2VrVmxGY09Ham5tREpFU2R1WUVmZzdFQ3lfWHdySUR0R0RZX2VCT2FoOFUyY0hOVmE3RW51WUVvVVBYbHRKRGlnMnA3MzFrRlpjbHFxQWlMdVhvSmhycWsxTmx3UWQ3ZDhHaF9IUk15T1BjQm8zdkc1LS1aeVJjWjFVTVdMMXEyUVNCdlFPOVEyaWp1aHJjYlJxZUx1ZjFZZDhhNmpRZGU1ekxNcUZYamU2OTNkNDFLMnlqMXRKQVZJYUo0cko0UjNaeEhB?oc=5",
+   "fecha": "2026-12-20T11:10:47+00:00",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "id": "a2d9655bdb6002af",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-20T11:38:59.370805+00:00",
+   "grupo": "a26fa4f93f2ed642"
+  },
   {
    "titulo": "Río Mapocho en Santiago se tiñó de verde oscuro tras nuevo derrame en mina Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFEzbzExQmJ4alplU2c0WV9DQ3RPaUwtSnYxR2hqMm1KT3dVZWZ3M0ptdmFEZDFBV29QSlhWRkRta1NwZWxtTkZfNmdnUmEwSFBtY194R0JCeVR5S1hEN1BPVURDUHdqLXR5UjlWRUtzWkJiZkgwVUlQczg4ZUtnOW1MT2ZfSXNWU3NhSVo3M2pzQ1lsT2ZTQVFWUWl4YW5HM2FfMnlaT3RHai13aXJtWjV4cGp1WlFrZlNyWXdPR29ZclU?oc=5",
@@ -19320,6 +19362,24 @@
    "grupo": "1becbf3c1257e01d"
   },
   {
+   "titulo": "Identifican posibles objetivos de cobre aún sin perforar a lo largo de 15 kilómetros en Coquimbo",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRTFjTFZHbzlmdzhpZlJLT05pREJWVHlqU1NxTE80dFNNSXNSVWlJTGUyV2FEYVdjZ3hMNHUzSzJJcWVKeHhPUDJLOFBtYldMQ0huQVNfTHduZDNuVml6aFRjOXB1Sm44WnRtdGpRMTlOaG9uQXJVLU9fTkRySExaQTZZc2l6WEdJQlFyOEV0c3BSb1NuT0l2N2NHRWYyeXh3Umc5RWNkc0lndTg2N240Y2JjaUQyR0tvZ2Zn?oc=5",
+   "fecha": "2026-12-11T08:00:00+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "e571a08896a96874",
+   "tipo": "prensa",
+   "faenas": [
+    "general-coquimbo"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2026-12-20T11:38:59.370805+00:00",
+   "grupo": "e571a08896a96874"
+  },
+  {
    "titulo": "Seminario Relaves 360°: Sernageomin despliega nuevas tecnologías para monitorear riesgos en la minería",
    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHJrMEhnQ2p2RWJjYks1Z0YyZmFQNklzbVQ5b0Z1X2pxSkZYbmUwRk94SUFIbDYydEl2cElTY29tQUhZb1RPcUZRdldscmU1Tm0yYUN0LW1WaFpGWGVSbDZBbFNEY0RjTTdTUTFmMkpHMFl3ODVYZFRxanRxNkE2cnhmZzQwR1VnRGlnTlhfVjVvT2lwY2pENjZjYVEzcFQ4eG9TMHE4ak8xUDNhVVFFYVZqYXdpcDRGQzNDag?oc=5",
    "fecha": "2026-12-11T01:41:44+00:00",
@@ -21017,6 +21077,24 @@
    ],
    "recolectada": "2026-12-19T19:38:55.792869+00:00",
    "grupo": "95096e4cf1dfcdf4"
+  },
+  {
+   "titulo": "Minera Caserones busca trabajadores en Atacama: abrió 8 ofertas laborales",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTTQyal96VTJzUjFhaWEwN3NNeG1ibzRtMzJWemIyWVNmbDVEcDF3ZUVxNV9oSzM3eFlYanUxTFVGUHVkaHhNS1gxdW1zT1V3TG9BTzBWU3RkV1RrSEdnMlFXay1xZC1PeWF1U0t6XzJaNkNmTzR5SVl3eXRhbHVIb2NBaENHRjloZ0JqUVRYci1ORnZGT1AyU3ZoWE93SmlFOXo4UnhRWkV2aVoxejc3QmE0b00xTFk?oc=5",
+   "fecha": "2026-12-09T16:15:59+00:00",
+   "medio": "El Martutino",
+   "id": "f060e144534c9e85",
+   "tipo": "prensa",
+   "faenas": [
+    "caserones"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Atacama"
+   ],
+   "recolectada": "2026-12-20T11:38:59.370805+00:00",
+   "grupo": "295658740187b062"
   },
   {
    "titulo": "Agua de mar y recuperación de relaves marcan tres iniciativas mineras en la región de Tarapacá y Coquimbo",
@@ -26759,6 +26837,24 @@
   },
   {
    "titulo": "Minera Lomas Bayas reúne 8 ofertas laborales en Antofagasta: conoce los cargos disponibles",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS3pwUElaYTZWb1ZoMkpteWFGeUpPSXh2SUR4M09yYkZRX3ZzSDQ4dnZyaW9CNnItc3lxSzNtOTBsN3FobFpreUJ3NnhvcE5iTzlFbGRCQngzX3FuSGE5MEZhdl9KUTUtOExhWHU0TTgxekFQYW5IN2t0bUZGU0VpM08wY250dnhLWXlDRXBoeDE1NXd2TU1KcG10NDV5azZlMjhROXZMUWZqQXFOdlFUVmJTZEljMGwxRWVGbVlGdkRyUQ?oc=5",
+   "fecha": "2026-12-03T14:46:18+00:00",
+   "medio": "elamaule.cl",
+   "id": "25168ff40bf2e403",
+   "tipo": "prensa",
+   "faenas": [
+    "general-antofagasta"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2026-12-20T11:38:59.370805+00:00",
+   "grupo": "99c30bd93b42e192"
+  },
+  {
+   "titulo": "Minera Lomas Bayas reúne 8 ofertas laborales en Antofagasta: conoce los cargos disponibles",
    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYW5UazdibWtWOUp4Z1AzU0ZFM3JqZ0g3dlU3TTc5dlU0S0VaYk1qNW9LOTAxSWgxWUNOZzJwTGVXaV9kdFVodFJKTHFRNjZXaFRfekRrMmxleEVYbEtveU9xVllkUXFJWjhJai1sRTBUS1FhQ0lSTm5wZV9RVTVnby15SnFFdnR4RXlFNFByWS1hQ0J0cmFpeEhRVE5hTHVlY3lHWHNOOGdSQVRQb1NPeHZCRUw4cWVkUnBZdjVGTUM5WU5Wa2c?oc=5",
    "fecha": "2026-12-03T14:45:24+00:00",
    "medio": "El Martutino",
@@ -28141,7 +28237,7 @@
     "Atacama"
    ],
    "recolectada": "2026-12-19T19:38:55.792869+00:00",
-   "grupo": "2936ad7f3830094b"
+   "grupo": "940d494de3b927c2"
   },
   {
    "titulo": "Alerta en la minería: Chile podría alcanzar su producción más baja en 20 años",
@@ -28195,7 +28291,25 @@
     "Atacama"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "2936ad7f3830094b"
+   "grupo": "940d494de3b927c2"
+  },
+  {
+   "titulo": "Minera Caserones reúne 5 ofertas laborales en Atacama: estos son los cargos disponibles",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYnFkYkkzZktrY1JLeUdCS1RzY216RDJIc3V2aHhyT1p0ZndHbk1KZHBKV28zNlhxcHl0bGpLcGFsX3NBTjhFTDRYWUxIOTd5ZWlrSUtZNmxac2lpTWt0ekIwRDFtNHdZb3h5LWlObDV6OFJmVUh2SVYtNlUzUXh5NHFGd09FOUR4dDRHVVp2czdWejU0WTdNbmdqRF9IOTJ0S3lEd3BYWUlQMHEyTF9CMXh4VFh4UmlQbWNBaDYxdE0wdw?oc=5",
+   "fecha": "2026-12-02T15:24:25+00:00",
+   "medio": "laopinon.cl",
+   "id": "940d494de3b927c2",
+   "tipo": "prensa",
+   "faenas": [
+    "caserones"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Atacama"
+   ],
+   "recolectada": "2026-12-20T11:38:59.370805+00:00",
+   "grupo": "940d494de3b927c2"
   },
   {
    "titulo": "Antofagasta Minerals mantiene vacantes en Minera Zaldívar: postula hasta el 13 de diciembre",
