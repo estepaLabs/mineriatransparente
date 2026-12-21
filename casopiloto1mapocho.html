@@ -80,6 +80,16 @@ a { color: #e8a46a; }
 .mp-table th, .mp-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
 .mp-table th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
 .mp-table td.n, .mp-table th.n { text-align: right; }
+.ix-btn { display: inline-block; margin-top: var(--cds-gap-xs); padding: 8px 14px; border: 1px solid var(--color-warn); border-radius: var(--cds-radius); color: var(--color-fg); text-decoration: none; }
+.ix-btn:hover { background: color-mix(in srgb, var(--color-warn) 18%, transparent); }
+@media (max-width: 640px) {
+  .mp-table.fichas thead { display: none; }
+  .mp-table.fichas, .mp-table.fichas tbody, .mp-table.fichas tr, .mp-table.fichas td { display: block; width: auto; }
+  .mp-table.fichas tr { padding: 10px 0; border-bottom: 1px solid var(--color-border-line); }
+  .mp-table.fichas td, .mp-table.fichas td.n { border: 0; padding: 2px 0; text-align: left; }
+  .mp-table.fichas td:first-child { font-weight: var(--cds-font-weight-medium); }
+  .mp-table.fichas td[data-label]:not(:first-child)::before { content: attr(data-label) ": "; color: var(--color-fg-muted); }
+}
 @media (max-width: 640px) {
   .ix-tabla thead { display: none; }
   .ix-tabla, .ix-tabla tbody, .ix-tabla tr, .ix-tabla td { display: block; width: auto; }
@@ -243,7 +253,7 @@ a { color: #e8a46a; }
         <p class="ix-hist-t">Tendencia del índice y su nivel</p>
         <div data-draw="ix-hist" data-source="historial"></div>
         <p class="mp-sub" id="ix-hist-lista"></p>
-        <p class="mp-sub">Los valores anteriores a la publicación del índice se reconstruyeron con las mismas reglas, contando cada dato desde el día en que apareció en su primera fuente pública. El índice sube o baja cuando se conocen datos nuevos del caso, no por una evaluación de los actores.</p>
+        <p class="mp-sub">Los valores anteriores a la publicación del índice se reconstruyeron con las mismas reglas, contando cada dato desde el día en que apareció en su primera fuente pública. Los valores hasta el 20 de diciembre se calcularon con la metodología v0.1. El índice sube o baja cuando se conocen datos nuevos del caso, no por una evaluación de los actores.</p>
       </div>
       <div class="mp-table-wrap">
         <table class="mp-table ix-tabla" data-source="indice" data-row-key="id">
@@ -259,18 +269,19 @@ a { color: #e8a46a; }
       </div>
       <h3 class="mp-mh">La escala</h3>
       <ul class="mp-mlist">
-        <li>Nivel 5, muy alta (80 a 100): los datos clave son públicos, abiertos y a tiempo, y las cifras están verificadas.</li>
-        <li>Nivel 4, alta (60 a 79): casi todo es público y verificable, con algunos vacíos.</li>
-        <li>Nivel 3, media (40 a 59): hay información útil, pero faltan datos importantes o llegan tarde.</li>
-        <li>Nivel 2, baja (20 a 39): lo esencial se conoce solo en parte, casi siempre por la prensa.</li>
-        <li>Nivel 1, muy baja (0 a 19): casi nada se puede conocer ni verificar.</li>
+        <li>Nivel 5, muy alta (80 a 100): la mayoría de los datos esenciales son públicos, abiertos, a tiempo y verificados de forma independiente.</li>
+        <li>Nivel 4, alta (60 a 79): casi toda la información clave es pública y verificable, con vacíos menores en formato u oportunidad.</li>
+        <li>Nivel 3, media (40 a 59): hay información útil, pero faltan datos esenciales, llegan fuera de plazo o dependen de documentos estáticos.</li>
+        <li>Nivel 2, baja (20 a 39): lo esencial se conoce en parte, sobre todo por documentos estáticos, declaraciones unilaterales o prensa.</li>
+        <li>Nivel 1, muy baja (0 a 19): casi no hay datos públicos verificables ni descargables.</li>
       </ul>
-      <p class="mp-sub">Es una versión piloto (v0.1): las reglas y los pesos se pueden ajustar con la experiencia de nuevos casos, y cualquier cambio se informará. El puntaje se recalcula si se publican datos nuevos.</p>
+      <p class="mp-sub">Metodología v0.2. Cada dato vale según su fuente: datos abiertos (A), documentos oficiales (B), declaraciones de la empresa (C) o prensa (D). Las mismas reglas se aplican al Estado y a la empresa. Es una versión piloto: las reglas y los pesos se pueden ajustar con nuevos casos, y cada cambio se informa. El puntaje se recalcula cuando se publican datos nuevos.</p>
+      <p><a class="ix-btn" href="metodologia-indice.html">Ver la metodología completa y sus referentes</a></p>
     </div>
   </section>
 
-  <p class="mp-lead" id="resumen">Desde el 25 de noviembre hubo derrames y descargas desde la faena Los Bronces al río San Francisco, que desemboca en el Mapocho, según la empresa y la SMA. El metal más medido es el manganeso: lo más alto publicado en el Mapocho es <span data-draw="r-mnmax" class="dash-skeleton" data-source="resumen" data-field="mn_max_mapocho" data-row="0"></span> mg/L, y el <span data-draw="r-fult" class="dash-skeleton" data-source="resumen" data-field="fecha_ult" data-row="0"></span> la toma de agua de Aguas Andinas todavía tenía <span data-draw="r-mnult" class="dash-skeleton" data-source="resumen" data-field="mn_ult_captacion" data-row="0"></span> mg/L, <span data-draw="r-veces" class="dash-skeleton" data-source="resumen" data-field="veces_umbral" data-row="0"></span> veces lo que permite volver a usarla. Los gráficos de esta página usan datos oficiales de la Dirección General de Aguas (DGA), del Ministerio de Obras Públicas: su estación Río Mapocho en Los Almendros, en Lo Barnechea, mide el río cada 30 minutos aguas abajo de la mina y los publica en su Sistema Hidrométrico en Línea. Las mediciones de manganeso y las cifras de las descargas no las publica la DGA: vienen de resoluciones de la Superintendencia del Medio Ambiente, de Aguas Andinas y de la propia empresa, según noticias publicadas hasta el 19 de diciembre de 2026, cada una con su enlace.</p>
-  <p class="mp-update" id="actualizacion">Datos de la DGA actualizados hasta el <span data-draw="ult" class="dash-skeleton" data-source="kpi" data-field="ultimo_dato" data-row="0"></span>. Noticias revisadas hasta el 19 de diciembre de 2026. Análisis hecho solo con datos públicos, por una persona con apoyo de inteligencia artificial; las fuentes y la metodología están al final de la página. Índice de transparencia del episodio: <span data-draw="ix-top" class="dash-skeleton" data-source="indice_total" data-field="resumen" data-row="0"></span> (<a href="#indice">ver cómo se calcula</a>).</p>
+  <p class="mp-lead" id="resumen">Desde el 25 de noviembre hubo derrames y descargas desde la faena Los Bronces al río San Francisco, que desemboca en el Mapocho, según la empresa y la SMA. El metal más medido es el manganeso: lo más alto publicado en el Mapocho es <span data-draw="r-mnmax" class="dash-skeleton" data-source="resumen" data-field="mn_max_mapocho" data-row="0"></span> mg/L, y el <span data-draw="r-fult" class="dash-skeleton" data-source="resumen" data-field="fecha_ult" data-row="0"></span> la toma de agua de Aguas Andinas todavía tenía <span data-draw="r-mnult" class="dash-skeleton" data-source="resumen" data-field="mn_ult_captacion" data-row="0"></span> mg/L, <span data-draw="r-veces" class="dash-skeleton" data-source="resumen" data-field="veces_umbral" data-row="0"></span> veces lo que permite volver a usarla. Los gráficos de esta página usan datos oficiales de la Dirección General de Aguas (DGA), del Ministerio de Obras Públicas: su estación Río Mapocho en Los Almendros, en Lo Barnechea, mide el río cada 30 minutos aguas abajo de la mina y los publica en su Sistema Hidrométrico en Línea. Las mediciones de manganeso y las cifras de las descargas no las publica la DGA: vienen de resoluciones de la Superintendencia del Medio Ambiente, de Aguas Andinas y de la propia empresa, según noticias publicadas, cada una con su enlace.</p>
+  <p class="mp-update" id="actualizacion">Datos de la DGA actualizados hasta el <span data-draw="ult" class="dash-skeleton" data-source="kpi" data-field="ultimo_dato" data-row="0"></span>. Análisis hecho solo con datos públicos, por una persona con apoyo de inteligencia artificial; las fuentes y la metodología están al final de la página. Índice de transparencia del episodio: <span data-draw="ix-top" class="dash-skeleton" data-source="indice_total" data-field="resumen" data-row="0"></span> (<a href="#indice">ver cómo se calcula</a>).</p>
   <section class="mp-sec" id="datos-dia">
     <h2>Datos relevantes del día <span class="mp-sub" id="dd-fecha" style="font-family:var(--font-anthropic-sans)"></span></h2>
     <p class="mp-intro">Un resumen que se arma solo con los datos de esta página: cómo está el río según la DGA, las últimas mediciones publicadas, lo que ha mejorado, las noticias con más información, los últimos hechos registrados y un contador de noticias del evento.</p>
@@ -380,7 +391,7 @@ a { color: #e8a46a; }
     <p class="mp-intro">"Normal" quiere decir los valores que el Mapocho alto suele tener en esta zona, según mediciones públicas hechas antes del episodio o en días tranquilos. Normal no es lo mismo que limpio: la cuenca alta del Mapocho está sobre uno de los mayores depósitos de cobre del mundo y tiene drenaje ácido natural de las rocas (en junio de 2025 la DGA midió pH 4,9 en el estero Yerba Loca, un santuario de la naturaleza), además de décadas de actividad minera. En 2024 el Estado declaró la cuenca del Maipo zona latente y saturada, incluido el Mapocho alto por sulfato, conductividad y zinc.</p>
     <div class="mp-card" id="card-normal" data-embeddable>
       <div class="mp-table-wrap">
-        <table class="mp-table" data-source="normales" data-row-key="id">
+        <table class="mp-table fichas" data-source="normales" data-row-key="id">
           <thead><tr>
             <th data-field="parametro">Medida</th>
             <th data-field="normal">Normal en el río (Mapocho alto)</th>
@@ -421,7 +432,7 @@ a { color: #e8a46a; }
     <details class="mp-notes" id="todas-mediciones">
       <summary>Ver todas las mediciones publicadas</summary>
       <div class="mp-table-wrap">
-        <table class="mp-table" data-source="mediciones" data-row-key="id">
+        <table class="mp-table fichas" data-source="mediciones" data-row-key="id">
           <thead><tr>
             <th data-field="fecha">Fecha</th>
             <th data-field="hora">Hora</th>
@@ -492,7 +503,7 @@ a { color: #e8a46a; }
     <p class="mp-intro">Resumen de las declaraciones públicas de Anglo American sobre el episodio, tal como las publicó la empresa o las informó la prensa, junto a los datos públicos de esas mismas fechas. No es una evaluación de la empresa: es para que cada persona pueda comparar.</p>
     <div class="mp-card" id="card-comunicados" data-embeddable>
       <div class="mp-table-wrap">
-        <table class="mp-table" data-source="comunicados" data-row-key="id">
+        <table class="mp-table fichas" data-source="comunicados" data-row-key="id">
           <thead><tr>
             <th data-field="fecha">Fecha</th>
             <th data-field="que_dice">Qué dijo la empresa</th>
@@ -526,7 +537,7 @@ a { color: #e8a46a; }
         <h3>Cuánta agua se descargó</h3>
         <p class="mp-sub">Litros por segundo hacia el río San Francisco, que en un mes de noviembre habitual tiene un caudal de unos 20 L/s.</p>
         <div class="mp-table-wrap">
-          <table class="mp-table" data-source="descargas" data-row-key="id">
+          <table class="mp-table fichas" data-source="descargas" data-row-key="id">
             <thead><tr>
               <th data-field="fecha">Fecha</th>
               <th data-field="hora">Hora</th>
@@ -546,7 +557,7 @@ a { color: #e8a46a; }
     <div class="mp-card" id="card-eventos" data-embeddable>
       <p class="mp-sub">Son las franjas rojas de los gráficos. La página marca un momento cuando las sales suben a casi el doble de lo normal, el pH baja de 6 o la turbiedad supera los 1.500 NTU. La última columna solo describe qué cambió en el agua; no dice de dónde vino.</p>
       <div class="mp-table-wrap">
-        <table class="mp-table" data-source="eventos" data-row-key="n">
+        <table class="mp-table fichas" data-source="eventos" data-row-key="n">
           <thead><tr>
             <th data-field="n" class="n">N°</th>
             <th data-field="inicio">Desde</th>
@@ -569,7 +580,7 @@ a { color: #e8a46a; }
     <p class="mp-intro">Estos datos permitirían saber cuánto metal llegó al río, dónde quedó y cuándo el río vuelve a estar sano. Casi todos existen, porque la SMA los ordenó o las empresas los miden. De <span data-draw="r-ndatos" class="dash-skeleton" data-source="resumen" data-field="n_datos" data-row="0"></span>, <span data-draw="r-nno" class="dash-skeleton" data-source="resumen" data-field="n_no_pub" data-row="0"></span> no son públicos y <span data-draw="k-npar" class="dash-skeleton" data-source="resumen" data-field="n_parcial" data-row="0"></span> se conocen solo en parte.</p>
     <div class="mp-card" id="card-transp" data-embeddable>
       <div class="mp-table-wrap">
-        <table class="mp-table" data-source="transparencia" data-row-key="id">
+        <table class="mp-table fichas" data-source="transparencia" data-row-key="id">
           <thead><tr>
             <th data-field="dato">Dato</th>
             <th data-field="estado">¿Es público?</th>
@@ -812,30 +823,32 @@ dash.calc('resumen', {
 });
 
 dash.calc('indice', {
-  title: 'Índice de transparencia por criterio',
-  description: 'Disponibilidad (40): datos necesarios publicados (2 puntos) o en parte (1). Verificabilidad (20): cifras clave constatadas por una autoridad, la sanitaria o una medición independiente, y no solo por la empresa. Oportunidad (20): avisos a la SMA hechos dentro del plazo de 24 horas. Formato abierto (20): datos disponibles descargables y reutilizables (con barrera vale la mitad).',
+  title: 'Índice de transparencia por criterio (metodología v0.2)',
+  description: 'Disponibilidad y calidad de origen (35): cada dato necesario vale según su fuente (A 100 %, B 70 %, C 30 %, D 10 %, no público 0). Verificabilidad independiente (25): cifras clave constatadas por una autoridad, la sanitaria o una medición independiente. Oportunidad e integridad (25): avisos obligatorios dentro del plazo y, cuando hay casos comparables, coincidencia de cifras iniciales con las constatadas. Formato abierto (15): apertura técnica de cada dato necesario (1; 0,5 con barrera; 0,2 PDF con texto; 0 el resto).',
   inputs: ['transparencia', 'claves', 'avisos'],
   fn: (transparencia, claves, avisos) => {
     if (!transparencia || !transparencia.length) return [];
     const n = transparencia.length;
-    const pub = transparencia.filter((t) => t.estado === 'Publicado').length;
-    const par = transparencia.filter((t) => t.estado === 'Parcial').length;
-    const disp = (2 * pub + par) / (2 * n);
+    const NIV = { A: 1, B: 0.7, C: 0.3, D: 0.1 };
+    const publico = (t) => t.estado === 'Publicado' || t.estado === 'Parcial';
+    const cuenta = { A: 0, B: 0, C: 0, D: 0 };
+    transparencia.forEach((t) => { if (publico(t) && NIV[t.nivel_fuente]) cuenta[t.nivel_fuente]++; });
+    const disp = d3.sum(transparencia, (t) => (publico(t) ? NIV[t.nivel_fuente] || 0 : 0)) / n;
     const cl = claves || [];
     const ver = cl.filter((c) => c.origen && c.origen !== 'Empresa').length;
     const verif = cl.length ? ver / cl.length : 0;
     const av = (avisos || []).filter((a) => a.demora_horas !== '');
     const ok = av.filter((a) => +a.demora_horas <= +a.plazo_horas).length;
     const opor = av.length ? ok / av.length : 0;
-    const disponibles = transparencia.filter((t) => t.estado === 'Publicado' || t.estado === 'Parcial');
-    const fv = (t) => (t.formato === 'Abierto' ? 1 : t.formato === 'Con barrera' ? 0.5 : 0);
-    const form = disponibles.length ? d3.sum(disponibles, fv) / disponibles.length : 0;
+    const FV = { 'Abierto': 1, 'Con barrera': 0.5, 'PDF con texto': 0.2 };
+    const form = d3.sum(transparencia, (t) => (publico(t) ? FV[t.formato] || 0 : 0)) / n;
     const r1 = (v) => Math.round(v * 10) / 10;
+    const pub = transparencia.filter(publico).length;
     return [
-      { id: 1, criterio: 'Disponibilidad', como: 'De los datos necesarios para entender el episodio, cuántos son públicos (completo vale 2, en parte vale 1).', resultado: pub + ' completos y ' + par + ' en parte, de ' + n + ' (' + Math.round(disp * 100) + ' %)', puntos: r1(disp * 40), peso: 40 },
-      { id: 2, criterio: 'Verificabilidad', como: 'De las cifras clave, cuántas fueron constatadas por una autoridad, la sanitaria o una medición independiente, y no solo informadas por la empresa.', resultado: ver + ' de ' + cl.length + ' cifras verificadas (' + Math.round(verif * 100) + ' %)', puntos: r1(verif * 20), peso: 20 },
-      { id: 3, criterio: 'Oportunidad', como: 'De los avisos obligatorios a la SMA con fecha conocida, cuántos se hicieron dentro del plazo de 24 horas.', resultado: ok + ' de ' + av.length + ' avisos a tiempo', puntos: r1(opor * 20), peso: 20 },
-      { id: 4, criterio: 'Formato abierto', como: 'De los datos disponibles, cuántos se pueden descargar y reutilizar desde la fuente oficial (si hay una barrera, como un captcha, vale la mitad).', resultado: disponibles.length ? 'Solo la estación DGA es descargable, y con captcha; el resto se conoce por prensa o documentos' : 'Sin datos disponibles', puntos: r1(form * 20), peso: 20 }
+      { id: 1, criterio: 'Disponibilidad y calidad de origen', como: 'De los datos necesarios para entender el episodio, cuántos son públicos y de qué fuente vienen: A datos abiertos (100 %), B documento oficial (70 %), C declaración de la empresa (30 %), D prensa (10 %).', resultado: pub + ' de ' + n + ' datos públicos: ' + cuenta.A + ' A, ' + cuenta.B + ' B, ' + cuenta.C + ' C y ' + cuenta.D + ' D (' + Math.round(disp * 100) + ' %)', puntos: r1(disp * 35), peso: 35 },
+      { id: 2, criterio: 'Verificabilidad independiente', como: 'De las cifras clave, cuántas fueron constatadas por una autoridad, la sanitaria o una medición independiente, y no solo informadas por la empresa.', resultado: ver + ' de ' + cl.length + ' cifras verificadas (' + Math.round(verif * 100) + ' %)', puntos: r1(verif * 25), peso: 25 },
+      { id: 3, criterio: 'Oportunidad e integridad', como: 'Avisos obligatorios a la SMA dentro del plazo de 24 horas y coincidencia entre cifras iniciales y constatadas.', resultado: ok + ' de ' + av.length + ' avisos a tiempo; aún no hay cifras iniciales comparables con una constatación posterior', puntos: r1(opor * 25), peso: 25 },
+      { id: 4, criterio: 'Formato abierto y reutilización', como: 'De los datos necesarios, cuántos se pueden descargar y reutilizar desde la fuente oficial (con barrera vale la mitad; PDF con texto, 20 %).', resultado: 'Solo la estación DGA es descargable, y con captcha; el resto se conoce por prensa o documentos', puntos: r1(form * 15), peso: 15 }
     ];
   }
 });
@@ -1054,18 +1067,22 @@ dash.draw('ch-mn', function (el) {
     .attr('aria-label', 'Concentraciones de manganeso publicadas entre el 26 de noviembre y el 14 de diciembre de 2026, en la faena, el río San Francisco y el Mapocho, en escala logarítmica');
   var y = d3.scaleLog().domain([0.05, 3000]);
   var mg = {t: 12, r: 16, b: 26, l: 48};
-  var x = d3.scaleUtc().domain([new Date(Date.UTC(2026, 10, 24)), new Date(Date.UTC(2026, 11, 16))]).range([mg.l, W - mg.r]);
+  var x0 = new Date(Date.UTC(2026, 10, 24)), x1 = new Date(Math.max(Date.UTC(2026, 11, 16), d3.max(pts, function (d) { return +d.t; }) + 2 * 864e5));
+  var x = d3.scaleUtc().domain([x0, x1]).range([mg.l, W - mg.r]);
   y.range([H - mg.b, mg.t]);
   svg.append('g').attr('transform', 'translate(0,' + (H - mg.b) + ')')
-    .call(d3.axisBottom(x).ticks(d3.utcDay.every(W < 460 ? 7 : 3)).tickFormat(d3.utcFormat('%-d/%m')).tickSizeOuter(0));
+    .call(d3.axisBottom(x).tickValues(d3.utcDay.range(new Date(Date.UTC(2026, 10, 25)), x1, W < 460 ? 7 : 3)).tickFormat(d3.utcFormat('%-d/%m')).tickSizeOuter(0));
   svg.append('g').attr('transform', 'translate(' + mg.l + ',0)')
     .call(d3.axisLeft(y).tickValues([0.1, 1, 10, 100, 1000]).tickFormat(F.g).tickSize(-(W - mg.l - mg.r)))
     .call(function (g) { g.select('.domain').remove(); });
-  [{v: 0.08, l: 'OMS agua potable 0,08', left: false}, {v: 0.6, l: 'Reinicio de plantas 0,6', left: false}, {v: 1.2, l: 'Capacidad de planta 1,2', left: true}].forEach(function (rv) {
+  // Etiquetas de referencia a la derecha (encima o debajo de su línea); sus cajas se reservan para que no las tapen los valores.
+  var refBoxes = [];
+  [{v: 0.08, l: 'OMS agua potable 0,08', up: false}, {v: 0.6, l: 'Reinicio de plantas 0,6', up: false}, {v: 1.2, l: 'Capacidad de planta 1,2', up: true}].forEach(function (rv) {
     svg.append('line').attr('x1', mg.l).attr('x2', W - mg.r).attr('y1', y(rv.v)).attr('y2', y(rv.v))
       .style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 3');
-    svg.append('text').attr('class', 'mp-axis-label').attr('x', rv.left ? mg.l + 4 : W - mg.r - 2).attr('y', rv.left ? y(rv.v) - 4 : y(rv.v) + 13)
-      .attr('text-anchor', rv.left ? 'start' : 'end').text(rv.l);
+    var ty = rv.up ? y(rv.v) - 4 : y(rv.v) + 13, tx = W - mg.r - 2;
+    svg.append('text').attr('class', 'mp-axis-label').attr('x', tx).attr('y', ty).attr('text-anchor', 'end').text(rv.l);
+    refBoxes.push([tx - rv.l.length * 6.5, ty - 11, tx, ty + 3]);
   });
   var groups = d3.groups(pts, function (d) { return Math.round(x(d.t) / 40); });
   groups.forEach(function (gg) {
@@ -1075,7 +1092,7 @@ dash.draw('ch-mn', function (el) {
   g.selectAll('circle').data(pts).join('circle')
     .attr('cx', function (d) { return x(d.t); }).attr('cy', function (d) { return y(d.v); }).attr('r', 5)
     .style('fill', function (d) { return dash.colors[Math.max(0, d.z)]; });
-  var placed = [];
+  var placed = refBoxes.slice();
   function box(d, side) { var w = F.g(d.v).length * 7, x0 = x(d.t) + 8 * side, yy = y(d.v); return side > 0 ? [x0, yy - 8, x0 + w, yy + 6] : [x0 - w, yy - 8, x0, yy + 6]; }
   function hit(bx) {
     if (bx[0] < mg.l || bx[2] > W) return true;
@@ -1704,7 +1721,7 @@ dash.draw('ch-mn', function (el) {
       'Máximo: ' + n(peorCe, 0) + ' µS/cm; pH mínimo: ' + n(peorPh, 2) + '. ';
     if (sigue) {
       est.textContent = 'Sigue fuera de lo normal'; est.className = 'cd-estado mp-bad';
-      p.textContent = base + 'Última medición: ' + txt(ult.t) + ' (' + n(ult.ce, 0) + ' µS/cm, pH ' + n(ult.ph, 2) + '). ' +
+      p.textContent = base + 'Valor actual: ' + n(ult.ce, 0) + ' µS/cm, pH ' + n(ult.ph, 2) + '. ' +
         'Se detiene tras ' + CIERRE_H + ' horas consecutivas en rango normal.';
       var t0 = fecha(ini.t); reloj(el, Date.now() - t0); setInterval(function () { reloj(el, Date.now() - t0); }, 1000);
     } else {
@@ -1713,6 +1730,21 @@ dash.draw('ch-mn', function (el) {
       reloj(el, fecha(finMal.t) - fecha(ini.t));
     }
   }).catch(function () { document.getElementById('cd-texto').textContent = 'No se pudieron cargar los datos de la DGA.'; });
+})();
+</script>
+<script>
+// En celular, las tablas .fichas se muestran como fichas: cada celda lleva el nombre de su columna.
+(function () {
+  document.querySelectorAll('table.fichas').forEach(function (t) {
+    var nombres = Array.prototype.map.call(t.querySelectorAll('thead th'), function (th) { return th.textContent.trim(); });
+    function etiqueta() {
+      t.querySelectorAll('tbody tr').forEach(function (tr) {
+        Array.prototype.forEach.call(tr.cells, function (td, i) { if (nombres[i] && !td.hasAttribute('colspan')) td.setAttribute('data-label', nombres[i]); });
+      });
+    }
+    etiqueta();
+    new MutationObserver(etiqueta).observe(t.tBodies[0] || t, { childList: true, subtree: true });
+  });
 })();
 </script>
 </body>
