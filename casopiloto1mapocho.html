@@ -1696,16 +1696,16 @@ dash.draw('ch-mn', function (el) {
     if (!ini) { document.getElementById('card-contador').hidden = true; return; }
     // Lo informado por fuentes para cada episodio, según la fecha de inicio que detecta la DGA.
     var NOTAS = {
-      '2026-12-19': 'El Senapred informó la descarga en la faena a las 04:00 del 19 de diciembre, en el río San Francisco. La estación de la DGA está más abajo, en el Mapocho, por eso el cambio se registra horas después. '
+      '2026-12-19': 'Según el reporte preliminar del Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred), la descarga se informó a las 04:00 del 19 de diciembre en el río San Francisco, junto a la faena. Dado que la estación de la DGA se ubica aguas abajo, en el río Mapocho, el cambio se registra en ella algunas horas después. '
     };
     var sigue = fecha(ult.t) - fecha(finMal.t) <= CIERRE_H * 3600e3 && (ult.ce > CE_MAX || ult.ph < PH_MIN);
-    var base = 'Cuenta desde el ' + txt(ini.t) + ', la primera medición de la DGA en este episodio con conductividad sobre ' + CE_MAX + ' µS/cm o pH bajo ' + n(PH_MIN, 1) + '. ' +
+    var base = 'Se cuenta desde el ' + txt(ini.t) + ', primera medición de la Dirección General de Aguas (DGA) en este episodio con conductividad superior a ' + CE_MAX + ' µS/cm o pH inferior a ' + n(PH_MIN, 1) + '. ' +
       (NOTAS[ini.t.slice(0, 10)] || '') +
       'Valores más extremos del episodio: conductividad máxima de ' + n(peorCe, 0) + ' µS/cm y pH mínimo de ' + n(peorPh, 2) + '. ';
     if (sigue) {
       est.textContent = 'Sigue fuera de lo normal'; est.className = 'cd-estado mp-bad';
-      p.textContent = base + 'Último dato: ' + txt(ult.t) + ' (' + n(ult.ce, 0) + ' µS/cm, pH ' + n(ult.ph, 2) + '). Entre un dato y el siguiente se asume que sigue igual. ' +
-        'El contador se detiene cuando la DGA registre ' + CIERRE_H + ' horas seguidas dentro de lo normal.';
+      p.textContent = base + 'Última medición disponible: ' + txt(ult.t) + ' (' + n(ult.ce, 0) + ' µS/cm, pH ' + n(ult.ph, 2) + '). Entre una medición y la siguiente se asume que la condición se mantiene. ' +
+        'El contador se detendrá cuando la DGA registre ' + CIERRE_H + ' horas consecutivas dentro del rango normal.';
       var t0 = fecha(ini.t); reloj(el, Date.now() - t0); setInterval(function () { reloj(el, Date.now() - t0); }, 1000);
     } else {
       est.textContent = 'Volvió a lo normal'; est.className = 'cd-estado mp-ok';
