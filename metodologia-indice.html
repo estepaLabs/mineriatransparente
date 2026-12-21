@@ -4,20 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Metodología del índice de transparencia | Minería Transparente</title>
-<meta name="description" content="Cómo se calcula el Índice de Transparencia de Episodios Mineros (v0.2): criterios, pesos, jerarquía de fuentes, escala de apertura técnica, niveles y referentes metodológicos.">
+<meta name="description" content="Cómo se calcula el Índice de Transparencia de Episodios Mineros (v0.3): criterios, pesos, jerarquía de fuentes, escala de apertura técnica, niveles y referentes metodológicos.">
 <link rel="canonical" href="https://mineriatransparente.cl/metodologia-indice.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Minería Transparente">
 <meta property="og:locale" content="es_CL">
 <meta property="og:title" content="Metodología del índice de transparencia | Minería Transparente">
-<meta property="og:description" content="Cómo se calcula el Índice de Transparencia de Episodios Mineros (v0.2): criterios, pesos, jerarquía de fuentes, escala de apertura técnica, niveles y referentes metodológicos.">
+<meta property="og:description" content="Cómo se calcula el Índice de Transparencia de Episodios Mineros (v0.3): criterios, pesos, jerarquía de fuentes, escala de apertura técnica, niveles y referentes metodológicos.">
 <meta property="og:url" content="https://mineriatransparente.cl/metodologia-indice.html">
 <meta property="og:image" content="https://mineriatransparente.cl/img/compartir.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Metodología del índice de transparencia | Minería Transparente">
-<meta name="twitter:description" content="Cómo se calcula el Índice de Transparencia de Episodios Mineros (v0.2): criterios, pesos, jerarquía de fuentes, escala de apertura técnica, niveles y referentes metodológicos.">
+<meta name="twitter:description" content="Cómo se calcula el Índice de Transparencia de Episodios Mineros (v0.3): criterios, pesos, jerarquía de fuentes, escala de apertura técnica, niveles y referentes metodológicos.">
 <meta name="twitter:image" content="https://mineriatransparente.cl/img/compartir.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><polygon points='16,3 29,27 3,27' fill='%23c8763a'/></svg>">
 <style>
@@ -131,7 +131,7 @@
 
   <h1>Metodología del Índice de Transparencia de Episodios Mineros</h1>
   <p class="intro">Cómo se mide qué tan completa, verificable, oportuna y reutilizable es la información pública sobre un episodio ambiental vinculado a la minería.</p>
-  <p class="fecha">Versión 0.2, diciembre de 2026. Es una versión piloto: puede ajustarse con nuevos casos y cada cambio se informa.</p>
+  <p class="fecha">Versión 0.3, diciembre de 2026. Es una versión piloto: puede ajustarse con nuevos casos y cada cambio se informa.</p>
 
   <nav class="indice" aria-label="Contenido de la página">
     <p>Contenido</p>
@@ -142,6 +142,7 @@
       <li><a href="#fuentes">Jerarquía de fuentes</a></li>
       <li><a href="#apertura">Escala de apertura técnica</a></li>
       <li><a href="#niveles">Niveles del índice</a></li>
+      <li><a href="#versiones">Cambios de versión</a></li>
       <li><a href="#referentes">Referentes metodológicos</a></li>
     </ol>
   </nav>
@@ -172,12 +173,13 @@
       <thead><tr><th>Criterio</th><th>Peso</th><th>Qué mide</th><th>Cómo se calcula</th></tr></thead>
       <tbody>
         <tr><td data-label="Criterio">1. Disponibilidad y calidad de origen</td><td data-label="Peso" class="peso">35 puntos</td><td data-label="Qué mide">Qué parte de los datos esenciales para entender el episodio es pública y qué tan riguroso es su origen.</td><td data-label="Cómo se calcula">Cada dato esencial vale según la jerarquía de fuentes (sección 4), sobre el total de datos necesarios del episodio.</td></tr>
-        <tr><td data-label="Criterio">2. Verificabilidad independiente</td><td data-label="Peso" class="peso">25 puntos</td><td data-label="Qué mide">Qué parte de las cifras clave fue constatada por una autoridad, una empresa sanitaria o una medición técnica independiente.</td><td data-label="Cómo se calcula">Cifras constatadas dividido por el total de cifras clave, por 25. Las declaraciones unilaterales de la empresa, de una ONG o de la prensa no suman aquí.</td></tr>
+        <tr><td data-label="Criterio">2. Verificabilidad independiente</td><td data-label="Peso" class="peso">25 puntos</td><td data-label="Qué mide">Qué parte de los datos esenciales fue constatada por una autoridad, una empresa sanitaria o una medición técnica independiente.</td><td data-label="Cómo se calcula">Cada dato esencial vale 1 si lo que se sabe de él fue constatado; 0,5 si solo una parte fue constatada y el resto viene de la empresa o de la prensa, o si el dato no es público y solo se conoce una constatación aislada; y 0 si no hay ninguna constatación. La suma se divide por el total de datos necesarios del episodio y se multiplica por 25. Las declaraciones unilaterales de la empresa, de una ONG o de la prensa no suman aquí.</td></tr>
         <tr><td data-label="Criterio">3. Oportunidad e integridad</td><td data-label="Peso" class="peso">25 puntos</td><td data-label="Qué mide">Cumplimiento de los plazos legales de aviso y coincidencia entre la cifra informada al inicio y la constatada después.</td><td data-label="Cómo se calcula">Promedio de: (a) avisos obligatorios hechos dentro del plazo legal (por ejemplo, 24 horas) y (b) cifras iniciales que coinciden con los informes posteriores.</td></tr>
         <tr><td data-label="Criterio">4. Formato abierto y reutilización</td><td data-label="Peso" class="peso">15 puntos</td><td data-label="Qué mide">Qué tan fácil es descargar y reutilizar los datos desde su fuente oficial, sin barreras como captchas, registros o PDF escaneados.</td><td data-label="Cómo se calcula">Promedio de la escala de apertura técnica (sección 5) sobre el total de datos necesarios del episodio.</td></tr>
       </tbody>
     </table>
     <p>Si un episodio todavía no tiene cifras iniciales que se puedan comparar con una constatación posterior, el criterio 3 se calcula solo con los avisos obligatorios.</p>
+    <p>Los criterios 1, 2 y 4 se calculan sobre la misma lista de datos esenciales. Así, un dato que falta resta en todos ellos, y un criterio no puede compensar con pocas cifras de buena calidad lo que falta en otro. Es el riesgo de compensación que advierte el manual de la OCDE y el JRC.</p>
   </section>
 
   <section id="fuentes">
@@ -215,11 +217,20 @@
         <tr><td data-label="Nivel">Nivel 1, muy baja</td><td data-label="Rango" class="peso">0 a 19</td><td data-label="Qué significa">Casi no hay datos públicos verificables ni descargables sobre el episodio.</td></tr>
       </tbody>
     </table>
-    <p class="nota">Reconstrucción en el tiempo: los puntajes anteriores a la publicación del índice se reconstruyen con las mismas reglas, contando cada dato desde el día en que apareció en su primera fuente pública.</p>
+    <p class="nota">Reconstrucción en el tiempo: los puntajes anteriores a la publicación del índice se reconstruyen con las mismas reglas, contando cada dato desde el día en que apareció en su primera fuente pública. Cuando cambia la metodología, se recalcula toda la serie con la versión nueva.</p>
+  </section>
+
+  <section id="versiones">
+    <h2><span class="num">7.</span>Cambios de versión</h2>
+    <ul>
+      <li>v0.3 (21 de diciembre de 2026): la verificabilidad se mide sobre los datos esenciales del episodio y no sobre las cifras conocidas. Antes, un dato que nunca se publicó no restaba en este criterio, y el puntaje podía subir justamente porque había pocas cifras. En el caso Los Bronces, el índice del 21 de diciembre pasa de 40 (nivel 3) a 32 (nivel 2).</li>
+      <li>v0.2 (21 de diciembre de 2026): cada dato vale según su fuente (A a D), el formato abierto se mide sobre el total de datos necesarios y los pesos pasan a 35, 25, 25 y 15.</li>
+      <li>v0.1 (17 de diciembre de 2026): primera versión publicada.</li>
+    </ul>
   </section>
 
   <section id="referentes">
-    <h2><span class="num">7.</span>Referentes metodológicos y bibliografía</h2>
+    <h2><span class="num">8.</span>Referentes metodológicos y bibliografía</h2>
     <ul class="ref">
       <li>OCDE y Joint Research Centre (JRC) (2008). Handbook on Constructing Composite Indicators: Methodology and User Guide. París: OECD Publishing (JRC47008). Fundamenta la selección de pesos, la normalización y los riesgos de compensación en índices compuestos.</li>
       <li>Natural Resource Governance Institute (NRGI) (2021). 2021 Resource Governance Index: Method Paper. Referencia para separar el marco legal obligatorio de la práctica efectiva de divulgación y asegurar la trazabilidad entre fuentes.</li>

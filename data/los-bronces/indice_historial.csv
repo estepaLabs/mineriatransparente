@@ -1,28 +1,28 @@
 fecha,puntos,nivel,nota
-2026-11-25,11,1,"Reconstruido. Solo hay datos de la estación DGA de Los Almendros (caudal y temperatura, con captcha)."
-2026-11-26,11,1,Reconstruido.
-2026-11-27,11,1,Reconstruido.
-2026-11-28,11,1,Reconstruido.
-2026-11-29,11,1,Reconstruido.
-2026-11-30,11,1,Reconstruido.
-2026-12-01,31,2,Reconstruido. Se conoce la primera cifra clave: 6 de 8 plantas de Aguas Cordillera detenidas.
-2026-12-02,28,2,Reconstruido. Se citan en prensa las medidas urgentes de la SMA.
-2026-12-03,28,2,Reconstruido. Se informan caudales de descarga.
-2026-12-04,28,2,Reconstruido.
-2026-12-05,28,2,Reconstruido. Las autoridades informan que el agua potable funciona con normalidad.
-2026-12-06,28,2,Reconstruido. Se conoce que el aviso de la descarga del 27 de noviembre se hizo dos días después.
-2026-12-07,28,2,Reconstruido.
-2026-12-08,36,2,Reconstruido. El reportaje de BioBioChile publica la mayoría de las cifras del episodio y el aviso del 25 de noviembre.
-2026-12-09,36,2,Reconstruido.
-2026-12-10,36,2,Reconstruido.
-2026-12-11,36,2,Reconstruido.
-2026-12-12,36,2,Reconstruido. Fiscalía abre una investigación penal.
-2026-12-13,36,2,Reconstruido.
-2026-12-14,38,2,Reconstruido. Aguas Andinas informa manganeso en su captación ante el Senado.
-2026-12-15,39,2,Reconstruido. Estudio del Gobierno de Santiago con muestras del 4 de diciembre.
-2026-12-16,39,2,"Reconstruido. Muestras de Lo Barnechea, reportes de la empresa (Canal 9) y cifras de Puente Ñilhue."
-2026-12-17,36,2,Primer cálculo publicado del índice.
-2026-12-18,40,3,"Pasan a parcial tres datos: monitoreo en Puente Ñilhue, muestras para riego y la descarga del 11 de diciembre."
-2026-12-19,40,3,"Se agrega la descarga del 19 de diciembre: un dato necesario más, solo en parte, y una cifra de la empresa sin verificar."
-2026-12-20,40,3,
-2026-12-21,40,3,Cambio a la metodología v0.2: cada dato vale según su fuente (A a D) y cambian los pesos (35/25/25/15).
+2026-11-25,5,1,"Reconstruido. Solo hay datos de la estación DGA de Los Almendros (caudal y temperatura, con captcha)."
+2026-11-26,5,1,Reconstruido.
+2026-11-27,5,1,Reconstruido.
+2026-11-28,5,1,Reconstruido.
+2026-11-29,5,1,Reconstruido.
+2026-11-30,5,1,Reconstruido.
+2026-12-01,5,1,"Reconstruido. Se conoce que 6 de 8 plantas de Aguas Cordillera están detenidas; no es uno de los datos esenciales, así que el índice no cambia."
+2026-12-02,5,1,"Reconstruido. Se citan en prensa las medidas urgentes de la SMA, sin número de resolución."
+2026-12-03,5,1,Reconstruido. Se informan caudales de descarga en prensa.
+2026-12-04,5,1,Reconstruido.
+2026-12-05,6,1,"Reconstruido. Las autoridades informan que el agua potable funciona con normalidad, sin publicar mediciones."
+2026-12-06,6,1,Reconstruido. Se conoce que el aviso de la descarga del 27 de noviembre se hizo dos días después.
+2026-12-07,6,1,Reconstruido.
+2026-12-08,20,2,Reconstruido. El reportaje de BioBioChile publica el aviso del 25 de noviembre (a tiempo) y constataciones de la SMA sobre el caudal y la planta de neutralización.
+2026-12-09,20,2,Reconstruido.
+2026-12-10,20,2,Reconstruido.
+2026-12-11,20,2,Reconstruido.
+2026-12-12,20,2,Reconstruido. Fiscalía abre una investigación penal.
+2026-12-13,20,2,Reconstruido.
+2026-12-14,22,2,Reconstruido. Aguas Andinas informa manganeso en su captación ante el Senado.
+2026-12-15,25,2,Reconstruido. Estudio del Gobierno de Santiago con muestras del 4 de diciembre.
+2026-12-16,29,2,Reconstruido. Muestras de Lo Barnechea y cifras de la empresa en Puente Ñilhue.
+2026-12-17,29,2,Primer cálculo publicado del índice.
+2026-12-18,30,2,"Se conoce en parte la descarga del 11 de diciembre, constatada por la SMA."
+2026-12-19,32,2,"Se agrega la descarga del 19 de diciembre: un dato necesario más, solo en parte y sin verificar."
+2026-12-20,32,2,
+2026-12-21,32,2,Cambio a la metodología v0.3: la verificabilidad se mide sobre los 15 datos esenciales y no sobre las cifras conocidas. Toda la serie se recalculó con la v0.3.
