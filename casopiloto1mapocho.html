@@ -1694,8 +1694,13 @@ dash.draw('ch-mn', function (el) {
     });
     var est = document.getElementById('cd-estado'), el = document.getElementById('cd-reloj'), p = document.getElementById('cd-texto');
     if (!ini) { document.getElementById('card-contador').hidden = true; return; }
+    // Lo informado por fuentes para cada episodio, según la fecha de inicio que detecta la DGA.
+    var NOTAS = {
+      '2026-12-19': 'El Senapred informó la descarga en la faena a las 04:00 del 19 de diciembre, en el río San Francisco. La estación de la DGA está más abajo, en el Mapocho, por eso el cambio se registra horas después. '
+    };
     var sigue = fecha(ult.t) - fecha(finMal.t) <= CIERRE_H * 3600e3 && (ult.ce > CE_MAX || ult.ph < PH_MIN);
     var base = 'Cuenta desde el ' + txt(ini.t) + ', la primera medición de la DGA en este episodio con conductividad sobre ' + CE_MAX + ' µS/cm o pH bajo ' + n(PH_MIN, 1) + '. ' +
+      (NOTAS[ini.t.slice(0, 10)] || '') +
       'Valores más extremos del episodio: conductividad máxima de ' + n(peorCe, 0) + ' µS/cm y pH mínimo de ' + n(peorPh, 2) + '. ';
     if (sigue) {
       est.textContent = 'Sigue fuera de lo normal'; est.className = 'cd-estado mp-bad';
