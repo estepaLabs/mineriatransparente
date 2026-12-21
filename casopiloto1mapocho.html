@@ -1696,20 +1696,20 @@ dash.draw('ch-mn', function (el) {
     if (!ini) { document.getElementById('card-contador').hidden = true; return; }
     // Lo informado por fuentes para cada episodio, según la fecha de inicio que detecta la DGA.
     var NOTAS = {
-      '2026-12-19': 'Según el reporte preliminar del Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred), la descarga se informó a las 04:00 del 19 de diciembre en el río San Francisco, junto a la faena. Dado que la estación de la DGA se ubica aguas abajo, en el río Mapocho, el cambio se registra en ella algunas horas después. '
+      '2026-12-19': 'El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) informó la descarga a las 04:00, en el río San Francisco; la estación está aguas abajo, en el Mapocho. '
     };
     var sigue = fecha(ult.t) - fecha(finMal.t) <= CIERRE_H * 3600e3 && (ult.ce > CE_MAX || ult.ph < PH_MIN);
-    var base = 'Se cuenta desde el ' + txt(ini.t) + ', primera medición de la Dirección General de Aguas (DGA) en este episodio con conductividad superior a ' + CE_MAX + ' µS/cm o pH inferior a ' + n(PH_MIN, 1) + '. ' +
+    var base = 'Desde el ' + txt(ini.t) + ': primera medición de la DGA fuera de rango (conductividad sobre ' + CE_MAX + ' µS/cm o pH bajo ' + n(PH_MIN, 1) + '). ' +
       (NOTAS[ini.t.slice(0, 10)] || '') +
-      'Valores más extremos del episodio: conductividad máxima de ' + n(peorCe, 0) + ' µS/cm y pH mínimo de ' + n(peorPh, 2) + '. ';
+      'Máximo: ' + n(peorCe, 0) + ' µS/cm; pH mínimo: ' + n(peorPh, 2) + '. ';
     if (sigue) {
       est.textContent = 'Sigue fuera de lo normal'; est.className = 'cd-estado mp-bad';
-      p.textContent = base + 'Última medición disponible: ' + txt(ult.t) + ' (' + n(ult.ce, 0) + ' µS/cm, pH ' + n(ult.ph, 2) + '). Entre una medición y la siguiente se asume que la condición se mantiene. ' +
-        'El contador se detendrá cuando la DGA registre ' + CIERRE_H + ' horas consecutivas dentro del rango normal.';
+      p.textContent = base + 'Última medición: ' + txt(ult.t) + ' (' + n(ult.ce, 0) + ' µS/cm, pH ' + n(ult.ph, 2) + '). ' +
+        'Se detiene tras ' + CIERRE_H + ' horas consecutivas en rango normal.';
       var t0 = fecha(ini.t); reloj(el, Date.now() - t0); setInterval(function () { reloj(el, Date.now() - t0); }, 1000);
     } else {
       est.textContent = 'Volvió a lo normal'; est.className = 'cd-estado mp-ok';
-      p.textContent = base + 'Última medición fuera de lo normal: ' + txt(finMal.t) + '. Duración del episodio según la DGA.';
+      p.textContent = base + 'Última medición fuera de rango: ' + txt(finMal.t) + '.';
       reloj(el, fecha(finMal.t) - fecha(ini.t));
     }
   }).catch(function () { document.getElementById('cd-texto').textContent = 'No se pudieron cargar los datos de la DGA.'; });
