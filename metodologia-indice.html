@@ -4,20 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Metodología del índice de transparencia | Minería Transparente</title>
-<meta name="description" content="Cómo se calcula el Índice de Transparencia de Episodios Mineros (v0.3): criterios, pesos, jerarquía de fuentes, escala de apertura técnica, niveles y referentes metodológicos.">
+<meta name="description" content="Cómo se calcula el Índice de Transparencia de Episodios Mineros (v0.4): criterios, pesos, jerarquía de fuentes, escala de apertura técnica, niveles y referentes metodológicos.">
 <link rel="canonical" href="https://mineriatransparente.cl/metodologia-indice.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Minería Transparente">
 <meta property="og:locale" content="es_CL">
 <meta property="og:title" content="Metodología del índice de transparencia | Minería Transparente">
-<meta property="og:description" content="Cómo se calcula el Índice de Transparencia de Episodios Mineros (v0.3): criterios, pesos, jerarquía de fuentes, escala de apertura técnica, niveles y referentes metodológicos.">
+<meta property="og:description" content="Cómo se calcula el Índice de Transparencia de Episodios Mineros (v0.4): criterios, pesos, jerarquía de fuentes, escala de apertura técnica, niveles y referentes metodológicos.">
 <meta property="og:url" content="https://mineriatransparente.cl/metodologia-indice.html">
 <meta property="og:image" content="https://mineriatransparente.cl/img/compartir.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Metodología del índice de transparencia | Minería Transparente">
-<meta name="twitter:description" content="Cómo se calcula el Índice de Transparencia de Episodios Mineros (v0.3): criterios, pesos, jerarquía de fuentes, escala de apertura técnica, niveles y referentes metodológicos.">
+<meta name="twitter:description" content="Cómo se calcula el Índice de Transparencia de Episodios Mineros (v0.4): criterios, pesos, jerarquía de fuentes, escala de apertura técnica, niveles y referentes metodológicos.">
 <meta name="twitter:image" content="https://mineriatransparente.cl/img/compartir.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><polygon points='16,3 29,27 3,27' fill='%23c8763a'/></svg>">
 <style>
@@ -131,7 +131,7 @@
 
   <h1>Metodología del Índice de Transparencia de Episodios Mineros</h1>
   <p class="intro">Cómo se mide qué tan completa, verificable, oportuna y reutilizable es la información pública sobre un episodio ambiental vinculado a la minería.</p>
-  <p class="fecha">Versión 0.3, diciembre de 2026. Es una versión piloto: puede ajustarse con nuevos casos y cada cambio se informa.</p>
+  <p class="fecha">Versión 0.4, diciembre de 2026. Es una versión piloto: puede ajustarse con nuevos casos y cada cambio se informa.</p>
 
   <nav class="indice" aria-label="Contenido de la página">
     <p>Contenido</p>
@@ -161,7 +161,7 @@
     <p>Para evitar sesgos hacia cualquier actor (Estado, empresas, comunidades o medios), se aplican cuatro reglas fijas:</p>
     <ol class="reglas">
       <li>Se evalúa el dato, no el actor. Un registro abierto publicado por la empresa vale lo mismo en disponibilidad y formato que uno publicado por un organismo del Estado (DGA, SMA o la sanitaria). Del mismo modo, un PDF escaneado o con captcha del Estado recibe la misma calificación baja que un PDF de la empresa.</li>
-      <li>Existir no es lo mismo que estar verificado. Que un dato se publique en formato abierto acredita disponibilidad, pero no verificabilidad. Un dato se considera verificado solo cuando lo constata una autoridad competente o una medición técnica independiente.</li>
+      <li>Existir no es lo mismo que estar verificado. Que un dato se publique en formato abierto acredita disponibilidad, pero no verificabilidad. Un dato se considera verificado solo cuando lo constata una autoridad competente o una medición técnica independiente. Los análisis de un laboratorio acreditado por la SMA (ETFA) contratado por la empresa cuentan como verificación en parte (0,5): el laboratorio responde ante la SMA, pero lo elige y lo paga la empresa.</li>
       <li>No hay castigos discrecionales. Si un aviso supera el plazo legal o una cifra inicial difiere de la constatada, el indicador registra 0 (no cumple), sin otros descuentos ni juicios editoriales.</li>
       <li>Todo es trazable y se puede corregir. Cada dato evaluado enlaza a su fuente pública. Si un actor tiene información pública previa que no se consideró, puede enviar el enlace para incorporarla y recalcular el índice, dejando registro del cambio.</li>
     </ol>
@@ -190,6 +190,7 @@
       <li>Nivel B, documentos oficiales estáticos (70 %): resoluciones, formulación de cargos, actas de fiscalización o informes técnicos en PDF emitidos por organismos públicos.</li>
       <li>Nivel C, declaración unilateral estática (30 %): comunicados, notas web o informes de la empresa sin datos crudos descargables ni respaldo independiente.</li>
       <li>Nivel D, prensa, filtraciones o terceros (10 %): datos conocidos solo por medios de comunicación o por fuentes ajenas a los actores obligados.</li>
+      <li>Reportes de la empresa por orden de la autoridad: cuando la empresa entrega reportes porque la autoridad se lo ordena (por ejemplo, las medidas urgentes de la SMA) y la autoridad los publica en un expediente oficial, como el SNIFA, cuentan como nivel A si traen los datos crudos en planillas y como nivel B si traen solo tablas en PDF. No son declaraciones unilaterales: los exige y los recibe la autoridad.</li>
     </ul>
     <p>Un dato que no es público vale 0.</p>
   </section>
@@ -223,6 +224,7 @@
   <section id="versiones">
     <h2><span class="num">7.</span>Cambios de versión</h2>
     <ul>
+      <li>v0.4 (21 de diciembre de 2026): se agrega la regla para los reportes que la empresa entrega por orden de la autoridad y que esta publica (nivel A con planillas, B solo PDF) y para los laboratorios ETFA contratados por la empresa (verificación en parte). Con los reportes diarios a la SMA del expediente MP-016-2026, el índice del caso Los Bronces del 21 de diciembre pasa de 32 (nivel 2) a 51 (nivel 3).</li>
       <li>v0.3 (21 de diciembre de 2026): la verificabilidad se mide sobre los datos esenciales del episodio y no sobre las cifras conocidas. Antes, un dato que nunca se publicó no restaba en este criterio, y el puntaje podía subir justamente porque había pocas cifras. En el caso Los Bronces, el índice del 21 de diciembre pasa de 40 (nivel 3) a 32 (nivel 2).</li>
       <li>v0.2 (21 de diciembre de 2026): cada dato vale según su fuente (A a D), el formato abierto se mide sobre el total de datos necesarios y los pesos pasan a 35, 25, 25 y 15.</li>
       <li>v0.1 (17 de diciembre de 2026): primera versión publicada.</li>

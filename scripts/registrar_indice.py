@@ -48,7 +48,7 @@ def num(v):
 
 
 def calcular(dia=None):
-    """Metodología v0.3 (ver metodologia-indice.html).
+    """Metodología v0.4 (ver metodologia-indice.html).
 
     Sin dia, usa todo lo que hay hoy (igual que la página). Con dia
     (AAAA-MM-DD), cuenta solo lo que ya era público ese día.
@@ -62,7 +62,7 @@ def calcular(dia=None):
     publico = [x for x in t if x["estado"] in ("Publicado", "Parcial") and ya(x.get("publico_desde", ""))]
     niv = {"A": 1, "B": 0.7, "C": 0.3, "D": 0.1}
     disp = sum(niv.get(x.get("nivel_fuente", ""), 0) for x in publico) / n if n else 0
-    # Verificabilidad v0.3: sobre los datos esenciales (1, 0,5 o 0 cada uno), no sobre las cifras conocidas.
+    # Verificabilidad (desde v0.3): sobre los datos esenciales (1, 0,5 o 0 cada uno), no sobre las cifras conocidas.
     verif = sum(num(x.get("verificado")) for x in t if ya(x.get("verificado_desde", ""))) / n if n else 0
     av = [x for x in a if x["demora_horas"] != "" and ya(x.get("conocido_desde", ""))]
     ok = sum(float(x["demora_horas"]) <= float(x["plazo_horas"]) for x in av)
