@@ -52,7 +52,7 @@ id,grupo,medio,fecha,tema,url
 51,Análisis satelital,McFeeters (1996),,Índice NDWI para detectar agua (International Journal of Remote Sensing),https://doi.org/10.1080/01431169608948714
 52,Análisis satelital,Huggel y otros (2002),,"Fórmula de volumen a partir de la superficie, para lagos glaciares (Canadian Geotechnical Journal)",https://doi.org/10.1139/t01-099
 53,Análisis satelital,Cook y Quincey (2015),,Evaluación de los límites de las fórmulas de volumen a partir de la superficie (Earth Surface Dynamics),https://doi.org/10.5194/esurf-3-559-2015
-54,Análisis satelital,Esri,,"World Imagery, imagen de fondo del mapa",https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9
+54,Análisis satelital,Esri,,"World Hillshade (Dark), relieve de fondo del mapa",https://server.arcgisonline.com/ArcGIS/rest/services/Elevation/World_Hillshade_Dark/MapServer
 55,Noticias,Bío Bío (Canal 9),2026-12-16,Reportes de la empresa: piscina al 97 % y 13 filtraciones en ocho días,https://www.canal9.cl/episodios/2026/12/16/los-bronces-al-limite-piscina-de-emergencia-al-97-un-estanque-roto-y-13-filtraciones-en-ocho-dias
 56,Noticias,Gobierno de Santiago,2026-12-15,Estudio de manganeso en el Mapocho para riego,https://www.gobiernosantiago.cl/2026/12/15/informe-del-gobierno-de-santiago-revela-que-el-manganeso-en-el-rio-mapocho-alcanzo-casi-94-veces-el-limite-para-riego/
 57,Noticias,BioBioChile,2026-12-15,Contraloría pide antecedentes a la SMA y la SISS,https://www.biobiochile.cl/noticias/nacional/chile/2026/12/15/como-se-fiscalizo-a-anglo-american-contraloria-pide-antecedentes-por-contaminacion-del-mapocho.shtml
