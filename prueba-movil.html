@@ -456,7 +456,7 @@ a { color: #e8a46a; }
         <div class="emb-grupo" id="emb-capas" aria-label="Período" hidden></div>
       </div>
       <div class="emb-fila">
-        <div id="emb-mapa" role="img" aria-label="Mapa satelital del embalse San Francisco en la faena Los Bronces con la superficie de agua detectada"></div>
+        <div id="emb-mapa" role="img" aria-label="Mapa de relieve del embalse San Francisco en la faena Los Bronces con la superficie de agua detectada por satélite en la fecha elegida"></div>
         <div class="emb-panel">
           <h4 id="emb-titulo">Superficie de agua</h4>
           <p id="emb-dato" class="emb-dato"></p>
@@ -931,7 +931,8 @@ dash.draw('claves', function (el) {
     p.textContent = c.status === 'error' ? 'No se pudieron cargar los datos clave.' : 's/d';
     el.appendChild(p); return;
   }
-  var fases = d3.groups(c.data, function (r) { return String(r.fase); })
+  var cuando = function (r) { return String(r.fecha) + ' ' + String(r.hora || ''); };
+  var fases = d3.groups(c.data.slice().sort(function (a, b) { return d3.ascending(cuando(a), cuando(b)); }), function (r) { return String(r.fase); })
     .sort(function (a, b) { return (+a[1][0].orden) - (+b[1][0].orden); });
   fases.forEach(function (g) {
     var box = document.createElement('div'); box.className = 'mp-fase';
@@ -1644,8 +1645,8 @@ dash.draw('ch-mn', function (el) {
       { ll: [-33.370554, -70.451111], c: '#f4f1ea', t: 'Estación DGA Río Mapocho en Los Almendros', d: 'Mide el río cada 30 minutos. Sus datos son los gráficos de esta página.' }
     ];
     L.circle([-33.205, -70.325], { radius: 3200, color: NAR, weight: 1.5, dashArray: '5 4', fillColor: NAR, fillOpacity: 0.12 })
-      .bindPopup(pop('Zona del derrame y de las descargas (aproximada)', 'El 25 de noviembre la solución ácida de la planta de cátodos rebalsó hacia la quebrada La Disputada y llegó al río San Francisco. Desde el 27 de noviembre la mina vertió al mismo río agua de su planta de neutralización. Ni la empresa ni la SMA han publicado las coordenadas de esos puntos, por eso se marca una zona y no un punto.'))
-      .bindTooltip('Zona aproximada del derrame y las descargas', { direction: 'top' }).addTo(map);
+      .bindPopup(pop('Zona de los derrames y las descargas (aproximada)', 'El 25 de noviembre la solución ácida de la planta de cátodos rebalsó hacia la quebrada La Disputada y llegó al río San Francisco. Desde el 27 de noviembre la mina vertió al mismo río agua de su planta de neutralización. Hubo nuevos derrames: el 14 de diciembre fallaron diques y llegó solución neutralizada al estero San Francisco, y el 19 de diciembre una falla en la planta de neutralización vertió solución con metales (PLS) al río. Ni la empresa ni la SMA han publicado las coordenadas de esos puntos, por eso se marca una zona y no un punto.'))
+      .bindTooltip('Zona aproximada de los derrames y las descargas', { direction: 'top' }).addTo(map);
     puntos.forEach(function (p) {
       L.circleMarker(p.ll, { radius: 7, color: '#1b1714', weight: 2, fillColor: p.c, fillOpacity: 1 })
         .bindPopup(pop(p.t, p.d)).bindTooltip(p.t, { direction: 'top', offset: [0, -6] }).addTo(map);
@@ -1660,7 +1661,7 @@ dash.draw('ch-mn', function (el) {
     '<span><i style="background:' + NAR + '"></i>Recorrido del agua de la mina</span>',
     '<span><i style="background:' + AZ + '"></i>Otros ríos y esteros</span>',
     '<span><i class="area" style="background:rgba(217,83,79,.35);border:1px dashed ' + MINA + '"></i>Faena Los Bronces</span>',
-    '<span><i class="pt" style="background:rgba(240,138,60,.25);border:1px dashed ' + NAR + '"></i>Zona aproximada del derrame y las descargas</span>',
+    '<span><i class="pt" style="background:rgba(240,138,60,.25);border:1px dashed ' + NAR + '"></i>Zona aproximada de los derrames y las descargas</span>',
     '<span><i class="pt" style="background:' + NAR + '"></i>Vertido al estero Dolores (13 dic., aproximado)</span>',
     '<span><i class="pt" style="background:#f4f1ea"></i>Estación DGA</span>'
   ].join('');
