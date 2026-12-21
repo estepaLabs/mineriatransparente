@@ -34,20 +34,20 @@ def r1(v):
 
 
 def calcular():
+    """Metodología v0.2 (ver metodologia-indice.html)."""
     t, c, a = leer("transparencia.csv"), leer("claves.csv"), leer("avisos.csv")
     n = len(t)
-    pub = sum(x["estado"] == "Publicado" for x in t)
-    par = sum(x["estado"] == "Parcial" for x in t)
-    disp = (2 * pub + par) / (2 * n) if n else 0
+    publico = [x for x in t if x["estado"] in ("Publicado", "Parcial")]
+    niv = {"A": 1, "B": 0.7, "C": 0.3, "D": 0.1}
+    disp = sum(niv.get(x.get("nivel_fuente", ""), 0) for x in publico) / n if n else 0
     ver = sum(1 for x in c if x["origen"] and x["origen"] != "Empresa")
     verif = ver / len(c) if c else 0
     av = [x for x in a if x["demora_horas"] != ""]
     ok = sum(float(x["demora_horas"]) <= float(x["plazo_horas"]) for x in av)
     opor = ok / len(av) if av else 0
-    disponibles = [x for x in t if x["estado"] in ("Publicado", "Parcial")]
-    fv = {"Abierto": 1, "Con barrera": 0.5}
-    form = sum(fv.get(x["formato"], 0) for x in disponibles) / len(disponibles) if disponibles else 0
-    puntos = round(r1(disp * 40) + r1(verif * 20) + r1(opor * 20) + r1(form * 20))
+    fv = {"Abierto": 1, "Con barrera": 0.5, "PDF con texto": 0.2}
+    form = sum(fv.get(x["formato"], 0) for x in publico) / n if n else 0
+    puntos = round(r1(disp * 35) + r1(verif * 25) + r1(opor * 25) + r1(form * 15))
     nivel = min(5, puntos // 20 + 1)
     return puntos, nivel
 

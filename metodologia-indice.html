@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metodología del índice de transparencia | Minería Transparente</title>
+<meta name="description" content="Cómo se calcula el Índice de Transparencia de Episodios Mineros (v0.2): criterios, pesos, jerarquía de fuentes, escala de apertura técnica, niveles y referentes metodológicos.">
+<link rel="canonical" href="https://mineriatransparente.cl/metodologia-indice.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Minería Transparente">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Metodología del índice de transparencia | Minería Transparente">
+<meta property="og:description" content="Cómo se calcula el Índice de Transparencia de Episodios Mineros (v0.2): criterios, pesos, jerarquía de fuentes, escala de apertura técnica, niveles y referentes metodológicos.">
+<meta property="og:url" content="https://mineriatransparente.cl/metodologia-indice.html">
+<meta property="og:image" content="https://mineriatransparente.cl/img/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Metodología del índice de transparencia | Minería Transparente">
+<meta name="twitter:description" content="Cómo se calcula el Índice de Transparencia de Episodios Mineros (v0.2): criterios, pesos, jerarquía de fuentes, escala de apertura técnica, niveles y referentes metodológicos.">
+<meta name="twitter:image" content="https://mineriatransparente.cl/img/compartir.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><polygon points='16,3 29,27 3,27' fill='%23c8763a'/></svg>">
+<style>
+  :root {
+    --fondo: #14110f;
+    --fondo2: #1f1a16;
+    --cobre: #c8763a;
+    --cobre-claro: #e8a46a;
+    --texto: #ece6df;
+    --suave: #a39a90;
+    --linea: rgba(255, 255, 255, .10);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  a { color: var(--cobre-claro); }
+  main { max-width: 760px; margin: 0 auto; padding: 2rem 16px 1rem; }
+  .volver { display: inline-block; font-size: .9rem; text-decoration: none; margin-bottom: 1.2rem; }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: clamp(1.9rem, 5vw, 2.6rem);
+    line-height: 1.15;
+    margin-bottom: .8rem;
+  }
+  .intro { color: #d8ccc0; font-size: 1.08rem; margin-bottom: .6rem; }
+  .fecha { color: var(--suave); font-size: .85rem; margin-bottom: 1.2rem; }
+  nav.indice {
+    background: var(--fondo2);
+    border: 1px solid var(--linea);
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    margin-bottom: .6rem;
+  }
+  nav.indice p { color: var(--suave); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: .4rem; }
+  nav.indice ol { margin-left: 1.2rem; columns: 2; column-gap: 2rem; }
+  nav.indice li { margin-bottom: .25rem; break-inside: avoid; }
+  nav.indice a { text-decoration: none; }
+  nav.indice a:hover { text-decoration: underline; }
+  section { padding: 1.6rem 0; border-bottom: 1px solid var(--linea); scroll-margin-top: 1rem; }
+  section:last-of-type { border-bottom: 0; }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 1.45rem;
+    margin-bottom: .7rem;
+  }
+  h2 .num { color: var(--cobre); margin-right: .4rem; }
+  section p { color: #d8ccc0; margin-bottom: .8rem; }
+  section ul { list-style: none; margin: 0 0 .8rem; }
+  section li { position: relative; padding-left: 1.2rem; margin-bottom: .6rem; color: #d8ccc0; }
+  section li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: .62em;
+    width: 7px; height: 7px;
+    background: var(--cobre);
+    transform: rotate(45deg);
+  }
+  .nota {
+    background: var(--fondo2);
+    border-left: 3px solid var(--cobre);
+    border-radius: 0 8px 8px 0;
+    padding: .8rem 1rem;
+    color: #d8ccc0;
+    margin: .4rem 0 .8rem;
+  }
+  footer {
+    text-align: center;
+    padding: 1.5rem 1rem 2rem;
+    font-size: .8rem;
+    color: var(--suave);
+    line-height: 1.6;
+    border-top: 1px solid var(--linea);
+    margin-top: 1rem;
+  }
+  footer a { color: var(--cobre-claro); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    nav.indice ol { columns: 1; }
+  }
+  table { width: 100%; border-collapse: collapse; margin: .4rem 0 1rem; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: .55rem .5rem; border-bottom: 1px solid var(--linea); color: #d8ccc0; }
+  th { color: var(--suave); font-weight: 500; font-size: .85rem; }
+  td.peso { white-space: nowrap; color: var(--cobre-claro); }
+  ol.reglas { margin: 0 0 .8rem 1.2rem; color: #d8ccc0; }
+  ol.reglas li { margin-bottom: .6rem; padding-left: .2rem; }
+  .ref li { margin-bottom: .8rem; }
+  @media (max-width: 640px) {
+    table.fichas thead { display: none; }
+    table.fichas, table.fichas tbody, table.fichas tr, table.fichas td { display: block; width: auto; }
+    table.fichas tr { padding: .6rem 0; border-bottom: 1px solid var(--linea); }
+    table.fichas td { border: 0; padding: .15rem 0; }
+    table.fichas td:first-child { color: var(--texto); }
+    table.fichas td[data-label]:not(:first-child)::before { content: attr(data-label) ": "; color: var(--suave); }
+  }
+</style>
+<script src="aviso.js" defer></script>
+<script src="estado.js" defer></script>
+<script src="visitas.js" defer></script>
+</head>
+<body>
+
+<main>
+  <a class="volver" href="casopiloto1mapocho.html#indice">&larr; Volver al caso Los Bronces</a>
+
+  <h1>Metodología del Índice de Transparencia de Episodios Mineros</h1>
+  <p class="intro">Cómo se mide qué tan completa, verificable, oportuna y reutilizable es la información pública sobre un episodio ambiental vinculado a la minería.</p>
+  <p class="fecha">Versión 0.2, diciembre de 2026. Es una versión piloto: puede ajustarse con nuevos casos y cada cambio se informa.</p>
+
+  <nav class="indice" aria-label="Contenido de la página">
+    <p>Contenido</p>
+    <ol>
+      <li><a href="#principio">Principio rector</a></li>
+      <li><a href="#imparcialidad">Imparcialidad y simetría</a></li>
+      <li><a href="#estructura">Criterios y pesos</a></li>
+      <li><a href="#fuentes">Jerarquía de fuentes</a></li>
+      <li><a href="#apertura">Escala de apertura técnica</a></li>
+      <li><a href="#niveles">Niveles del índice</a></li>
+      <li><a href="#referentes">Referentes metodológicos</a></li>
+    </ol>
+  </nav>
+
+  <section id="principio">
+    <h2><span class="num">1.</span>Principio rector: transparencia, no gestión ambiental</h2>
+    <p>El índice no evalúa la gravedad ambiental del episodio, la responsabilidad legal de los actores ni la calidad de la gestión operativa. Su único objetivo es informar qué tan completa, verificable, oportuna y reutilizable es la información pública disponible para comprender un hecho.</p>
+    <ul>
+      <li>Un episodio ambiental grave puede obtener un puntaje alto (nivel 4 o 5) si los actores publican datos crudos, verificables, a tiempo y sin barreras.</li>
+      <li>Un episodio menor puede obtener un puntaje bajo (nivel 1 o 2) si los datos esenciales no son públicos, se conocen solo en parte por la prensa o no tienen respaldo técnico accesible.</li>
+    </ul>
+  </section>
+
+  <section id="imparcialidad">
+    <h2><span class="num">2.</span>Imparcialidad y simetría</h2>
+    <p>Para evitar sesgos hacia cualquier actor (Estado, empresas, comunidades o medios), se aplican cuatro reglas fijas:</p>
+    <ol class="reglas">
+      <li>Se evalúa el dato, no el actor. Un registro abierto publicado por la empresa vale lo mismo en disponibilidad y formato que uno publicado por un organismo del Estado (DGA, SMA o la sanitaria). Del mismo modo, un PDF escaneado o con captcha del Estado recibe la misma calificación baja que un PDF de la empresa.</li>
+      <li>Existir no es lo mismo que estar verificado. Que un dato se publique en formato abierto acredita disponibilidad, pero no verificabilidad. Un dato se considera verificado solo cuando lo constata una autoridad competente o una medición técnica independiente.</li>
+      <li>No hay castigos discrecionales. Si un aviso supera el plazo legal o una cifra inicial difiere de la constatada, el indicador registra 0 (no cumple), sin otros descuentos ni juicios editoriales.</li>
+      <li>Todo es trazable y se puede corregir. Cada dato evaluado enlaza a su fuente pública. Si un actor tiene información pública previa que no se consideró, puede enviar el enlace para incorporarla y recalcular el índice, dejando registro del cambio.</li>
+    </ol>
+  </section>
+
+  <section id="estructura">
+    <h2><span class="num">3.</span>Criterios y pesos (escala de 0 a 100)</h2>
+    <table class="fichas">
+      <thead><tr><th>Criterio</th><th>Peso</th><th>Qué mide</th><th>Cómo se calcula</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Criterio">1. Disponibilidad y calidad de origen</td><td data-label="Peso" class="peso">35 puntos</td><td data-label="Qué mide">Qué parte de los datos esenciales para entender el episodio es pública y qué tan riguroso es su origen.</td><td data-label="Cómo se calcula">Cada dato esencial vale según la jerarquía de fuentes (sección 4), sobre el total de datos necesarios del episodio.</td></tr>
+        <tr><td data-label="Criterio">2. Verificabilidad independiente</td><td data-label="Peso" class="peso">25 puntos</td><td data-label="Qué mide">Qué parte de las cifras clave fue constatada por una autoridad, una empresa sanitaria o una medición técnica independiente.</td><td data-label="Cómo se calcula">Cifras constatadas dividido por el total de cifras clave, por 25. Las declaraciones unilaterales de la empresa, de una ONG o de la prensa no suman aquí.</td></tr>
+        <tr><td data-label="Criterio">3. Oportunidad e integridad</td><td data-label="Peso" class="peso">25 puntos</td><td data-label="Qué mide">Cumplimiento de los plazos legales de aviso y coincidencia entre la cifra informada al inicio y la constatada después.</td><td data-label="Cómo se calcula">Promedio de: (a) avisos obligatorios hechos dentro del plazo legal (por ejemplo, 24 horas) y (b) cifras iniciales que coinciden con los informes posteriores.</td></tr>
+        <tr><td data-label="Criterio">4. Formato abierto y reutilización</td><td data-label="Peso" class="peso">15 puntos</td><td data-label="Qué mide">Qué tan fácil es descargar y reutilizar los datos desde su fuente oficial, sin barreras como captchas, registros o PDF escaneados.</td><td data-label="Cómo se calcula">Promedio de la escala de apertura técnica (sección 5) sobre el total de datos necesarios del episodio.</td></tr>
+      </tbody>
+    </table>
+    <p>Si un episodio todavía no tiene cifras iniciales que se puedan comparar con una constatación posterior, el criterio 3 se calcula solo con los avisos obligatorios.</p>
+  </section>
+
+  <section id="fuentes">
+    <h2><span class="num">4.</span>Jerarquía de fuentes (disponibilidad)</h2>
+    <p>Para no equiparar un informe técnico con una mención en prensa, cada dato esencial disponible vale según su origen:</p>
+    <ul>
+      <li>Nivel A, datos primarios estructurados y abiertos (100 % del valor del dato): API, CSV, JSON o telemetría descargable de una autoridad (DGA, SMA o SNIFA, sanitaria) o de la propia empresa.</li>
+      <li>Nivel B, documentos oficiales estáticos (70 %): resoluciones, formulación de cargos, actas de fiscalización o informes técnicos en PDF emitidos por organismos públicos.</li>
+      <li>Nivel C, declaración unilateral estática (30 %): comunicados, notas web o informes de la empresa sin datos crudos descargables ni respaldo independiente.</li>
+      <li>Nivel D, prensa, filtraciones o terceros (10 %): datos conocidos solo por medios de comunicación o por fuentes ajenas a los actores obligados.</li>
+    </ul>
+    <p>Un dato que no es público vale 0.</p>
+  </section>
+
+  <section id="apertura">
+    <h2><span class="num">5.</span>Escala de apertura técnica (formato abierto)</h2>
+    <p>Adaptada del esquema internacional de datos abiertos de cinco estrellas de Tim Berners-Lee. Se aplica igual al Estado y a la empresa:</p>
+    <ul>
+      <li>1,0 (100 %): datos estructurados legibles por máquina (CSV, JSON, API, GeoJSON), con descarga directa y sin fricción.</li>
+      <li>0,5 (50 %): datos descargables con barreras técnicas (captcha, formulario obligatorio o registro) o en planillas de formato propietario cerrado.</li>
+      <li>0,2 (20 %): PDF con texto seleccionable que requiere extracción manual.</li>
+      <li>0,0 (0 %): imagen, PDF escaneado, comunicado de prensa o dato no disponible en la fuente oficial.</li>
+    </ul>
+  </section>
+
+  <section id="niveles">
+    <h2><span class="num">6.</span>Niveles del índice</h2>
+    <table class="fichas">
+      <thead><tr><th>Nivel</th><th>Rango</th><th>Qué significa</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Nivel">Nivel 5, muy alta</td><td data-label="Rango" class="peso">80 a 100</td><td data-label="Qué significa">La mayoría de los datos esenciales son públicos, en formato abierto, entregados en plazo y verificados de forma independiente.</td></tr>
+        <tr><td data-label="Nivel">Nivel 4, alta</td><td data-label="Rango" class="peso">60 a 79</td><td data-label="Qué significa">Casi toda la información clave es pública y verificable, con vacíos menores en formato abierto u oportunidad.</td></tr>
+        <tr><td data-label="Nivel">Nivel 3, media</td><td data-label="Rango" class="peso">40 a 59</td><td data-label="Qué significa">Hay información útil para seguir el caso, pero faltan datos esenciales, llegan fuera de plazo o dependen de documentos estáticos.</td></tr>
+        <tr><td data-label="Nivel">Nivel 2, baja</td><td data-label="Rango" class="peso">20 a 39</td><td data-label="Qué significa">Lo esencial se conoce en parte, sobre todo por documentos estáticos, declaraciones unilaterales o prensa.</td></tr>
+        <tr><td data-label="Nivel">Nivel 1, muy baja</td><td data-label="Rango" class="peso">0 a 19</td><td data-label="Qué significa">Casi no hay datos públicos verificables ni descargables sobre el episodio.</td></tr>
+      </tbody>
+    </table>
+    <p class="nota">Reconstrucción en el tiempo: los puntajes anteriores a la publicación del índice se reconstruyen con las mismas reglas, contando cada dato desde el día en que apareció en su primera fuente pública.</p>
+  </section>
+
+  <section id="referentes">
+    <h2><span class="num">7.</span>Referentes metodológicos y bibliografía</h2>
+    <ul class="ref">
+      <li>OCDE y Joint Research Centre (JRC) (2008). Handbook on Constructing Composite Indicators: Methodology and User Guide. París: OECD Publishing (JRC47008). Fundamenta la selección de pesos, la normalización y los riesgos de compensación en índices compuestos.</li>
+      <li>Natural Resource Governance Institute (NRGI) (2021). 2021 Resource Governance Index: Method Paper. Referencia para separar el marco legal obligatorio de la práctica efectiva de divulgación y asegurar la trazabilidad entre fuentes.</li>
+      <li>Extractive Industries Transparency Initiative (EITI) (2023). The 2023 EITI Standard y EITI Open Data Policy. Establece la divulgación sistemática, comprensible, oportuna y en formatos abiertos por parte de gobiernos y empresas extractivas.</li>
+      <li>Naciones Unidas y CEPAL (2018). Acuerdo Regional sobre el Acceso a la Información, la Participación Pública y el Acceso a la Justicia en Asuntos Ambientales en América Latina y el Caribe (Acuerdo de Escazú), artículos 5 y 6. Principio de máxima publicidad y deber de divulgar información ambiental oportuna, comprensible y accesible.</li>
+      <li>Berners-Lee, T. (2010). 5-Star Open Data Deployment Scheme. W3C Design Issues (<a href="https://5stardata.info/es/" rel="noopener">5stardata.info</a>). Estándar técnico para clasificar el grado de apertura y reutilización de los datos digitales.</li>
+    </ul>
+    <p class="nota">Para sugerir una fuente o informar un dato que no se consideró, puede escribir a <a href="mailto:estepalabs@gmail.com">estepalabs@gmail.com</a>.</p>
+  </section>
+</main>
+
+<footer>
+  Sitio de carácter solo informativo.<br>
+  Sitio independiente, sin relación con Chile Transparente ni con otras organizaciones.<br>
+  &copy; <span id="anio">2026</span> mineriatransparente.cl<br>
+  <a href="beta.html">Directorio</a> · <a href="casopiloto1mapocho.html">Caso Los Bronces</a> · <a href="noticias.html">Noticias</a> · <a href="metodologia-indice.html">Metodología del índice</a> · <a href="marco-legal.html">Marco legal y política editorial</a><br>
+  <span class="contacto" style="font-size:.8em;opacity:.8">Contacto: <a href="mailto:estepalabs@gmail.com">estepalabs@gmail.com</a></span>
+</footer>
+
+<script>
+  document.getElementById("anio").textContent = new Date().getFullYear();
+</script>
+<script src="conteo.js" defer></script>
+</body>
+</html>
