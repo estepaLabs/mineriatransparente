@@ -2,9 +2,11 @@ name: Recolectar noticias
 
 on:
   schedule:
-    # Corre cada 15 minutos (hora UTC). El script decide qué buscar: Los Bronces en cada
-    # ronda y el resto de las faenas una vez por hora (ver scripts/recolectar_noticias.py).
-    - cron: "7,22,37,52 * * * *"
+    # Corre 3 veces al día: 8:00, 14:00 y 21:00 hora de Chile en horario de verano (UTC-3).
+    # El cron de GitHub va en UTC: 11:00, 17:00 y 00:00. En horario de invierno (UTC-4)
+    # estas corridas caen a las 7:00, 13:00 y 20:00 de Chile. Como pasan más de 55 minutos
+    # entre corridas, cada una es una ronda completa (ver scripts/recolectar_noticias.py).
+    - cron: "0 0,11,17 * * *"
   workflow_dispatch:       # permite correrlo a mano desde la pestaña Actions
     inputs:
       modo:
