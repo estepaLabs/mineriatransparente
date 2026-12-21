@@ -253,7 +253,7 @@ a { color: #e8a46a; }
         <p class="ix-hist-t">Tendencia del índice y su nivel</p>
         <div data-draw="ix-hist" data-source="historial"></div>
         <p class="mp-sub" id="ix-hist-lista"></p>
-        <p class="mp-sub">Los valores anteriores a la publicación del índice se reconstruyeron con las mismas reglas, contando cada dato desde el día en que apareció en su primera fuente pública. Los valores hasta el 20 de diciembre se calcularon con la metodología v0.1. El índice sube o baja cuando se conocen datos nuevos del caso, no por una evaluación de los actores.</p>
+        <p class="mp-sub">Los valores anteriores a la publicación del índice se reconstruyeron con las mismas reglas, contando cada dato desde el día en que apareció en su primera fuente pública. Toda la serie se calculó con la metodología v0.3. El índice sube o baja cuando se conocen datos nuevos del caso, no por una evaluación de los actores.</p>
       </div>
       <div class="mp-table-wrap">
         <table class="mp-table ix-tabla" data-source="indice" data-row-key="id">
@@ -275,7 +275,7 @@ a { color: #e8a46a; }
         <li>Nivel 2, baja (20 a 39): lo esencial se conoce en parte, sobre todo por documentos estáticos, declaraciones unilaterales o prensa.</li>
         <li>Nivel 1, muy baja (0 a 19): casi no hay datos públicos verificables ni descargables.</li>
       </ul>
-      <p class="mp-sub">Metodología v0.2. Cada dato vale según su fuente: datos abiertos (A), documentos oficiales (B), declaraciones de la empresa (C) o prensa (D). Las mismas reglas se aplican al Estado y a la empresa. Es una versión piloto: las reglas y los pesos se pueden ajustar con nuevos casos, y cada cambio se informa. El puntaje se recalcula cuando se publican datos nuevos.</p>
+      <p class="mp-sub">Metodología v0.3. Cada dato vale según su fuente: datos abiertos (A), documentos oficiales (B), declaraciones de la empresa (C) o prensa (D). La verificabilidad se mide sobre los mismos datos esenciales, así que un dato que nunca se publicó también resta ahí. Las mismas reglas se aplican al Estado y a la empresa. Es una versión piloto: las reglas y los pesos se pueden ajustar con nuevos casos, y cada cambio se informa. El puntaje se recalcula cuando se publican datos nuevos.</p>
       <p><a class="ix-btn" href="metodologia-indice.html">Ver la metodología completa y sus referentes</a></p>
     </div>
   </section>
@@ -587,6 +587,7 @@ a { color: #e8a46a; }
             <th data-field="quien">Quién lo tiene</th>
             <th data-field="que_hay">Qué se sabe hoy</th>
             <th data-field="por_que">Por qué importa</th>
+            <th data-field="verificacion">¿Está verificado?</th>
           </tr></thead>
           <tbody data-draw="tabla-transp"></tbody>
         </table>
@@ -823,10 +824,10 @@ dash.calc('resumen', {
 });
 
 dash.calc('indice', {
-  title: 'Índice de transparencia por criterio (metodología v0.2)',
-  description: 'Disponibilidad y calidad de origen (35): cada dato necesario vale según su fuente (A 100 %, B 70 %, C 30 %, D 10 %, no público 0). Verificabilidad independiente (25): cifras clave constatadas por una autoridad, la sanitaria o una medición independiente. Oportunidad e integridad (25): avisos obligatorios dentro del plazo y, cuando hay casos comparables, coincidencia de cifras iniciales con las constatadas. Formato abierto (15): apertura técnica de cada dato necesario (1; 0,5 con barrera; 0,2 PDF con texto; 0 el resto).',
-  inputs: ['transparencia', 'claves', 'avisos'],
-  fn: (transparencia, claves, avisos) => {
+  title: 'Índice de transparencia por criterio (metodología v0.3)',
+  description: 'Disponibilidad y calidad de origen (35): cada dato necesario vale según su fuente (A 100 %, B 70 %, C 30 %, D 10 %, no público 0). Verificabilidad independiente (25): cada dato necesario vale 1 si lo que se sabe de él fue constatado por una autoridad, la sanitaria o una medición independiente, 0,5 si solo en parte y 0 si no. Oportunidad e integridad (25): avisos obligatorios dentro del plazo y, cuando hay casos comparables, coincidencia de cifras iniciales con las constatadas. Formato abierto (15): apertura técnica de cada dato necesario (1; 0,5 con barrera; 0,2 PDF con texto; 0 el resto).',
+  inputs: ['transparencia', 'avisos'],
+  fn: (transparencia, avisos) => {
     if (!transparencia || !transparencia.length) return [];
     const n = transparencia.length;
     const NIV = { A: 1, B: 0.7, C: 0.3, D: 0.1 };
@@ -834,9 +835,9 @@ dash.calc('indice', {
     const cuenta = { A: 0, B: 0, C: 0, D: 0 };
     transparencia.forEach((t) => { if (publico(t) && NIV[t.nivel_fuente]) cuenta[t.nivel_fuente]++; });
     const disp = d3.sum(transparencia, (t) => (publico(t) ? NIV[t.nivel_fuente] || 0 : 0)) / n;
-    const cl = claves || [];
-    const ver = cl.filter((c) => c.origen && c.origen !== 'Empresa').length;
-    const verif = cl.length ? ver / cl.length : 0;
+    const verif = d3.sum(transparencia, (t) => +t.verificado || 0) / n;
+    const vSi = transparencia.filter((t) => +t.verificado === 1).length;
+    const vPar = transparencia.filter((t) => +t.verificado === 0.5).length;
     const av = (avisos || []).filter((a) => a.demora_horas !== '');
     const ok = av.filter((a) => +a.demora_horas <= +a.plazo_horas).length;
     const opor = av.length ? ok / av.length : 0;
@@ -846,7 +847,7 @@ dash.calc('indice', {
     const pub = transparencia.filter(publico).length;
     return [
       { id: 1, criterio: 'Disponibilidad y calidad de origen', como: 'De los datos necesarios para entender el episodio, cuántos son públicos y de qué fuente vienen: A datos abiertos (100 %), B documento oficial (70 %), C declaración de la empresa (30 %), D prensa (10 %).', resultado: pub + ' de ' + n + ' datos públicos: ' + cuenta.A + ' A, ' + cuenta.B + ' B, ' + cuenta.C + ' C y ' + cuenta.D + ' D (' + Math.round(disp * 100) + ' %)', puntos: r1(disp * 35), peso: 35 },
-      { id: 2, criterio: 'Verificabilidad independiente', como: 'De las cifras clave, cuántas fueron constatadas por una autoridad, la sanitaria o una medición independiente, y no solo informadas por la empresa.', resultado: ver + ' de ' + cl.length + ' cifras verificadas (' + Math.round(verif * 100) + ' %)', puntos: r1(verif * 25), peso: 25 },
+      { id: 2, criterio: 'Verificabilidad independiente', como: 'De los datos necesarios para entender el episodio, cuántos fueron constatados por una autoridad, la sanitaria o una medición independiente (en parte vale la mitad). Un dato que no se publicó no está verificado.', resultado: vSi + ' de ' + n + ' datos verificados y ' + vPar + ' en parte (' + Math.round(verif * 100) + ' %)', puntos: r1(verif * 25), peso: 25 },
       { id: 3, criterio: 'Oportunidad e integridad', como: 'Avisos obligatorios a la SMA dentro del plazo de 24 horas y coincidencia entre cifras iniciales y constatadas.', resultado: ok + ' de ' + av.length + ' avisos a tiempo; aún no hay cifras iniciales comparables con una constatación posterior', puntos: r1(opor * 25), peso: 25 },
       { id: 4, criterio: 'Formato abierto y reutilización', como: 'De los datos necesarios, cuántos se pueden descargar y reutilizar desde la fuente oficial (con barrera vale la mitad; PDF con texto, 20 %).', resultado: 'Solo la estación DGA es descargable, y con captcha; el resto se conoce por prensa o documentos', puntos: r1(form * 15), peso: 15 }
     ];
@@ -1433,7 +1434,7 @@ dash.draw('ch-mn', function (el) {
     var d = dash.data('transparencia');
     if (d.status === 'loading') return;
     tb.replaceChildren();
-    if (d.status !== 'ok' || !d.data) { failRow(tb, d.status, 5, 'No se pudo cargar la lista.'); return; }
+    if (d.status !== 'ok' || !d.data) { failRow(tb, d.status, 6, 'No se pudo cargar la lista.'); return; }
     d.data.forEach(function (r) {
       var tr = tb.insertRow(); tr.setAttribute('data-key', String(r.id));
       tr.insertCell().textContent = r.dato;
@@ -1443,6 +1444,7 @@ dash.draw('ch-mn', function (el) {
       tr.insertCell().textContent = r.quien;
       tr.insertCell().textContent = r.que_hay;
       tr.insertCell().textContent = r.por_que;
+      tr.insertCell().textContent = r.verificacion || '';
     });
   });
 })();
