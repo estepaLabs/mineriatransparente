@@ -946,7 +946,7 @@ dash.draw('claves', function (el) {
     p.textContent = c.status === 'error' ? 'No se pudieron cargar los datos clave.' : 's/d';
     el.appendChild(p); return;
   }
-  var cuando = function (r) { return String(r.fecha) + ' ' + String(r.hora || ''); };
+  var cuando = function (r) { return String(r.fecha) + ' ' + String(r.hora || '99'); };  /* sin hora: al final de su día */
   var fases = d3.groups(c.data.slice().sort(function (a, b) { return d3.ascending(cuando(a), cuando(b)); }), function (r) { return String(r.fase); })
     .sort(function (a, b) { return (+a[1][0].orden) - (+b[1][0].orden); });
   fases.forEach(function (g) {
