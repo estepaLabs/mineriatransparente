@@ -469,7 +469,8 @@
       li.appendChild(el('span', 'dd-val mp-num', Number(v).toLocaleString('es-CL', { maximumFractionDigits: v < 10 ? 2 : 1 }) + ' ' + (m.unidad || 'mg/L')));
       var det = el('span', 'dd-det');
       det.appendChild(el('span', nv[0], nv[1]));
-      var quien = /anglo american/i.test(m.quien) ? 'Lo informó la empresa (' + m.quien + '), sin verificación publicada' : 'Lo midió ' + m.quien;
+      var quien = /ETFA/.test(m.quien) ? 'Lo midió un laboratorio acreditado por la SMA (CEA), contratado por la empresa, en el monitoreo diario que ordenó la SMA'
+        : /anglo american/i.test(m.quien) ? 'Lo informó la empresa (' + m.quien + '), sin verificación publicada' : 'Lo midió ' + m.quien;
       det.appendChild(document.createTextNode('. ' + diaTxt(m.fecha) + (m.hora ? ', ' + m.hora : '') + '. ' + quien + '; fuente: '));
       det.appendChild(enlace(m.fuente, m.url));
       li.appendChild(det);

@@ -253,7 +253,7 @@ a { color: #e8a46a; }
         <p class="ix-hist-t">Tendencia del índice y su nivel</p>
         <div data-draw="ix-hist" data-source="historial"></div>
         <p class="mp-sub" id="ix-hist-lista"></p>
-        <p class="mp-sub">Los valores anteriores a la publicación del índice se reconstruyeron con las mismas reglas, contando cada dato desde el día en que apareció en su primera fuente pública. Toda la serie se calculó con la metodología v0.3. El índice sube o baja cuando se conocen datos nuevos del caso, no por una evaluación de los actores.</p>
+        <p class="mp-sub">Los valores anteriores a la publicación del índice se reconstruyeron con las mismas reglas, contando cada dato desde el día en que apareció en su primera fuente pública. Toda la serie se calculó con la metodología v0.4. El índice sube o baja cuando se conocen datos nuevos del caso, no por una evaluación de los actores.</p>
       </div>
       <div class="mp-table-wrap">
         <table class="mp-table ix-tabla" data-source="indice" data-row-key="id">
@@ -275,12 +275,12 @@ a { color: #e8a46a; }
         <li>Nivel 2, baja (20 a 39): lo esencial se conoce en parte, sobre todo por documentos estáticos, declaraciones unilaterales o prensa.</li>
         <li>Nivel 1, muy baja (0 a 19): casi no hay datos públicos verificables ni descargables.</li>
       </ul>
-      <p class="mp-sub">Metodología v0.3. Cada dato vale según su fuente: datos abiertos (A), documentos oficiales (B), declaraciones de la empresa (C) o prensa (D). La verificabilidad se mide sobre los mismos datos esenciales, así que un dato que nunca se publicó también resta ahí. Las mismas reglas se aplican al Estado y a la empresa. Es una versión piloto: las reglas y los pesos se pueden ajustar con nuevos casos, y cada cambio se informa. El puntaje se recalcula cuando se publican datos nuevos.</p>
+      <p class="mp-sub">Metodología v0.4. Cada dato vale según su fuente: datos abiertos (A), documentos oficiales (B), declaraciones de la empresa (C) o prensa (D). Los reportes que la empresa entrega por orden de la SMA y que la SMA publica en el SNIFA cuentan como A si traen planillas de datos, y como B si son solo PDF. La verificabilidad se mide sobre los mismos datos esenciales, así que un dato que nunca se publicó también resta ahí. Las mismas reglas se aplican al Estado y a la empresa. Es una versión piloto: las reglas y los pesos se pueden ajustar con nuevos casos, y cada cambio se informa. El puntaje se recalcula cuando se publican datos nuevos.</p>
       <p><a class="ix-btn" href="metodologia-indice.html">Ver la metodología completa y sus referentes</a></p>
     </div>
   </section>
 
-  <p class="mp-lead" id="resumen">Desde el 25 de noviembre hubo derrames y descargas desde la faena Los Bronces al río San Francisco, que desemboca en el Mapocho, según la empresa y la SMA. El metal más medido es el manganeso: lo más alto publicado en el Mapocho es <span data-draw="r-mnmax" class="dash-skeleton" data-source="resumen" data-field="mn_max_mapocho" data-row="0"></span> mg/L, y el <span data-draw="r-fult" class="dash-skeleton" data-source="resumen" data-field="fecha_ult" data-row="0"></span> la toma de agua de Aguas Andinas todavía tenía <span data-draw="r-mnult" class="dash-skeleton" data-source="resumen" data-field="mn_ult_captacion" data-row="0"></span> mg/L, <span data-draw="r-veces" class="dash-skeleton" data-source="resumen" data-field="veces_umbral" data-row="0"></span> veces lo que permite volver a usarla. Los gráficos de esta página usan datos oficiales de la Dirección General de Aguas (DGA), del Ministerio de Obras Públicas: su estación Río Mapocho en Los Almendros, en Lo Barnechea, mide el río cada 30 minutos aguas abajo de la mina y los publica en su Sistema Hidrométrico en Línea. Las mediciones de manganeso y las cifras de las descargas no las publica la DGA: vienen de resoluciones de la Superintendencia del Medio Ambiente, de Aguas Andinas y de la propia empresa, según noticias publicadas, cada una con su enlace.</p>
+  <p class="mp-lead" id="resumen">Desde el 25 de noviembre hubo derrames y descargas desde la faena Los Bronces al río San Francisco, que desemboca en el Mapocho, según la empresa y la SMA. El metal más medido es el manganeso: lo más alto publicado en el Mapocho es <span data-draw="r-mnmax" class="dash-skeleton" data-source="resumen" data-field="mn_max_mapocho" data-row="0"></span> mg/L, y el <span data-draw="r-fult" class="dash-skeleton" data-source="resumen" data-field="fecha_ult" data-row="0"></span> la toma de agua de Aguas Andinas todavía tenía <span data-draw="r-mnult" class="dash-skeleton" data-source="resumen" data-field="mn_ult_captacion" data-row="0"></span> mg/L, <span data-draw="r-veces" class="dash-skeleton" data-source="resumen" data-field="veces_umbral" data-row="0"></span> veces lo que permite volver a usarla. Los gráficos de esta página usan datos oficiales de la Dirección General de Aguas (DGA), del Ministerio de Obras Públicas: su estación Río Mapocho en Los Almendros, en Lo Barnechea, mide el río cada 30 minutos aguas abajo de la mina y los publica en su Sistema Hidrométrico en Línea. Las mediciones de metales y las cifras de las descargas no las publica la DGA: vienen sobre todo de los reportes diarios que la empresa entrega por orden de la Superintendencia del Medio Ambiente (SMA) y que la SMA publica en su sistema SNIFA, con análisis de un laboratorio acreditado; también de resoluciones de la SMA, de Aguas Andinas, de municipios, del Gobierno de Santiago y de la prensa, cada una con su enlace.</p>
   <p class="mp-update" id="actualizacion">Datos de la DGA actualizados hasta el <span data-draw="ult" class="dash-skeleton" data-source="kpi" data-field="ultimo_dato" data-row="0"></span>. Análisis hecho solo con datos públicos, por una persona con apoyo de inteligencia artificial; las fuentes y la metodología están al final de la página. Índice de transparencia del episodio: <span data-draw="ix-top" class="dash-skeleton" data-source="indice_total" data-field="resumen" data-row="0"></span> (<a href="#indice">ver cómo se calcula</a>).</p>
   <section class="mp-sec" id="datos-dia">
     <h2>Datos relevantes del día <span class="mp-sub" id="dd-fecha" style="font-family:var(--font-anthropic-sans)"></span></h2>
@@ -426,7 +426,8 @@ a { color: #e8a46a; }
         <h4>Límites</h4>
         <p>La OMS recomienda no más de 0,08 mg/L en el agua de beber. Aguas Andinas necesita que el río baje de 0,6 mg/L para volver a usarlo, y sus plantas tratan como máximo 1,2 mg/L. 1 mg/L es una milésima de gramo por litro.</p>
         <h4>Qué muestra</h4>
-        <p>El 1 de diciembre la SMA midió a la salida de la planta de la faena más de mil veces lo que pueden tratar las plantas de agua potable. En el río se diluye: en el Mapocho se han publicado valores entre 7 y casi 19 mg/L, y el 14 de diciembre Aguas Andinas informó 8,3 en su toma de agua. La empresa informó 0,8 mg/L el 16 de diciembre en Puente Ñilhue.</p>
+        <p>Desde el 3 de diciembre, por orden de la SMA, un laboratorio acreditado mide cada día el agua de la planta de la faena, del estero San Francisco y del Mapocho en Los Almendros. A la salida de la planta hubo entre 869 y 1.683 mg/L de manganeso total, más de mil veces lo que pueden tratar las plantas de agua potable. En Los Almendros el manganeso total llegó a 38 mg/L el 5 de diciembre, bajó a menos de 2 mg/L el 18 y subió a 94 y 95 mg/L el 19 y 20, tras el derrame de PLS. Otros midieron valores parecidos: el Gobierno de Santiago, 18,8 mg/L el 4 de diciembre en El Arrayán, y Aguas Andinas, 8,3 el 14 en su toma de agua.</p>
+        <p class="mp-sub">Los datos del monitoreo diario salen de los reportes que la empresa entrega a la SMA, publicados en el SNIFA (expediente <a href="https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536" target="_blank" rel="noopener">MP-016-2026</a>). Los analiza el laboratorio Centro de Ecología Aplicada (ETFA 017-01), acreditado por la SMA y contratado por la empresa. <a href="data/los-bronces/sma/monitoreo_mut.csv" download>Descargar los 2.163 resultados (CSV)</a>, con el enlace al reporte de cada uno.</p>
       </div>
     </div>
     <details class="mp-notes" id="todas-mediciones">
@@ -525,17 +526,17 @@ a { color: #e8a46a; }
 
   <section class="mp-sec" id="balance">
     <h2>Cuánto aporta la descarga al río</h2>
-    <p class="mp-intro">La descarga de Los Bronces era pequeña en comparación con el caudal del Mapocho, pero con una alta concentración de manganeso. Este cálculo estima cuánto podía aumentar el manganeso en el río.</p>
+    <p class="mp-intro">La descarga de Los Bronces era pequeña en comparación con el caudal del Mapocho, pero con una alta concentración de manganeso. Este cálculo estima cuánto podía aumentar el manganeso en el río el 5 de diciembre, el día de mayor descarga, y lo compara con lo que se midió ese día.</p>
     <div class="mp-grid2">
       <div class="mp-card" id="card-balance" data-embeddable>
         <h3>El cálculo</h3>
-        <p class="mp-p">El agua que salía de la planta de la mina tenía <span data-draw="b-mn" class="mp-num dash-skeleton" data-source="balance" data-field="mn_salida" data-row="0"></span> mg/L de manganeso y salía a <span data-draw="b-q" class="mp-num dash-skeleton" data-source="balance" data-field="q_desc_ls" data-row="0"></span> litros por segundo. El Mapocho llevaba unos <span data-draw="b-qr" class="mp-num dash-skeleton" data-source="balance" data-field="q_rio" data-row="0"></span> m³/s, así que la descarga era apenas el <span data-draw="b-pct" class="mp-num dash-skeleton" data-source="balance" data-field="pct" data-row="0"></span> % del agua del río.</p>
-        <p class="mp-p">Al mezclarse, el río queda con unos <span data-draw="b-est" class="mp-num dash-skeleton" data-source="balance" data-field="mn_estimado" data-row="0"></span> mg/L de manganeso, dentro del rango medido en el Mapocho (entre 7 y casi 19 mg/L). Equivale a unas <span data-draw="b-carga" class="mp-num dash-skeleton" data-source="balance" data-field="carga_t_dia" data-row="0"></span> toneladas de manganeso cada día.</p>
-        <p class="mp-sub">Estimación con una sola muestra. Para una estimación precisa se requieren los análisis diarios de la planta y el caudal de descarga hora a hora, que no son públicos.</p>
+        <p class="mp-p">El 5 de diciembre, el agua que salía de la planta de la mina tenía <span data-draw="b-mn" class="mp-num dash-skeleton" data-source="balance" data-field="mn_salida" data-row="0"></span> mg/L de manganeso total y salía, en promedio, a <span data-draw="b-q" class="mp-num dash-skeleton" data-source="balance" data-field="q_desc_ls" data-row="0"></span> litros por segundo. El Mapocho llevaba ese día unos <span data-draw="b-qr" class="mp-num dash-skeleton" data-source="balance" data-field="q_rio" data-row="0"></span> m³/s, así que la descarga era apenas el <span data-draw="b-pct" class="mp-num dash-skeleton" data-source="balance" data-field="pct" data-row="0"></span> % del agua del río.</p>
+        <p class="mp-p">Al mezclarse, el río queda con unos <span data-draw="b-est" class="mp-num dash-skeleton" data-source="balance" data-field="mn_estimado" data-row="0"></span> mg/L de manganeso. Ese día el laboratorio midió <span data-draw="b-med" class="mp-num dash-skeleton" data-source="balance" data-field="mn_medido" data-row="0"></span> mg/L en Los Almendros: la descarga explica la mayor parte, y el resto puede venir de filtraciones u otros aportes. Equivale a unas <span data-draw="b-carga" class="mp-num dash-skeleton" data-source="balance" data-field="carga_t_dia" data-row="0"></span> toneladas de manganeso cada día.</p>
+        <p class="mp-sub">Estimación con una muestra diaria y un caudal promedio estimado por la empresa, ambos del reporte diario a la SMA del 6 de diciembre (<a href="https://snifa.sma.gob.cl/General/Descargar/2072100009361" target="_blank" rel="noopener">SNIFA</a>), y el caudal del Mapocho de la DGA. No hay medidor de caudal en el punto de descarga.</p>
       </div>
       <div class="mp-card" id="card-descargas" data-embeddable>
         <h3>Cuánta agua se descargó</h3>
-        <p class="mp-sub">Litros por segundo hacia el río San Francisco, que en un mes de noviembre habitual tiene un caudal de unos 20 L/s.</p>
+        <p class="mp-sub">Litros por segundo hacia el río San Francisco, que en un mes de noviembre habitual tiene un caudal de unos 20 L/s. Desde el 2 de diciembre la empresa informa cada día a la SMA un caudal promedio estimado; cuando lo corrigió después, se indica.</p>
         <div class="mp-table-wrap">
           <table class="mp-table fichas" data-source="descargas" data-row-key="id">
             <thead><tr>
@@ -619,9 +620,9 @@ a { color: #e8a46a; }
     <h3 class="mp-mh">Detalles técnicos</h3>
     <ul class="mp-mlist">
       <li>Los gráficos del río usan datos oficiales de la Dirección General de Aguas, del Sistema Hidrométrico en Línea (estación BNA 05722002-3), en hora local. La DGA advierte que los datos en línea son preliminares hasta su validación, así que algún valor puntual podría corregirse. Todas las mediciones de la estación se pueden <a href="data/los-bronces/dga/datos_dga_mapocho.xlsx" download>descargar en Excel</a>, y los archivos originales descargados de la DGA están en el <a href="https://github.com/estepaLabs/mineriatransparente/tree/main/data/los-bronces/dga/originales" rel="noopener">repositorio público</a>.</li>
-      <li>Los datos clave, los valores de manganeso y los caudales de descarga se recopilaron manualmente desde noticias publicadas hasta el 19 de diciembre de 2026. Cada fila tiene su fuente y se puede descargar.</li>
+      <li>Los análisis de laboratorio y los caudales diarios de descarga desde el 2 de diciembre salen de los reportes que Anglo American entrega a la SMA por las medidas urgentes (Res. Ex. N°3291/2026), publicados en el SNIFA en el <a href="https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536" target="_blank" rel="noopener">expediente MP-016-2026</a>. Se cargaron con el script <code>scripts/cargar_reportes_sma.py</code> desde las planillas del formato de la SMA; cada resultado lleva su número de informe de laboratorio y el enlace a su reporte (<a href="data/los-bronces/sma/monitoreo_mut.csv" download>monitoreo_mut.csv</a>, <a href="data/los-bronces/sma/documentos.csv" download>documentos.csv</a>). No hay reportes del 7 ni del 8 de diciembre en el expediente. Los demás datos clave y valores se recopilaron manualmente desde fuentes oficiales y noticias. Cada fila tiene su fuente y se puede descargar.</li>
       <li>Nivel normal de sales: el valor del medio entre el 8 y el 10 de diciembre, días sin lluvia y sin descargas.</li>
-      <li>El cálculo del manganeso: concentración a la salida de la planta por el caudal de descarga del 1 de diciembre, dividido por el caudal del Mapocho entre el 3 y el 6 de diciembre. Supone que todo se mezcla y que el manganeso no se pierde en el camino.</li>
+      <li>El cálculo del manganeso: concentración total a la salida de la planta el 5 de diciembre por el caudal medio descargado ese día según la empresa, dividido por el caudal del Mapocho ese día (mediana de la DGA). Supone que todo se mezcla y que el manganeso no se pierde en el camino; se compara con lo medido en Los Almendros ese mismo día.</li>
       <li>El valor de 0,74 mg/L en el San Francisco "antes de la emergencia" lo informó Aguas Andinas en el Senado según El Mostrador, sin fecha ni punto de medición, por lo que no se usa como referencia.</li>
       <li>Salud: valor guía de la OMS citado por <a href="https://www.cnnchile.com/servicios/experto-manganeso-rio-mapocho-efectos-en-la-salud-que-precauciones-tomar/" target="_blank" rel="noopener">CNN Chile</a>; efectos y recomendaciones de toxicólogos en <a href="https://g5noticias.cl/2026/12/09/manganeso-en-el-mapocho-que-efectos-puede-tener-en-la-salud-y-que-precauciones-tomar/" target="_blank" rel="noopener">G5 Noticias</a> y <a href="https://www.emol.com/noticias/Economia/2026/12/09/1219449/contaminacion-rio-mapocho-los-bronces.html" target="_blank" rel="noopener">Emol</a>. Esta página no reemplaza las indicaciones de la Seremi de Salud.</li>
       <li>La estación DGA del río San Francisco, la más cercana a la mina, no registra pH, conductividad ni turbiedad; solo transmite caudal, temperatura y lluvia, por lo que no se usa en esta página.</li>
@@ -824,7 +825,7 @@ dash.calc('resumen', {
 });
 
 dash.calc('indice', {
-  title: 'Índice de transparencia por criterio (metodología v0.3)',
+  title: 'Índice de transparencia por criterio (metodología v0.4)',
   description: 'Disponibilidad y calidad de origen (35): cada dato necesario vale según su fuente (A 100 %, B 70 %, C 30 %, D 10 %, no público 0). Verificabilidad independiente (25): cada dato necesario vale 1 si lo que se sabe de él fue constatado por una autoridad, la sanitaria o una medición independiente, 0,5 si solo en parte y 0 si no. Oportunidad e integridad (25): avisos obligatorios dentro del plazo y, cuando hay casos comparables, coincidencia de cifras iniciales con las constatadas. Formato abierto (15): apertura técnica de cada dato necesario (1; 0,5 con barrera; 0,2 PDF con texto; 0 el resto).',
   inputs: ['transparencia', 'avisos'],
   fn: (transparencia, avisos) => {
@@ -849,7 +850,7 @@ dash.calc('indice', {
       { id: 1, criterio: 'Disponibilidad y calidad de origen', como: 'De los datos necesarios para entender el episodio, cuántos son públicos y de qué fuente vienen: A datos abiertos (100 %), B documento oficial (70 %), C declaración de la empresa (30 %), D prensa (10 %).', resultado: pub + ' de ' + n + ' datos públicos: ' + cuenta.A + ' A, ' + cuenta.B + ' B, ' + cuenta.C + ' C y ' + cuenta.D + ' D (' + Math.round(disp * 100) + ' %)', puntos: r1(disp * 35), peso: 35 },
       { id: 2, criterio: 'Verificabilidad independiente', como: 'De los datos necesarios para entender el episodio, cuántos fueron constatados por una autoridad, la sanitaria o una medición independiente (en parte vale la mitad). Un dato que no se publicó no está verificado.', resultado: vSi + ' de ' + n + ' datos verificados y ' + vPar + ' en parte (' + Math.round(verif * 100) + ' %)', puntos: r1(verif * 25), peso: 25 },
       { id: 3, criterio: 'Oportunidad e integridad', como: 'Avisos obligatorios a la SMA dentro del plazo de 24 horas y coincidencia entre cifras iniciales y constatadas.', resultado: ok + ' de ' + av.length + ' avisos a tiempo; aún no hay cifras iniciales comparables con una constatación posterior', puntos: r1(opor * 25), peso: 25 },
-      { id: 4, criterio: 'Formato abierto y reutilización', como: 'De los datos necesarios, cuántos se pueden descargar y reutilizar desde la fuente oficial (con barrera vale la mitad; PDF con texto, 20 %).', resultado: 'Solo la estación DGA es descargable, y con captcha; el resto se conoce por prensa o documentos', puntos: r1(form * 15), peso: 15 }
+      { id: 4, criterio: 'Formato abierto y reutilización', como: 'De los datos necesarios, cuántos se pueden descargar y reutilizar desde la fuente oficial (con barrera vale la mitad; PDF con texto, 20 %).', resultado: 'La estación DGA (con captcha) y los reportes diarios a la SMA (planillas comprimidas, una por día) se pueden descargar; las resoluciones, en PDF; el resto se conoce por prensa', puntos: r1(form * 15), peso: 15 }
     ];
   }
 });
@@ -869,14 +870,16 @@ dash.calc('indice_total', {
 
 dash.calc('balance', {
   title: 'Balance de masa aproximado de manganeso',
-  description: 'Manganeso a la salida de la planta (1 dic) por el caudal de descarga constatado ese día, dividido por la mediana del caudal del Mapocho entre el 3 y el 6 de diciembre.',
+  description: 'Manganeso total a la salida de la planta el 5 de diciembre (reporte diario a la SMA) por el caudal medio descargado ese día según la empresa, dividido por el caudal del Mapocho ese día (mediana DGA); se compara con lo medido en Los Almendros ese día.',
   inputs: ['mediciones', 'descargas', 'mapocho'],
   fn: (mediciones, descargas, mapocho) => {
-    const sal = (mediciones || []).find((m) => String(m.lugar).indexOf('Salida planta') === 0 && String(m.parametro) === 'Manganeso');
-    const q = (descargas || []).find((d) => d.fecha === '2026-12-01');
+    const DIA = '2026-12-05';
+    const sal = (mediciones || []).find((m) => String(m.lugar).indexOf('Salida planta') === 0 && String(m.parametro) === 'Manganeso total' && m.fecha === DIA);
+    const med = (mediciones || []).find((m) => String(m.lugar) === 'Río Mapocho en Los Almendros' && String(m.parametro) === 'Manganeso total' && m.fecha === DIA);
+    const q = (descargas || []).find((d) => d.fecha === DIA && String(d.fuente).indexOf('SNIFA') >= 0);
     const rows = window.mpRows(mapocho);
     const f = d3.utcFormat('%Y-%m-%d');
-    const qr = d3.median(rows.filter((r) => { const s = f(r.fecha); return s >= '2026-12-03' && s <= '2026-12-06'; }), (r) => r.Q);
+    const qr = d3.median(rows.filter((r) => f(r.fecha) === DIA), (r) => r.Q);
     if (!sal || !q || !qr) return [];
     const mn = +sal.valor, qd = +q.caudal_ls / 1000;
     return [{
@@ -885,7 +888,8 @@ dash.calc('balance', {
       q_rio: Math.round(qr * 10) / 10,
       pct: Math.round(qd / qr * 1000) / 10,
       mn_estimado: Math.round(mn * qd / (qr + qd) * 10) / 10,
-      carga_t_dia: Math.round(mn * qd * 86400 / 1e6 * 10) / 10
+      carga_t_dia: Math.round(mn * qd * 86400 / 1e6 * 10) / 10,
+      mn_medido: med ? +med.valor : null
     }];
   }
 });
@@ -920,6 +924,7 @@ dash.calc('balance', {
   txt('b-pct', 'balance', 'pct', F.d1);
   txt('b-est', 'balance', 'mn_estimado', F.d1);
   txt('b-carga', 'balance', 'carga_t_dia', F.d1);
+  txt('b-med', 'balance', 'mn_medido', F.d1);
   txt('ep-ini', 'kpi', 'ep_ini');
   txt('ep-fin', 'kpi', 'ep_fin');
   txt('ph-min-t', 'kpi', 'ph_min', F.d2);
@@ -946,7 +951,7 @@ dash.draw('claves', function (el) {
     p.textContent = c.status === 'error' ? 'No se pudieron cargar los datos clave.' : 's/d';
     el.appendChild(p); return;
   }
-  var cuando = function (r) { return String(r.fecha) + ' ' + String(r.hora || ''); };
+  var cuando = function (r) { return String(r.fecha) + ' ' + String(r.hora || '99'); };  /* sin hora: al final de su día */
   var fases = d3.groups(c.data.slice().sort(function (a, b) { return d3.ascending(cuando(a), cuando(b)); }), function (r) { return String(r.fase); })
     .sort(function (a, b) { return (+a[1][0].orden) - (+b[1][0].orden); });
   fases.forEach(function (g) {
@@ -1066,7 +1071,7 @@ dash.draw('ch-mn', function (el) {
     .filter(function (r) { return r.t && r.v > 0; });
   var W = Math.max(280, el.clientWidth), H = 300;
   var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('role', 'img')
-    .attr('aria-label', 'Concentraciones de manganeso publicadas entre el 26 de noviembre y el 14 de diciembre de 2026, en la faena, el río San Francisco y el Mapocho, en escala logarítmica');
+    .attr('aria-label', 'Concentraciones de manganeso publicadas desde el 26 de noviembre de 2026, en la faena, el río San Francisco y el Mapocho, en escala logarítmica');
   var y = d3.scaleLog().domain([0.05, 3000]);
   var mg = {t: 12, r: 16, b: 26, l: 48};
   var x0 = new Date(Date.UTC(2026, 10, 24)), x1 = new Date(Math.max(Date.UTC(2026, 11, 16), d3.max(pts, function (d) { return +d.t; }) + 2 * 864e5));
