@@ -80,6 +80,13 @@ a { color: #e8a46a; }
 .mp-table th, .mp-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
 .mp-table th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
 .mp-table td.n, .mp-table th.n { text-align: right; }
+.cd-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--cds-gap-lg); }
+@media (max-width: 760px) { .cd-grid { grid-template-columns: 1fr; } }
+.cd-item h3 { margin-bottom: 4px; }
+.cd-reloj { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; margin: 6px 0 8px; font-variant-numeric: tabular-nums; }
+.cd-reloj span { font-size: 2rem; line-height: 1; color: var(--color-fg); }
+.cd-reloj small { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-left: 2px; }
+.cd-estado { display: inline-block; font-size: var(--cds-font-size-caption); border: 1px solid currentColor; border-radius: 999px; padding: 1px 8px; margin-bottom: 6px; }
 .mp-bad { color: var(--color-bad); }
 .mp-warn { color: var(--color-warn); }
 .mp-ok { color: var(--color-ok); }
@@ -256,6 +263,21 @@ a { color: #e8a46a; }
   <section class="mp-sec" id="datos-dia">
     <h2>Datos relevantes del día <span class="mp-sub" id="dd-fecha" style="font-family:var(--font-anthropic-sans)"></span></h2>
     <p class="mp-intro">Un resumen que se arma solo con los datos de esta página: cómo está el río según la DGA, las últimas mediciones publicadas, lo que ha mejorado, las noticias con más información, los últimos hechos registrados y un contador de noticias del evento.</p>
+    <div class="mp-card" id="card-contador" style="margin-bottom: var(--cds-gap-md)">
+      <div class="cd-grid">
+        <div class="cd-item">
+          <h3>Tiempo desde el primer derrame</h3>
+          <div class="cd-reloj" data-desde="2026-11-25T04:15:00-03:00"></div>
+          <p class="mp-sub">Desde el 25 de noviembre a las 04:15, cuando la solución ácida de lixiviación sobrepasó el muro de contención y llegó al río San Francisco, según la empresa. Desde entonces hubo varias descargas.</p>
+        </div>
+        <div class="cd-item">
+          <h3>Descarga más reciente</h3>
+          <span class="cd-estado mp-bad">Sin término confirmado</span>
+          <div class="cd-reloj" data-desde="2026-12-19T04:00:00-03:00"></div>
+          <p class="mp-sub">Cuenta desde el 19 de diciembre a las 04:00, cuando el Senapred informó una descarga de unos 340 L/s al río San Francisco. No se conoce la hora exacta de inicio. El contador se detendrá cuando una fuente confirme que la descarga terminó.</p>
+        </div>
+      </div>
+    </div>
     <div id="dd-contenido"><p class="mp-sub">Cargando datos del día...</p></div>
   </section>
 
@@ -1635,5 +1657,18 @@ dash.draw('ch-mn', function (el) {
 })();
 </script>
 <script src="conteo.js" defer></script>
+<script>
+(function () {
+  function pinta() {
+    document.querySelectorAll('.cd-reloj').forEach(function (el) {
+      var fin = el.dataset.hasta ? new Date(el.dataset.hasta) : new Date();
+      var t = Math.max(0, Math.floor((fin - new Date(el.dataset.desde)) / 1000));
+      var p = [[Math.floor(t / 86400), 'días'], [Math.floor(t % 86400 / 3600), 'h'], [Math.floor(t % 3600 / 60), 'min'], [t % 60, 's']];
+      el.innerHTML = p.map(function (x, i) { return '<span>' + (i ? String(x[0]).padStart(2, '0') : x[0]) + '<small>' + x[1] + '</small></span>'; }).join('');
+    });
+  }
+  pinta(); setInterval(pinta, 1000);
+})();
+</script>
 </body>
 </html>
