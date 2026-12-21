@@ -80,6 +80,18 @@ a { color: #e8a46a; }
 .mp-table th, .mp-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
 .mp-table th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
 .mp-table td.n, .mp-table th.n { text-align: right; }
+@media (max-width: 640px) {
+  .ix-tabla thead { display: none; }
+  .ix-tabla, .ix-tabla tbody, .ix-tabla tr, .ix-tabla td { display: block; width: auto; }
+  .ix-tabla tr { padding: 10px 0; border-bottom: 1px solid var(--color-border-line); }
+  .ix-tabla td { border: 0; padding: 2px 0; text-align: left; }
+  .ix-tabla td:nth-child(1) { font-weight: var(--cds-font-weight-medium); }
+  .ix-tabla td:nth-child(2) { color: var(--color-fg-muted); }
+  .ix-tabla td:nth-child(3)::before { content: "Resultado: "; color: var(--color-fg-muted); }
+  .ix-tabla td.n { display: inline; text-align: left; }
+  .ix-tabla td:nth-child(4)::before { content: "Puntos: "; color: var(--color-fg-muted); }
+  .ix-tabla td:nth-child(5)::before { content: " de "; color: var(--color-fg-muted); }
+}
 .mp-bad { color: var(--color-bad); }
 .mp-warn { color: var(--color-warn); }
 .mp-ok { color: var(--color-ok); }
@@ -228,7 +240,7 @@ a { color: #e8a46a; }
         <p class="mp-sub">Los valores anteriores a la publicación del índice se reconstruyeron con las mismas reglas, contando cada dato desde el día en que apareció en su primera fuente pública. El índice sube o baja cuando se conocen datos nuevos del caso, no por una evaluación de los actores.</p>
       </div>
       <div class="mp-table-wrap">
-        <table class="mp-table" data-source="indice" data-row-key="id">
+        <table class="mp-table ix-tabla" data-source="indice" data-row-key="id">
           <thead><tr>
             <th data-field="criterio">Criterio</th>
             <th data-field="como">Cómo se mide</th>
