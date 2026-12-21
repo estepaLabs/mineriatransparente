@@ -277,10 +277,11 @@ a { color: #e8a46a; }
     <div class="mp-card" id="card-contador" style="margin-bottom: var(--cds-gap-md)">
       <div class="cd-grid">
         <div class="cd-item">
-          <h3>Descarga más reciente</h3>
-          <span class="cd-estado mp-bad">Sin término confirmado</span>
-          <div class="cd-reloj" data-desde="2026-12-19T04:00:00-03:00"></div>
-          <p class="mp-sub">Cuenta desde el 19 de diciembre a las 04:00, cuando el Senapred informó una descarga de unos 340 L/s al río San Francisco. No se conoce la hora exacta de inicio. El contador se detendrá cuando una fuente confirme que la descarga terminó.</p>
+          <h3>Río fuera de lo normal en Los Almendros</h3>
+          <span class="cd-estado" id="cd-estado"></span>
+          <div class="cd-reloj" id="cd-reloj"></div>
+          <p class="mp-sub" id="cd-texto">Cargando datos de la DGA...</p>
+        </div>
         </div>
       </div>
     </div>
@@ -1664,16 +1665,49 @@ dash.draw('ch-mn', function (el) {
 </script>
 <script src="conteo.js" defer></script>
 <script>
+// Contador calculado con los datos de la DGA (mapocho.csv), no con noticias.
+// Fuera de lo normal: conductividad sobre 350 µS/cm o pH bajo 7,2 (los rangos normales de esta página).
+// El episodio termina cuando pasan 6 horas seguidas de mediciones dentro de lo normal.
 (function () {
-  function pinta() {
-    document.querySelectorAll('.cd-reloj').forEach(function (el) {
-      var fin = el.dataset.hasta ? new Date(el.dataset.hasta) : new Date();
-      var t = Math.max(0, Math.floor((fin - new Date(el.dataset.desde)) / 1000));
-      var p = [[Math.floor(t / 86400), 'días'], [Math.floor(t % 86400 / 3600), 'h'], [Math.floor(t % 3600 / 60), 'min'], [t % 60, 's']];
-      el.innerHTML = p.map(function (x, i) { return '<span>' + (i ? String(x[0]).padStart(2, '0') : x[0]) + '<small>' + x[1] + '</small></span>'; }).join('');
-    });
+  var CE_MAX = 350, PH_MIN = 7.2, CIERRE_H = 6;
+  var MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  function fecha(t) { // hora local de Chile en el CSV
+    var m = +t.slice(5, 7), off = (m >= 4 && m <= 8) ? '-04:00' : '-03:00';
+    return new Date(t.replace(' ', 'T') + off);
   }
-  pinta(); setInterval(pinta, 1000);
+  function txt(t) { return (+t.slice(8, 10)) + ' de ' + MESES[+t.slice(5, 7) - 1] + ' a las ' + t.slice(11, 16); }
+  function n(x, d) { return x.toLocaleString('es-CL', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+  function reloj(el, ms) {
+    var t = Math.max(0, Math.floor(ms / 1000));
+    var p = [[Math.floor(t / 86400), 'días'], [Math.floor(t % 86400 / 3600), 'h'], [Math.floor(t % 3600 / 60), 'min'], [t % 60, 's']];
+    el.innerHTML = p.map(function (x, i) { return '<span>' + (i ? String(x[0]).padStart(2, '0') : x[0]) + '<small>' + x[1] + '</small></span>'; }).join('');
+  }
+  fetch('data/los-bronces/mapocho.csv').then(function (r) { return r.text(); }).then(function (csv) {
+    var filas = csv.trim().split('\n').slice(1).map(function (l) { var c = l.split(','); return { t: c[0], ce: parseFloat(c[4]), ph: parseFloat(c[5]) }; })
+      .filter(function (r) { return !isNaN(r.ce) && !isNaN(r.ph); });
+    var ult = filas[filas.length - 1], ini = null, finMal = null, peorCe = 0, peorPh = 14;
+    filas.forEach(function (r) {
+      if (r.ce > CE_MAX || r.ph < PH_MIN) {
+        if (!finMal || fecha(r.t) - fecha(finMal.t) > CIERRE_H * 3600e3) { ini = r; peorCe = 0; peorPh = 14; }
+        finMal = r; peorCe = Math.max(peorCe, r.ce); peorPh = Math.min(peorPh, r.ph);
+      }
+    });
+    var est = document.getElementById('cd-estado'), el = document.getElementById('cd-reloj'), p = document.getElementById('cd-texto');
+    if (!ini) { document.getElementById('card-contador').hidden = true; return; }
+    var sigue = fecha(ult.t) - fecha(finMal.t) <= CIERRE_H * 3600e3 && (ult.ce > CE_MAX || ult.ph < PH_MIN);
+    var base = 'Cuenta desde el ' + txt(ini.t) + ', la primera medición de la DGA en este episodio con conductividad sobre ' + CE_MAX + ' µS/cm o pH bajo ' + n(PH_MIN, 1) + '. ' +
+      'Valores más extremos del episodio: conductividad máxima de ' + n(peorCe, 0) + ' µS/cm y pH mínimo de ' + n(peorPh, 2) + '. ';
+    if (sigue) {
+      est.textContent = 'Sigue fuera de lo normal'; est.className = 'cd-estado mp-bad';
+      p.textContent = base + 'Último dato: ' + txt(ult.t) + ' (' + n(ult.ce, 0) + ' µS/cm, pH ' + n(ult.ph, 2) + '). Entre un dato y el siguiente se asume que sigue igual. ' +
+        'El contador se detiene cuando la DGA registre ' + CIERRE_H + ' horas seguidas dentro de lo normal.';
+      var t0 = fecha(ini.t); reloj(el, Date.now() - t0); setInterval(function () { reloj(el, Date.now() - t0); }, 1000);
+    } else {
+      est.textContent = 'Volvió a lo normal'; est.className = 'cd-estado mp-ok';
+      p.textContent = base + 'Última medición fuera de lo normal: ' + txt(finMal.t) + '. Duración del episodio según la DGA.';
+      reloj(el, fecha(finMal.t) - fecha(ini.t));
+    }
+  }).catch(function () { document.getElementById('cd-texto').textContent = 'No se pudieron cargar los datos de la DGA.'; });
 })();
 </script>
 </body>
