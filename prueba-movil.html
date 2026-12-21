@@ -480,7 +480,7 @@ a { color: #e8a46a; }
         <li>Volumen: se estima con la fórmula V = 0,104 × A^1,42 (Huggel y otros, 2002), donde A es la superficie en m². Esa fórmula se hizo para lagos glaciares, no para embalses mineros, así que el volumen es solo una referencia de orden de magnitud.</li>
         <li>Comparaciones: el promedio de cada año es la media de sus fechas; la frecuencia es el porcentaje de fechas en que cada píxel tuvo agua; el mapa de cambio compara dónde hubo agua en 2025 y en 2026 en el mismo período. El promedio 2020-2026 incluye a 2026.</li>
       </ul>
-      <p class="mp-sub">Límites: el agua turbia, lechosa o turquesa de una faena minera puede no reconocerse completa; la nieve, el hielo o las sombras pueden confundirse; de 2026 hay solo dos fechas despejadas; y la superficie no dice la profundidad ni el nivel del agua. El fondo del mapa (Esri World Imagery) no es de las mismas fechas. Las fuentes con enlace están en la lista de fuentes, al final de la página.</p>
+      <p class="mp-sub">Límites: el agua turbia, lechosa o turquesa de una faena minera puede no reconocerse completa; la nieve, el hielo o las sombras pueden confundirse; de 2026 hay solo dos fechas despejadas; y la superficie no dice la profundidad ni el nivel del agua. El fondo del mapa es un sombreado del relieve (Esri World Hillshade), sin agua dibujada: lo único azul es el agua detectada en cada fecha. Las fuentes con enlace están en la lista de fuentes, al final de la página.</p>
     </div>
   </section>
 
@@ -1474,8 +1474,8 @@ dash.draw('ch-mn', function (el) {
   var fmt = d3.formatLocale({ decimal: ',', thousands: '.', grouping: [3], currency: ['$', ''] });
   var f1 = fmt.format(',.1f'), f2 = fmt.format(',.2f'), f0 = fmt.format(',.0f');
   var map = L.map('emb-mapa', { scrollWheelZoom: false, attributionControl: true });
-  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
-    maxZoom: 18, attribution: 'Imágenes: Esri, Maxar, Earthstar Geographics'
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Elevation/World_Hillshade_Dark/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 18, maxNativeZoom: 16, attribution: 'Relieve: Esri, USGS'
   }).addTo(map);
   var capa = null, base = L.layerGroup().addTo(map);
   var st = { modo: 'fecha', anio: '2026', fecha: null, per: '2026' };
