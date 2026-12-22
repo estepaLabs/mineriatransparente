@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /prueba-movil.html
 
 Sitemap: https://mineriatransparente.cl/sitemap.xml
