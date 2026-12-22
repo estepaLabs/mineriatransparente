@@ -1004,7 +1004,7 @@ dash.draw('fuentes', function (el) {
     });
     el.appendChild(ul);
   });
-  /* Noticias recientes: se agregan solas desde el recolector automático (cada hora).
+  /* Noticias recientes: se agregan solas desde el recolector automático (tres veces al día).
      Son las de las últimas 48 horas sobre Los Bronces, una por historia, que todavía no están en la lista revisada. */
   var caja = document.createElement('div'); caja.className = 'mp-fuentes-auto'; el.appendChild(caja);
   var yaEstan = {}; d.data.forEach(function (r) { if (r.url) yaEstan[r.url] = 1; });
@@ -1018,7 +1018,7 @@ dash.draw('fuentes', function (el) {
     if (!lista.length) return;
     var h = document.createElement('h3'); h.textContent = 'Noticias de las últimas 48 horas'; caja.appendChild(h);
     var p = document.createElement('p'); p.className = 'mp-src-m';
-    p.textContent = 'Se agregan automáticamente cada hora desde Google News y Bing News, una por historia. Todavía no están revisadas manualmente ni sus datos están incorporados a esta página. Última búsqueda: ' +
+    p.textContent = 'Se agregan automáticamente tres veces al día desde Google News y Bing News, una por historia. Todavía no están revisadas manualmente ni sus datos están incorporados a esta página. Última búsqueda: ' +
       new Date(j.actualizado).toLocaleString('es-CL', { timeZone: 'America/Santiago', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }) + '.';
     caja.appendChild(p);
     var ul = document.createElement('ul'), MAX = 15, ul2 = null;

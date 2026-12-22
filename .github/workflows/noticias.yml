@@ -41,11 +41,14 @@ jobs:
             *) python scripts/recolectar_noticias.py ;;
           esac
 
+      - name: Escribir noticias y directorio en el HTML (para buscadores)
+        run: python scripts/generar_html_estatico.py
+
       - name: Guardar cambios
         run: |
           git config user.name "recolector-noticias"
           git config user.email "actions@users.noreply.github.com"
-          git add data/noticias.json
+          git add data/noticias.json noticias.html beta.html
           if git diff --cached --quiet; then
             echo "Sin noticias nuevas"
           else
