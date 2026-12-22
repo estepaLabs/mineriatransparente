@@ -112,7 +112,10 @@
     c.appendChild(ul);
     c.appendChild(el('p', 'mp-sub', 'La DGA no mide manganeso en esta estación. Sus datos en línea son preliminares hasta que los valida.'));
     var dl = el('p', 'mp-sub'); var a = el('a', null, 'Descargar todas las mediciones en Excel');
-    a.href = 'data/los-bronces/dga/datos_dga_mapocho.xlsx'; a.setAttribute('download', ''); dl.appendChild(a); c.appendChild(dl);
+    a.href = 'data/los-bronces/dga/datos_dga_mapocho.xlsx'; a.setAttribute('download', ''); dl.appendChild(a);
+    dl.appendChild(document.createTextNode('. Licencia '));
+    var lic = el('a', null, 'CC BY 4.0'); lic.href = 'https://creativecommons.org/licenses/by/4.0/deed.es'; lic.rel = 'license noopener'; dl.appendChild(lic);
+    dl.appendChild(document.createTextNode(': cita "Minería Transparente, con datos de la DGA".')); c.appendChild(dl);
     /* Botones: pH y conductividad en 24 o 48 horas, y el gráfico interactivo con todos los datos. */
     var bts = el('div', 'dd-botones');
     [24, 48].forEach(function (hh) {
