@@ -331,7 +331,7 @@ a { color: #e8a46a; }
         <h4>Valor normal</h4>
         <p>Entre 185 y 350 µS/cm según la temporada (la norma secundaria acepta hasta 400). En estos días se mantiene en torno a <span data-draw="base" class="mp-num dash-skeleton" data-source="kpi" data-field="base" data-row="0"></span> µS/cm (microsiemens por centímetro).</p>
         <h4>Qué muestra</h4>
-        <p>Del 2 al 7 de diciembre el río llevó hasta cinco veces más sales de lo normal. El 6 en la tarde baja en forma brusca y el 8 vuelve a su nivel. Después hubo subidas cortas el 9, 11 y 14 de diciembre. El 19 de diciembre, desde las 07:44, vuelven a subir hasta 1.894 µS/cm a las 16:14, más que el máximo anterior. El 20 de diciembre, desde las 05:14, comienzan a bajar hasta 646 µS/cm a las 09:44, y desde las 10:14 vuelven a subir hasta 1.104 µS/cm a las 11:14. En la tarde se mantienen entre 986 y 1.070, y desde las 17:44 suben otra vez hasta 1.362 µS/cm a las 19:44, sobre 1.300 hasta las 23:44. El 21 de diciembre bajan: 513 µS/cm a las 08:44 y 348 a las 11:44, ya bajo el máximo normal (350), y siguen bajando: 325 a las 15:44 y 317 a las 19:44, donde se mantienen hasta las 20:44.</p>
+        <p>Del 2 al 7 de diciembre el río llevó hasta cinco veces más sales de lo normal. El 6 en la tarde baja en forma brusca y el 8 vuelve a su nivel. Después hubo subidas cortas el 9, 11 y 14 de diciembre. El 19 de diciembre, desde las 07:44, vuelven a subir hasta 1.894 µS/cm a las 16:14, más que el máximo anterior. El 20 de diciembre, desde las 05:14, comienzan a bajar hasta 646 µS/cm a las 09:44, y desde las 10:14 vuelven a subir hasta 1.104 µS/cm a las 11:14. En la tarde se mantienen entre 986 y 1.070, y desde las 17:44 suben otra vez hasta 1.362 µS/cm a las 19:44, sobre 1.300 hasta las 23:44. El 21 de diciembre bajan: 513 µS/cm a las 08:44 y 348 a las 11:44, ya bajo el máximo normal (350), y siguen bajando: 325 a las 15:44 317 a las 19:44 y 316 a las 21:44.</p>
       </div>
     </div>
 
@@ -347,7 +347,7 @@ a { color: #e8a46a; }
         <h4>Valor normal</h4>
         <p>Entre 7,2 y 7,5 en el Mapocho alto. La norma secundaria acepta entre 6,5 y 8,5. Bajo 6 el agua es ácida.</p>
         <h4>Qué muestra</h4>
-        <p>La tarde del 2 de diciembre el pH cae de 6,3 a 5,1. Hasta el 7 el río estuvo ácido, varias veces bajo el mínimo para riego. Desde el 8 está neutro, salvo una caída fuerte la noche del 11. Del 15 de diciembre a la mañana del 19 se mantiene en torno a 7,5. Desde las 08:14 del 19 vuelve a bajar y se mantiene entre 4,23 y 4,31 hasta las 07:44 del 20. Desde las 08:14 del 20 sube hasta 5,08 a las 09:44, y desde las 10:44 vuelve a bajar hasta 4,33 a las 19:44. El 21 de diciembre sube: 4,88 a las 08:44, 6,29 a las 11:44, 6,83 a las 16:44, 7,00 a las 19:44 y 7,04 a las 20:44, todavía bajo lo normal.</p>
+        <p>La tarde del 2 de diciembre el pH cae de 6,3 a 5,1. Hasta el 7 el río estuvo ácido, varias veces bajo el mínimo para riego. Desde el 8 está neutro, salvo una caída fuerte la noche del 11. Del 15 de diciembre a la mañana del 19 se mantiene en torno a 7,5. Desde las 08:14 del 19 vuelve a bajar y se mantiene entre 4,23 y 4,31 hasta las 07:44 del 20. Desde las 08:14 del 20 sube hasta 5,08 a las 09:44, y desde las 10:44 vuelve a bajar hasta 4,33 a las 19:44. El 21 de diciembre sube: 4,88 a las 08:44, 6,29 a las 11:44, 6,83 a las 16:44, 7,00 a las 19:44, 7,04 a las 20:44 y 7,07 a las 21:44, todavía bajo lo normal.</p>
         <p class="mp-sub">El pH no mide metales: el manganeso puede seguir disuelto aunque el agua ya no sea ácida.</p>
       </div>
     </div>
@@ -1692,7 +1692,8 @@ dash.draw('ch-mn', function (el) {
 <script>
 // Contador calculado con los datos de la DGA (mapocho.csv), no con noticias.
 // Fuera de lo normal: conductividad sobre 350 µS/cm o pH bajo 7,2 (los rangos normales de esta página).
-// El episodio termina cuando pasan 6 horas seguidas de mediciones dentro de lo normal.
+// El contador se detiene en la primera medición dentro de lo normal (conductividad y pH en rango).
+// Si el agua vuelve a salir de rango antes de 6 horas, se considera el mismo episodio y el contador sigue desde el mismo inicio.
 (function () {
   var CE_MAX = 350, PH_MIN = 7.2, CIERRE_H = 6;
   var MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
@@ -1723,19 +1724,21 @@ dash.draw('ch-mn', function (el) {
     var NOTAS = {
       '2026-12-19': 'El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) informó la descarga a las 04:00, en el río San Francisco; la estación está aguas abajo, en el Mapocho. '
     };
-    var sigue = fecha(ult.t) - fecha(finMal.t) <= CIERRE_H * 3600e3 && (ult.ce > CE_MAX || ult.ph < PH_MIN);
+    var sigue = ult.ce > CE_MAX || ult.ph < PH_MIN;
+    var vuelta = null; // primera medición en rango después de la última fuera de rango
+    filas.forEach(function (r) { if (!vuelta && r.t > finMal.t) vuelta = r; });
     var base = 'Desde el ' + txt(ini.t) + ': primera medición de la DGA fuera de rango (conductividad sobre ' + CE_MAX + ' µS/cm o pH bajo ' + n(PH_MIN, 1) + '). ' +
       (NOTAS[ini.t.slice(0, 10)] || '') +
       'Máximo: ' + n(peorCe, 0) + ' µS/cm; pH mínimo: ' + n(peorPh, 2) + '. ';
     if (sigue) {
       est.textContent = 'Sigue fuera de lo normal'; est.className = 'cd-estado mp-bad';
       p.textContent = base + 'Valor actual: ' + n(ult.ce, 0) + ' µS/cm, pH ' + n(ult.ph, 2) + '. ' +
-        'Se detiene tras ' + CIERRE_H + ' horas consecutivas en rango normal.';
+        'Se detiene en la primera medición dentro del rango normal.';
       var t0 = fecha(ini.t); reloj(el, Date.now() - t0); setInterval(function () { reloj(el, Date.now() - t0); }, 1000);
     } else {
       est.textContent = 'Volvió a lo normal'; est.className = 'cd-estado mp-ok';
-      p.textContent = base + 'Última medición fuera de rango: ' + txt(finMal.t) + '.';
-      reloj(el, fecha(finMal.t) - fecha(ini.t));
+      p.textContent = base + 'Primera medición dentro del rango normal: ' + txt(vuelta.t) + ' (' + n(vuelta.ce, 0) + ' µS/cm, pH ' + n(vuelta.ph, 2) + ').';
+      reloj(el, fecha(vuelta.t) - fecha(ini.t));
     }
   }).catch(function () { document.getElementById('cd-texto').textContent = 'No se pudieron cargar los datos de la DGA.'; });
 })();
