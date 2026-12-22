@@ -109,7 +109,9 @@ def main():
         ("Celdas vacías", "La estación no informó ese parámetro en esa medición. No se rellenan ni se estiman valores."),
         ("Cómo se actualiza", "Los datos se descargan manualmente desde la DGA una vez al día, en la mañana. Este archivo se regenera automáticamente cada vez que se agregan datos."),
         ("Sitio", "https://mineriatransparente.cl/casopiloto1mapocho.html"),
-        ("Uso", "Datos públicos de la DGA, reunidos por Minería Transparente. Si los reutilizas, cita a la DGA como fuente."),
+        ("Licencia", "Creative Commons Atribución 4.0 Internacional (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/deed.es. Se puede usar, copiar y adaptar, incluso con fines comerciales, citando la fuente."),
+        ("Cómo citar", "Minería Transparente, con datos de la Dirección General de Aguas (DGA)."),
+        ("Datos originales", "Las mediciones son de la DGA y mantienen sus propias condiciones de uso. La licencia cubre esta recopilación: el archivo ordenado y sus correcciones."),
     ]
     for fila in datos:
         info.append(list(fila))
