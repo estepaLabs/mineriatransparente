@@ -1692,7 +1692,8 @@ dash.draw('ch-mn', function (el) {
 <script>
 // Contador calculado con los datos de la DGA (mapocho.csv), no con noticias.
 // Fuera de lo normal: conductividad sobre 350 µS/cm o pH bajo 7,2 (los rangos normales de esta página).
-// El episodio termina cuando pasan 6 horas seguidas de mediciones dentro de lo normal.
+// El contador se detiene en la primera medición dentro de lo normal (conductividad y pH en rango).
+// Si el agua vuelve a salir de rango antes de 6 horas, se considera el mismo episodio y el contador sigue desde el mismo inicio.
 (function () {
   var CE_MAX = 350, PH_MIN = 7.2, CIERRE_H = 6;
   var MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
@@ -1723,19 +1724,21 @@ dash.draw('ch-mn', function (el) {
     var NOTAS = {
       '2026-12-19': 'El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) informó la descarga a las 04:00, en el río San Francisco; la estación está aguas abajo, en el Mapocho. '
     };
-    var sigue = fecha(ult.t) - fecha(finMal.t) <= CIERRE_H * 3600e3 && (ult.ce > CE_MAX || ult.ph < PH_MIN);
+    var sigue = ult.ce > CE_MAX || ult.ph < PH_MIN;
+    var vuelta = null; // primera medición en rango después de la última fuera de rango
+    filas.forEach(function (r) { if (!vuelta && r.t > finMal.t) vuelta = r; });
     var base = 'Desde el ' + txt(ini.t) + ': primera medición de la DGA fuera de rango (conductividad sobre ' + CE_MAX + ' µS/cm o pH bajo ' + n(PH_MIN, 1) + '). ' +
       (NOTAS[ini.t.slice(0, 10)] || '') +
       'Máximo: ' + n(peorCe, 0) + ' µS/cm; pH mínimo: ' + n(peorPh, 2) + '. ';
     if (sigue) {
       est.textContent = 'Sigue fuera de lo normal'; est.className = 'cd-estado mp-bad';
       p.textContent = base + 'Valor actual: ' + n(ult.ce, 0) + ' µS/cm, pH ' + n(ult.ph, 2) + '. ' +
-        'Se detiene tras ' + CIERRE_H + ' horas consecutivas en rango normal.';
+        'Se detiene en la primera medición dentro del rango normal.';
       var t0 = fecha(ini.t); reloj(el, Date.now() - t0); setInterval(function () { reloj(el, Date.now() - t0); }, 1000);
     } else {
       est.textContent = 'Volvió a lo normal'; est.className = 'cd-estado mp-ok';
-      p.textContent = base + 'Última medición fuera de rango: ' + txt(finMal.t) + '.';
-      reloj(el, fecha(finMal.t) - fecha(ini.t));
+      p.textContent = base + 'Primera medición dentro del rango normal: ' + txt(vuelta.t) + ' (' + n(vuelta.ce, 0) + ' µS/cm, pH ' + n(vuelta.ph, 2) + ').';
+      reloj(el, fecha(vuelta.t) - fecha(ini.t));
     }
   }).catch(function () { document.getElementById('cd-texto').textContent = 'No se pudieron cargar los datos de la DGA.'; });
 })();
