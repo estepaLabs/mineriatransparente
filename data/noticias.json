@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-22T17:50:47.885087+00:00",
+ "actualizado": "2026-12-22T17:52:53.033769+00:00",
  "ultima_ronda_completa": "2026-12-22T17:50:47.885087+00:00",
- "total": 2243,
+ "total": 2244,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -120,6 +120,28 @@
    ],
    "recolectada": "2026-12-22T17:50:47.885087+00:00",
    "grupo": "e06f7846c7f72139"
+  },
+  {
+   "titulo": "Anglo American desmiente a la SMA sobre la fecha de término de las descargas en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZzFiLVc0Q2xaTkJHemZibTVlaHYxOUsxWjZTTFQzMmpCZDR1MXZoTi1QVnBUZHhLNHB0NTZweU43V0Z5TTQ4d3B6X2JuOTA1Nm1RR0NGOUt5QmJMVmJ2dEpSdzJpRFVmOHhqR1lKaHpNWjhTREhEX0ZUZXppeUcybElNbFpxS3FBSEp6czBzQ3k3RnhLMkw5UGItNk9ja3U4RFUyLTZSZDR2SkNvWG5LMTh30gG3AUFVX3lxTE5aUnNWaUdkRnJ2endfZ01BeW1KMU9oTUtOcm5sdlJDVjBOYlBRTkNHMFRJcW5Fd0c4aFR6RXhLdEZndkdkQXJtLTZHWlVLY3FSX0lrOGZrYURpRXBPajh5REstZjFxdnVMTTZLVW1pRW15WFJBQXJ1Q0trdTlXdnh2TmkzQV9meS1WLTVscC1URXltbXFtZ0k2VWNQTENLb2lxNTZ5Ykx2MGQwRHRraENmZWtlcDBpbw?oc=5",
+   "fecha": "2026-12-22T17:11:00+00:00",
+   "medio": "24horas",
+   "id": "124ad2ea7f47bebe",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-22T17:52:53.033769+00:00",
+   "grupo": "2ce98448f813ea42"
   },
   {
    "titulo": "Anglo American contradice a la SMA e insiste en que las descargas desde Los Bronces se detuvieron el domingo",
