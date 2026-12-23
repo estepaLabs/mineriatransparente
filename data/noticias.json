@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-23T17:36:00.370041+00:00",
+ "actualizado": "2026-12-23T17:47:22.211404+00:00",
  "ultima_ronda_completa": "2026-12-23T17:36:00.370041+00:00",
- "total": 2506,
+ "total": 2507,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
@@ -921,6 +921,26 @@
     "Metropolitana"
    ],
    "recolectada": "2026-12-23T17:36:00.370041+00:00",
+   "grupo": "7cb729d1d50862cc"
+  },
+  {
+   "titulo": "Gobierno habilita plataforma para monitorear la emergencia ambiental de Los Bronces y el río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1RLU2w1SV94SVl5Wlo4SnVjMkNCVmdFMkFqVHdTaEJXclV2blRyaWdZYm8xRERTdkk5MXlSdlpuZzhraWJKbDAzZkVDUENWWm5VN2cyUll6Yno2Sk8xWjV3dWU2anBVT29QemNZOFQzTndkUEl0ejZPN3VyOEltY3kyMlJ2d0tsbjRPaGo5UnRXQ211T210SDVFUzI1SmhiR2VQU010eWRQdDNHUElIT2NFY0I?oc=5",
+   "fecha": "2026-12-23T13:55:00+00:00",
+   "medio": "reporteagricola.cl",
+   "id": "b905886aea53c7eb",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-23T17:47:22.211404+00:00",
    "grupo": "7cb729d1d50862cc"
   },
   {
