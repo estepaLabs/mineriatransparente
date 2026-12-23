@@ -302,6 +302,27 @@ a { color: #e8a46a; }
     <div id="dd-contenido"><p class="mp-sub">Cargando datos del día...</p></div>
   </section>
 
+  <section class="mp-sec" id="avances">
+    <h2>Qué se ha hecho para detener las descargas</h2>
+    <p class="mp-intro">Las medidas que ordenaron las autoridades o anunció la empresa para detener las descargas, y en qué estado están según la información pública. <span data-draw="av-resumen"></span> Si una medida dice "Sin confirmar", es porque solo la informó la empresa o porque las autoridades dicen cosas distintas.</p>
+    <div class="mp-card" id="card-avances" data-embeddable>
+      <div class="mp-table-wrap">
+        <table class="mp-table fichas" data-source="avances" data-row-key="id">
+          <thead><tr>
+            <th data-field="desde">Desde</th>
+            <th data-field="medida">Medida</th>
+            <th data-field="quien">Quién la ordena o anuncia</th>
+            <th data-field="plazo">Plazo</th>
+            <th data-field="estado">Estado</th>
+            <th data-field="que_se_sabe">Qué se sabe hoy</th>
+            <th data-field="fuente">Fuente</th>
+          </tr></thead>
+          <tbody data-draw="tabla-avances"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <section class="mp-sec" id="mapa-cuenca">
     <h2>Dónde está la faena y por dónde viaja el agua</h2>
     <p class="mp-intro">La mina Los Bronces está en la cordillera de Lo Barnechea, en la cabecera del río San Francisco. El San Francisco se junta con el río Molina y desde ahí se llama Mapocho, que baja por Lo Barnechea, cruza Santiago y desemboca en el río Maipo cerca de El Monte. En naranjo, el camino que siguió el agua que salió de la mina: unos 25 km por el San Francisco y unos 95 km por el Mapocho hasta el Maipo, según el trazado del mapa.</p>
@@ -640,7 +661,7 @@ a { color: #e8a46a; }
 (function () {
   var BASE = 'data/los-bronces/';
   var files = { mapocho: 'mapocho.csv', cronologia: 'cronologia.csv', mediciones: 'mediciones.csv', descargas: 'descargas.csv',
-                transparencia: 'transparencia.csv', claves: 'claves.csv', fuentes: 'fuentes.csv', normales: 'normales.csv', comunicados: 'comunicados.csv', avisos: 'avisos.csv', historial: 'indice_historial.csv' };
+                transparencia: 'transparencia.csv', claves: 'claves.csv', fuentes: 'fuentes.csv', normales: 'normales.csv', comunicados: 'comunicados.csv', avances: 'avances.csv', avisos: 'avisos.csv', historial: 'indice_historial.csv' };
   var raw = {}, calcs = {}, cache = {}, draws = {};
   Object.keys(files).forEach(function (k) { raw[k] = { status: 'loading', data: [] }; });
   function data(id) {
@@ -1340,6 +1361,36 @@ dash.draw('ch-mn', function (el) {
       tr.insertCell().textContent = r.referencia;
       srcCell(tr, r);
     });
+  });
+  dash.draw('tabla-avances', function (tb) {
+    var d = dash.data('avances');
+    if (d.status === 'loading') return;
+    tb.replaceChildren();
+    if (d.status !== 'ok' || !d.data) { failRow(tb, d.status, 7, 'No se pudo cargar la lista de medidas.'); return; }
+    d.data.forEach(function (r) {
+      var tr = tb.insertRow(); tr.setAttribute('data-key', String(r.id));
+      tr.insertCell().textContent = window.mpDia(r.desde);
+      tr.insertCell().textContent = r.medida;
+      tr.insertCell().textContent = r.quien;
+      tr.insertCell().textContent = r.plazo || '';
+      var tc = tr.insertCell(); var chip = document.createElement('span');
+      chip.className = 'mp-chip ' + avClase(r.estado);
+      chip.textContent = r.estado; tc.appendChild(chip);
+      tr.insertCell().textContent = r.que_se_sabe;
+      srcCell(tr, r);
+    });
+  });
+  function avClase(e) {
+    if (e === 'Vigente' || e === 'Cumplida') return 'mp-st-si';
+    if (e === 'No cumplida' || e === 'Falló') return 'mp-st-no';
+    return 'mp-st-par';
+  }
+  dash.draw('av-resumen', function (el) {
+    var d = dash.data('avances');
+    if (d.status !== 'ok' || !d.data) { el.textContent = ''; return; }
+    var n = { si: 0, par: 0, no: 0 };
+    d.data.forEach(function (r) { var c = avClase(r.estado); n[c === 'mp-st-si' ? 'si' : (c === 'mp-st-no' ? 'no' : 'par')]++; });
+    el.textContent = 'De ' + d.data.length + ' medidas, ' + n.si + ' están cumplidas o vigentes, ' + n.par + ' siguen pendientes, en curso o sin confirmar, y ' + n.no + ' no se cumplieron o fallaron.';
   });
   dash.draw('tabla-com', function (tb) {
     var d = dash.data('comunicados');
