@@ -20,7 +20,7 @@ hasta hoy (operadores after: y before: de Google News), para traer notas
 antiguas que ya no aparecen en la búsqueda normal. Se corre una sola vez.
 
 Búsquedas internacionales: una faena puede tener "busquedas_internacionales"
-(consultas, debe_contener y tambien_contiene propios), que se buscan en inglés
+(consultas y filtros propios, con "alternativas" si hace falta), que se buscan en inglés
 en Google News y Bing News de Estados Unidos. Esas notas llevan "idioma": "en".
 
 Solo se guarda título, medio, fecha, enlace y etiquetas. No se copia el
@@ -138,9 +138,12 @@ EXCLUIR = []  # se llena desde faenas.json ("excluir"): temas que no son minerí
 
 def pasa_filtros(faena, titulo_n):
     """El título debe tener alguna palabra de debe_contener y, si existe, alguna de tambien_contiene.
+    Si el filtro tiene "alternativas", basta con que cumpla una de ellas.
     Se descartan los títulos con palabras de la lista global "excluir"."""
     if any(x in titulo_n for x in EXCLUIR):
         return False
+    if faena.get("alternativas"):
+        return any(pasa_filtros(a, titulo_n) for a in faena["alternativas"])
     debe = [normalizar(x) for x in faena.get("debe_contener", [])]
     tambien = [normalizar(x) for x in faena.get("tambien_contiene", [])]
     if debe and not any(x in titulo_n for x in debe):
