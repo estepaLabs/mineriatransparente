@@ -1,9 +1,71 @@
 {
- "actualizado": "2026-12-24T15:41:00.325431+00:00",
+ "actualizado": "2026-12-24T16:02:09.093950+00:00",
  "ultima_ronda_completa": "2026-12-24T15:41:00.325431+00:00",
- "total": 2793,
+ "total": 2798,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Los Bronces: los hallazgos del tribunal ambiental en visita",
+   "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvLTl0TTBTQW43LU5rc29Ta2dHZFBzeXN1eTlyVnprSkQtWVg1QXg2TEpteVNMc0haNHhCbmNsTnNQbE03RGhJX2VzcktYbFJmZmNzVjBaYUZQMFpRblJNekIxOHZzU0hvTHNlQVpwS3lsbmNMQ0V1X2pIVlFleDg?oc=5",
+   "fecha": "2026-12-24T15:58:23+00:00",
+   "medio": "Ex-ante",
+   "id": "f24ba7ddeecf3d4b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-24T16:02:09.093950+00:00",
+   "grupo": "f24ba7ddeecf3d4b"
+  },
+  {
+   "titulo": "Anglo American asegura que \"hará lo correcto\" y compensará efectos en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLV9hclJIYkFMVlgwQmZwZGRlUGx1OFV2b1UxQ25zTkhnZFo4WkJ6aF81dzhxejNLTW5qTWR6eEJuLVVhWlRTMlQza1FRWkRHd0dtRk5mZjQxS0wxV3JhNVZFYzdUYk54LUI1cWVMSm9lU0l1RVpKcTJxWkFlRjRNTF96dF9lTW9XNmZCS2Rkb25hckxVZzVNbnR4WmVvNHZpdnZuRkNxUm0xZEhuSWVGYXpVSHctM1pSYWxHdmNWU21lODd1RGFhNm5ZTTJ4ZlNNSWFyc095OUlUSHdKWURZT3MtSlFNdENJajUtcDhfUHnSAYwBQVVfeXFMUEJSZzVZbmQ0akVia29JSlhINmktVDd4ZW9hWlJ4bFVLQUlqZzc3eXlxWFpRQnZrUG03UXB5MXhQSmpreGlzOFMyUWRJX1llb2pUVndTR0cyNDREckZJMFJwX3N3b2o1SkVlYnk1Rzd0eUcwMlNlcWlhdUtmWXhJZnE3dXFCYWF0a1lKTWE?oc=5",
+   "fecha": "2026-12-24T15:51:00+00:00",
+   "medio": "Cooperativa",
+   "id": "5d2fa1960d34c025",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-24T16:02:09.093950+00:00",
+   "grupo": "5d2fa1960d34c025"
+  },
+  {
+   "titulo": "Anglo American por estado de Los Bronces: sistema de aguas sigue vulnerable y Tranque Pérez Caldera no presenta riesgos",
+   "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMTJyQWh3MXdyWGVYYnJCN1Q1MlEwanR5YVZXNjhDdXEwNzNhUTZIVmRrdFVaWFVhb3VtMHNlaUljNnRodGdTZG53a21DYmhoQ1oyOHM0NGpPYmNtSG02NVU3SElFZzNwVWVDUmc0eWJNY2dSNFZ3WndKTEZWeVZCcjZjdGtGZmd4ZVhGZmpRdDZoLWJmZnZ4amlBNjI2OHpHb1p4a1MwVkl3YmV4cnp6R0Q3NUFnYk1XZWo3bDY4U2t2OUZoVXhzdEE3dkptRkV1OTlnaVIwbWszWmhvWmRDbEozcXlKeGxFeDl2NGdYQ3AyTUR60gGWAkFVX3lxTE8xZ01pM0hvRE01VTB0SnV2RERlSG5VMGpDeDg4d21ZaW5BMVAwb3BSQzNuZ3hhZ2NTVVJlaFpsS2xHcGdiNk1DSXNqVDNtaFBrSXJrZElfU2xvQkJ5V2NvbEcxckU4UmtvZDMteVNtNy0wMThvVHkwZXJZRFZ6REFVWk1fOHVNQnVhTmRzTjc2bDYtdXRUTFZKSW9rZEMzUTBFY1FYY1ZxZ2Y0ZmJTY29HeElPZUo5NmlQenNzbld1NE9kRUNBaGk1cm9ha0xsOUFmWjdnQ0F6bG5UOWlMWW52aVBobnJLTkVsVU5jbGlxeVZDemJXQk1KY1B4VjNkakFUZnBJYmFDSkdvT2JMQ2Q4SU1DeWNn?oc=5",
+   "fecha": "2026-12-24T15:44:35+00:00",
+   "medio": "La Tercera",
+   "id": "5d003545ad9df0cb",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "relaves"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-24T16:02:09.093950+00:00",
+   "grupo": "5d003545ad9df0cb"
+  },
   {
    "titulo": "Carmelita, bagrecito y pejerrey: Sernapesca advierte posibles daños a especies nativas por derrame en Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdGRoMEd3UFFEZ0I2bXR0OFJUYUdCcFNDcTVRYlRIQ0N4bVMyRFVrMzZEbUJ0ZDkyWTlyRmdfTklwT20tcW1fTE9vNFJIMThFY0V3dFA1QTdlZDlLbm9qM0VYMGE4aHNROVVfVzhkSHpZZUtCbGpvZVhOWHFfZUdFcFN0UTdGblVYVUpZWEJwLVBEMUgxWEY2aUV0TTdmZlN6UExRSXVzUlhyZw?oc=5",
@@ -210,6 +272,26 @@
    ],
    "recolectada": "2026-12-24T15:41:00.325431+00:00",
    "grupo": "cb0ec134294271da"
+  },
+  {
+   "titulo": "Mayor escrutinio y retrasos, la cuenta de Los Bronces para Anglo va más allá de la multa",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdlhGLWEzbUpUTGFoUlFLQU1NbHFxR0sxRUhIb012NXB4eDJrdWg1TGV5bUNicHl1aVd3ZXpnQXZEYTNPUmFNN0w1QVc4ekw3Y3RmdXpyQWZESlRmRWxWSDJzcG45Rk9GaC1hTGFhaXVkcVR4OHhKSm5tMFplM1JUOU0yN3pHLXZtYnByS3NUVEJ2LUZBY0JvbVZiMWFqeEdBU1VKczRsVmM?oc=5",
+   "fecha": "2026-12-24T15:00:00+00:00",
+   "medio": "Diario Financiero",
+   "id": "9e70bf79ff80c770",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-24T16:02:09.093950+00:00",
+   "grupo": "9e70bf79ff80c770"
   },
   {
    "titulo": "Anglo American asegura que acotó paralización de Los Bronces: Además empresa admitió vulnerabilidades en el sistema de manejo de aguas",
@@ -793,7 +875,27 @@
     "Metropolitana"
    ],
    "recolectada": "2026-12-24T15:41:00.325431+00:00",
-   "grupo": "c1cc98be30dc740d"
+   "grupo": "9e88fc7d2a9894a0"
+  },
+  {
+   "titulo": "Anglo American confirma que Los Bronces permanecerá con sus operaciones suspendidas por otros 15 días hábiles",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa2NROVBPQ2pRWTYyNE9tdk1uSHlyN25zWDl5VXozeWxrTWh5VzY3UWdydXd2bndVUHV1TTZHTV81eHh6Q0FtZEhoMnlhVnZ0aHpWU1o1N3Y0SXl3OEQ3Z0c5ZHJsVG5UM2NubnpadF9mVE1MYXlJSkpNY2RWdXRlbHd0ZkpvTlBNTzFod0pQeUR3X3FqdENwNHl0SGctQkNVSHNlaF9FQ2wteV9rcG9kQ2NHaGk0REo1MFlZaHc1cV9nUFJyWFYwZExObFlzVVNhSFA4TUxkMA?oc=5",
+   "fecha": "2026-12-24T12:48:08+00:00",
+   "medio": "CNN Chile",
+   "id": "3e24a9b52aee286a",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-24T16:02:09.093950+00:00",
+   "grupo": "9e88fc7d2a9894a0"
   },
   {
    "titulo": "Anglo American no descarta prolongar suspensión de Los Bronces más allá de los 15 días hábiles",
