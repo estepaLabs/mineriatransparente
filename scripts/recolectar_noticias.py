@@ -19,6 +19,10 @@ Relleno: con --relleno se busca cada consulta por semanas, desde "desde"
 hasta hoy (operadores after: y before: de Google News), para traer notas
 antiguas que ya no aparecen en la búsqueda normal. Se corre una sola vez.
 
+Búsquedas internacionales: una faena puede tener "busquedas_internacionales"
+(consultas, debe_contener y tambien_contiene propios), que se buscan en inglés
+en Google News y Bing News de Estados Unidos. Esas notas llevan "idioma": "en".
+
 Solo se guarda título, medio, fecha, enlace y etiquetas. No se copia el
 texto de los artículos.
 
@@ -26,6 +30,7 @@ Uso:
     python scripts/recolectar_noticias.py
     python scripts/recolectar_noticias.py --todas                       (busca todo, sin importar la hora)
     python scripts/recolectar_noticias.py --relleno                     (busca por semanas desde la fecha de inicio)
+    python scripts/recolectar_noticias.py --relleno --solo-internacional (relleno solo de las búsquedas en inglés)
     python scripts/recolectar_noticias.py --rss-local test/ejemplo.xml   (prueba sin internet)
 """
 
@@ -51,6 +56,10 @@ FUENTES_RSS = [
     ("google", "https://news.google.com/rss/search?q={q}&hl=es-419&gl=CL&ceid=CL:es-419"),
     ("bing", "https://www.bing.com/news/search?q={q}&format=rss&setlang=es&cc=CL"),
 ]
+FUENTES_RSS_EN = [
+    ("google", "https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"),
+    ("bing", "https://www.bing.com/news/search?q={q}&format=rss&setlang=en&cc=US"),
+]
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 
@@ -75,10 +84,10 @@ def descargar(url, intentos=3):
     raise ultimo
 
 
-def buscar(busqueda):
+def buscar(busqueda, fuentes=None):
     """Prueba cada fuente RSS en orden y devuelve los items de la primera que responda."""
     errores = []
-    for nombre, plantilla in FUENTES_RSS:
+    for nombre, plantilla in (fuentes or FUENTES_RSS):
         try:
             items = leer_rss(descargar(plantilla.format(q=urllib.parse.quote(busqueda))))
             return nombre, items
@@ -206,6 +215,7 @@ def main():
     ap.add_argument("--rss-local", help="archivo RSS local para probar sin internet")
     ap.add_argument("--todas", action="store_true", help="buscar todas las faenas, no solo las de cada 15 minutos")
     ap.add_argument("--relleno", action="store_true", help="buscar por semanas desde la fecha de inicio")
+    ap.add_argument("--solo-internacional", action="store_true", help="buscar solo las búsquedas internacionales (en inglés)")
     args = ap.parse_args()
 
     config = json.loads(FAENAS.read_text(encoding="utf-8"))
@@ -231,7 +241,7 @@ def main():
         """Una nota se conserva si es posterior a la fecha de inicio de alguna de sus faenas."""
         f = (n.get("fecha") or "")[:10]
         return any(f >= inicio(por_id[x]) for x in n["faenas"])
-    ronda_completa = bool(args.todas or args.relleno or args.rss_local or ultima is None
+    ronda_completa = bool(args.todas or args.relleno or args.rss_local or args.solo_internacional or ultima is None
                           or (datetime.now(timezone.utc) - ultima).total_seconds() >= 55 * 60)
     a_buscar = objetivos if ronda_completa else [f for f in objetivos if f.get("cada_15_min")]
     frecuentes = {f["id"] for f in objetivos if f.get("cada_15_min")}
@@ -254,7 +264,11 @@ def main():
         for n in json.loads(SALIDA.read_text(encoding="utf-8")).get("noticias", []):
             # Se vuelven a aplicar los filtros por si cambiaron en faenas.json
             titulo_n = normalizar(n["titulo"])
-            n["faenas"] = [f for f in n["faenas"] if f in por_id and pasa_filtros(por_id[f], titulo_n)]
+            def filtro_de(f):
+                if n.get("idioma") == "en" and por_id[f].get("busquedas_internacionales"):
+                    return por_id[f]["busquedas_internacionales"]
+                return por_id[f]
+            n["faenas"] = [f for f in n["faenas"] if f in por_id and pasa_filtros(filtro_de(f), titulo_n)]
             if n["faenas"] and vigente(n):
                 etiquetar(n)
                 previas[n["id"]] = n
@@ -266,22 +280,28 @@ def main():
 
     consultas = []
     for faena in a_buscar:
-        for busqueda in faena["busquedas"]:
-            if args.relleno and desde:
-                ini = datetime.fromisoformat(desde).date()
-                hoy = datetime.now(timezone.utc).date()
-                while ini <= hoy:
-                    fin = min(ini + timedelta(days=7), hoy + timedelta(days=1))
-                    consultas.append((faena, f"{busqueda} after:{ini - timedelta(days=1)} before:{fin}"))
-                    ini = fin
-            else:
-                consultas.append((faena, busqueda))
-    for faena, busqueda in consultas:
+        # Cada consulta lleva su filtro (None = el de la faena) y su idioma.
+        grupos = [] if args.solo_internacional else [(faena["busquedas"], None, "es")]
+        intl = faena.get("busquedas_internacionales")
+        if intl:
+            grupos.append((intl["consultas"], intl, "en"))
+        for lista, filtro, idioma in grupos:
+            for busqueda in lista:
+                if args.relleno and desde:
+                    ini = datetime.fromisoformat(inicio(faena)).date()
+                    hoy = datetime.now(timezone.utc).date()
+                    while ini <= hoy:
+                        fin = min(ini + timedelta(days=7), hoy + timedelta(days=1))
+                        consultas.append((faena, f"{busqueda} after:{ini - timedelta(days=1)} before:{fin}", filtro, idioma))
+                        ini = fin
+                else:
+                    consultas.append((faena, busqueda, filtro, idioma))
+    for faena, busqueda, filtro, idioma in consultas:
         try:
             if args.rss_local:
                 fuente, items = "local", leer_rss(Path(args.rss_local).read_bytes())
             else:
-                fuente, items = buscar(busqueda)
+                fuente, items = buscar(busqueda, FUENTES_RSS_EN if idioma == "en" else FUENTES_RSS)
                 time.sleep(1)  # no saturar el servicio
             usadas[fuente] = usadas.get(fuente, 0) + 1
         except Exception as e:
@@ -294,7 +314,7 @@ def main():
             if (it.get("fecha") or "")[:10] < inicio(faena):
                 continue  # anterior a la fecha de inicio
             titulo_n = normalizar(it["titulo"])
-            if not pasa_filtros(faena, titulo_n):
+            if not pasa_filtros(filtro or faena, titulo_n):
                 continue  # el título no menciona la faena o el tema
             it["id"] = clave(it)
             if it["id"] in previas:
@@ -306,6 +326,8 @@ def main():
             medio_n = normalizar(it["medio"])
             it["tipo"] = "comunicado" if any(f and f in medio_n for f in fuentes_empresa) else "prensa"
             it["faenas"] = [faena["id"]]
+            if idioma != "es":
+                it["idioma"] = idioma
             etiquetar(it)
             it["recolectada"] = ahora
             previas[it["id"]] = it

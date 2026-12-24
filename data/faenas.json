@@ -41,7 +41,27 @@
       "ubicacion_aproximada": true,
       "region": "Metropolitana",
       "cada_15_min": true,
-      "desde": "2026-11-25"
+      "desde": "2026-11-25",
+      "busquedas_internacionales": {
+        "consultas": [
+          "\"Los Bronces\" Anglo American",
+          "Anglo American Chile spill",
+          "Anglo American Mapocho river"
+        ],
+        "debe_contener": [
+          "los bronces",
+          "anglo american",
+          "mapocho"
+        ],
+        "tambien_contiene": [
+          "los bronces",
+          "mapocho",
+          "spill",
+          "river",
+          "toxic",
+          "contamina"
+        ]
+      }
     },
     {
       "id": "las-tortolas",

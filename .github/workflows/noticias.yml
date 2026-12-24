@@ -10,7 +10,7 @@ on:
   workflow_dispatch:       # permite correrlo a mano desde la pestaña Actions
     inputs:
       modo:
-        description: "normal, todas (busca todas las faenas ahora) o relleno (busca por semanas desde la fecha de inicio)"
+        description: "normal, todas (busca todas las faenas ahora), relleno (busca por semanas desde la fecha de inicio) o internacional (relleno solo de las búsquedas en inglés)"
         required: false
         default: "normal"
 
@@ -38,6 +38,7 @@ jobs:
           case "$MODO" in
             todas) python scripts/recolectar_noticias.py --todas ;;
             relleno) python scripts/recolectar_noticias.py --relleno ;;
+            internacional) python scripts/recolectar_noticias.py --relleno --solo-internacional ;;
             *) python scripts/recolectar_noticias.py ;;
           esac
 
