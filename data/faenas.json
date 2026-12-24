@@ -41,7 +41,50 @@
       "ubicacion_aproximada": true,
       "region": "Metropolitana",
       "cada_15_min": true,
-      "desde": "2026-11-25"
+      "desde": "2026-11-25",
+      "busquedas_internacionales": {
+        "consultas": [
+          "\"Los Bronces\" Anglo American",
+          "\"Los Bronces\" mine Chile",
+          "Anglo American Chile spill",
+          "Anglo American Mapocho river",
+          "Chile copper mine spill river"
+        ],
+        "alternativas": [
+          {
+            "debe_contener": [
+              "los bronces",
+              "mapocho"
+            ]
+          },
+          {
+            "debe_contener": [
+              "anglo american"
+            ],
+            "tambien_contiene": [
+              "chile",
+              "spill",
+              "river",
+              "toxic",
+              "contamina",
+              "pollution",
+              "environmental damage"
+            ]
+          },
+          {
+            "debe_contener": [
+              "chile"
+            ],
+            "tambien_contiene": [
+              "spill",
+              "toxic",
+              "contamina",
+              "pollution",
+              "environmental damage"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "las-tortolas",

@@ -559,17 +559,29 @@
 
   /* 5. Contador de noticias del evento, con barras por día desde el inicio. */
   var INICIO_EVENTO = '2026-11-25';
-  function contador(d, hoy) {
+  function contador(d, hoy, medTabla) {
     var notas = notasBronces(d).filter(function (n) { return diaChile(n.fecha) >= INICIO_EVENTO; });
     var hs = historias(notas), medios = {}, porDia = {};
+    /* País de la sede de cada medio (data/medios.csv). Los agregadores, que republican notas
+       de otros, y los medios sin país identificado no se cuentan como internacionales. */
+    var sede = {};
+    (medTabla || []).forEach(function (r) { if (r.medio) sede[String(r.medio).trim().toLowerCase()] = r; });
+    var intl = {};
     notas.forEach(function (n) {
       var m = medioLimpio(n.medio); if (m) medios[m.toLowerCase()] = 1;
+      var s = m ? sede[m.toLowerCase()] : null;
+      if (s && s.tipo === 'medio' && s.pais && s.pais !== 'Chile') {
+        var nom = s.nombre || m, kk = nom.toLowerCase();
+        (intl[kk] = intl[kk] || { medio: nom, pais: s.pais, n: 0 }).n++;
+      }
       var k = diaChile(n.fecha); porDia[k] = (porDia[k] || 0) + 1;
     });
+    var listaIntl = Object.keys(intl).map(function (x) { return intl[x]; })
+      .sort(function (a, b) { return (b.n - a.n) || a.medio.localeCompare(b.medio, 'es'); });
     var c = tarjeta('Contador de noticias del evento', 'Noticias sobre las descargas de Los Bronces al río San Francisco y al Mapocho, publicadas desde el ' + diaTxt(INICIO_EVENTO) + '.');
     c.classList.add('dd-ancho');
     var k = el('div', 'dd-kpis');
-    [[notas.length, 'notas publicadas'], [hs.length, 'historias distintas'], [Object.keys(medios).length, 'medios'], [porDia[hoy] || 0, 'notas hoy']].forEach(function (x) {
+    [[notas.length, 'notas publicadas'], [hs.length, 'historias distintas'], [Object.keys(medios).length, 'medios'], [listaIntl.length, 'medios internacionales'], [porDia[hoy] || 0, 'notas hoy']].forEach(function (x) {
       var b = el('div', 'dd-kpi'); b.appendChild(el('span', 'mp-big', num(x[0], 0))); b.appendChild(el('span', 'mp-sub', x[1])); k.appendChild(b);
     });
     c.appendChild(k);
@@ -597,7 +609,12 @@
     var ej = el('div', 'dd-eje'); ej.appendChild(el('span', null, diaTxt(INICIO_EVENTO))); ej.appendChild(el('span', null, 'Más notas: ' + diaTxt(pico) + ' (' + (porDia[pico] || 0) + ')')); ej.appendChild(el('span', null, 'Hoy'));
     caja.appendChild(ej);
     c.appendChild(caja);
-    c.appendChild(el('p', 'mp-sub', 'Cuenta las notas que el sitio recolecta tres veces al día desde Google News y Bing News; algunas notas de los primeros días pueden no estar. Una historia junta las notas de distintos medios que cuentan el mismo hecho.'));
+    if (listaIntl.length) {
+      c.appendChild(el('p', 'mp-sub', 'Medios internacionales: ' + listaIntl.map(function (x) {
+        return x.medio + ' (' + x.pais + (x.n > 1 ? ', ' + x.n + ' notas' : '') + ')';
+      }).join(', ') + '.'));
+    }
+    c.appendChild(el('p', 'mp-sub', 'Cuenta las notas que el sitio recolecta tres veces al día desde Google News y Bing News, con búsquedas en español (Chile) y en inglés (Estados Unidos); algunas notas pueden no estar. Una historia junta las notas de distintos medios que cuentan el mismo hecho. Los medios internacionales son los que tienen su sede fuera de Chile, según la lista data/medios.csv; no se cuentan los sitios que solo republican notas de otros, como Yahoo o MSN.'));
     return c;
   }
 
@@ -636,7 +653,7 @@
       '.dd-g24{margin:14px 0 6px}.dd-g24 h3{font-size:1rem;margin:0 0 6px}' +
       '.dd-g24-svg{display:block;width:100%;height:auto}' +
       '.dd-g24-ax{font-size:11px;fill:var(--color-fg-muted,#a39a90);font-variant-numeric:tabular-nums}' +
-      '.dd-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:6px 0 14px}' +
+      '.dd-kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:6px 0 14px}' +
       '.dd-kpi .mp-sub{display:block;margin:0}' +
       '.dd-graf{margin:0 0 8px}' +
       '.dd-barras{display:block;width:100%;height:110px;border-bottom:1px solid rgba(255,255,255,.28)}' +
@@ -650,7 +667,7 @@
 
     Promise.all([
       cargar(B + 'mapocho.csv'), cargar(B + 'normales.csv'), cargar(B + 'mediciones.csv'),
-      cargar(B + 'cronologia.csv'), cargar('data/noticias.json')
+      cargar(B + 'cronologia.csv'), cargar('data/noticias.json'), cargar('data/medios.csv')
     ]).then(function (r) {
       cont.replaceChildren();
       var grid = el('div', 'dd-grid');
@@ -659,7 +676,7 @@
       grid.appendChild(mejoras(r[0], r[1]));
       grid.appendChild(noticias(r[4]));
       grid.appendChild(hechos(r[3], hoy));
-      grid.appendChild(contador(r[4], hoy));
+      grid.appendChild(contador(r[4], hoy, r[5]));
       cont.appendChild(grid);
     });
   }
