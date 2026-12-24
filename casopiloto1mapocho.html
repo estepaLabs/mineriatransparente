@@ -520,6 +520,41 @@ a { color: #e8a46a; }
     </div>
   </section>
 
+  <section class="mp-sec" id="exigencias">
+    <h2>Lo que se le ha exigido a la empresa y de qué se le acusa</h2>
+    <p class="mp-intro">Resumen de las exigencias formales que autoridades y tribunales han hecho a Anglo American por el episodio, y de las acusaciones formales en su contra (cargos, denuncias, querellas y demandas), junto con lo que la empresa ha dicho o hecho al respecto según fuentes públicas. Una acusación no establece responsabilidad: los procesos están en curso. Cuando no hay una respuesta pública conocida, se indica.</p>
+    <div class="mp-card" id="card-exigencias" data-embeddable>
+      <h3>Exigencias a la empresa</h3>
+      <div class="mp-table-wrap">
+        <table class="mp-table fichas" data-source="exigencias" data-row-key="id">
+          <thead><tr>
+            <th data-field="fecha">Fecha</th>
+            <th data-field="quien">Quién</th>
+            <th data-field="que_se_pidio">Qué se exigió</th>
+            <th data-field="respuesta">Qué dijo o hizo la empresa</th>
+            <th data-field="fuente">Fuente</th>
+          </tr></thead>
+          <tbody data-draw="tabla-exig"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="mp-card" id="card-acusaciones" data-embeddable style="margin-top: var(--cds-gap-md)">
+      <h3>Acusaciones formales</h3>
+      <div class="mp-table-wrap">
+        <table class="mp-table fichas" data-source="acusaciones" data-row-key="id">
+          <thead><tr>
+            <th data-field="fecha">Fecha</th>
+            <th data-field="quien">Quién</th>
+            <th data-field="acusacion">De qué se le acusa</th>
+            <th data-field="respuesta">Qué dijo o hizo la empresa</th>
+            <th data-field="fuente">Fuente</th>
+          </tr></thead>
+          <tbody data-draw="tabla-acus"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <section class="mp-sec" id="noticias-recientes">
     <h2>Últimas noticias sobre el evento</h2>
     <p class="mp-intro">Esta lista se actualiza sola varias veces al día con las noticias que recolecta Minería Transparente desde Google News y Bing News. Solo se muestran el título, el medio y la fecha, con enlace a la nota original. <span id="nr-act"></span></p>
@@ -640,7 +675,7 @@ a { color: #e8a46a; }
 (function () {
   var BASE = 'data/los-bronces/';
   var files = { mapocho: 'mapocho.csv', cronologia: 'cronologia.csv', mediciones: 'mediciones.csv', descargas: 'descargas.csv',
-                transparencia: 'transparencia.csv', claves: 'claves.csv', fuentes: 'fuentes.csv', normales: 'normales.csv', comunicados: 'comunicados.csv', avisos: 'avisos.csv', historial: 'indice_historial.csv' };
+                transparencia: 'transparencia.csv', claves: 'claves.csv', fuentes: 'fuentes.csv', normales: 'normales.csv', comunicados: 'comunicados.csv', exigencias: 'exigencias.csv', acusaciones: 'acusaciones.csv', avisos: 'avisos.csv', historial: 'indice_historial.csv' };
   var raw = {}, calcs = {}, cache = {}, draws = {};
   Object.keys(files).forEach(function (k) { raw[k] = { status: 'loading', data: [] }; });
   function data(id) {
@@ -1341,6 +1376,24 @@ dash.draw('ch-mn', function (el) {
       srcCell(tr, r);
     });
   });
+  function tablaFormal(nombre, campo, msg) {
+    return function (tb) {
+      var d = dash.data(nombre);
+      if (d.status === 'loading') return;
+      tb.replaceChildren();
+      if (d.status !== 'ok' || !d.data) { failRow(tb, d.status, 5, msg); return; }
+      d.data.forEach(function (r) {
+        var tr = tb.insertRow(); tr.setAttribute('data-key', String(r.id));
+        tr.insertCell().textContent = window.mpDia(r.fecha);
+        tr.insertCell().textContent = r.quien;
+        tr.insertCell().textContent = r[campo];
+        tr.insertCell().textContent = r.respuesta;
+        srcCell(tr, r);
+      });
+    };
+  }
+  dash.draw('tabla-exig', tablaFormal('exigencias', 'que_se_pidio', 'No se pudieron cargar las exigencias.'));
+  dash.draw('tabla-acus', tablaFormal('acusaciones', 'acusacion', 'No se pudieron cargar las acusaciones.'));
   dash.draw('tabla-com', function (tb) {
     var d = dash.data('comunicados');
     if (d.status === 'loading') return;
