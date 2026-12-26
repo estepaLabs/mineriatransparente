@@ -1,9 +1,167 @@
 {
- "actualizado": "2026-12-26T05:03:48.255092+00:00",
- "ultima_ronda_completa": "2026-12-26T05:03:48.255092+00:00",
- "total": 3030,
+ "actualizado": "2026-12-26T11:50:38.417974+00:00",
+ "ultima_ronda_completa": "2026-12-26T11:50:38.417974+00:00",
+ "total": 3045,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Los relaves mineros ocupan más de 18 mil hectáreas en Antofagasta: solo 20 de los 57 depósitos figuran con plan de cierre",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNR0dtcEZSMDNqMW8xMEdvQnBMUDRoWWpGakpMVzR6VnREVGZWWl9ySjBMUkYxZHVzY1RhbFdpSU1Ic1BvM2RpMGt4eEVmWkFPQmFub2h1WWh6blRlMGlWSXNnbGU5Q01NNWdSbjMzaXhLcVhQMmNGR01JNGhwWkVKRWVEaElJeXJjR0t0REZuVExKb0JxVXhZRVpNd2llWjVGeGhWVFppLVJQV3JpOUxDQWdWQTc1elNzZE1JRE5vTE5xMFpmYlpiZDhwakxNUUxhaGRMQWdBQzJXNk5FaXc?oc=5",
+   "fecha": "2026-12-26T11:00:00+00:00",
+   "medio": "DUPLOS.CL",
+   "id": "71fd5fccce26cbc2",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional",
+    "general-antofagasta"
+   ],
+   "tipos": [
+    "relaves",
+    "cierre"
+   ],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2026-12-26T11:50:38.417974+00:00",
+   "grupo": "f2772afe72863c05"
+  },
+  {
+   "titulo": "Trabajo Minería: Lundin Mining busca mecánicos en Atacama",
+   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeTJvSURQdVhQLUlLaU9Ib0c4c2g5a1BDd0JfNEh2ai03Q1F6T0lhY1AyNVdQMnN4UHk0a2t6bFY3WXdyVDd4QjFWRWtYdFZXMUNwQzdNc1J3NThncXBSMHVxWHQ0YmtBc2xpRnJObkNRY2FMLW5aRkVMM09oVzU5NC1CSk4xUl9uWC1ZYmxR?oc=5",
+   "fecha": "2026-12-26T10:57:26+00:00",
+   "medio": "Chile País Minero",
+   "id": "155a1f33b5847d27",
+   "tipo": "prensa",
+   "faenas": [
+    "general-atacama"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Atacama"
+   ],
+   "recolectada": "2026-12-26T11:50:38.417974+00:00",
+   "grupo": "155a1f33b5847d27"
+  },
+  {
+   "titulo": "Minería chilena: los datos impulsan la productividad",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeGI2R3VzTGtLWFFQTk5nNkItSUVPelp4UWZJM1lJRlY5VWZhSnVOdW1RTHFtc1BSa2dyR054VS0tWGJNLWpmOWZLa2dabk9GZUJJZzhmUDMyakszRzE5MmFhaFQtc2JSMDBxSHB1cV9DaUVnODBwY1ItcF9kZmNJb1RFUmdEcmJxYnlB?oc=5",
+   "fecha": "2026-12-26T10:03:49+00:00",
+   "medio": "Portal Metropolitano",
+   "id": "f7cc0c1baffe0a47",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-26T11:50:38.417974+00:00",
+   "grupo": "f7cc0c1baffe0a47"
+  },
+  {
+   "titulo": "En el centro de las disputas: breve historia de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT1pYa2N6VWU5dnpFaGZ4Wmk4VVhIMHY2M0NXUmxFa3pIc3JUdks3WUdUZzVEN1RoRWlDbEZBd1djdkpjSU5RbUdSTlVCS09xR29CTW52QjluZllFUk9DUkxaRi1kdjB5cnNRRjc4bnNzZ2k1aEI4azR2RVVuM3F4SnR6M05Kd1VvcTJsMlQ2Mk5MWTMyOXZDSnBsZkc4bmN3?oc=5",
+   "fecha": "2026-12-26T10:00:00+00:00",
+   "medio": "La Tercera",
+   "id": "3f67f63ce1096f37",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-26T11:50:38.417974+00:00",
+   "grupo": "3f67f63ce1096f37"
+  },
+  {
+   "titulo": "Los Bronces: el problema es la regla",
+   "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LUmZOOThlQ3NQOWdzNlNWVnJqRWp6TGhVc0Mydm5Kek9XdHhmcS02c0tQbW93dWlDRjlVOHMxWUYxZlE2V1YtcVdLZzZOYWUxS3RKVFY4U25PNE9vTU8wYUplY2dJOVBlSllKekVmTTdUdw?oc=5",
+   "fecha": "2026-12-26T10:00:00+00:00",
+   "medio": "Resumen.cl",
+   "id": "f4e8885d6791f7c3",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-26T11:50:38.417974+00:00",
+   "grupo": "f4e8885d6791f7c3"
+  },
+  {
+   "titulo": "Gobierno ordena reabrir todas las bocatomas del Río Mapocho tras emergencia por contaminación de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZk41VW1IcHhCTGs2REVKQmtKbF9QZ1NXdE5QRVljTnJsejZZNy1Uc1hNa0liVFBvYXlKSXRGa3RsTWc2M3NOZHY3QnFodXhSWjNfTTBhSFA5VEdvTHBka2FSVFlzODBvamd0aDNWa2FwOTJhRVNVcTBPSUZWOE9RdlE4ZTJRSkxYMjhvSWFn?oc=5",
+   "fecha": "2026-12-26T09:30:00+00:00",
+   "medio": "Radio Paulina",
+   "id": "1486df652d103d8f",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-26T11:50:38.417974+00:00",
+   "grupo": "1486df652d103d8f"
+  },
+  {
+   "titulo": "Caso Los Bronces: la urgencia de evaluar los riesgos",
+   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc0FjWmNlRVZHRVdUODhuSlI3a3dXTjF3Qkkxa2NqdGRLbnBQaXZrQWpfZ1hUQ2oyRDI1UUVXcDlNc0FKQjAxSlNKaW5qVUFVSE14QUpFcDhPZXRkdTJxM1dtS1Q5bGNjeUx5TVVyRlh0NlljbEJxS3dhMFZyUF9ELVU3c2VZWnZXUlFtc01LcTJSYnJNZGFNRERn0gG7AUFVX3lxTE9SWWs0OHJsRXAyVFh3V2JzcFVjS25lWW5SNUNtMUxjbFJ1eGhpNzBtRmxfdl81ZHEwblIzQjJCYWpQOW81cFI5QUtNNkpacDBsMzJTWHlBWnZYeDJPMHZMR29SQUtvZHJzaGl1N08tUjA3Q2xqYmhyTjNEMDV1bjJVRFVnWmo1QXFTcmNYbVd6Z2JRaEtUUFNDTVd3bklZUXBqYW9temd4UndKNFQ4endoLXJRUk5QeGdjRDA?oc=5",
+   "fecha": "2026-12-26T09:00:00+00:00",
+   "medio": "La Tercera",
+   "id": "92442b4999d0b779",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-26T11:50:38.417974+00:00",
+   "grupo": "92442b4999d0b779"
+  },
+  {
+   "titulo": "Guerra del Agua en Los Bronces: Anglo American y el río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYVJvSW45d2tNQ29ZZmotYzhMTndWZlhCSmtkbkpneWNDQTdqckZKUG4tRXJEMnVMVlB5Z210VUFTeXBxWUNTS210NkxZY3Y4WGdBR0NZQmFiRzM2UUpfM2VKQVpCR1pkRXlOaXBpbk1TX3Fzak1qZ0M4SXdDd3JJWm1hR2RtWkVKNkVrS1Rtanc4R191Yjh4Ykw1eXFkMmFMSzdN0gGoAUFVX3lxTE5TME1tbEtpMklqRnFrUjZJYkRhZGRGWXVxd0pyWHlHTk5hVTk2NG5ZemlBR2xrd0FhNTl0N01RNEp2eXVJMU96cWo5TXNUbGdyNm1tV1lRMU8tZlFfUjdzLTlFNERIS0NMdW5YaFlZblRGdDl3X3pBbEZxQmdsUDlNZkpySEtjYWQ1Mnhid29JT1ZHNnJoTkhaMUFOR1NTUDc5LW9XWi1uZQ?oc=5",
+   "fecha": "2026-12-26T04:54:00+00:00",
+   "medio": "Urgente24",
+   "id": "2c3ee73b4d43e5e1",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-26T11:50:38.417974+00:00",
+   "grupo": "2c3ee73b4d43e5e1"
+  },
   {
    "titulo": "Gobierno presenta querella contra Anglo American por Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNm1BQjhaSlY2YXdfVjhJVEdwYXE5QkY0TVpFNGNCV1NJWmVNeWJKbUlDaHU4VlNWdF92MkFYeTJTbU9iVkVoUnJtR3RvMlcyNWgtdUg3eHkyNTFjZkFhclF2TEhrVTh0WW40SFlKaDgzQzVBWWs1eU9CVFhTVGRjekZWQjdpdHJoZnRXVGpaS1ZuT1MyVjJNZmhvN25nVlpMRjNZYTJTeXBFZw?oc=5",
@@ -425,6 +583,24 @@
    ],
    "recolectada": "2026-12-26T00:50:36.031662+00:00",
    "grupo": "b0bfa2627aa863dd"
+  },
+  {
+   "titulo": "Chile. Refuerzan cautelares tras envenenamiento del río Mapocho por minera británica",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONjg0Ym85S1A2NDdrSnRoLUlRYnZFYzBEdGdRNkdFQ0ZKZXJBZUVsSWdnTzNpVzhfOUFkSkZPS0lPN1R5LWh5RUpvU0VUNHpKUHVoNzcxb09va1dhUnhpZHpkTkYxN0xUdzRmQmtDdTRBbHd6TlRJTGU3TFozNDVhbWRvNXdRakRPLTFpUGQ1c0N4NkswOXVPU1RmVE9CSnFhU2pkY0szZFdfM1V6Wjc3RlNVYUJURUhkT1AzT19QNlM3T1lJcmpzM0ZLbmRWUmM?oc=5",
+   "fecha": "2026-12-25T22:00:49+00:00",
+   "medio": "Resumen Latinoamericano -",
+   "id": "42c7dba495c81d6a",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-26T11:50:38.417974+00:00",
+   "grupo": "c4c5703be25f30c2"
   },
   {
    "titulo": "Los Bronces: INDH ofició a ocho servicios del Estado para cautelar DD.HH. de afectados",
@@ -2558,6 +2734,24 @@
     "Nacional"
    ],
    "recolectada": "2026-12-25T00:50:43.809996+00:00",
+   "grupo": "4d19f145370c0434"
+  },
+  {
+   "titulo": "Tierras raras: Corfo subsidió a Aclara para ampliar la exploración minera hacia el sur de Chile",
+   "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xMUVXa1JhWXF6UUJBRDRwekdrVTAwTGY0S0R1enNuQmZBcDlmMDBWcnJrU2FOTHNxTEl3bXZuU09YLUFQVUs4bDQwRVVJUGVkN2ZnODNB?oc=5",
+   "fecha": "2026-12-24T18:42:20+00:00",
+   "medio": "olca.cl",
+   "id": "42477a6164fac9e7",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-26T11:50:38.417974+00:00",
    "grupo": "4d19f145370c0434"
   },
   {
@@ -17238,6 +17432,24 @@
    ],
    "recolectada": "2026-12-21T23:28:59.353404+00:00",
    "grupo": "75cc8cd882e425a0"
+  },
+  {
+   "titulo": "Los Bronces: la cronología de un proyecto minero que hoy enfrenta su mayor crisis ambiental",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObS1YVG1kWXlCa1c4UWlXTmpQdGZMbE1FbzcwckNUblNiVms3ODRfMl9wNWZpSXh5ZmNYQVUzWGpzRElGVURXdWVWcDJ4V0NvbXZwR0VXY1BoRl9WUTBzNENoZHFQOGZvRmc4ZDAxOVhNZDRLVmdteVMxSlpkUm10bnVIS2FOM2RfUW5ESHJLUUVkb1JTdWg5T0E3dUJhZ2dHQWV0WWRtSFhLdl85Zk5ySnBEdFp0YnJOcjNQVkd2X2JEMTlWOWJBeWUzb2cxZ1RraVNQUw?oc=5",
+   "fecha": "2026-12-21T21:57:05+00:00",
+   "medio": "Mala Espina",
+   "id": "f36a4b0020650ee3",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-26T11:50:38.417974+00:00",
+   "grupo": "f36a4b0020650ee3"
   },
   {
    "titulo": "Cámara aprueba por unanimidad comisión investigadora por emergencia ambiental en Los Bronces",
@@ -41414,6 +41626,24 @@
   },
   {
    "titulo": "Quebrada Blanca suma 8 ofertas de trabajo: los perfiles que necesita Teck hasta el 24 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRVZMTzZlLUpVYUxCMUFYOUVJaHQtVXRGV0FhYy1pRjRuQ1lKVndYanh1QmJ0WE04WGN5akFVZHZMVzZEYmZCdlppR0EzR25qQUo4VXV3Qm5CNXN0NWE0dTRycDJhWUpqSTd0MDJOWW9kN3d3MlFyZEs1ZURSRjRKb1dKNTVEUmxSX3dWbkdZX0dNYXlObHBBUU5VZWZlWWw1UW5jN3UzS29GUlBOUmxyRDh3REZ4eFU2MGwwcGpKcVItTzJMV0VqUQ?oc=5",
+   "fecha": "2026-12-15T14:47:57+00:00",
+   "medio": "elmorrocotudo.cl",
+   "id": "e728e7c87d007429",
+   "tipo": "prensa",
+   "faenas": [
+    "quebrada-blanca"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Tarapacá"
+   ],
+   "recolectada": "2026-12-26T11:50:38.417974+00:00",
+   "grupo": "2b5eb25441c5ba02"
+  },
+  {
+   "titulo": "Quebrada Blanca suma 8 ofertas de trabajo: los perfiles que necesita Teck hasta el 24 de diciembre",
    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ1cxbHFHY0gtR2tlel9qa0k4ZXl1QkRIX2hrdk9FQWNlTzhnM19qWnFRUE4yaWxfV3FvcE1EeHZYTHVOOEVYMFFaWXNRemlucWJOYUVkaFQ0dzFZV09wNko1aVNEMWRYb2RqMkRmSDRzcGhobW9xTm9JdXNnLXgtdGNxTnhwMjByZ1JkT3JjMV9pRmkxSkJfcW8zT2FYLW5nLXZ0aTdLdlRtWml5SlhaRWJnbm9vZWZtVk5Pd0x4VjVpaXVoWWF2Tg?oc=5",
    "fecha": "2026-12-15T14:45:20+00:00",
    "medio": "elobservatodo.cl",
@@ -45759,6 +45989,24 @@
    "grupo": "b05ef118171e734f"
   },
   {
+   "titulo": "Minera San Gerónimo busca trabajadores en Coquimbo: necesita operadores y electromecánicos",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzFXLW85aXFZVjNmWmI3RHIxMU52M25Sd2ZGSW5TeUlZeXNzcnlqVC02Vnpib2hxQW1wYlNYeE1CVVZDZ1RNUnRiaHVoSGVIblpfSU1SQlliT3R6S3ZlcXcyaVNwTkV1WFdYSm9jWnhmM09aNndSVkFuMl9mZGlWekhHeFBkTTBfUVpyNURRWHpqMlVFNzBOQkt1NGF1NzhGUjBjRFQtZU5uRXloZndyQ0V1UzV5S0ljcXlLdm9FRmNRMEtW?oc=5",
+   "fecha": "2026-12-11T17:11:35+00:00",
+   "medio": "elvacanudo.cl",
+   "id": "083061287de8c1ef",
+   "tipo": "prensa",
+   "faenas": [
+    "general-coquimbo"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2026-12-26T11:50:38.417974+00:00",
+   "grupo": "95096e4cf1dfcdf4"
+  },
+  {
    "titulo": "Contaminación del río Mapocho por faena minera: seis plantas de agua potable permanecen detenidas en Santiago",
    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS3dhVkJ5a1dnLXAwdWhqd0kxa0dJYkkyWjlWMkVmeEs2MjNoNHdXaWpYVjJTTG8waXkzaUdPbUFlWk91VnQ3eWNyMXI0UzZkUGIxakJUUGJkUnhFMkRQVXFGTS0yTU15cngxSUQyaUJMb3J5dDN5M3lOZ1djQmh1bFJFOFptV0VRMUZXNEQ5dm1TZnNVTjVpTkF3bjExUkItR3o0RXNwMVJ0UmZNdXpqUENQNmlVOUgxdFNlYnJONUNBTHZ3VzMzUGtwMEVxQXc?oc=5",
    "fecha": "2026-12-11T17:02:47+00:00",
@@ -45849,6 +46097,24 @@
    "regiones": [
     "Metropolitana"
    ]
+  },
+  {
+   "titulo": "Minera San Gerónimo busca trabajadores en Coquimbo: necesita operadores y electromecánicos",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON1dzRmpIUzdzMEF1a0FjZThmU21tNDZQWVpCWGM1Uy1WcHdrOEtRSXFiajhzakZXOXBVU0F1N01TdkRSSzdyZTIxUzJ2eWtaY05RR2FHWXIycjFIQ3ZvUHh3aDJnWGVONGZwWFRFMTRtNThqYlg3Q3BtQkZCSXBhZzR0dE5HM3dfcHpmaFZqZU5aN0gwME5vUXhLR3l6WU9uNFNTNVVwLWtzaTk1WmVIMU9Wa0hTM1Q2NU9yMnRCSmxRUVpZM0ppcmdmS0U?oc=5",
+   "fecha": "2026-12-11T16:21:50+00:00",
+   "medio": "El Quehaydecierto",
+   "id": "100c0cfdf05d2669",
+   "tipo": "prensa",
+   "faenas": [
+    "general-coquimbo"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2026-12-26T11:50:38.417974+00:00",
+   "grupo": "95096e4cf1dfcdf4"
   },
   {
    "titulo": "Codelco Andina impulsa capacitaciones en distintos oficios para vecinos del valle de Aconcagua y Chacabuco",
@@ -46650,6 +46916,24 @@
    "grupo": "3e43c2486a07b89f"
   },
   {
+   "titulo": "Minera San Gerónimo busca trabajadores en Coquimbo: necesita operadores y electromecánicos",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVUstS21tc1Vqdkw1X3ByTVJ5c3ZTcjVGWVBiVnNYOG1BLU9vNHE2OEltRjg2ejh3V0ZqU0F0bF92N1JCejExNlRxTEc4cFdRaDFRRUVLdEl4c1JGdnhsanpPY2dvSE5VQk9lMklGMVhpUGUxdDgyZHVjUDU2aG1TUW85aVp3Sll4Q2lMc0ZOOTZ6djdSQkROb0lNTW1wUHU0Sk9MWWZHbC0xTGdfSmI0UE1DZzlmT21RVUZuaHRaczRpeEttNlFz?oc=5",
+   "fecha": "2026-12-11T08:00:00+00:00",
+   "medio": "elrepuertero.cl",
+   "id": "6f9b188ae767e53a",
+   "tipo": "prensa",
+   "faenas": [
+    "general-coquimbo"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2026-12-26T11:50:38.417974+00:00",
+   "grupo": "95096e4cf1dfcdf4"
+  },
+  {
    "titulo": "Seminario Relaves 360°: Sernageomin despliega nuevas tecnologías para monitorear riesgos en la minería",
    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHJrMEhnQ2p2RWJjYks1Z0YyZmFQNklzbVQ5b0Z1X2pxSkZYbmUwRk94SUFIbDYydEl2cElTY29tQUhZb1RPcUZRdldscmU1Tm0yYUN0LW1WaFpGWGVSbDZBbFNEY0RjTTdTUTFmMkpHMFl3ODVYZFRxanRxNkE2cnhmZzQwR1VnRGlnTlhfVjVvT2lwY2pENjZjYVEzcFQ4eG9TMHE4ak8xUDNhVVFFYVZqYXdpcDRGQzNDag?oc=5",
    "fecha": "2026-12-11T01:41:44+00:00",
@@ -47426,7 +47710,7 @@
     "Coquimbo"
    ],
    "recolectada": "2026-12-19T19:38:55.792869+00:00",
-   "grupo": "1f8e06f0de854e8f"
+   "grupo": "97be6e0982adec2f"
   },
   {
    "titulo": "Sierra Gorda SCM presenta resultados del segundo Estudio Social",
@@ -47454,15 +47738,17 @@
    "id": "1f8e06f0de854e8f",
    "tipo": "prensa",
    "faenas": [
-    "centinela"
+    "centinela",
+    "los-pelambres"
    ],
    "tipos": [],
    "subcuencas": [],
    "regiones": [
-    "Antofagasta"
+    "Antofagasta",
+    "Coquimbo"
    ],
    "recolectada": "2026-12-26T00:50:36.031662+00:00",
-   "grupo": "1f8e06f0de854e8f"
+   "grupo": "97be6e0982adec2f"
   },
   {
    "titulo": "Minera Centinela, Zaldívar y Los Pelambres buscan trabajadores en Coquimbo y Antofagasta hasta el 1 de enero",
