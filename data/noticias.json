@@ -1,9 +1,219 @@
 {
- "actualizado": "2026-12-26T00:50:36.031662+00:00",
- "ultima_ronda_completa": "2026-12-26T00:50:36.031662+00:00",
- "total": 3010,
+ "actualizado": "2026-12-26T05:03:48.255092+00:00",
+ "ultima_ronda_completa": "2026-12-26T05:03:48.255092+00:00",
+ "total": 3030,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Gobierno presenta querella contra Anglo American por Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNm1BQjhaSlY2YXdfVjhJVEdwYXE5QkY0TVpFNGNCV1NJWmVNeWJKbUlDaHU4VlNWdF92MkFYeTJTbU9iVkVoUnJtR3RvMlcyNWgtdUg3eHkyNTFjZkFhclF2TEhrVTh0WW40SFlKaDgzQzVBWWs1eU9CVFhTVGRjekZWQjdpdHJoZnRXVGpaS1ZuT1MyVjJNZmhvN25nVlpMRjNZYTJTeXBFZw?oc=5",
+   "fecha": "2026-12-26T04:14:12+00:00",
+   "medio": "Diario El Centro",
+   "id": "290693adb96fe306",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "28705c3427d3e7bd"
+  },
+  {
+   "titulo": "Familia de Coquimbo acusa a minera Kinross por presunta exposición de niña a metales pesados",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSmo1clB1X19sODBpTDRJYVVQaFZRZE5PY05uQ2d6UnlPamptdXJGTlliSk40S3lTNHlLVXVFNjRxZ2N1VUZFckJ5cVl3cU01TVBneHozcWpUQWctY1Q0M1lpYVN3dXZsa0o0UEtOT0lKWlFRM2JNS3lFdkJuSUQwa0h6SkFkY3hJUFFzOFM1SUVsOElHYWlRZ0h2ZzlrYXN3eU1LRmpkb1ZWaGhaRmFiYmZuOW50cmJPYVhmRktUQnRmWjRGOW1xaVNyQ21QRHJf?oc=5",
+   "fecha": "2026-12-26T03:10:13+00:00",
+   "medio": "Epicentro Chile",
+   "id": "01aae89043dce607",
+   "tipo": "prensa",
+   "faenas": [
+    "general-coquimbo"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "89a36a8d240e6723"
+  },
+  {
+   "titulo": "Qué estudiar para trabajar en minería: las especialidades técnicas con mayor demanda hacia 2034",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ0hYWERlOWFlOHhya181LUhYd0lRNUZsNDlMektqMzBOMEZEZHdVNnhlbGFaNG5Fb201enRlajFuN3Z6bXJSa3ZwZlVQQXZjTDMzeHJJd1BtY00ydDFqeGI4R2dpdWR1MnJzc2FpUlRFYmIwLUxzc0trNjhNYW1Ba04zZDJIa3BrVlN4MlJUZkxWYmEtMjI5UUFJUC1TbjBtY2kxRGZfel9NTU8xLTRKLW1nZlh2eW10?oc=5",
+   "fecha": "2026-12-26T03:01:44+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "4550b86afe39f589",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "4550b86afe39f589"
+  },
+  {
+   "titulo": "¿Trabajas en minería o tienes un oficio sin título? ChileValora permite certificar tu experiencia laboral",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd0kyNDBMdGtTeGJoSGpWYlhDTl9jamdCMmlNRXpyZzJlSzY2M0Jjb3Y0Y3hTUHM0a2Q3bHZZMXpTQjVGZW1aX1RVWkdYZVh4ZzlCdENOSHFVbmNRY0I0bWctZklYM0k4TG5yNVhubTB5dW41Rkd0dGVtbWFUbS13Yk5sNDE3OUVaZzV0aHpLLWRzWWJqZXlZNFp1cExtcHFqQ19JVUEyRkJ6RmRMeVprbWtwdUxidXp5b214dzBvMFFmVmE5?oc=5",
+   "fecha": "2026-12-26T02:51:01+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "98c79c0fa09ca9c3",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "98c79c0fa09ca9c3"
+  },
+  {
+   "titulo": "Cómo obtener la licencia clase D que Codelco valora en su convocatoria de operadores mineros",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzRaTTdwRi1oVkR2bG5XUEJXMHFmNVBLMWhoWUFuREdMb1FzMUd4aFVVUXFpdGtPdFEwbHRiSERLLU9nblVXclhQdENLeG1USkV6OFNNd2ZkbE91Z2VNN3lzLXVmSVduTkUtU2Zob3R3cm1KNnMwakFhV3RuMTkyNmZYRkVITm1PQ1NTZlRwSzhSNTlkNGFQSnhnUHRlcTlqdmVkLU8tWGR4ZUJORVA5VHVpQVdTdw?oc=5",
+   "fecha": "2026-12-26T02:36:19+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "705ec6c94d0aa5ff",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "705ec6c94d0aa5ff"
+  },
+  {
+   "titulo": "Constituyen comisión investigadora por contaminación de minera Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnJ3RnlOTW9Iei1XNXEzZmJnZ3hYZWZjLWRaWGhNaTVMRlRHUDZqeHpzOFoxTHhQSllOTmVmYnJMdnkzbnAwdExVRFdQdVEwOEJuclJnalVxV0h6LXZycnNiUjlfX3ZLZ3lNbjY0WEVic2UxeDFhc25RMkk4NjJ4WVRteEhlN1UyNTNsRlBoeFpIMzltX25KTEQxZ0JQZDNsdUUtTEpnWHFfX3dYMjRvbm9nNA?oc=5",
+   "fecha": "2026-12-26T02:29:42+00:00",
+   "medio": "Diario El Heraldo · Linares Chile",
+   "id": "1c84a3e7a940a69b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "1c84a3e7a940a69b"
+  },
+  {
+   "titulo": "Quiénes son los dueños de las minas de cobre de Chile",
+   "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZnhvSjBrR3FselhJMG43aDV5eGptWlZoa2JXdVc0TXZJbXJ5RWFRWnJDZEFtZUdpSTg5azZzX0w4OFNPZG1rR2E5MWtfTHFodml0WHFjb3Q2M1pOeDllYnpzNjlnMElSVENUMjk2VTIwaEk5TDM4M1JORFIzQXJNanZQLWRlZWxTb0E?oc=5",
+   "fecha": "2026-12-26T02:07:40+00:00",
+   "medio": "Chile País Minero",
+   "id": "c7b0d0cb4aedddf0",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "c7b0d0cb4aedddf0"
+  },
+  {
+   "titulo": "Codelco, Collahuasi y Antofagasta Minerals aportan sus expertos para enfrentar la crisis de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYzdkVG1oalctVk9PRHVMcVFadG9kajM3eUctSF93RnNhR1QwSWphU0RpUVE3U2Fwd25La1RmWnJvbjFMNThKcmJvN2oxYzM2SWRKS24yT2hpWUhQVlVkOC1PRFVPZHd2R3laRXBib083a0FYRDA4WmxGYjY0b1FzVmZRVko4dlVQRlh5Sk1oazJINkhvVkhRRG5WZE8tSUNnRWRwNlBhV2tRUDJHV01mRk03Y3VyMmloemg2bkgyTUZrd0k?oc=5",
+   "fecha": "2026-12-26T02:03:10+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "e734f701517aa8c5",
+   "tipo": "prensa",
+   "faenas": [
+    "collahuasi",
+    "general-nacional",
+    "general-antofagasta"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta",
+    "Tarapacá"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "e734f701517aa8c5"
+  },
+  {
+   "titulo": "Sernageomin inspecciona con drones Las Tórtolas y no encuentra evidencias de un eventual colapso",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc0FXWEFneTFWYTJINFdLWjd5NVBpUlhiTTg5UzFfaWZtSVZkSFNYeGNISE5tMDFRemlvN295TjhtdEltbkVadnZTYTI1VGd3WVE4czBhNGhxSUFhSmd4am5nbDlYNV9NMUk1bzFhR2Q4Z1dJNW9WTHotWjJ0cDY4U0R6QnRpN0RWbWhnb0hvN2JvbnUwbnVueEMwS1dSYjBFeUVldEIzLTVKckhMaC1GZEdLaDk1WEwwaXFn?oc=5",
+   "fecha": "2026-12-26T01:57:08+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "b20a019d11db73e0",
+   "tipo": "prensa",
+   "faenas": [
+    "las-tortolas",
+    "general-nacional"
+   ],
+   "tipos": [
+    "geotecnia"
+   ],
+   "subcuencas": [
+    "Estero Colina (Mapocho bajo)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "b20a019d11db73e0"
+  },
+  {
+   "titulo": "Familia de Coquimbo demanda a minera Kinross por presunta exposición de su hija a 13 metales pesados",
+   "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxONDg1dG1yTXhfSzJlNGtRTlhQRWU3dVpqSVhIU3c5Nng2cF9JaXVYQ2tXS2hCSkdwZGdqaXlLYTFSdGQ1ZS1scXRfeVZUVHN1RWdwOVVvSWx5ekVYTzBNejFYcm1uaDFUM0hHMXZJaVBSdW5DV09PRzlWbVJBTkpCc09pOEtfR3JUV2JRMHR1Rkd3eXdKUXVTeUtGeVpxVE9YSVFIangyUzYyWW5KcGZwTWpGQnYzbWQ4Mm43TlU5OHYtNzFqWHFneXFBOEtJNGdZdWtkb2ZVakxuMEdKVkxwR2Y5aThlNEN6NGlNNUpnTWJhZ1N3Vm9PeWE1ajJMNGhXZEtuclpsNUZPejVw?oc=5",
+   "fecha": "2026-12-26T01:56:17+00:00",
+   "medio": "BioBioChile",
+   "id": "89a36a8d240e6723",
+   "tipo": "prensa",
+   "faenas": [
+    "general-coquimbo"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "89a36a8d240e6723"
+  },
+  {
+   "titulo": "Drones láser y radares satelitales: así vigila Sernageomin la estabilidad de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlXcHdZcl9RMG9xRzJqcHIyZkk3ajJOQVVRWndrRmVOcGlGbV9SQ01xWVBMLW5QMThTNlZkM0pEMzZKY3dkb0FGZGpBTUxLSkdJdXBNb05CZVIxa3RXUFNrMTM1SHZfSEZ6Y3IydGtrUWFlbjlxSnhZUFRSMnJvUWJraGt4RG8tT2tUMUstc3lYbU5weTJiT1dUNkFlWlo3ZkFadGJmRTg1a1FMR2sw?oc=5",
+   "fecha": "2026-12-26T00:59:02+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "484382dc44bf8d6e",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "484382dc44bf8d6e"
+  },
   {
    "titulo": "Emergencia en Los Bronces: Gobierno confirma apertura de las bocatomas del río Mapocho",
    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQamZSQWprX0VQVm4tOXFxRUhmSExYcmNZY0ZRSmNCS01FdHA3S1AySFBVelNnLWJBelNqT1FBaUExaVJET2VkenBWMlV3WlNjVkpuNFFtTEQtdDZ2bGI0ZEYwSTY3TFBWWk0wZUZyUVVTNWJYcW5GejZEUG5DLVZmaWNyakNJS1hsbkxNdnlNUWpuWEFQN2FoSldTdTQ3b240dFV5ZU5aY1VKOGNzbnlRaGUtUVJJWFZkX1pLSjZR0gHSAUFVX3lxTE1KcHRpM3h1bVREUVNVVV8zZHFXZmxFT0p1RTBwSTZNMHYzOU5TOGJ6LTdmSnZKakxQSW5uWHp4cE1aUFhXenJvZ0pCNkdCZzB5NUpqN3hId2Y5amdCUUVZeVBtVHMwejFyTmtYaDFPZjhvV0lja2tmRG5uSlB5YVhaa2FfRHhpUEs2dUpyUjhteTdYNTR2QzUzOUpOSzhoQnl3MVBDT0dkYXNhNnZFNkVmSmFwM05oQjRoT2g0UHNGWlJLeDVtNEo3UmZIa2xMcE1tUQ?oc=5",
@@ -235,6 +445,28 @@
    ],
    "recolectada": "2026-12-26T00:50:36.031662+00:00",
    "grupo": "4fc45bfc3038242c"
+  },
+  {
+   "titulo": "Gobierno descarta nuevos vertimientos desde Los Bronces y anticipa reunión con CEO local de Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYW9sU1JNeU1jSS0wMWMwc0pySTRGZ2k2M0xlaU40S3R5R1FIVThsakFTdWEzdFNyZ3F4REtGZG1XVE5aN0JvWFlRNU1yYkxDRUZXSVo1OW9rQUZOdmF1ZzZSZG9hQk9IQm9GQUpBdjFqOVlpNGl0akozTEZ5V1BRMy14R0h2cFZrVjJUbG5jdzM5OTZPYWplcF9fRUxLNXBaOUVLZXRQR3JMWlRzTk9jTWE4WWlnUlkzSXNZMGxDTkxmSzl5Smh5cTZvX0JSTlV0RTBLZmJIM0JpZ9IB7gFBVV95cUxQb1JlbEtheThLZHFGR01jSTdUZEIzYXNmMXYxQWNsRHlrNWpVaXp0SVhQdExkTURpcVV4MXpSNUx5Q1BIWW5SRTYyMXVsY0JkOFVJREdWSGxlVFNEWm56VzV3dm5NY0ZJa1JnN3RXbWp4Rlc4ZmxpMU1PN3lLZ0xLbUl5YUFQTnlaakRFNFRJOU5TbVNiU0VrQ0Jud0tHaFhacWhBcG53YXlpb2cwOXhCWjU3VjJSR1p4ckE0QjhieVVlMDRpaTNLRHJJQlEzT2FlejZfTEFpNUM3bjhES0FnRFZ1N2JySWZaN2ZZQ01n?oc=5",
+   "fecha": "2026-12-25T21:56:16+00:00",
+   "medio": "ADN Radio",
+   "id": "c72cbbcb38993108",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "c72cbbcb38993108"
   },
   {
    "titulo": "Producir una tonelada de cobre en Chile exige US$317 adicionales de gasto operacional",
@@ -668,6 +900,28 @@
     "Metropolitana"
    ],
    "recolectada": "2026-12-25T17:31:02.426822+00:00",
+   "grupo": "7cd2d4e903cd823f"
+  },
+  {
+   "titulo": "Gobierno suma al mundo académico al combate de la emergencia por el derrame de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTUJZZnVST2Y3YzdNNDdBUkJibmZvVVhzRkxBYllvTmNtbVpxdkVTMEphc1hmVEQ4bXN3MV9RZlJxYVRxamd0Z0ItWGZabUZfV1UwUEtsTjJKN3QtREF1bi1veVJjdU1FellzT21MQ2QtSklndFVQSzQtM3ptWXN1U0pvcjZoSGU4eGozOFY1MFRQenh2NFY5S3h1SzRSUHVXSWMtZ0xaUmdQV0lkTGJERmhvbUVhSHh3WHFNcVNuVkhwY2J6TDFkY1d0MkhCNEZteXlqeFFCQTRYenB5SlNKdVNad3RQVjgyeXlEZmJwMA?oc=5",
+   "fecha": "2026-12-25T16:27:25+00:00",
+   "medio": "BioBioChile",
+   "id": "e809262d2b4f9bab",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
    "grupo": "7cd2d4e903cd823f"
   },
   {
@@ -1182,6 +1436,28 @@
     "Metropolitana"
    ],
    "recolectada": "2026-12-25T17:31:02.426822+00:00",
+   "grupo": "a4d3e7c15f168d65"
+  },
+  {
+   "titulo": "INDH oficia a 8 organismos tras derrame de Los Bronces: piden certezas en agua, alimentos y salud",
+   "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNa1VoS0dGc3NwMS1wRmJoM0JubXNsYWRRN1FDeS1LQ1FJZEplcWppVWJDNlNCc1lGc1FSODBoOUtrUnVkYlI4cnMyWVE1QVZGVXRlWmlhSkNYU0pqUWkyMVJ2WTh2bWwtdmV4NzBHS0piVnVDbnk0Q05Hb2gwdDRBa2RRdl83akV0dnNLVG5FUkRnTkF4dnhpQkE4MnhLZ19XaEg2ZHRXWi10a0V2azhFVmM0WHQxalAyMXNoMVd0NEp0NDQ0bFU5UTRSWURMUFFkQk1iYlpuSmQ1Nl95Q2FLNW1OMkRGMTNGdjNNdEFkUU9rWUlNZ0ZaMURLWkcyTnhZQXB0X3FRWGpBUQ?oc=5",
+   "fecha": "2026-12-25T12:46:38+00:00",
+   "medio": "BioBioChile",
+   "id": "d6c0dde9b1e44b80",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
    "grupo": "a4d3e7c15f168d65"
   },
   {
@@ -3684,6 +3960,24 @@
    ],
    "recolectada": "2026-12-24T15:41:00.325431+00:00",
    "grupo": "e564dc7d66cc41c4"
+  },
+  {
+   "titulo": "Anglo American extiende por 15 días hábiles cierre de mina de cobre en Chile",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbDFlMXg3U3N3ZUE1TE5WQlZuUFRIcUNtendXRGNYQzNGbHpfQmN3eGtvajVFSklUbVd4MDUzRG5vX0JaSFBNOWJjdWtoZElQdlNoNHUtQnpZZ0ZwMWJ4bWNxaXBzelg4RjB5c3FvVDBSUmtmX3JUeHVTSndOYWI4X1dNUXNfMXZWWGFoSVE3MXFYMWhsMnliTQ?oc=5",
+   "fecha": "2026-12-24T14:07:59+00:00",
+   "medio": "Yahoo Finanzas",
+   "id": "700762a772e2d92e",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "ec279a7ebca61128"
   },
   {
    "titulo": "Kast encabezó nuevo comité de emergencia por situación ambiental en Los Bronces",
@@ -36037,6 +36331,24 @@
    "grupo": "9ce3d3fe623fab1e"
   },
   {
+   "titulo": "Codelco reúne 20 ofertas de trabajo en Antofagasta, Atacama y O'Higgins: conoce los cargos disponibles",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNckJzemF0amhnYWpTVkNpaHp0bzM2VVBqRXRwTGFIZDFIU1MtOW9SQkZrSWVNcTZOSzZraVBodW0td0dLYTdMM1dmemE5OVlmblpPMTIzbjljVjA0VURZSGVmMnVxWWVmb0pTRmtxcmVmVkNKeGltS2ZTVUswaHlFcG1yVE1GV2FsZE4tT3dxZ0pVekQ3LXRtc1lrX1pGNzRZOVo1MlJuY0xFWGlqbzczWnJvSlJ1YXhmUGxobWhrdFZrUWVfY3VJ?oc=5",
+   "fecha": "2026-12-17T15:01:02+00:00",
+   "medio": "elrancahuaso.cl",
+   "id": "ae9182a584216455",
+   "tipo": "prensa",
+   "faenas": [
+    "general-ohiggins"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "O'Higgins"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "ae9182a584216455"
+  },
+  {
    "titulo": "Gobierno chileno aumenta inspecciones y refuerza controles tras registrarse 13 muertes en la minería nacional",
    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOclY3anJDbWRSYXZLaF9zc1JZcHRrVFNfN3c0a2FrMmh3bER0cklUMzMtZFRhdUp4Y2FTTXd6WE9JZms2V19lUUFHWHkyZ3A2bGlBSnpsRnd0bXRzM2IwZFl4UDBRWW5PeHdtM2FTbkZMSE9acmVsUk5YdGpFSTFjOGVmdGpUQXBhanBNM2dwWTMyaFk4cERkVlNmcWczaVlEczQwcTRwNjBtUWtxcW9DQnh0dEJHWC15WDdiVjhPVS1yREoxNWFkLVNFOVJJS0tDV1E?oc=5",
    "fecha": "2026-12-17T15:00:05+00:00",
@@ -45647,6 +45959,24 @@
    "grupo": "90c9a551f8672701"
   },
   {
+   "titulo": "Minera San Gerónimo busca trabajadores en Coquimbo: necesita operadores y electromecánicos",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX1BHUXRuZVBRR1lwSTJIM0ZXWE5wMjVMeEJCMFFrTkhVcTlobjBrZ2NGbS05cUFBeWZnZjVEN21rZ0ZEUi13UjBEaVduQ181STVkR0FuS3A3VjhFMkxJZVpiUlNKSUk0VkgzMHRwWXZIRE1PTGx2b2QtaGMtYVZkOE9zWFpYMUFkSTNwN1YwV2hWQWtvaTdNSHhWSWtvREZjMnk4X1lwX3VadlNTTlBSLVd2by10aS1DU0JYRDZSZnpmdW8?oc=5",
+   "fecha": "2026-12-11T15:44:31+00:00",
+   "medio": "elnortero.cl",
+   "id": "ab4029a20f0d15d2",
+   "tipo": "prensa",
+   "faenas": [
+    "general-coquimbo"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "95096e4cf1dfcdf4"
+  },
+  {
    "titulo": "Mesa del Senado se reúne con China Minmetals y plantea profundizar la cooperación minera entre Chile y China",
    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUWZKTHAwd3BuS0ZoYm43elVveWl6TFVjaVZnU0txWWQwVVNCZVJqUUxxdXZ4Q0kxTmVaVWtwTDhEbVJyczlqT05YN2ppazBEYU53SVhsNTlFRmJQZDNKd2poQV9CQ3RUWTVHTnNUbU5wdTFUeXlmZWFLWjlNaGFrMG80LTBRX3o2WWllZFcwM1U5UmRjVTVRdkE0dFJna3g1RUViWW04U204N05GcFgyRTZxajhiUQ?oc=5",
    "fecha": "2026-12-11T15:44:25+00:00",
@@ -47002,6 +47332,24 @@
     "Coquimbo"
    ],
    "recolectada": "2026-12-19T19:38:55.792869+00:00",
+   "grupo": "8835c6a8f9a43ee5"
+  },
+  {
+   "titulo": "Teck busca trabajadores en Coquimbo: abrió 3 vacantes para Carmen de Andacollo hasta el 13 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWGVpbjhfaldUY1hKd3JjWjFhQ0hpMXVqazQtUzEwM25yOVlGX3pYVXB4alkyZ1pOUFZHcldsZllCTnVhcU5uRVlFQzZhUzNkdjluYWxoS2RuOFVyZ05ydVNVaGlXWHJYMlRHdmdRc3NiOVoxTDR1Z1c5cGpxRVEwX3BpWkVsaTltdGc0ZVQ4VFJ2cGdaMmoxUnUyYzdXSWpreEdfaElRZldkVmhZQzBsRVFJT044RHMwNjBTN01sRTFFUQ?oc=5",
+   "fecha": "2026-12-10T15:47:14+00:00",
+   "medio": "Región del Maule",
+   "id": "4603f4a25d014d8f",
+   "tipo": "prensa",
+   "faenas": [
+    "carmen-de-andacollo"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
    "grupo": "8835c6a8f9a43ee5"
   },
   {
@@ -56797,6 +57145,24 @@
    "grupo": "922a6395b9db9a03"
   },
   {
+   "titulo": "Minera Spence prepara nuevas oportunidades laborales: BHP abrió 2 convocatorias de talentos",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRkMydWtDZG1uNDJtYkhTVnEzY2Z6VElmVTJwaUhnWDdINzFldW0yajVELTVYNmdtVDFCdXpSTDlhaFhnSGd3aUtkNEJENWNnT2ZUNlpPS0RrYkE3Rk80Z2ZuWTdPVTB2TDVfNDFLalVBMldTSkdOZnItdjROQTQwR1lqeS0xdG5oTVhGWDlLMXU3TmNQeTBlaEt0dGJJZUxoV1JfcEZRNEZLRjJ1UURNb2xOU245a3VXbzlmMnhQNGk2Zw?oc=5",
+   "fecha": "2026-12-02T15:24:25+00:00",
+   "medio": "laopinon.cl",
+   "id": "985e3999866fe408",
+   "tipo": "prensa",
+   "faenas": [
+    "spence"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "347b1b74ce6b9151"
+  },
+  {
    "titulo": "Antofagasta Minerals mantiene vacantes en Minera Zaldívar: postula hasta el 13 de diciembre",
    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNGxyaEJhaExXelRtNngyYUZITTBwbk1HcjBHeG82T3JNdVBCZzJjVXI5cFJPbmFnbDd1V1ZEVDFJVGtsNlJUblZIM0M4eFlWS3c1UDZ2NTdzQkJBMXJnWllaMmR0RmJqMWUxUUh0eHpPMUtEWUV0Z2ptb0plMENrSVBqNEhZYU54ZTZIRU9ZRTZqc1drZlU1RHVDX1ZQdjQxbkhyb0NXcV9UM0dDb3dMN3hqc29oNFpkYTMyZGZMZXRYZ29DdTkzZw?oc=5",
    "fecha": "2026-12-02T15:23:11+00:00",
@@ -56850,7 +57216,7 @@
     "Antofagasta"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "97810a4d53021a16"
+   "grupo": "347b1b74ce6b9151"
   },
   {
    "titulo": "Antofagasta Minerals mantiene vacantes en Minera Zaldívar: postula hasta el 13 de diciembre",
@@ -57894,6 +58260,24 @@
    ],
    "recolectada": "2026-12-24T15:41:00.325431+00:00",
    "grupo": "b3be6a9cd71c74f7"
+  },
+  {
+   "titulo": "Minera Spence prepara nuevas oportunidades laborales: BHP abrió 2 convocatorias de talentos",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNkI5VmUwUllQOXk4enpYWm9QamNZMmhPNm9xY3p1UHFnOFE1SXItYi1pVE9pd2Nkem5EREVycWpTNTZ1Z1ZldVlBbjhmTDFkN2JTUG9Zd25QbkRETlJBa0pCeHJPU2dDdWVXeHUycTN6VGpPLWh0TnREc0VxZENycjRfa3l2c3ByUlpmVHc2R2NDS1VvUkxPM04zdTlRZ2dlUkk1N21TcHR4Zko3T01aYWtBOGxVM2RYVjBhcVJvSkVrUHJv?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "medio": "elvacanudo.cl",
+   "id": "347b1b74ce6b9151",
+   "tipo": "prensa",
+   "faenas": [
+    "spence"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2026-12-26T05:03:48.255092+00:00",
+   "grupo": "347b1b74ce6b9151"
   },
   {
    "titulo": "SONAMI y GORE Atacama acercan educación técnica a demandas de minería regional",
