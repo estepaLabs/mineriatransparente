@@ -88,7 +88,9 @@
       li.appendChild(izq); li.appendChild(val);
       var notas = [];
       var n = norm[p.campo], est = null;
-      if (n && n.min !== '' && n.max !== '') {
+      /* El caudal cambia con la temporada y la DGA revisó la serie de diciembre: no se califica como normal o fuera de lo normal. */
+      if (p.campo === 'Q') notas.push('la DGA revisó el caudal de diciembre; no se compara con un rango normal');
+      else if (n && n.min !== '' && n.max !== '') {
         var mi = parseFloat(n.min), ma = parseFloat(n.max);
         var rango = ' (normal: ' + num(mi, p.dec) + ' a ' + num(ma, p.dec) + ')';
         /* Fuera del rango por menos de 5 %: se marca como leve, para no alarmar por diferencias mínimas. */
