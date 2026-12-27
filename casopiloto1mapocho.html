@@ -379,11 +379,11 @@ a { color: #e8a46a; }
       </div>
       <div class="mp-row-text">
         <h4>Qué mide</h4>
-        <p>Volumen de agua que pasa por segundo. El Mapocho tiene un caudal de unos 20 metros cúbicos por segundo, equivalentes a unos 20.000 litros por segundo.</p>
+        <p>Volumen de agua que pasa por segundo. En diciembre de 2026 el Mapocho en Los Almendros llevó entre unos 7 y 24 metros cúbicos por segundo; 1 m³/s son 1.000 litros por segundo.</p>
         <h4>Valor normal</h4>
-        <p>Entre 18 y 27 m³/s en noviembre y diciembre, subiendo en la tarde y bajando en la noche por el deshielo.</p>
+        <p>No hay un rango fijo: en diciembre de 2026 bajó de unos 21 m³/s a inicios de mes a unos 8 a fines, con subidas diarias por el deshielo. Por eso el sitio no compara el caudal con un rango normal.</p>
         <h4>Qué muestra</h4>
-        <p>El río sube y baja cada día con el deshielo, y va bajando de a poco. Ni los derrames ni las descargas se notan en el caudal: aun los mayores caudales informados por la empresa, de hasta unos 650 litros por segundo, son menos del 4 % del río (entre 18.000 y 22.000 litros por segundo en esos días). Desde las 00:14 del 23 de diciembre la DGA informa entre 7,2 y 10,3 m³/s, cerca de la mitad. En la descarga de la mañana del 23 esas mismas horas marcaban entre 17,4 y 17,8 m³/s. La DGA no informa la causa del cambio.</p>
+        <p>El río sube y baja cada día con el deshielo, y va bajando de a poco. Ni los derrames ni las descargas se notan en el caudal: la mayor descarga informada por la empresa, unos 650 litros por segundo el 5 de diciembre, es cerca del 4 % del río ese día (unos 17.000 litros por segundo). Los datos de caudal de diciembre son la serie revisada por la DGA: entre el 23 y el 27 de diciembre la DGA cambió los valores de todo el mes, que quedaron entre un 6 % menores al inicio y cerca de la mitad hacia el 22. Los demás parámetros de la estación no cambiaron. El 2 de diciembre la DGA no tiene caudal (lo publica como 0), por eso ese día queda sin dato. Noviembre ya no está disponible en la DGA, así que se muestra la versión publicada entonces, sin revisar. La DGA no informa la causa de la revisión; sus datos son preliminares hasta su validación.</p>
       </div>
     </div>
     <div class="mp-legend"><span><i class="mp-sw mp-sw-normal"></i>Rango normal</span><span><i class="mp-sw mp-sw-ev"></i>El agua cambió</span><span><i class="mp-sw mp-sw-nodata"></i>Sin datos de calidad</span><span><i class="mp-sw mp-sw-rain"></i>Lluvia</span><span><i class="mp-sw mp-sw-line"></i>Referencia</span></div>
@@ -1193,6 +1193,8 @@ dash.draw('ch-mn', function (el) {
       refs.forEach(function (rv) { lo = Math.min(lo, rv.v); hi = Math.max(hi, rv.v); });
       var nd = dash.data('normales');
       var band = nd.status === 'ok' && nd.data ? nd.data.find(function (r) { return r.campo === opt.field && r.min !== '' && r.max !== ''; }) : null;
+      /* El caudal no tiene rango normal fijo: no se dibuja banda. */
+      if (opt.field === 'Q') band = null;
       if (band) { lo = Math.min(lo, +band.min); hi = Math.max(hi, +band.max); }
       var y = d3.scaleLinear().domain([lo, hi]).nice();
       var yFmt = opt.yfmt || F.i;
