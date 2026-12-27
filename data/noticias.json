@@ -1,9 +1,407 @@
 {
- "actualizado": "2026-12-26T20:40:13.742317+00:00",
- "ultima_ronda_completa": "2026-12-26T20:40:13.742317+00:00",
- "total": 3125,
+ "actualizado": "2026-12-27T00:50:44.474501+00:00",
+ "ultima_ronda_completa": "2026-12-27T00:50:44.474501+00:00",
+ "total": 3155,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Tribunal Ambiental extiende paralización de Los Bronces hasta el 15 de enero y Gobierno acuerda con Anglo American abordar compensaciones Revista Nueva Minería & Energía",
+   "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQ0N3cjljOWhFeFBKVzNodjAwT24yTlRmeUEyTHZydVZCeUZjVnVFLWVTaFJBemVpMkNVQ1ZfNTVmNVpnTE5tVldLVmYyWDFpUHE2SGJVdkVIbk9VY2t2VVJweC1HQ3d0dU9welhYTTkwLUVlaDNRQjlvYWJyYnlKMDNjRkx4eXBTSVlLRlo3cGlOQ1lvR3FoVUpCVVNxQlRUTldMenB5NmxENUJPN2ZIR2hHSWhwOU5VSVA2SFhPUk1VN2hFR2hobGp6aWNmbmlrZTBoamEzLUhxcEl4QlgxdDZYS19CZnBJZUc3YV9mb3hURVc3cDIxMlRackExZ0huWlhwdDFn?oc=5",
+   "fecha": "2026-12-27T00:42:58+00:00",
+   "medio": "Revista Nueva Minería",
+   "id": "5832c5ff68083033",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "04e7c1dceca57bf2"
+  },
+  {
+   "titulo": "Cobre cae 0,4% en Londres y cierra en US$11.899,50 por tonelada",
+   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbEdPaFJKbHpBb0luemd6Z25GZS1TcE9EeE9TTzUxeUtPVW1jT25xMklYM05QaEk5NTNRRFVvT0dPNWhpaXVxSTZrbTEzSWFnYmpQdlBnSjRBTFIwV0NfeU44Wl9Sa1FTRTZUaG4tbTlvckRIQWdBS01OZDJsVDZvc1o0bEc0ZkpZMnpIVnRR?oc=5",
+   "fecha": "2026-12-27T00:25:38+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "fecce6407273adbf",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "6f3f37d3498a0fac"
+  },
+  {
+   "titulo": "Sernageomin mantiene frenada la producción de Los Bronces por exigencias de seguridad pendientes",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTWdfUlV6TVlvdHQ5Z2hVdnVmNG9WN2V4eFJ2NGctbW1nU0dZVDBDNXRHVGh3M0ItcXJmTmtadGxfeWZYdE5YVXdXb0Jaa0JTRHBwZklnLWM2TktFN1BTZnlabHotNjFiLWZiNlBScndmS0d6TTFDczlDSkxnVHl0TmMyU3JIX0d1eTFCandUWFJrbEtuVUhMeTRfOFM3bjNkU1VVUlZ4YjhzWnEyMmV4MkdacVFualppSzJR?oc=5",
+   "fecha": "2026-12-27T00:21:33+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "843bc4e12ef11a71",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces",
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "843bc4e12ef11a71"
+  },
+  {
+   "titulo": "SMA mantiene detenidas las operaciones de Los Bronces hasta el 15 de enero por falta de garantías",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNanplZnZLUUthY1VCZ1lHQXRMcVBhUUpXUGl2QTJJcHFNUU9FX3kweHlSZkwzb1lvUVhVb1UySERYeGI5MHFNOXl1NmZJM3daNWZycDRsNllDNWFDb21VeEpDUXJrbGVQTllPVzJZQkEwUEp2aTlITGNrem1MOXNITzZiektkUTFEN3FmM3pXNWtRWmNDaDh4M3pZemx6Wm5JOTBhcjNmMUlZQXhLMUZGbHFiTTlxeE1lUnZBMWQyaXNDZmt4eWVVZHh3RkxNaEI4ckZxNGFkdw?oc=5",
+   "fecha": "2026-12-26T23:24:39+00:00",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "id": "2c9ea30f9fab243b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "2c9ea30f9fab243b"
+  },
+  {
+   "titulo": "Manouchehri oficia y exige fiscalizar a las mineras de la Región de Coquimbo para evitar otro desastre como el del Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRXluZm9fS21VR1FZN3BfRk9KS0ZzZkVnRlppbUIzMDdzYU55NDhBdDk0ekRxN2xQNXM2dUNwekxvNTg1REZ6QU9udG92eWpMcEtZMXZJd1JLcTNXZExuOE5OSUp2YUl3UlYtc3hNdVdhSC1ScTlDckUyeXFPcEVEZEFZX2twMFk0cEswdUxKWldwdzlqc2JBVVdYZjVUT21JY2dFZmh2RTZpTXp0dXhPajY0ek5hejdEbXhDdEh6Y1BMX2NEdklMWExpWXplNUtNdEZlX0JNTUpBZkZYVFRzZzk2Q3A?oc=5",
+   "fecha": "2026-12-26T23:15:54+00:00",
+   "medio": "Serena y Coquimbo",
+   "id": "8f84cf153ef26612",
+   "tipo": "prensa",
+   "faenas": [
+    "general-coquimbo"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "8f84cf153ef26612"
+  },
+  {
+   "titulo": "Tribunal Ambiental extiende paralización de Los Bronces por contaminación del Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2FzR21BNUt1aktHa2NJS3BTN1FhUl9rVFpjem5kX0FRMWZub21WRUZBTlJtc2pZWGpFQlN4b1owTVVqU3g3Yy1tbldkUzhPYnA5NGNISmZJdXZBa3ZURjlFY1lQX1lvTllTYnFMa3U2OG9HSThVUlJTLXJJdEZTb3I3X3g3aWhhQURqdDRGTlVFX3IxX3o0MjRtVGl5Y1VhalNNU0xLUXJVTGJQSVluZDVPRQ?oc=5",
+   "fecha": "2026-12-26T23:02:12+00:00",
+   "medio": "Chócale",
+   "id": "061565af074579c2",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "04e7c1dceca57bf2"
+  },
+  {
+   "titulo": "Los Bronces seguirá paralizada: Tribunal Ambiental autorizó extender la medida",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNk9ZeW01SmRCcktjbk5fMkNxWG5FUXh0UG5pclVVUEo2eWxuUzhQYUJfdjAtcUZfSzFTMmVYWjdFMlVyczNkTWQ2Wm5Cc2RhamtLNkMyejA1dEs1UWc5MmROWEF2cjZvZkI1T2tBNW1WNjRNMFBRdnFHUWVQT082WTdmNF9PcDR1eHh4Vnc1TTRVSUg2?oc=5",
+   "fecha": "2026-12-26T22:55:02+00:00",
+   "medio": "Chicureo Hoy",
+   "id": "fbf4a97e416c2980",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "566b103b97908202"
+  },
+  {
+   "titulo": "Tribunal ambiental de Chile ordena extender paralización de mina de cobre de Anglo American hasta 15 de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbUFfdjZwNHdVeFF2M25Uamt6emxSaU1aS2JISjMwSi1zVmowbXJrSDJrMHpHSDV4ak9iQjBOM3I3dEhpcjVGTE80NTdiUi16ZTFGQUt2ZnFBLW1pZVBDZnFPaTVGWEdNX185TG11a3BrY1o5bm53eWY3LVdTcDNma3VfMWJ1VU9wSV9XNFlEdUZWSVc3WFc3YjlJOTRNZw?oc=5",
+   "fecha": "2026-12-26T22:25:40+00:00",
+   "medio": "Yahoo Finanzas",
+   "id": "dfc7bb2462796b7c",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "dfc7bb2462796b7c"
+  },
+  {
+   "titulo": "Gobierno responde a propuesta de Boric por emergencia de Los Bronces y cuestiona gestión de su administración",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOak1OdlNBZDNBa3Y4b0NvemVER1FUeDg5bEctV0g0ZzZfbGFCWFVFbTVtXzFpd0NnWTVWR3c5WEVwU2dGc1V2Uk8xQUFmdU1RWEd3TjJpclBGLWVWeGR4ZmY3QmUtZVhjSFVNQ1RIZHlJYTJhS1NxTGlIbTVDSnRxdlRiOVlyR0YtRW9Gbk9kQi1vRmU1azlZcVFNUE9vVnpsOUhkMURESUNLOGJLSDAtbjNraFlTMm05TElyU29JY1NaWkFO?oc=5",
+   "fecha": "2026-12-26T22:19:21+00:00",
+   "medio": "Teletrece",
+   "id": "70eeb45d2b463165",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "70eeb45d2b463165"
+  },
+  {
+   "titulo": "Los Bronces: Tribunal Ambiental autoriza extender paralización hasta el 15 de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOVByQUR2d3FCalgwcHJiaGZyVGJOUDJ4clhnSVJMRmg3TWVDb0hPcHRtcjJVR1FlTjcwU1pfeGFPeS00U3U5X3JzMlZaTTJOWE5SNDhodUpVdVFhWG9VYmJYd1FoTjEyaHZuNHZaMS1peXVMYnNrY2ZFbnc3aW5fV0VQVG5ZTXRoMjB3eEh3QTNKamZFamJYbXZ1bDFiTVlsS3d2R2NUWmpoc25xQkZ5M0pvS29IOVFNWHVwUEJoQTBQOGd1WnRjbURvWEEwTEND?oc=5",
+   "fecha": "2026-12-26T22:10:52+00:00",
+   "medio": "El Mostrador",
+   "id": "70038b01105e0b50",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "04e7c1dceca57bf2"
+  },
+  {
+   "titulo": "Los Bronces y crisis del río Mapocho: extienden paralización de la mina hasta el 15 de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15aEFsN0MzMkVOMmFrUmRGVUhSdmJXeUd5dmdTb0ZGQm83NHl4RjRQZGNyTFNRVmttUnpaMTNSRlVjNGFiSTBVN0lQTXpaNEUtYkdXT05xWEdfeloyRC1CODlzMDZnT0dfTXM4a2hfVkdERDVM?oc=5",
+   "fecha": "2026-12-26T22:09:40+00:00",
+   "medio": "Ex-ante",
+   "id": "7132e0df7e217675",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "f94a03d74e18c65e"
+  },
+  {
+   "titulo": "Tribunal Ambiental autoriza extender paralización de Los Bronces hasta el 15 de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmFvZFBINmhFYW9DUzEyMEQ5TDZhbGlmazJmVDlxY2NlY0N2MUVJNHB6U1RWYm1rS1E3TkE4Uzc2Z3VqX0ZBLXBzQS1tS2s1dndwelc3MGdvYm9rVVNDMU05RDNUMl9jcVNHMlFHdVN2YTBDX05RODJZVEFITmIybXl0UnBCRDNtVnJYbTZQU1cwUWJMaVdfZy1NQzcxTHlyWXlXT3RNS005c2VvVHJBdkFiT1hBUXZmYTN0M0dn0gHSAUFVX3lxTE9wM3lzeTNSNTYyNkhiWnVjZTdPZk5mSjVDXzJ3UzloOXRWSkw3ZzAyT09hOFBwZ0pOOTZaWEVrSmQ4NXprcFh5VTlSdmdKTVk4dTEwSEpZUG9CYVNXTFZFcVFEOTMwdUJoUGNIdFdHVERueHk0ZVJidWZJSHNvMW5ma3lsdmFKSUU3MEE5VDVFZE1xLWQ4N1hWejBXMkJILUxBekZTb2hKWDZsd21GSGc2SXhFNlZ4V195N1Z6Q0xMSWEzQTFRQXpPSmFFMXJGN19XUQ?oc=5",
+   "fecha": "2026-12-26T21:48:18+00:00",
+   "medio": "ADN Radio",
+   "id": "5837e0dbe137167b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "04e7c1dceca57bf2"
+  },
+  {
+   "titulo": "Extienden hasta el 15 de enero la paralización de la faena Los Bronces tras contaminación en Río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSzhXY3k2Q0hUckJJbnB4NExqak1zZ2tZTG5jbGszRUJ1c1RYeFJ6R3owSldKN0V3dUZUd2xYWWN2Xy1GOGxjRF9IQmtEV1RJbkVEdEpUVnlfenlRZE5hY0lMOWxocTg4LXR0LU9JT3NnLXJkc3ZSQVhEaFc1WS1mSERYLVFoem9zMm94ZzV4V3g2UjJIMWVtYnpjX3BRemItUFNzU1NDTWxPM0N4bnpIYzczRHQ4cVhjUE5sSjk2Tk1lQ09mcVNCSERUUjQ3R3ZWc0lwNDZsckM5UXE1VXdtWDB30gGDAkFVX3lxTFBQekVZbEtqUW93blpkQ0ZhYU9TMzhsd0NMSWhMZS1wb3VtQWtpZXlSNWVzT2ZzdDV3YkpPQ1RWZGRNTFJ4UFpGVmc3ZUxpcEk2T3VWblJUYWNhU3piOE5GWl9rQnJKSkpNem84X2I5YXltQkg1WUtTWFNVaGpBcEQwZkE3dGo5LTRnYmpDY0N5MDJzT0otRnRhSGZzajVsZ3BZNTRSMHNDbVBlU1JuazVrSktoYS1WbllwT24yMHBsUGdGZ0dHXzhVenhpTlBPYmJTRVdkU2EtdUZRVzJUb2syVHZscElWMEJSUDJCQWhueVFNd195d015R3V5MUdiMFhhOU0?oc=5",
+   "fecha": "2026-12-26T21:45:38+00:00",
+   "medio": "La Tercera",
+   "id": "f94a03d74e18c65e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "f94a03d74e18c65e"
+  },
+  {
+   "titulo": "Segundo Tribunal Ambiental renueva paralización de la mina Los Bronces hasta el próximo 15 de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM1hDVDVQN1FuWHRCNUN3QWRWbFlRN2lTU091aVh2cUMzeU52RC1rclRzOHVPMlZ6QVhhazh1UEhhY2VWcm5QQnQ5Zlo3eno1M3YtQ0dIenl1bzJFVlAzX0RMejZVNHVCNDRMLVNMRVpaZ25NZFllYlFtc0hhX0tNelNyS1I5VmxQbDJXZTJEWkV2VjlPdXRaUU9rSGpkbUdKS3hjOHNKZEtCMUlRMXFNaFR5eHlneXlFd3cwMFFOajljYjNrTWhuR2xxZ2FnaDk5QmNYSjVDWkYzRmw4ZUo5dFZyQ2ZLd9IB6wFBVV95cUxNdWhockRFZDBwSWlPREtiOC1oQUp3MUJTNFpfMTBtellDbTVhSWxIOXB2SzlITjRTT3lnYUZWaWVRNl9rSFZrczlpaE03VHNpd0RieF9rYTFIdFIwTVhzUmVNRUZ2OGZYS0VxeXFPX2RnX284aURoV3RzTFA4eDh4S2VSSUxvTGxPaWg5SzdWYnc1RUhaSGxicXZ2NFN1VVUwS05vNGFYaXN0Q0RLWkxraXU4RzIyRUZfU2pWSmx5dzNLclB5Nzd4TERfOUdaVU0tc1lvRmVqbmc2UWR1WFNuNGtpUnViTU9lMEFB?oc=5",
+   "fecha": "2026-12-26T21:43:00+00:00",
+   "medio": "Meganoticias",
+   "id": "afe174f91fbec3f6",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "04e7c1dceca57bf2"
+  },
+  {
+   "titulo": "Los Bronces: Tribunal Ambiental autoriza extender paralización de la faena hasta el 15 de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTNndzBEdVZfbWktcVd2b1g3OE0taTZrX2kwWDBqNWlodmxqYlJJSWZFYzNoQy13ZVRKRmxXazlKWlJNelJSWVBoam1ta3FjWnBidnVOaGs4VkJOVEZtY1VuUzN5bXpmaW5zeC1LdktteEZualNKcjY1akQxVjNkRjA0bGRYN3NRNV8tX2Z0RHQwOE5RSGNZRzJzdUJOZzA5ekRyNkxSLUsybk51SDhRaW1vSnNaRTlXQXlLMTZ5Y1NBVEN2?oc=5",
+   "fecha": "2026-12-26T21:40:48+00:00",
+   "medio": "Teletrece",
+   "id": "90f44c00e9f7d34c",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces",
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "04e7c1dceca57bf2"
+  },
+  {
+   "titulo": "Tribunal ambiental ordena extender paralización Los Bronces hasta el 15 de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkVReERtbUlJRXdRZ2dfVmp6REtvOTZTVVF0b3pja3RjbVYtSmY1M2I3cmxsU05TRjVwYzRWLUxWaGthcURzazgya2FKSlp1SnA2RkRBOGZiVWtYRjI2cG01V3FWMGxHQnkwRnFUeF9JMS1aY3JvQ3hieWhNRFNLSlVDcUJDR2hFOE1yYmNBRTcxSUpRZDlIT1VZQ0VUN3NhLS1MOUtCQ2JQUTFIQVE?oc=5",
+   "fecha": "2026-12-26T21:40:00+00:00",
+   "medio": "Diario Financiero",
+   "id": "04e7c1dceca57bf2",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "04e7c1dceca57bf2"
+  },
+  {
+   "titulo": "Los Bronces: Boric entregó a Kast una serie de propuestas para enfrentar la emergencia ambiental",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVldMdVRqWGZMTFgwdFlfU3dnQXZ3bjExZHgyWmd5YXNEeDIta0FhTGJYcy0tVHIwTWpQQ0JfbUUzYWVtV2pxcm10MFYzYm95RW54b2dYX0JaZlBXU1IzRU1McUQ4ZC1hSFN0RFhGMDBxdXN2d3ZlRTdJY3gyZi16VzR5VFdyTmRucTFJaldmMDh3SVpEc3l5ei1qVmR4N0FuTzFDX1NZcFBGSlFqRzdtdHgwZ0s1Rk5ubzVvVWRYUVhyeV9EQmJENzFmM08xaC16NE42U25PWlhULVkzNjl0aGtSTdIBjAFBVV95cUxPbTNKYjFUckdRMVM4LXg1UDVkNFBQM1dad0xTRFE2V1RmTXNIRThhbDFQSXBObi1QN1pOdGxwSHFiNTY0SFcxWUV0RVZJSGJITk5qTkh1Q0Z5VHlXaXZ4enk1enRReXQxMVEwQ2tfdmdqRHB6RVFUN3VfelJ4dzhYU2xPMWdIczdlZks0SQ?oc=5",
+   "fecha": "2026-12-26T21:25:00+00:00",
+   "medio": "Cooperativa",
+   "id": "2b1f8daaf5b0664b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "657445f494ce1605"
+  },
+  {
+   "titulo": "Los Bronces: la cadena de fallas operacionales que terminó contaminando el río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc2NEZDJRZFVKbVMwR2ZJMVVwNWdSWFFIZHZaQjFUamR6XzYxUzhGSzB6UTFEbFZ5Z2dITEswTmJUZENnTXJDTFdiMElMV1hOVVRBWllUUHJVbENxQUZmcnZqNnh1TUMzWFltRFp0Ni1tbENEM01ncmpwLVhxVkNSSUcxd29hQnhKY3dxSjY0YkxRMmI0dnF0eTVqb1lkd3Jyc1cwNDFMdm9MamhY?oc=5",
+   "fecha": "2026-12-26T21:10:40+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "4bef09e09ee0fa2e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "4bef09e09ee0fa2e"
+  },
+  {
+   "titulo": "Boric entrega propuestas a Presidente Kast para enfrentar emergencia ambiental por derrames de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUzh6NTFTVG9KVDlGS1B0TmxuYjlUcEw5X1gyYW1qSUpkRjRWVjVoOXR2dWF0Sjh6OV9MTTBXMGxiT05sZXh1dUQ0RnBwa3lrVUJIellXN3loX1JYeHNBb0NxeUU5aTF3cTgyempNdW9QeWF6aTMxR2QzekpZSWJtM2YxXzlYNjd5OWlPSUgydlhQT2dHSll5S1dfbnlvaTVqTWNpZ0NkTmlfVDMzVDNjdDI4VTg5X0MzTUdaMUtSc0d1NEhsTmdvRlprZDJudUh4enRnbmJ6NWRPQdIB7gFBVV95cUxNMGJjMVF3bVJ2YzJXYnZpdmhnd05iWWNPajNZTlB5bHhPT1J2RDU0T0Zsc0JPd1pBdTZTODZ1WVloRzl5ZENKcnJhZ1EwRGduZE12dFpXM3BhWUlzUzVYWFZQdFJwU04tcjZMQ3A0QkNfeTNXQ0docl9oZ0huYWZva3RFdEItc21jdWJ4THVGZXVyVTI3Z3FpZXJFcDlyQUxTMmFudlhETC1WS0VRUzBkRi0yOG1DOFY2ekV0SWFHWEtCNU0xcE9sZGVIaVlLbnBoUWRzM3JfaDMwdnpCdlNLeXNLSjV3QzBvU0tYdnZR?oc=5",
+   "fecha": "2026-12-26T20:57:08+00:00",
+   "medio": "ADN Radio",
+   "id": "657445f494ce1605",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "657445f494ce1605"
+  },
+  {
+   "titulo": "SMA pide renovar paralización de Los Bronces: \"La empresa no ha dado las garantías suficientes\"",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVFDVmxwMFBCZld3ekZzeWs3akg2MmJLUFpfMEp6YVBERHBqcHA4SXBmNWR5RTB3eE5RclItQXJMRWEyblBNSERPbFdQZHU3ZmNCbHZRZFh6YnFpMzRrLVhPZlE4WVZzUUV2cFpyMnZDZGdZc05MU2M0aUpxcTNVVnByNUNWWVdHcXRJT3c0UXlEVTBqemdHUlRoYw?oc=5",
+   "fecha": "2026-12-26T20:37:30+00:00",
+   "medio": "SoyChile.cl",
+   "id": "82ec833468cf28f6",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "2cbedc3b650f3f7e"
+  },
   {
    "titulo": "Pulso Ciudadano: 51% pide cerrar Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNC1wVGQxWGMyakw2UmtpNTdnMGVQeVNDcHo5M3hvQUFtdkU1ZGZrUldzSmtCbEFRajRreElDOWhEaWZjcUl6UHRnaExFbDJjdVlHTnlNUmhtS012cVFWUmdfMzVzWTFmZ3RBOXlSUXl5UGxaWFQ1RWVBM0R4WDdmTGdtR0JKYnc?oc=5",
@@ -107,6 +505,48 @@
    "grupo": "4d5499857d0a430d"
   },
   {
+   "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUXNVbXB4czR4RFRielY2T2xsdUtWandWam1oZDdvZU90c2lISzdTdmZvSHI2REk1WmxGX0ZyTDNSRjZCYUxpaVN1Z0Rhbk1tT3I0RWd2T1ZmeUVUQk9UTmpmcUtNYkVxaTNGZHVBajNoZXV1OVhLQmJETHR2SnhjVUZtLXl5dUZfT19OSkhwQndyR3pFVTVWMmRubE84d0V4c1huMElQRmZ4TE92aUlLOUwxcVdDbWdncWV1OVdCaWN4eExTWVk1OXJxYlVRRDdGazk5bFY5MGdUN21rVGxSYm5hTQ?oc=5",
+   "fecha": "2026-12-26T19:53:31+00:00",
+   "medio": "El Mostrador",
+   "id": "9168146a0905f8c1",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "relaves"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "9168146a0905f8c1"
+  },
+  {
+   "titulo": "En plena crisis de Los Bronces, Anglo American prepara su fusión con Teck: qué pasaría con sus minas en Chile",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYS1zTmNrQTVVWi0wdnBqZ2FTZ0xVNVRBZXREdWJTWjFaYmFEc3dsbVdmcTBaNzZmMFh3Z255OU01cDdsSVlGYUVhVGNkd0dwTjVlcUZObjdNUG5RUmhoYUJFZzhxcjc5WEphTWJ5b3pNVTZINEZxRDFrV28xWHNRY0NKNDVqZFpFdzM2MDluMk8tTzRHQURVYXo1VHdEN01QU0IwRU1uQzZCZEl4c1p6emh4SktlR2QxWHg0RXpEM1A?oc=5",
+   "fecha": "2026-12-26T19:51:00+00:00",
+   "medio": "DUPLOS.CL",
+   "id": "4db123a70e305110",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "4db123a70e305110"
+  },
+  {
    "titulo": "Derrames en el Mapocho ponen en riesgo acuerdo por US$5.000 millones entre Anglo American y Codelco",
    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM1gxaTBFNl9wZlE0MEhvRmc1a0ZwMW9aTno3MGp3dmRLak4tNlBObFpaeXh2ODlHVzFXT0lkSjJEWVlnSWRjakJ0UmNnVlpfQmF2MU9zbTl6TGRZdHJZaTR3VnNYRXNVODBuN29ZWWRQVzJkV0ExcTVDTGZ5akxXMzJ5YlZxUlZaY3ZzYnY4U2p2TTFWbERiTlNKc19VY1p2SXNqUG1FbFNXMzB0VnZlc1pRdV9ibU1KdmR3OE54bEQxUnVGZU5fanUxN0lHd9IB4gFBVV95cUxOWEtfNmxQTHhwY2FBenhqNXlwS2o2SkxsaDNxb2F5Q2d3RHE2ekRSZTVtQWtTQWxyLUpUVHZIMGtweS1sZC1BRU1XYmd1SThVX2h4VzJqdXhkWVpfdmZhLTFJTTdydzVhR3drbVA5OUdZalZJM080aENxMFd3dU55UDlCRXZMQm40SG9NWXlRQVdaaU93NFVxcmYzMWIzS2JwZVJtZkliOURxN2RybDhHRFpVY0pVZXpGc1R1dy1fa282Zk5Ib2UtTENLUmRDRlAwQ1MwUk1rTjFVZ3Vic3RlblZ3?oc=5",
    "fecha": "2026-12-26T19:44:08+00:00",
@@ -185,6 +625,28 @@
    ],
    "recolectada": "2026-12-26T20:40:13.742317+00:00",
    "grupo": "997baee2cc64324a"
+  },
+  {
+   "titulo": "Anglo American afirma que el tranque Pérez-Caldera de Los Bronces resistiría un megaterremoto",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHYzRVFFVVJBenV4ZENhUnQyR1ZMTzcxeFlnM0VUR2hGNkdUV1p4T2hSSDd5TVV6aE5ETU5yY25Na21PQlNoTzhjcXhhSHoxNEVzcnU1eFVtbXdsSmF3SHVQRHJsZTJ2ekZXTFlBQkJLaFVFZFZaeGZlQ3o0RkNhV2VrRjVTUzZPR2g1OU9ZUFVRMUpqMGZSeWt5NEowTnp6WUY0?oc=5",
+   "fecha": "2026-12-26T18:19:00+00:00",
+   "medio": "Puranoticia",
+   "id": "abb41d7da20f46ad",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "relaves"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "8343c1063d7b2b07"
   },
   {
    "titulo": "Familia denuncia que niña de tres años presenta 13 metales pesados en su organismo tras presunta exposición minera en Atacama",
@@ -494,6 +956,24 @@
    "grupo": "a40169fdc3be9cec"
   },
   {
+   "titulo": "Tres décadas en El Abra: 32 trabajadores son homenajeados por acompañar el nacimiento de la operación",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTjNvN2lJMHJuRzVNeW5wdEJkbUJETmRsUVVVV0EwOW95NFE3WTVLczZ5MVRzNWxnOVRxQVJvcjhXVXBiclNJc2RReG0zM3djcjFYZkQ5X1pTQV82Y0lYMWxScWlZU0QtaC1mV0FBemd2ZWZmZFFHSEJjcHZYaHRHV2NPbi1xTjFKc0k0N1dNQkd5NmRpaW9lcXBFX0w1OHV6TDB0VTlMX2FkVnNEYnJ2Q2FFazVwVzBGaXhmVF8tckpzT1ZoYjd4cWl0UW9VenF5aDIzQzM4OEhMZw?oc=5",
+   "fecha": "2026-12-26T16:13:09+00:00",
+   "medio": "Calama en Línea – Noticias",
+   "id": "95623640935fa472",
+   "tipo": "prensa",
+   "faenas": [
+    "el-abra"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "95623640935fa472"
+  },
+  {
    "titulo": "Los Bronces: reabren las 19 bocatomas del Mapocho y restituyen el suministro de agua para riego",
    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWm56dEpkcThnR0EwWkhZbFFObWxzcjBBS2x5MndZNlNCaUVURmlMb20xX2MzaldxU0dVUE5jai01Ulp3eU1feGJVMmtrN0Y2TjJSdnB5M2lnWEpMamxLV1J4b2xndU1fZWJNei1xTHVSeURybnZIZTgzNmZwTm5mVTVHNVlHbllOUWx2eDZFel9vNDI4S0VPREJuLVJiaTBnTVh4cG9hN2VXNnJfUFRGbUtHUTNlWUtS?oc=5",
    "fecha": "2026-12-26T16:04:11+00:00",
@@ -763,6 +1243,26 @@
    "grupo": "3b04af69338dd794"
   },
   {
+   "titulo": "Ejecutivo Aguas Andinas ve crisis en Mapocho por Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc0VyVjd3bnNUQVF5UWhYV0tMLVFYY2tCcVBxYjdCWEtOVGY1QTlzUFdrV1BHU2V0WGY3ajRGZEhBeGUzMU9HUWpxdDFhRjRkQUpTLXRqUlowOGFtSWo1WFlSNlpac2pEU2RaR2UyOVlwb29RX0F5b3ljaXFZWmw5dQ?oc=5",
+   "fecha": "2026-12-26T14:59:16+00:00",
+   "medio": "Ex-ante",
+   "id": "1ebdff083e713333",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "1ebdff083e713333"
+  },
+  {
    "titulo": "Quién es José Sáez, el gerente de Aguas Andinas que enfrenta la emergencia del Mapocho desatada por Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc0VyVjd3bnNUQVF5UWhYV0tMLVFYY2tCcVBxYjdCWEtOVGY1QTlzUFdrV1BHU2V0WGY3ajRGZEhBeGUzMU9HUWpxdDFhRjRkQUpTLXRqUlowOGFtSWo1WFlSNlpac2pEU2RaR2UyOVlwb29RX0F5b3ljaXFZWmw5dQ?oc=5",
    "fecha": "2026-12-26T14:59:03+00:00",
@@ -781,6 +1281,26 @@
    ],
    "recolectada": "2026-12-26T16:47:50.649700+00:00",
    "grupo": "126a5a927dcf8642"
+  },
+  {
+   "titulo": "Los Bronces, ni deshielo fortuito ni «caso acotado», es el modelo extractivo en estado puro",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZjhoOUlFaTBvOHhBcEo4ODhKeHNEUzIxWjZhZUJaOXE0Mm9vTmdvRXJYVGx0STktRmtXN3FvUDhnb0VmdWFmQXdBYU1zMDlOTXcyclVzaFRsVjBSN1dvNHl1ODVEVVpmM2o1LWpRRkFvanJpMF9PRFVhYm1sTnpVRlBfVHNQSXpOX0h1QmVadzFhYUZtdnRvci1MOXdmaHFXdUlFSkFNTUwzZG8?oc=5",
+   "fecha": "2026-12-26T14:46:37+00:00",
+   "medio": "El Siglo",
+   "id": "b7e018cb76d47c50",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "b7e018cb76d47c50"
   },
   {
    "titulo": "MapochoGate: SMA busca prolongar paralización de Los Bronces",
@@ -1375,7 +1895,8 @@
    "id": "b0fcc2f5781a0c20",
    "tipo": "prensa",
    "faenas": [
-    "los-bronces"
+    "los-bronces",
+    "general-nacional"
    ],
    "tipos": [],
    "subcuencas": [
@@ -5179,7 +5700,7 @@
     "Coquimbo"
    ],
    "recolectada": "2026-12-25T00:50:43.809996+00:00",
-   "grupo": "25d63de4a87e6da6"
+   "grupo": "8d68e99b9f9419c4"
   },
   {
    "titulo": "Informe de Sernapesca advierte sobre acidez y metales en ríos tras descargas de Los Bronces y deriva en denuncia penal",
@@ -5904,6 +6425,24 @@
    "grupo": "0b1feb9440df66a5"
   },
   {
+   "titulo": "Minera Los Pelambres incorpora tecnología láser para mejorar la seguridad y eficiencia en sus operaciones",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZkd2VWdzNm96Y2ROd3JaMGhreWJrNEExYVRaem5jd1hPaVJ3UjRXRk1BZGxhQkRycWdsR0FhYlp0VUtZX2NwcWl6SzJTOXBYYnFTVlB1YkxlQnpmRjZoWGJRTzZpdWR6b0V3MTFjT0NyM05fQVRVWnY1ZzdOWUlXbnRUaFZtb1daczEwcFNTYVZqMmlJT0R5ckJlUnM5M3c5dFZhbjJPS1NjQjA2TW92MWs1eXQzemJVZVJLaVJJajhnRGxBamx5OXNmX01GS2Vw?oc=5",
+   "fecha": "2026-12-24T13:00:02+00:00",
+   "medio": "David Noticias",
+   "id": "8d68e99b9f9419c4",
+   "tipo": "prensa",
+   "faenas": [
+    "los-pelambres"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "8d68e99b9f9419c4"
+  },
+  {
    "titulo": "Contaminación del Mapocho: cronología de la crisis de Los Bronces y estado actual de la emergencia",
    "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12a21fU2F3eWFLYUZTZEFaSTNWdTlQVkt6SEVZRWNZZVYyenZhWlVGN2NybkJGVmR1TkRiX1pPenp0bXZveFBsU3ljelJCQWt3alBPelk2MmdadERwdkVEbk9JN2otUFZUQ2pvSFNmSzdPZXBpSEQwVA?oc=5",
    "fecha": "2026-12-24T12:59:56+00:00",
@@ -6369,6 +6908,24 @@
    ],
    "recolectada": "2026-12-24T15:41:00.325431+00:00",
    "grupo": "7661762c86e7a863"
+  },
+  {
+   "titulo": "Antofagasta y Coquimbo: Antofagasta Minerals suma ofertas laborales en Minera Centinela, Zaldívar y Los Pelambres",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdFBkVnRVVF9pNkliblBKT25ZX2ROenY3OEwySXEzLVRjR0hCOTZyUzh2ejF6MkEwTnVxSy1vdmlJMXRGaHh4ekJPVzRoU2dsSkZkWjh6UGNCZzByVnl2cThvWVc3d0VleG1YSFE3d1pDZVFGSlVQREV2QzdDOXBfcUk5LTJnYzVLRlZmVHBRUmFpSDJ2akU4TzRTSTZseGxTVjlDaVJMb0dZbTNWUGZ1bElSN3NVRU5qbGx3YjVwM0Uwdw?oc=5",
+   "fecha": "2026-12-24T12:05:47+00:00",
+   "medio": "elamaule.cl",
+   "id": "1e0938974dea9cd2",
+   "tipo": "prensa",
+   "faenas": [
+    "general-coquimbo"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "5cbcd90e28384472"
   },
   {
    "titulo": "Desastre de Los Bronces: CEO de Anglo American se va del país tras entregar su celular a Fiscalía",
@@ -32786,7 +33343,7 @@
     "Antofagasta"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "7589800c39655179"
+   "grupo": "25dbb1d4fb76c40c"
   },
   {
    "titulo": "Contaminación del Mapocho: Fiscalía y PDI incautan equipos electrónicos en instalaciones de Los Bronces",
@@ -39299,6 +39856,24 @@
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
    "grupo": "cfa3675c41391a88"
+  },
+  {
+   "titulo": "Semillero Lomas Bayas promueve el autocuidado y las conductas seguras en el agua con estudiantes de Baquedano",
+   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaG81Mzd1N2hSc0dHcEl2RjBqb29ETGRBWDFmeFFFRXVFYXFRUW9JRUFGbnRfOGtrQ2o5QTQ1dlRtdGNfTmtXanFySnAxcVp0WXBGLWRLUTN6cW1zclJ3RnIwR09ZbG1XUG44akc3WUpsT3J0dW42N1ctbmJvYXdyN0c2TTl4aDlPZ1pmdnpoU21BdkpCUkxnWWx3NHhEcWdPdVJvR1V6S0dTZXRLcDFVNmp1aFpINW5JV1FBQ2JpUHRaaEpHUlZVc0NnVU5yQU5nTlpfMkRFSVIwSUU?oc=5",
+   "fecha": "2026-12-17T03:19:25+00:00",
+   "medio": "El Reportero de Iquique",
+   "id": "25dbb1d4fb76c40c",
+   "tipo": "prensa",
+   "faenas": [
+    "lomas-bayas"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
+   "grupo": "25dbb1d4fb76c40c"
   },
   {
    "titulo": "Derrame Los Bronces: estudio en el Mapocho detecta siete metales sobre límite para aguas de riego",
@@ -47672,6 +48247,24 @@
     "Coquimbo"
    ],
    "recolectada": "2026-12-26T11:50:38.417974+00:00",
+   "grupo": "95096e4cf1dfcdf4"
+  },
+  {
+   "titulo": "Minera San Gerónimo busca trabajadores en Coquimbo: necesita operadores y electromecánicos",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeXZ4X1VjNnBwV2pmTGtSSk1kSU5FRlRQdE5XQlFSSVFMa04zc1hJdi1SdGdkWHhucEpsMWl5R19RZXZIb0x0VkVIVjNCSzNHWVpMSTE3aHNfNGVvMmxYOFpfLWV5TXEwQmRULThQNGh2Zk1BUW1nRW1ZZWRleXlScUJzM2M2aDJxckhhQkhod3JScU1PaUI2Mmd3LWFNMXlGcGNfNUN0QWNSVDZ4dWVrMnFIRFJpUGthbmVfanRENjZHWjJK?oc=5",
+   "fecha": "2026-12-11T16:07:40+00:00",
+   "medio": "elboyaldia.cl",
+   "id": "014bce2df59dc421",
+   "tipo": "prensa",
+   "faenas": [
+    "general-coquimbo"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2026-12-27T00:50:44.474501+00:00",
    "grupo": "95096e4cf1dfcdf4"
   },
   {
