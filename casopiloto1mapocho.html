@@ -341,7 +341,7 @@ a { color: #e8a46a; }
     <div class="mp-card mp-row" id="card-ph" data-embeddable>
       <div class="mp-row-chart">
         <h3>Acidez del agua (pH)</h3>
-        <p class="mp-sub">La línea punteada (5,5) es el mínimo aceptable para regar según la norma chilena NCh 1333.</p>
+        <p class="mp-sub">La franja verde es el rango normal del río. Las líneas punteadas 6,5 y 8,5 son los límites de la norma secundaria del Mapocho alto; la de 5,5 es el mínimo aceptable para regar según la norma chilena NCh 1333.</p>
         <div class="mp-chart" data-draw="ch-ph" data-source="mapocho eventos cronologia normales"></div>
       </div>
       <div class="mp-row-text">
@@ -350,7 +350,7 @@ a { color: #e8a46a; }
         <h4>Valor normal</h4>
         <p>Entre 7,2 y 7,5 en el Mapocho alto. La norma secundaria acepta entre 6,5 y 8,5. Bajo 6 el agua es ácida.</p>
         <h4>Qué muestra</h4>
-        <p>La tarde del 2 de diciembre el pH cae de 6,3 a 5,1. Hasta el 7 el río estuvo ácido, varias veces bajo el mínimo para riego. Desde el 8 está neutro, salvo una caída fuerte la noche del 11. Del 15 de diciembre a la mañana del 19 se mantiene en torno a 7,5. Desde las 08:14 del 19 vuelve a bajar y se mantiene entre 4,23 y 4,31 hasta las 07:44 del 20. Desde las 08:14 del 20 sube hasta 5,08 a las 09:44, y desde las 10:44 vuelve a bajar hasta 4,33 a las 19:44. El 21 de diciembre sube: 4,88 a las 08:44, 6,29 a las 11:44, 6,83 a las 16:44, 7,00 a las 19:44, 7,04 a las 20:44 y 7,07 a las 21:44. El 22 de diciembre a la 01:14 llega a 7,20 y vuelve al rango normal: 7,30 a las 06:44, 7,35 a las 10:44, 7,43 a las 14:44. Desde las 20:14 sube de a poco y se mantiene entre 7,52 y 7,57 hasta las 13:44 del 23, apenas sobre el rango normal. En la tarde del 23 sube de a poco, hasta 7,61 a las 20:14 y a las 20:44. Del 24 al 27 se mantiene entre 7,47 y 7,75: sobre el máximo normal (7,5), salvo en la tarde del 24, hasta las 07:44 del 27.</p>
+        <p>La tarde del 2 de diciembre el pH cae de 6,3 a 5,1. Hasta el 7 el río estuvo ácido, varias veces bajo el mínimo para riego. Desde el 8 está neutro, salvo una caída fuerte la noche del 11. Del 15 de diciembre a la mañana del 19 se mantiene en torno a 7,5. Desde las 08:14 del 19 vuelve a bajar y se mantiene entre 4,23 y 4,31 hasta las 07:44 del 20. Desde las 08:14 del 20 sube hasta 5,08 a las 09:44, y desde las 10:44 vuelve a bajar hasta 4,33 a las 19:44. El 21 de diciembre sube: 4,88 a las 08:44, 6,29 a las 11:44, 6,83 a las 16:44, 7,00 a las 19:44, 7,04 a las 20:44 y 7,07 a las 21:44. El 22 de diciembre a la 01:14 llega a 7,20 y vuelve al rango normal: 7,30 a las 06:44, 7,35 a las 10:44, 7,43 a las 14:44. Desde las 20:14 sube de a poco y se mantiene entre 7,52 y 7,57 hasta las 13:44 del 23, apenas sobre el rango normal. En la tarde del 23 sube de a poco, hasta 7,61 a las 20:14 y a las 20:44. Del 24 al 27 se mantiene entre 7,47 y 7,75: sobre el máximo normal del río (7,5), salvo en la tarde del 24, hasta las 07:44 del 27, pero dentro de lo que permite la norma secundaria (6,5 a 8,5).</p>
         <p class="mp-sub">El pH no mide metales: el manganeso puede seguir disuelto aunque el agua ya no sea ácida.</p>
       </div>
     </div>
@@ -1295,7 +1295,7 @@ dash.draw('ch-mn', function (el) {
   });
   chart('ch-ph', {
     field: 'ph', aria: 'pH del río Mapocho en Los Almendros, desde el 24 de noviembre de 2026', yfmt: F.d1,
-    refs: [{v: 5.5, label: 'pH 5,5'}],
+    refs: [{v: 8.5, label: 'Norma 8,5'}, {v: 6.5, label: 'Norma 6,5'}, {v: 5.5, label: 'Riego 5,5'}],
     tip: function (r) { return 'pH ' + F.d2(r.ph); }
   });
   chart('ch-turb', {
