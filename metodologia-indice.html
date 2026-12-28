@@ -182,6 +182,7 @@
       </tbody>
     </table>
     <p>Si un episodio todavía no tiene cifras iniciales que se puedan comparar con una constatación posterior, el criterio 3 se calcula solo con los avisos obligatorios.</p>
+    <p>Una cifra es comparable cuando una autoridad, la sanitaria o una medición independiente constata después el mismo hecho que la empresa informó al inicio (por ejemplo, un caudal o el cese de una descarga). Cada comparación vale 1 si coincide y 0 si no, y cuenta desde el día en que se conoce la constatación. En el caso Los Bronces están en el archivo cifras.csv, junto a los avisos (avisos.csv).</p>
     <p>Los criterios 1, 2 y 4 se calculan sobre la misma lista de datos esenciales. Así, un dato que falta resta en todos ellos, y un criterio no puede compensar con pocas cifras de buena calidad lo que falta en otro. Es el riesgo de compensación que advierte el manual de la OCDE y el JRC.</p>
   </section>
 
@@ -227,6 +228,7 @@
   <section id="versiones">
     <h2><span class="num">7.</span>Cambios de versión</h2>
     <ul>
+      <li>28 de diciembre de 2026, sin cambio de versión: se aplica por primera vez la comparación de cifras del criterio 3, con el cese de las descargas informado por la empresa el 20 de diciembre y lo constatado por la SMA el 21. El índice baja desde el 22 de diciembre, el día en que se conoció la constatación: de 51 a 45 y, desde el 24, de 53 a 47.</li>
       <li>v0.4 (21 de diciembre de 2026): se agrega la regla para los reportes que la empresa entrega por orden de la autoridad y que esta publica (nivel A con planillas, B solo PDF) y para los laboratorios ETFA contratados por la empresa (verificación en parte). Con los reportes diarios a la SMA del expediente MP-016-2026, el índice del caso Los Bronces del 21 de diciembre pasa de 32 (nivel 2) a 51 (nivel 3).</li>
       <li>v0.3 (21 de diciembre de 2026): la verificabilidad se mide sobre los datos esenciales del episodio y no sobre las cifras conocidas. Antes, un dato que nunca se publicó no restaba en este criterio, y el puntaje podía subir justamente porque había pocas cifras. En el caso Los Bronces, el índice del 21 de diciembre pasa de 40 (nivel 3) a 32 (nivel 2).</li>
       <li>v0.2 (21 de diciembre de 2026): cada dato vale según su fuente (A a D), el formato abierto se mide sobre el total de datos necesarios y los pesos pasan a 35, 25, 25 y 15.</li>

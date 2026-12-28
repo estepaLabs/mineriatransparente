@@ -10,6 +10,7 @@ on:
       - "data/los-bronces/transparencia.csv"
       - "data/los-bronces/claves.csv"
       - "data/los-bronces/avisos.csv"
+      - "data/los-bronces/cifras.csv"
       - "scripts/registrar_indice.py"
   workflow_dispatch:
 

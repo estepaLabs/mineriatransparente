@@ -675,7 +675,7 @@ a { color: #e8a46a; }
 (function () {
   var BASE = 'data/los-bronces/';
   var files = { mapocho: 'mapocho.csv', cronologia: 'cronologia.csv', mediciones: 'mediciones.csv', descargas: 'descargas.csv',
-                transparencia: 'transparencia.csv', claves: 'claves.csv', fuentes: 'fuentes.csv', normales: 'normales.csv', comunicados: 'comunicados.csv', exigencias: 'exigencias.csv', acusaciones: 'acusaciones.csv', avisos: 'avisos.csv', historial: 'indice_historial.csv' };
+                transparencia: 'transparencia.csv', claves: 'claves.csv', fuentes: 'fuentes.csv', normales: 'normales.csv', comunicados: 'comunicados.csv', exigencias: 'exigencias.csv', acusaciones: 'acusaciones.csv', avisos: 'avisos.csv', cifras: 'cifras.csv', historial: 'indice_historial.csv' };
   var raw = {}, calcs = {}, cache = {}, draws = {};
   Object.keys(files).forEach(function (k) { raw[k] = { status: 'loading', data: [] }; });
   function data(id) {
@@ -864,9 +864,9 @@ dash.calc('resumen', {
 
 dash.calc('indice', {
   title: 'Índice de transparencia por criterio (metodología v0.4)',
-  description: 'Disponibilidad y calidad de origen (35): cada dato necesario vale según su fuente (A 100 %, B 70 %, C 30 %, D 10 %, no público 0). Verificabilidad independiente (25): cada dato necesario vale 1 si lo que se sabe de él fue constatado por una autoridad, la sanitaria o una medición independiente, 0,5 si solo en parte y 0 si no. Oportunidad e integridad (25): avisos obligatorios dentro del plazo y, cuando hay casos comparables, coincidencia de cifras iniciales con las constatadas. Formato abierto (15): apertura técnica de cada dato necesario (1; 0,5 con barrera; 0,2 PDF con texto; 0 el resto).',
-  inputs: ['transparencia', 'avisos'],
-  fn: (transparencia, avisos) => {
+  description: 'Disponibilidad y calidad de origen (35): cada dato necesario vale según su fuente (A 100 %, B 70 %, C 30 %, D 10 %, no público 0). Verificabilidad independiente (25): cada dato necesario vale 1 si lo que se sabe de él fue constatado por una autoridad, la sanitaria o una medición independiente, 0,5 si solo en parte y 0 si no. Oportunidad e integridad (25): promedio de los avisos obligatorios hechos dentro del plazo y de las cifras iniciales que coinciden con las constatadas; si no hay cifras comparables, solo los avisos. Formato abierto (15): apertura técnica de cada dato necesario (1; 0,5 con barrera; 0,2 PDF con texto; 0 el resto).',
+  inputs: ['transparencia', 'avisos', 'cifras'],
+  fn: (transparencia, avisos, cifras) => {
     if (!transparencia || !transparencia.length) return [];
     const n = transparencia.length;
     const NIV = { A: 1, B: 0.7, C: 0.3, D: 0.1 };
@@ -879,7 +879,11 @@ dash.calc('indice', {
     const vPar = transparencia.filter((t) => +t.verificado === 0.5).length;
     const av = (avisos || []).filter((a) => a.demora_horas !== '');
     const ok = av.filter((a) => +a.demora_horas <= +a.plazo_horas).length;
-    const opor = av.length ? ok / av.length : 0;
+    const pAv = av.length ? ok / av.length : 0;
+    /* Cifras iniciales comparadas con una constatación posterior (cifras.csv): 1 si coinciden, 0 si no. */
+    const cf = (cifras || []).filter((c) => c.coincide !== '');
+    const cOk = cf.filter((c) => +c.coincide === 1).length;
+    const opor = cf.length ? (pAv + cOk / cf.length) / 2 : pAv;
     const FV = { 'Abierto': 1, 'Con barrera': 0.5, 'PDF con texto': 0.2 };
     const form = d3.sum(transparencia, (t) => (publico(t) ? FV[t.formato] || 0 : 0)) / n;
     const r1 = (v) => Math.round(v * 10) / 10;
@@ -887,7 +891,7 @@ dash.calc('indice', {
     return [
       { id: 1, criterio: 'Disponibilidad y calidad de origen', como: 'De los datos necesarios para entender el episodio, cuántos son públicos y de qué fuente vienen: A datos abiertos (100 %), B documento oficial (70 %), C declaración de la empresa (30 %), D prensa (10 %).', resultado: pub + ' de ' + n + ' datos públicos: ' + cuenta.A + ' A, ' + cuenta.B + ' B, ' + cuenta.C + ' C y ' + cuenta.D + ' D (' + Math.round(disp * 100) + ' %)', puntos: r1(disp * 35), peso: 35 },
       { id: 2, criterio: 'Verificabilidad independiente', como: 'De los datos necesarios para entender el episodio, cuántos fueron constatados por una autoridad, la sanitaria o una medición independiente (en parte vale la mitad). Un dato que no se publicó no está verificado.', resultado: vSi + ' de ' + n + ' datos verificados y ' + vPar + ' en parte (' + Math.round(verif * 100) + ' %)', puntos: r1(verif * 25), peso: 25 },
-      { id: 3, criterio: 'Oportunidad e integridad', como: 'Avisos obligatorios a la SMA dentro del plazo de 24 horas y coincidencia entre cifras iniciales y constatadas.', resultado: ok + ' de ' + av.length + ' avisos a tiempo; aún no hay cifras iniciales comparables con una constatación posterior', puntos: r1(opor * 25), peso: 25 },
+      { id: 3, criterio: 'Oportunidad e integridad', como: 'Avisos obligatorios a la SMA dentro del plazo de 24 horas y coincidencia entre cifras iniciales y constatadas.', resultado: ok + ' de ' + av.length + ' avisos a tiempo' + (cf.length ? ' y ' + cOk + ' de ' + cf.length + (cf.length === 1 ? ' cifra inicial que coincide' : ' cifras iniciales que coinciden') + ' con lo constatado después (' + Math.round(opor * 100) + ' %)' : '; aún no hay cifras iniciales comparables con una constatación posterior'), puntos: r1(opor * 25), peso: 25 },
       { id: 4, criterio: 'Formato abierto y reutilización', como: 'De los datos necesarios, cuántos se pueden descargar y reutilizar desde la fuente oficial (con barrera vale la mitad; PDF con texto, 20 %).', resultado: 'Los resultados del Laboratorio Ambiental de la DGA se descargan en CSV; la estación DGA (con captcha) y los reportes diarios a la SMA (planillas comprimidas, una por día) también se pueden descargar; las resoluciones, en PDF; el resto se conoce por prensa', puntos: r1(form * 15), peso: 15 }
     ];
   }
