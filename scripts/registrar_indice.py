@@ -3,13 +3,14 @@ Registra el índice de transparencia del caso Los Bronces en el historial.
 
 Calcula el índice con las mismas reglas que la página (casopiloto1mapocho.html,
 dash.calc('indice') e 'indice_total') a partir de transparencia.csv y
-avisos.csv, y escribe una fila por día (hora de Chile) en
+avisos.csv y cifras.csv, y escribe una fila por día (hora de Chile) en
 data/los-bronces/indice_historial.csv. Si el día ya está, actualiza el puntaje
 y conserva la nota escrita a mano.
 
 Con --reconstruir recalcula todos los días desde el 25 de noviembre de 2026,
 contando cada dato desde su fecha en publico_desde y verificado_desde
-(transparencia.csv) y cada aviso desde conocido_desde (avisos.csv).
+(transparencia.csv) y cada aviso y cada cifra desde conocido_desde (avisos.csv
+y cifras.csv).
 
 Si cambian las reglas del índice en la página, hay que cambiarlas aquí también.
 
@@ -19,6 +20,7 @@ Uso:
 """
 
 import csv
+import math
 import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
@@ -37,7 +39,8 @@ def leer(nombre):
 
 
 def r1(v):
-    return round(v * 10) / 10
+    # Igual que Math.round en la página: redondea 0,5 hacia arriba (round() de Python redondea al par).
+    return math.floor(v * 10 + 0.5) / 10
 
 
 def num(v):
@@ -53,7 +56,7 @@ def calcular(dia=None):
     Sin dia, usa todo lo que hay hoy (igual que la página). Con dia
     (AAAA-MM-DD), cuenta solo lo que ya era público ese día.
     """
-    t, a = leer("transparencia.csv"), leer("avisos.csv")
+    t, a, c = leer("transparencia.csv"), leer("avisos.csv"), leer("cifras.csv")
     n = len(t)
 
     def ya(fecha):
@@ -66,7 +69,12 @@ def calcular(dia=None):
     verif = sum(num(x.get("verificado")) for x in t if ya(x.get("verificado_desde", ""))) / n if n else 0
     av = [x for x in a if x["demora_horas"] != "" and ya(x.get("conocido_desde", ""))]
     ok = sum(float(x["demora_horas"]) <= float(x["plazo_horas"]) for x in av)
-    opor = ok / len(av) if av else 0
+    p_av = ok / len(av) if av else 0
+    # Cifras iniciales comparadas con una constatación posterior (cifras.csv): promedio con los avisos;
+    # si no hay ninguna comparable, solo cuentan los avisos.
+    cf = [x for x in c if x["coincide"] != "" and ya(x.get("conocido_desde", ""))]
+    c_ok = sum(num(x["coincide"]) == 1 for x in cf)
+    opor = (p_av + c_ok / len(cf)) / 2 if cf else p_av
     fv = {"Abierto": 1, "Con barrera": 0.5, "PDF con texto": 0.2}
     form = sum(fv.get(x["formato"], 0) for x in publico) / n if n else 0
     # Igual que Math.round en la página (redondea 0,5 hacia arriba).
