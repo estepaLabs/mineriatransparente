@@ -1,9 +1,152 @@
 {
- "actualizado": "2026-12-28T21:24:31.368240+00:00",
- "ultima_ronda_completa": "2026-12-28T21:24:31.368240+00:00",
- "total": 3494,
+ "actualizado": "2026-12-28T22:55:28.192605+00:00",
+ "ultima_ronda_completa": "2026-12-28T22:55:28.192605+00:00",
+ "total": 3503,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "La Moneda reacciona a nuevos vertimientos de residuos mineros desde Los Bronces: “Es una mínima cantidad”",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcVN4SVRFRlp3TFY4bmdxOFhGZWpqbC1wSTZnU3FIbXlvS3lyRmlhUGtHbW9qVlRjM2huOXc4bnFkVF9OZXZGTEJJc2RRRVdnblpoNVlFZW4zWUs4ZC1HWGliWGt1UmhCVVJCd1hobWZEMlk5VXU2QmNwM1ViN05mckZiaWh0MkxESjBZXzdnSk1HRjdIdVV1dzhxUE9lUGprdDlzejlLOG40QkFrR3NfTGV2RTkyWDFObWs2eFhWLUI2M2RpUEpVQWhYSjhNc1pKdjlSRVJFNnNvWTVNOXlqcA?oc=5",
+   "fecha": "2026-12-28T22:25:19+00:00",
+   "medio": "El Dínamo",
+   "id": "cced7160b124d558",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-28T22:55:28.192605+00:00",
+   "grupo": "cced7160b124d558"
+  },
+  {
+   "titulo": "UCN advierte que un derrame minero podría llegar a acuíferos de Antofagasta por quebradas secas",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX05rUGRxNkI5SlplbUhPSW50LW5MT2lXdWV3aEk3T0FVMWNhTzJDWllLZUtiWGhEcVcweGdvRk5WWG1kR1o1X0lnRnRWTjZ1VGdja1dkaURRVFRERnVxcV9CUnYxQ29XTnN1cm4wd0w1R0k3ajBJWkVYOWdMMkNxaEtYZm9GM3ZoNnhQa3hnS2hjdzBQb3RvRnZTTzdVMG5BTFd1SDBYakFMMjQ2bGZXLXdTNFZGQWU5ZkE?oc=5",
+   "fecha": "2026-12-28T22:21:59+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "1193037eba4124cd",
+   "tipo": "prensa",
+   "faenas": [
+    "general-antofagasta"
+   ],
+   "tipos": [
+    "derrame-agua",
+    "agua-uso"
+   ],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2026-12-28T22:55:28.192605+00:00",
+   "grupo": "1193037eba4124cd"
+  },
+  {
+   "titulo": "Pese a estar clausurada, Los Bronces reconoció otro derrame en el Mapocho en Navidad",
+   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb2I5R0pycGExS29QNkRHSExEVm9lZldZM3VyVU5XazZTeXd0c3VCUmJ4SEMzYWFjMlgtU1dXaU0xaE1aTmJSdW1EaUozX2J6R3FYMjdrOHFqVE52WkpXY3RDb1BSZmljYkczbFIycG80T0xERENqOHZ2T1ppdXJZcEd4blVkcUExYjF1N2tDUnVoYXlLWDVRalFHR3ViaTJGZC15eU9DdVBUby1RVGRxMmU5NWJWS3AtY2dtczIxd2I0TFRMdVN1Y1dTbHo1SWIybUZBRnhKTmEtamhNcUE3Q19DdFdmdlVWdjlIM9IBjAFBVV95cUxNczd1MzlqV09JdE83RnlQTFptbmZJUC1raVozaHIwTlJqYmFsZ254QmxzT0xSUWJ0SDY0eElfWFF6V2ZscHg5X2Zabm1TS05lNjdKV2hwT0dxWk1DNjJLVjdMVW1rV3dySUNZUmtDV0V1VWY1ZXltUmxKMUtPVFEwQkRRMEtlQmI2UWlBbQ?oc=5",
+   "fecha": "2026-12-28T22:10:00+00:00",
+   "medio": "Cooperativa",
+   "id": "8e96db9317df5d88",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-28T22:55:28.192605+00:00",
+   "grupo": "8e96db9317df5d88"
+  },
+  {
+   "titulo": "Cómo podría cambiar la minería si la inteligencia artificial alcanza la capacidad de razonar como un experto humano",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb0J5SWRxWlA3VDhLbklxV3FUeG5zS0hXOXlhMXJLQ3otc0ZZcGxOeEo4X0M1MHFWenB3TXZ4aEFhelJiSFRXdnYtWW5hMWpQS21hbGhCUkplSFRNWDZxaTNqaXlHM3k4WUxsZEdoWDRFOHZ2dEhnZEhWbzdvVkZ0UzZSQ3Z6MzdTblZ1NHNkTnM4XzdoTkV3NGNNZS11VmlRQVh5OW9CZG01ZG9TbkR3NjJ0THdrQ1AtVlRFWXFIT2VxVFVlempRczJFQlgtMTYwTTFwaw?oc=5",
+   "fecha": "2026-12-28T22:07:37+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "bfb0227157138b65",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-28T22:55:28.192605+00:00",
+   "grupo": "bfb0227157138b65"
+  },
+  {
+   "titulo": "Google desarrolla una IA capaz de analizar el territorio y orientar futuras exploraciones mineras",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPakEyZGRTY29kSW0wbzVfLWJRbGFwRU40c2lDejVvLWZ3M21SYnZWTEJBQ0RiTDBtTS1KcFZpZE1seGJmTjhyRWc5Z0pQdWlINGZ1ZXlmd21sWndtZndfMi1lbzc2STdCWnN0Q0hNbkxaZXpKMzBXXzdBNGZzMVVtZjEyOW9VbDNwZTFtTjBjUk5QSTdzcURoYW1xVXF6bmsyQlQ1N3VLallUS3BzZkx2QnF6MnUzNEFmNnA4TQ?oc=5",
+   "fecha": "2026-12-28T22:02:07+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "fdd6b15cd60217c2",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2026-12-28T22:55:28.192605+00:00",
+   "grupo": "fdd6b15cd60217c2"
+  },
+  {
+   "titulo": "Reportes revelan que barrera de contención en Los Bronces falló en menos de 16 horas y el ácido volvió a filtrarse hacia afluente del Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMnZ3cHRnS2J1dWQ4WkUyMjRiNkVpbHpZWXhRb0ZOQ3B6MlFoWXJjSjBZMVV1cHRqNVVrV0NJLS00WjhpSzh2N0RDYzlZX0daZXJKTmVMcXF1WVlqZ2xrTjJhVTVZZGY4bDkzLS05b3pVdkQ2elh0bjhGUXBtcExsM3JIVHY4ZjNkUHliQndLeDVmQWt6ZWhEQ3dDMEFCV1ZCd0VNcWNpa0xiVTJFNnk2eUZFeDdnZFNnYVZvbTczeEUzVV82cTdaQndyZ09Rc2NDQldwQldscGs5elg3VHpwemM1S1AzOVUwR18yQmRaZDJiaGZ4X1Rj?oc=5",
+   "fecha": "2026-12-28T21:36:07+00:00",
+   "medio": "laconexion.cl",
+   "id": "f4ca92bb86e55528",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-28T22:55:28.192605+00:00",
+   "grupo": "f4ca92bb86e55528"
+  },
+  {
+   "titulo": "Gobierno reconoce filtración ácido en barrera de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2I0WDFETFpMaUNzbV9wMi1CcDlNYm1CUW5uTEstSUVkTk9MZ3BTbDVIbHNVZEc0czdESEZWaXdiTnQyX0NjNTNTWjk3RUJ3VS1FUXZKdm5zVDRxWmI0V0dRalBkMlFrLTl4MmxuaThCMWM5d3RIS0lvdmtXazVSemN6Vkw3bXQybTc2a2ZmZGJiVjg4VHVyTk1OSWNBRk5LTGNxeGhhVldKV28yQTJaYW1tcVp4VWVEM3lYYThsZmRxNVdR?oc=5",
+   "fecha": "2026-12-28T21:26:00+00:00",
+   "medio": "Teletrece",
+   "id": "bef04d6434c6f2a8",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-28T22:55:28.192605+00:00",
+   "grupo": "f7e404d74ee700ee"
+  },
   {
    "titulo": "Ministro Mas confirma que continúan filtraciones en Los Bronces hacia el río Mapocho",
    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzdteFBRcmhIYXpfUFl5Z2VfajRRVnMwWHZVYklvMkhYUHozaHNyS2JZaHJjVjB6Q3AxRk9zR1VyRHNiTW1OTGhJNUZXelZuQzBBcnctMFlobWVONnR3Z1RFUG9EdE9lSWxqTXRTZ0t1RDNmU0YzcWwtMXBmTEJsSDVlSVRXSmV5SmFkejJhbksyQnZySUVyNDZvVUcwQVp3Z0NHV3ZLNnhOdHFKN3pndXQ5b25vZGpnSThjcWlB?oc=5",
@@ -63,6 +206,28 @@
    ],
    "recolectada": "2026-12-28T21:24:31.368240+00:00",
    "grupo": "79f3a419c48dc9a1"
+  },
+  {
+   "titulo": "Anglo American admite que han seguido las filtraciones desde Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2ZXcjIzMU90d1JjVFpXVzU4bXdfaFNGN2VHMUhIRjNZb3VuTXQ1TTFjRDRjTW4zZTBveDBkSldyei0tM21hNFFLZXlYcURZYUNXVVRjdHlVX3c5aEVoeXVPdHlRR3VhQ2hpZkQ2bjU2NmZ2WVRURkhsTEV3aVliM2ZZd3AzbVp2azdONmdNc3FvdHFjLTJxWm5zbXlzenA4bGExZWw5UC0wS0xibENWMV9pTkM?oc=5",
+   "fecha": "2026-12-28T21:13:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "d45b6d07d2ff8adf",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-28T22:55:28.192605+00:00",
+   "grupo": "43b4851cf0710d0d"
   },
   {
    "titulo": "Los Bronces: Gobierno enfrenta críticas en comisión investigadora y confirma nuevas filtraciones",
@@ -437,6 +602,28 @@
    "grupo": "6f85cb349cd76428"
   },
   {
+   "titulo": "Por 18 días más: Tribunal Ambiental extiende paralización de Los Bronces tras filtraciones durante Navidad",
+   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai1qaTBIU2lBWWQ4XzNfYW91ZFJ6T2ZrS1dxSk9lYVBwU2UtVGxTQXJ0dVRjdlkzRkhGdkljeEp1bGFhc2pjdGp3amNITy0tS1owUld6SVFwWVBjNmlJbkVLUjJEMnZCTmVLSENYcEFEbFFfX2tpc19zcEhFNlIxbFpiM0IxY1FKQ25VZHBMRDhObVdXM002VXFCNm5hYkRWMExDd2dTNm1ONnZNT1Rydjh4NGNmMFEtV1YxRzVvMXFhZm10RTRYaHJGbUFCTDFSYU1sSGRn?oc=5",
+   "fecha": "2026-12-28T20:26:00+00:00",
+   "medio": "El Desconcierto",
+   "id": "f36569d3f33224a6",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-28T22:55:28.192605+00:00",
+   "grupo": "04e7c1dceca57bf2"
+  },
+  {
    "titulo": "André Sougarret y expertos de la gran minería refuerzan la respuesta a la crisis de Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0xSb1BPZjNrOVNZdmxIZF9SRnFNWEk5cktLQ1o4OHRiR1hiNHBMckpub3JJWGcyOWx5SlVfR1c3aXM3LXBtRmVpSXE2RDIyQ3JyRE5uX0pQNEoxbC1LX2hMSkk3SkVtZzRtZEd5eFlyV1Blc1NvdnFhTEt0WEx4WDZpZ2hxTE51blllc1N2Q0RsWjV2OGRlV2Z6azVSVi1Bb2wtckg4cnRjVTVtUWE2MnFjNWZ5czkwa1E?oc=5",
    "fecha": "2026-12-28T20:24:21+00:00",
@@ -764,11 +951,13 @@
    "id": "49b88898f458d1c7",
    "tipo": "prensa",
    "faenas": [
-    "general-atacama"
+    "general-atacama",
+    "general-antofagasta"
    ],
    "tipos": [],
    "subcuencas": [],
    "regiones": [
+    "Antofagasta",
     "Atacama"
    ],
    "recolectada": "2026-12-28T21:24:31.368240+00:00",
@@ -21040,12 +21229,13 @@
    "id": "30e49226db1e7e0f",
    "tipo": "prensa",
    "faenas": [
-    "general-nacional"
+    "general-nacional",
+    "general-atacama"
    ],
    "tipos": [],
    "subcuencas": [],
    "regiones": [
-    "Nacional"
+    "Atacama"
    ],
    "recolectada": "2026-12-24T00:21:35.929508+00:00",
    "grupo": "9296af38352e01b4"
