@@ -1,9 +1,113 @@
 {
- "actualizado": "2026-12-29T17:50:32.018564+00:00",
+ "actualizado": "2026-12-29T18:38:39.209818+00:00",
  "ultima_ronda_completa": "2026-12-29T17:50:32.018564+00:00",
- "total": 3678,
+ "total": 3687,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Congreso Futuro pone fin al auspicio de Anglo American tras la crisis de Los Bronces, según La Tercera",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2hDbjhSZjN0a21hNUlpbW5fM2tXalpYTmR6dnk2bExNMWM2dkhYdlhwenBVTFJkR0VCU2dfbkd5M1pKazFydDRVWWE1YVdyUHNFeV9lb1RXWmpuZ3ZPdlpmbWlJa1pkS2VWTlFia3BrM09nY09XSkUyeXZydHpPcXdac2c0MC1iZUFUQmNSeHJzOGk4MmtFamYtZEI1RU5jOHNjZjJPTFlGcm15bmF5NmNWVjJNUldURF9Xek9Gam9UQQ?oc=5",
+   "fecha": "2026-12-29T18:15:26+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "a9b10fca98ca4b62",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-29T18:38:39.209818+00:00",
+   "grupo": "a9b10fca98ca4b62"
+  },
+  {
+   "titulo": "Crisis ambiental en el río Mapocho: Kast recibe a Comité de Expertos por emergencia en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0JONTk3cnRuVF9uNGJzNGo0Ql9uQUtmRFRLbVVpanJIUl9Vd01mZlRkRjdfcC0ycVRWOFVYRlZNanJpM2hpbzg1RWVHNW5tT290LU05X001YXlXNE5kQVdSMkpkcllDYVVyY2tVODRqU1UxaGdVVWZ1WFRMMEpfZm1vRjcwS3hrTHA4RG02TTBWTEUyaWNqNWFBOGUtMTdfWG5lREoyTzJtZ1lVcW9pTzQtQ0pyRVpmNmVnRjhxX2VKTDFDbk9Obw?oc=5",
+   "fecha": "2026-12-29T18:08:32+00:00",
+   "medio": "El Observatodo",
+   "id": "add9e42edb586f97",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-29T18:38:39.209818+00:00",
+   "grupo": "add9e42edb586f97"
+  },
+  {
+   "titulo": "Aguas Andinas descarta efectos sustanciales por últimas filtraciones de Los Bronces, pero sigue sin fecha de reapertura",
+   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQk9qbmJLcEtfYjNab1BMNDBOOXRGRmUyUjFqREIySWg1ZG9LOUNjLXhrX3I4TG5EeGM2YTY1Z1VvMktVT0RuOGdndWJ5MmxRMVBKU1pmZHNLQTJFTlBNSlFRcEJtTkN6bm1RV20wcEI0dHJnUVJMTW1FYmFwZk5aaW1SeUt0V0lyT29uM0piNTJCOC0zdU5lQ3hKcW5ROERHZklycjFFVTBGTnlNc0VTdFhNN012aXFfUk9Zb1dMNy1FN01EZHVObUd2NlF5LTAyeWlyVjdNQVEwSDBRZnQ2VlAxbUpYSFNvaWfSAf4BQVVfeXFMTTBna3NsMWZTXzBHbnA0LU9hMC1VWTlDLUVnazlpRGJfOFlTRFNRQXVxWjNMRkVQZC1rclNDcTA2YTJ0Mmt5dlA0d2pvWjc3UDBCY1k4cWgtRVctM2Z1WW9pZ1pQS3NmUlZGdXZ3akpZbzh3dWplT09TWWhhMUhIRG81ZVBrak95R2F4RzcyXy10OG5ES0p4MW5TNXhUYzAtNGpqUEJKbzVwUjQ3dV9vT1hQQXBHXzYtQS1KOFVpN1pDLW9jS29rV2NqYzdQaXEwbFZPTlBtcDlKT1gxSVdnZWtfLUozR1pBX1oxRml3ejBORzE2SlN6NVRWS3BSVnc?oc=5",
+   "fecha": "2026-12-29T18:07:04+00:00",
+   "medio": "ADN Radio",
+   "id": "f8ec2b964c01c5ba",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-29T18:38:39.209818+00:00",
+   "grupo": "7367bc6d4410743f"
+  },
+  {
+   "titulo": "Medio Ambiente prevé para marzo de 2027 el primer informe de impactos de los derrames de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb2RoRzdZY0dpYV92WUtYdnJnQml2SUVJUWd4T0N6YmF4aFhWN3ZmbXdEQVhrN28zMkZjX1ZDTXNNR3hoWDF4ZzRzS3F6RlRkWTBrazNaRjVZaXh1VHBlalMzcXNrMjBFbTZ0ckUySG03cmlyTXVQemhmc0thRFBDeVh3UkZPUEhPMGtRU2Q2d2VCM0xaS1RWNkY3d1lCZUJiOGVCbzdzYi1xRzEtVkx2UXAtZl9ibTJHekRVdlBWM0Y?oc=5",
+   "fecha": "2026-12-29T18:06:07+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "28eaba4733c0914b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-29T18:38:39.209818+00:00",
+   "grupo": "28eaba4733c0914b"
+  },
+  {
+   "titulo": "SMA ordena impermeabilizar diques en Los Bronces: los aportes al estero siguieron pese a la paralización",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdmc5WEtheUdRY3o3N0NwLWRmRV91dlh3R1MwRkxEcS1uMEVkZkt5bFJESFB5ZzE5ZGtrczRDTHR3T2Y3X0pFWnRoTmNQRmNlSHVxVjJzVUJja21vZkhrVV9OSk1pZm5sWUhkYTVvMDdfS0IwZ0g2Rmk5cFUzU3hmZktCTUpMNVV6ZTM0bkN5VDdEN2pTaTd5WW1vamdiQVFoajY4Zld1RGF2MWI5RGV1d2NLdlB5NjQxU2pydl9TNlQtWmZ6?oc=5",
+   "fecha": "2026-12-29T18:02:19+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "41fd7473c939ad3e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-29T18:38:39.209818+00:00",
+   "grupo": "41fd7473c939ad3e"
+  },
   {
    "titulo": "¿Cómo calcularon el pago? Corte Suprema anula fallo por indemnización de servidumbres mineras en Atacama",
    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNm8xbTdLdzZVSTFsX3hoVWo5X1licVpXY0dkRzlPM3kyRW9XVEZUVGVaMmFPSzlnN0FvUFFRU1M4a2p3azRKNWk4V19SSFVFQV9IVlN3S0lkNjY5MHNybks0ekttWVZnaHZtMFRNTVRFRjVzc3lOek1IREc2X2NoM0Q2d0tmTkZEdW1YallNMWxBU1l0eVdWTnk0R2RkbmhSS0xmYTRuQWg2MEVHUk1WTmNycS1zU2xzeWpqcjZiZEQzUVA1TWJWcEpWRk4?oc=5",
@@ -21,6 +125,26 @@
    ],
    "recolectada": "2026-12-29T17:50:32.018564+00:00",
    "grupo": "21952034a4340b0f"
+  },
+  {
+   "titulo": "Orrego intensifica operativo por crisis ambiental y refuerza llamado a Kast para intervenir Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ183dlBnUmJNRFV5WXZsWGFIa1FxU1ZITHh6aXdTd2RLQTd2cEZFTzN1UlozNkxjUTRHZVVZQ0ZRcEF0R1pLQ3U0d1pvd1A4bHgzT1FVWHg4aUVLTWdLamJYUVFDTm9ib3N6Znh0ejlDMVJHUmI0Tm9LdGpuM2FzNmlrTkFGZG1JdEYwdTBfemF1T19mNV9uZkZnaDZBVldSNFpWUm9MV1B3cGpyVGs3YkhRYWY0Uk1aSHdqOVhlMHFMNGdPQS1RQ2FtOEkwWHJTTExNOWJMb1NRYnZyRzJ3T3B3?oc=5",
+   "fecha": "2026-12-29T17:33:17+00:00",
+   "medio": "El Informador Chile",
+   "id": "c62330447dee2e31",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-29T18:38:39.209818+00:00",
+   "grupo": "c62330447dee2e31"
   },
   {
    "titulo": "Pese a evolución positiva del río Mapocho, Aguas Andinas no pondrá en marcha seis plantas detenidas desde crisis de Los Bronces",
@@ -61,6 +185,29 @@
    "grupo": "a36c20a8336b702f"
   },
   {
+   "titulo": "Sernageomin y SMA afirman que continúan filtraciones de ácidos desde Los Bronces y explican medidas para detenerlas",
+   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQWpCMWZSRGZ2eGtFVXROVFFsREwxRmNOTDJ5OWx5eHZTMlZXOWUzSHRWbmItcjh6YkZTaWVpTHYxeHQ1RjNjUjJNRFNDU1EwZVVNWW5sWktEVS14QTFwUnJaQ3JsSkM5bkFyTjlFcWxUSlJLeTBxazBObnk1VmVZcFduSnlOOFpYYzA0aTBxMG54SkpjYjQwRjVFSE4wellNT0pJZnlib1dFVmNsWktsS3NOaElUYTcxOUJHMHlEdk54amppTkFuR2lfVEhncEVGM1c3Q25ZcUI1MkNGN3gwbUV4Q3JsMWVNb3VzVGFiel8?oc=5",
+   "fecha": "2026-12-29T17:18:00+00:00",
+   "medio": "La Tercera",
+   "id": "59e26703f0b36a31",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional",
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-29T17:50:32.018564+00:00",
+   "grupo": "59e26703f0b36a31"
+  },
+  {
    "titulo": "ENAMI y AGRUMIN acuerdan encuentros mensuales para fortalecer pequeña minería",
    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMjVvY19NOG5CYmdscHRYQVhMWV9qUWJ4Q0lIdDZxdWJfZkluWEpRakFMV0J2YWZsTHNPRG5CblpSM3kxLTlVREExOU8tVncta2VaQzAtU0ZjbzFtNXVaZi1TZldOLWlna3dfSzNCb3ZUUXlxRXVSalhWOUFkdm9DN3hJYjdQM2JsaEZVMHh1b1R6bElHVThIY09oTWhiTFJzUEtDMFYtWQ?oc=5",
    "fecha": "2026-12-29T17:18:00+00:00",
@@ -77,26 +224,6 @@
    ],
    "recolectada": "2026-12-29T17:50:32.018564+00:00",
    "grupo": "8c1f1d6ce737182e"
-  },
-  {
-   "titulo": "Sernageomin y SMA afirman que continúan filtraciones de ácidos desde Los Bronces y explican medidas para detenerlas",
-   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQWpCMWZSRGZ2eGtFVXROVFFsREwxRmNOTDJ5OWx5eHZTMlZXOWUzSHRWbmItcjh6YkZTaWVpTHYxeHQ1RjNjUjJNRFNDU1EwZVVNWW5sWktEVS14QTFwUnJaQ3JsSkM5bkFyTjlFcWxUSlJLeTBxazBObnk1VmVZcFduSnlOOFpYYzA0aTBxMG54SkpjYjQwRjVFSE4wellNT0pJZnlib1dFVmNsWktsS3NOaElUYTcxOUJHMHlEdk54amppTkFuR2lfVEhncEVGM1c3Q25ZcUI1MkNGN3gwbUV4Q3JsMWVNb3VzVGFiel8?oc=5",
-   "fecha": "2026-12-29T17:18:00+00:00",
-   "medio": "La Tercera",
-   "id": "59e26703f0b36a31",
-   "tipo": "prensa",
-   "faenas": [
-    "general-nacional"
-   ],
-   "tipos": [
-    "derrame-agua"
-   ],
-   "subcuencas": [],
-   "regiones": [
-    "Nacional"
-   ],
-   "recolectada": "2026-12-29T17:50:32.018564+00:00",
-   "grupo": "59e26703f0b36a31"
   },
   {
    "titulo": "Sernageomin explica por qué no ordenó cortar de inmediato las descargas a Pérez Caldera: Anglo American habría tenido que verter el excedente al río",
@@ -159,6 +286,26 @@
    ],
    "recolectada": "2026-12-29T17:50:32.018564+00:00",
    "grupo": "dc5eff0c19085ed6"
+  },
+  {
+   "titulo": "Chile: Informe sobre daño ambiental en mina Los Bronces definirá futuro del proyecto de Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSU1YUkVPcTFJWFhiOWhQX0pVTWd0Z202MjJ2cGQ0V254T3pvTElVTWFvV2lpYUpDdlN0WDNadWlEVXlGRGNlYkZXVkRNM0N0UFFDejRHOFB1aWs1eXdzNEVLQzlFdS1DUm1Ta29YZlhoQmZsZlVDYkJLRVpDNGpxYWdWTnUxRy1HRlJpeEpXMDJjVGFCVDJEelhwVnY2V3N4VUdFUkU4QWlQeFkxTjZfN05yclVRNWhWSFY5aVRERGpzZlhvbThITmE3OG5ub19oWDVB?oc=5",
+   "fecha": "2026-12-29T16:56:32+00:00",
+   "medio": "Minería en Línea",
+   "id": "a014c23c2b7b148d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-29T18:38:39.209818+00:00",
+   "grupo": "a014c23c2b7b148d"
   },
   {
    "titulo": "Estudio revela llenado anómalo de tranque de Los Bronces en 2025 y falta de fiscalización",
@@ -638,6 +785,26 @@
    ],
    "recolectada": "2026-12-29T17:50:32.018564+00:00",
    "grupo": "0ccd3ebe21eeae71"
+  },
+  {
+   "titulo": "Crisis en Los Bronces: Gobierno advierte alza de deshielos y su peak se podría adelantar",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbE9wbkU3OFhibXIzQ2c4TUhqSU40NjJJTzBaRUg5emljWmMyOGJyZUtkZEFLTkhFNmVqQUtERDZPOURzeEZHVmhLazltcVlxTnJ0cHhvRWs2UmJuYWIxVVI1Yl9MN3NRVTVoS0VDdWF1ekE1UDZFTjh2eTFleXZrRVUyOENRQkpxLTlJYUJmSDlYX0pXUnVjTGpvWjhEZElxeURSNk9uYUpvbVVZTVE4N1NDVU5LUWJ4MWUybzVyUTRtZ0NvR0Q1WUh1MWZZZw?oc=5",
+   "fecha": "2026-12-29T14:41:31+00:00",
+   "medio": "Chilevisión",
+   "id": "cf6cb5d9115773ea",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-29T18:38:39.209818+00:00",
+   "grupo": "6e86502743cc677d"
   },
   {
    "titulo": "Crisis del río Mapocho: Alcaldesa de Las Condes insta al Gobierno a decretar estado de catástrofe y pide que “tome el control” de Los Bronces",
@@ -2404,6 +2571,28 @@
    ],
    "recolectada": "2026-12-29T06:24:53.973774+00:00",
    "grupo": "20f63ebbad38037c"
+  },
+  {
+   "titulo": "Comisión investigadora Los Bronces: ministros confirman coordinación ante derrame del Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbG16Nkw2a01rVEs5VkF2d1QwcF8xSUxxUlBtREpzbGM5LUVjR0ZiUlhoell5Y09VMTl5ZjVvZHlPcVhJMUtLTHJROFRHSWJKbUMwMnZMLVVFeDBXX25hMHh6WWJTOGRHeTdsa1N1VkpqSHpvTXFObnhZaXJGZ04xaGFoWkR5OEJIX2NEbl9uNXdRZXZQRW1jaEF2ell2b0dkLURoMXhmRUtYd0I4VFBWYl95ekw2TUFVcC1yQmQ3b29wdHVnZHc?oc=5",
+   "fecha": "2026-12-29T00:01:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "33b571fc02f5f59c",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-29T18:38:39.209818+00:00",
+   "grupo": "33b571fc02f5f59c"
   },
   {
    "titulo": "Anglo American detalla obras de contención en Los Bronces tras filtración en las últimas horas",
