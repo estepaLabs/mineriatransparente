@@ -23,6 +23,7 @@
   function clasificar(v, n, campo, dec) {
     if (!n || campo === 'Q') return null;
     var mi = nf(n.min), ma = nf(n.max), nmi = nf(n.norma_min), nma = nf(n.norma_max);
+    dec = Math.min(dec, 1); /* Los rangos se escriben con un decimal como máximo (7,2 a 7,5). */
     var hab = mi != null && ma != null ? ' (habitual: ' + num(mi, dec) + ' a ' + num(ma, dec) + ')' : '';
     var nor = nmi != null && nma != null ? 'la norma (' + num(nmi, dec) + ' a ' + num(nma, dec) + ')' :
       nma != null ? 'la norma (hasta ' + num(nma, dec) + ')' : nmi != null ? 'la norma (desde ' + num(nmi, dec) + ')' : '';
