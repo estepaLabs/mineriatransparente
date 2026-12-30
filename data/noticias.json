@@ -1,9 +1,29 @@
 {
- "actualizado": "2026-12-30T17:50:29.311946+00:00",
+ "actualizado": "2026-12-30T18:19:21.184868+00:00",
  "ultima_ronda_completa": "2026-12-30T17:50:29.311946+00:00",
- "total": 3866,
+ "total": 3868,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "El fantasma de otro 2019 se le aparece a la derecha tras protestas por Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYm1Ra2lDakR0dDRtQV96QmhtbHUtaU4xN3BWb0lYQlBwTE51Y3MzMFJwRlF6ZW1tbWt2Qm1BWVNFUzNEZGZIRzgyaW9obFFwc2stNU1XNzdyVFVCUFJCczJiNzFsQ0Q0Sm83RVRvMXFTeVlSQzZyMk0wNGFpazVPM2h2NUR6RXRrVU5zam1lMDRsbXhydDl0SThrd3NYWXBrazF1M2tsak9ERHEtdVBJS3JNVWNBQjE5Y0xsNEt3WEM?oc=5",
+   "fecha": "2026-12-30T18:01:01+00:00",
+   "medio": "El Dínamo",
+   "id": "faac2caff644ee75",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-30T18:19:21.184868+00:00",
+   "grupo": "faac2caff644ee75"
+  },
   {
    "titulo": "Se modera la contracción minera: producción de cobre sube por tercer mes consecutivo",
    "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZk0zc2ZtNlRmVjQxcHlPTVAyeFpyLXBsdDRnXzh6SmhqdGxOYkpfN01nYkFHZkYtc3kxOUtRSFFwTFVacmdMZkZIekE4VGhFUFBxaXFYRllqN0RHcHcyNHpSeTNqc092ZUNGZ1UzWTdrUkNPaXM3dFJpeDR6cXJ4NWxjMnFmcmpoa0FSNm45a1BGZW8xV3k1YWVXREpFN19QZW9tMENWNVpsUmZreTRhcXdZckNiX2VROGhQRUd0RmstbjZlSElDZndVcThybGpCcEdzV1F5VjhxdDFYWURqMFRhbldDc2M3cC11Um1EUUd2eTlaUGpGSk5n?oc=5",
@@ -2855,6 +2875,28 @@
    ],
    "recolectada": "2026-12-30T00:50:41.985533+00:00",
    "grupo": "f6e5ec5d02917ce8"
+  },
+  {
+   "titulo": "Ministro Mas confirma fin de filtraciones en Los Bronces y responde a superintendente por \"recortes\"",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONGRDYWtGemFDWGxJQm0zOXFRWmJnY1JLb0NkbjI1aFV5R3dVU195b0ZLNE5JNkVuQjZrM29mUXRpOHBzWTVzMWpHYjJZUFd0SG5jVmM5b2Utc0hoUEVObTQzdHpxeUwzc2pIZXU3YnNXaGVrQ1duOXRYbTdYZ2tmdUE2VXBjSkQ4TWF1aDFWZ2xfbEY0TlFpaEFKU1Q5aDlyYVpzWVB2RnA0UjBaREFqLU4yaVVWbkpOX3d0NEFRQzJLaE05c2fSAcsBQVVfeXFMT0w4Y3I1OGE4NWc4RnA4SDdhNnJIOWM2RzRLdDlMZGZmampQMmVLdmNwd3JhZUlndnNlSzBkTzBfRkg2UEFodEtlZlhKYU9uS0tBdFZjZ0EzZ2VOTTdnMmwzZnJpVnRsRFl1TG4wUzI3MDU4dFZvRGFPclFadW9KZTNHUGtTRy1IOHJzdGt6OXRVS1B4Zm9ISndKRXo4SXdDOFl0cmoyYm9ERVZrNDhQamk3cmxyaFhJc3kwYVNRVk1DODYtaVJnSWxsY28?oc=5",
+   "fecha": "2026-12-29T19:51:00+00:00",
+   "medio": "24Horas",
+   "id": "022c213237bc79b2",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-30T18:19:21.184868+00:00",
+   "grupo": "44fbbbb0e7039e3b"
   },
   {
    "titulo": "Los Bronces: Eduardo Gudynas advierte sobre patrón regional de debilitamiento de las regulaciones ambientales",
