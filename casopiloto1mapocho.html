@@ -161,6 +161,7 @@ a { color: #e8a46a; }
 .mp-row-text h4:first-child { margin-top: 0; }
 .mp-row-text p { margin: 0 0 var(--cds-gap-xs); }
 .mp-sw-normal { background: var(--color-ok); opacity: .35; }
+.mp-sw-norma { height: 0; border-top: 2px dashed var(--cds-chart-status-critical); border-radius: 0; opacity: .8; }
 .mp-sw-nodata { background: var(--cds-chart-muted); opacity: .3; }
 .mp-fases { display: grid; gap: var(--cds-gap-lg); }
 .mp-fase h3 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-heading); margin: 0 0 var(--cds-gap-sm); }
@@ -291,7 +292,7 @@ a { color: #e8a46a; }
     <div class="mp-card" id="card-contador" style="margin-bottom: var(--cds-gap-md)">
       <div class="cd-grid">
         <div class="cd-item">
-          <h3>Río fuera de lo normal en Los Almendros</h3>
+          <h3>Río fuera de lo habitual en Los Almendros</h3>
           <span class="cd-estado" id="cd-estado"></span>
           <div class="cd-reloj" id="cd-reloj"></div>
           <p class="mp-sub" id="cd-texto">Cargando datos de la DGA...</p>
@@ -318,39 +319,43 @@ a { color: #e8a46a; }
 
   <section class="mp-sec" id="estacion">
     <h2>Lo que muestra el río, medido por la DGA</h2>
-    <p class="mp-intro">La estación no mide metales, pero sí muestra cuándo cambió el agua. En los cuatro gráficos, la franja verde es el rango normal del río (explicado en "¿Qué es normal en este río?"), la zona gris es el tiempo en que la estación no midió la calidad del agua, las franjas rojas son momentos en que el agua cambió y las líneas verticales numeradas son hechos clave, explicados bajo el primer gráfico.</p>
-    <p class="mp-p" id="resumen-estacion">En resumen: entre el <span data-draw="ep-ini" class="dash-skeleton" data-source="kpi" data-field="ep_ini" data-row="0"></span> y el <span data-draw="ep-fin" class="dash-skeleton" data-source="kpi" data-field="ep_fin" data-row="0"></span> el Mapocho tuvo agua ácida y con alta concentración de sales: el pH bajó hasta <span data-draw="ph-min-t" class="dash-skeleton" data-source="kpi" data-field="ph_min" data-row="0"></span> y las sales subieron hasta <span data-draw="ce-max-t" class="dash-skeleton" data-source="kpi" data-field="ce_max" data-row="0"></span> µS/cm, unas <span data-draw="ce-veces" class="dash-skeleton" data-source="kpi" data-field="ce_veces" data-row="0"></span> veces lo normal. Después hubo <span data-draw="npulsos-t" class="dash-skeleton" data-source="kpi" data-field="n_pulsos" data-row="0"></span> momentos más en que el agua cambió; están en la tabla más abajo.</p>
+    <p class="mp-intro">La estación no mide metales, pero sí muestra cuándo cambió el agua. En los cuatro gráficos, la franja verde es lo habitual del río y las líneas rojas punteadas son los límites de la norma (explicados en "¿Qué es lo habitual en este río?"), la zona gris es el tiempo en que la estación no midió la calidad del agua, las franjas rojas son momentos en que el agua cambió y las líneas verticales numeradas son hechos clave, explicados bajo el primer gráfico.</p>
+    <p class="mp-p" id="resumen-estacion">En resumen: entre el <span data-draw="ep-ini" class="dash-skeleton" data-source="kpi" data-field="ep_ini" data-row="0"></span> y el <span data-draw="ep-fin" class="dash-skeleton" data-source="kpi" data-field="ep_fin" data-row="0"></span> el Mapocho tuvo agua ácida y con alta concentración de sales: el pH bajó hasta <span data-draw="ph-min-t" class="dash-skeleton" data-source="kpi" data-field="ph_min" data-row="0"></span> y las sales subieron hasta <span data-draw="ce-max-t" class="dash-skeleton" data-source="kpi" data-field="ce_max" data-row="0"></span> µS/cm, unas <span data-draw="ce-veces" class="dash-skeleton" data-source="kpi" data-field="ce_veces" data-row="0"></span> veces lo habitual. Después hubo <span data-draw="npulsos-t" class="dash-skeleton" data-source="kpi" data-field="n_pulsos" data-row="0"></span> momentos más en que el agua cambió; están en la tabla más abajo.</p>
 
     <div class="mp-card mp-row" id="card-ce" data-embeddable>
       <div class="mp-row-chart">
         <h3>Sales disueltas en el agua (conductividad)</h3>
-        <p class="mp-sub">µS/cm. La línea punteada horizontal es el nivel normal del río.</p>
+        <p class="mp-sub">µS/cm. La franja verde es lo habitual del río; la línea gris punteada, su nivel base, y la roja, el máximo de la norma secundaria del Mapocho alto (400 µS/cm).</p>
         <div class="mp-chart" data-draw="ch-ce" data-source="mapocho eventos kpi cronologia normales"></div>
         <ol class="mp-marks" data-draw="marcas" data-source="cronologia"></ol>
       </div>
       <div class="mp-row-text">
         <h4>Qué mide</h4>
         <p>Capacidad del agua para conducir electricidad. Aumenta con la cantidad de sales y metales disueltos. Si aumenta en forma brusca, aumentaron las sales o metales disueltos, aunque no dice cuáles.</p>
-        <h4>Valor normal</h4>
-        <p>Entre 185 y 350 µS/cm según la temporada (la norma secundaria acepta hasta 400). En estos días se mantiene en torno a <span data-draw="base" class="mp-num dash-skeleton" data-source="kpi" data-field="base" data-row="0"></span> µS/cm (microsiemens por centímetro).</p>
+        <h4>Lo habitual en el río</h4>
+        <p>Entre 185 y 350 µS/cm según la temporada. En estos días se mantiene en torno a <span data-draw="base" class="mp-num dash-skeleton" data-source="kpi" data-field="base" data-row="0"></span> µS/cm (microsiemens por centímetro).</p>
+        <h4>Lo que permite la norma</h4>
+        <p>La norma secundaria del Mapocho alto fija un máximo de 400 µS/cm. Un valor sobre lo habitual pero bajo 400 cumple la norma.</p>
         <h4>Qué muestra</h4>
-        <p>Del 2 al 7 de diciembre el río llevó hasta cinco veces más sales de lo normal. El 6 en la tarde baja en forma brusca y el 8 vuelve a su nivel. Después hubo subidas cortas el 9, 11 y 14 de diciembre. El 19 de diciembre, desde las 07:44, vuelven a subir hasta 1.894 µS/cm a las 16:14, más que el máximo anterior. El 20 de diciembre, desde las 05:14, comienzan a bajar hasta 646 µS/cm a las 09:44, y desde las 10:14 vuelven a subir hasta 1.104 µS/cm a las 11:14. En la tarde se mantienen entre 986 y 1.070, y desde las 17:44 suben otra vez hasta 1.362 µS/cm a las 19:44, sobre 1.300 hasta las 23:44. El 21 de diciembre bajan: 513 µS/cm a las 08:44 y 348 a las 11:44, ya bajo el máximo normal (350), y siguen bajando: 325 a las 15:44 y 317 a las 19:44. El 22 de diciembre siguen bajando de a poco: 303 µS/cm a las 05:44, 301 a las 10:44 y 296 a las 12:44. Desde las 14:44 sube de a poco hasta 316 a las 19:14 y luego baja a 299 a las 22:14. Desde las 23:44 sube rápido, sin lluvia: 323 a las 23:44 y 370 µS/cm a la 01:14 del 23, sobre el máximo normal (350). Baja a 310 a las 02:44, vuelve a subir a 344 a las 03:44 y desde las 04:44 queda entre 272 y 295, dentro de lo normal, hasta las 20:44. Del 24 al 29 de diciembre sigue dentro de lo normal, entre 200 y 307 µS/cm, hasta las 07:44 del 29. Baja en las noches del 26 y del 27, mientras sube el caudal: unos 228 el 27 y 200 µS/cm a las 02:44 del 28. En la noche del 28 queda entre 209 y 236 µS/cm.</p>
+        <p>Del 2 al 7 de diciembre el río llevó hasta cinco veces más sales de lo habitual. El 6 en la tarde baja en forma brusca y el 8 vuelve a su nivel. Después hubo subidas cortas el 9, 11 y 14 de diciembre. El 19 de diciembre, desde las 07:44, vuelven a subir hasta 1.894 µS/cm a las 16:14, más que el máximo anterior. El 20 de diciembre, desde las 05:14, comienzan a bajar hasta 646 µS/cm a las 09:44, y desde las 10:14 vuelven a subir hasta 1.104 µS/cm a las 11:14. En la tarde se mantienen entre 986 y 1.070, y desde las 17:44 suben otra vez hasta 1.362 µS/cm a las 19:44, sobre 1.300 hasta las 23:44. El 21 de diciembre bajan: 513 µS/cm a las 08:44 y 348 a las 11:44, ya bajo el máximo habitual (350), y siguen bajando: 325 a las 15:44 y 317 a las 19:44. El 22 de diciembre siguen bajando de a poco: 303 µS/cm a las 05:44, 301 a las 10:44 y 296 a las 12:44. Desde las 14:44 sube de a poco hasta 316 a las 19:14 y luego baja a 299 a las 22:14. Desde las 23:44 sube rápido, sin lluvia: 323 a las 23:44 y 370 µS/cm a la 01:14 del 23, sobre el máximo habitual (350). Baja a 310 a las 02:44, vuelve a subir a 344 a las 03:44 y desde las 04:44 queda entre 272 y 295, dentro de lo habitual, hasta las 20:44. Del 24 al 30 de diciembre sigue dentro de lo habitual, entre 200 y 307 µS/cm, hasta las 11:44 del 30. Baja en las noches del 26 y del 27, mientras sube el caudal: unos 228 el 27 y 200 µS/cm a las 02:44 del 28. En la noche del 28 queda entre 209 y 236 µS/cm, y el 29 y 30, entre 209 y 225.</p>
       </div>
     </div>
 
     <div class="mp-card mp-row" id="card-ph" data-embeddable>
       <div class="mp-row-chart">
         <h3>Acidez del agua (pH)</h3>
-        <p class="mp-sub">La franja verde es el rango normal del río. Las líneas punteadas 6,5 y 8,5 son los límites de la norma secundaria del Mapocho alto; la de 5,5 es el mínimo aceptable para regar según la norma chilena NCh 1333.</p>
+        <p class="mp-sub">La franja verde es lo habitual del río. Las líneas rojas punteadas, 6,5 y 8,5, son los límites de la norma secundaria del Mapocho alto; la gris, 5,5, es el mínimo aceptable para regar según la norma chilena NCh 1333.</p>
         <div class="mp-chart" data-draw="ch-ph" data-source="mapocho eventos cronologia normales"></div>
       </div>
       <div class="mp-row-text">
         <h4>Qué mide</h4>
         <p>Grado de acidez del agua, en una escala de 0 a 14. El valor 7 es neutro y los valores menores son ácidos. Cada unidad menos equivale a una acidez diez veces mayor.</p>
-        <h4>Valor normal</h4>
-        <p>Entre 7,2 y 7,5 en el Mapocho alto. La norma secundaria acepta entre 6,5 y 8,5. Bajo 6 el agua es ácida.</p>
+        <h4>Lo habitual en el río</h4>
+        <p>Entre 7,2 y 7,5 en el Mapocho alto. Bajo 6 el agua es ácida.</p>
+        <h4>Lo que permite la norma</h4>
+        <p>La norma secundaria del Mapocho alto pide un pH entre 6,5 y 8,5. Para regar, la norma chilena NCh 1333 acepta entre 5,5 y 9,0. Un valor un poco sobre 7,5, como 7,6, es distinto de lo habitual pero cumple la norma.</p>
         <h4>Qué muestra</h4>
-        <p>La tarde del 2 de diciembre el pH cae de 6,3 a 5,1. Hasta el 7 el río estuvo ácido, varias veces bajo el mínimo para riego. Desde el 8 está neutro, salvo una caída fuerte la noche del 11. Del 15 de diciembre a la mañana del 19 se mantiene en torno a 7,5. Desde las 08:14 del 19 vuelve a bajar y se mantiene entre 4,23 y 4,31 hasta las 07:44 del 20. Desde las 08:14 del 20 sube hasta 5,08 a las 09:44, y desde las 10:44 vuelve a bajar hasta 4,33 a las 19:44. El 21 de diciembre sube: 4,88 a las 08:44, 6,29 a las 11:44, 6,83 a las 16:44, 7,00 a las 19:44, 7,04 a las 20:44 y 7,07 a las 21:44. El 22 de diciembre a la 01:14 llega a 7,20 y vuelve al rango normal: 7,30 a las 06:44, 7,35 a las 10:44, 7,43 a las 14:44. Desde las 20:14 sube de a poco y se mantiene entre 7,52 y 7,57 hasta las 13:44 del 23, apenas sobre el rango normal. En la tarde del 23 sube de a poco, hasta 7,61 a las 20:14 y a las 20:44. Del 24 al 28 se mantiene entre 7,47 y 7,75: sobre el máximo normal del río (7,5), salvo en la tarde del 24, pero dentro de lo que permite la norma secundaria (6,5 a 8,5). En la noche del 28 baja de a poco y desde las 23:44 vuelve al rango normal del río: entre 7,44 y 7,50 hasta las 07:44 del 29.</p>
+        <p>La tarde del 2 de diciembre el pH cae de 6,3 a 5,1. Hasta el 7 el río estuvo ácido, varias veces bajo el mínimo para riego. Desde el 8 está neutro, salvo una caída fuerte la noche del 11. Del 15 de diciembre a la mañana del 19 se mantiene en torno a 7,5. Desde las 08:14 del 19 vuelve a bajar y se mantiene entre 4,23 y 4,31 hasta las 07:44 del 20. Desde las 08:14 del 20 sube hasta 5,08 a las 09:44, y desde las 10:44 vuelve a bajar hasta 4,33 a las 19:44. El 21 de diciembre sube: 4,88 a las 08:44, 6,29 a las 11:44, 6,83 a las 16:44, 7,00 a las 19:44, 7,04 a las 20:44 y 7,07 a las 21:44. El 22 de diciembre a la 01:14 llega a 7,20 y vuelve al rango habitual: 7,30 a las 06:44, 7,35 a las 10:44, 7,43 a las 14:44. Desde las 20:14 sube de a poco y se mantiene entre 7,52 y 7,57 hasta las 13:44 del 23, apenas sobre el rango habitual. En la tarde del 23 sube de a poco, hasta 7,61 a las 20:14 y a las 20:44. Del 24 al 28 se mantiene entre 7,47 y 7,75: sobre el máximo habitual del río (7,5), salvo en la tarde del 24, pero dentro de lo que permite la norma secundaria (6,5 a 8,5). En la noche del 28 baja de a poco y desde las 23:44 vuelve al rango habitual del río: entre 7,44 y 7,50 hasta las 13:14 del 29. Desde las 13:44 del 29 queda entre 7,49 y 7,57, en el borde o apenas sobre lo habitual y dentro de la norma, hasta las 11:44 del 30.</p>
         <p class="mp-sub">El pH no mide metales: el manganeso puede seguir disuelto aunque el agua ya no sea ácida.</p>
       </div>
     </div>
@@ -364,10 +369,12 @@ a { color: #e8a46a; }
       <div class="mp-row-text">
         <h4>Qué mide</h4>
         <p>Grado de turbiedad del agua, causado por las partículas en suspensión.</p>
-        <h4>Valor normal</h4>
+        <h4>Lo habitual en el río</h4>
         <p>En diciembre, sin lluvia ni descargas, entre 85 y 270 NTU. Con lluvia o deshielo fuerte puede subir mucho más.</p>
+        <h4>Lo que permite la norma</h4>
+        <p>No hay norma de turbiedad para este río.</p>
         <h4>Qué muestra</h4>
-        <p>El 2 y 3 de diciembre el agua estuvo muy turbia, al mismo tiempo que ácida. El 12 de diciembre hubo otro pico de turbiedad, con lluvia y sin cambios en el pH ni en las sales. Desde las 22:14 del 22 de diciembre sube de unos 30 a 59 NTU y llega a 111 a las 23:44, sin lluvia y todavía dentro de lo normal para diciembre. Después baja de a poco y en la tarde del 23 queda entre 25 y 33 NTU, hasta las 20:44. El 24 y el 25 queda entre 20 y 46 NTU. En la noche del 25 sube a ratos, hasta 86 NTU a las 02:14 del 26. Desde las 20:14 del 26 sube junto con el caudal, sin lluvia, hasta 601 NTU a las 03:44 del 27, sobre el rango habitual de diciembre (85 a 270), y baja a unos 50 NTU en la tarde del 27. Desde las 19:14 del 27 vuelve a subir junto con el caudal, sin lluvia, hasta 501 NTU a las 02:44 del 28, y baja a unos 80 NTU en la tarde del 28. Desde las 18:14 del 28 sube por tercera noche seguida, hasta 504 NTU a la 01:44 del 29, sobre el rango habitual entre las 21:14 y las 05:44, y queda en 268 a las 07:44.</p>
+        <p>El 2 y 3 de diciembre el agua estuvo muy turbia, al mismo tiempo que ácida. El 12 de diciembre hubo otro pico de turbiedad, con lluvia y sin cambios en el pH ni en las sales. Desde las 22:14 del 22 de diciembre sube de unos 30 a 59 NTU y llega a 111 a las 23:44, sin lluvia y todavía dentro de lo habitual para diciembre. Después baja de a poco y en la tarde del 23 queda entre 25 y 33 NTU, hasta las 20:44. El 24 y el 25 queda entre 20 y 46 NTU. En la noche del 25 sube a ratos, hasta 86 NTU a las 02:14 del 26. Desde las 20:14 del 26 sube junto con el caudal, sin lluvia, hasta 601 NTU a las 03:44 del 27, sobre el rango habitual de diciembre (85 a 270), y baja a unos 50 NTU en la tarde del 27. Desde las 19:14 del 27 vuelve a subir junto con el caudal, sin lluvia, hasta 501 NTU a las 02:44 del 28, y baja a unos 80 NTU en la tarde del 28. Desde las 18:14 del 28 sube por tercera noche seguida, hasta 504 NTU a la 01:44 del 29, sobre el rango habitual entre las 21:14 y las 05:44, y queda en 268 a las 07:44. El 29 baja de a poco, hasta unos 100 NTU en la tarde, y esa noche no hay un pulso como los anteriores: queda entre 100 y 135 NTU. En la mañana del 30 sube a saltos, sin lluvia y con el caudal estable, entre 11 y 12 m³/s: 252 NTU a las 06:14, 324 a las 09:44 y 384 a las 11:14, y 269 a las 11:44.</p>
       </div>
     </div>
 
@@ -380,26 +387,29 @@ a { color: #e8a46a; }
       <div class="mp-row-text">
         <h4>Qué mide</h4>
         <p>Volumen de agua que pasa por segundo. En diciembre de 2026 el Mapocho en Los Almendros llevó entre unos 7 y 24 metros cúbicos por segundo; 1 m³/s son 1.000 litros por segundo.</p>
-        <h4>Valor normal</h4>
-        <p>No hay un rango fijo: en diciembre de 2026 bajó de unos 21 m³/s a inicios de mes a unos 8 a fines, con subidas diarias por el deshielo. Por eso el sitio no compara el caudal con un rango normal.</p>
+        <h4>Lo habitual en el río</h4>
+        <p>No hay un rango fijo: en diciembre de 2026 bajó de unos 21 m³/s a inicios de mes a unos 8 a fines, con subidas diarias por el deshielo. Por eso el sitio no compara el caudal con lo habitual.</p>
+        <h4>Lo que permite la norma</h4>
+        <p>No hay norma de caudal.</p>
         <h4>Qué muestra</h4>
         <p>El río sube y baja cada día con el deshielo, y va bajando de a poco. Ni los derrames ni las descargas se notan en el caudal: la mayor descarga informada por la empresa, unos 650 litros por segundo el 5 de diciembre, es cerca del 4 % del río ese día (unos 17.000 litros por segundo). Los datos de caudal de diciembre son la serie revisada por la DGA: entre el 23 y el 27 de diciembre la DGA cambió los valores de todo el mes, que quedaron entre un 6 % menores al inicio y cerca de la mitad hacia el 22. Los demás parámetros de la estación no cambiaron. El 2 de diciembre la DGA no tiene caudal (lo publica como 0), por eso ese día queda sin dato. Noviembre ya no está disponible en la DGA, así que se muestra la versión publicada entonces, sin revisar. La DGA no informa la causa de la revisión; sus datos son preliminares hasta su validación.</p>
       </div>
     </div>
-    <div class="mp-legend"><span><i class="mp-sw mp-sw-normal"></i>Rango normal</span><span><i class="mp-sw mp-sw-ev"></i>El agua cambió</span><span><i class="mp-sw mp-sw-nodata"></i>Sin datos de calidad</span><span><i class="mp-sw mp-sw-rain"></i>Lluvia</span><span><i class="mp-sw mp-sw-line"></i>Referencia</span></div>
+    <div class="mp-legend"><span><i class="mp-sw mp-sw-normal"></i>Habitual del río</span><span><i class="mp-sw mp-sw-norma"></i>Límite de la norma</span><span><i class="mp-sw mp-sw-ev"></i>El agua cambió</span><span><i class="mp-sw mp-sw-nodata"></i>Sin datos de calidad</span><span><i class="mp-sw mp-sw-rain"></i>Lluvia</span><span><i class="mp-sw mp-sw-line"></i>Referencia</span></div>
   </section>
 
   <section class="mp-sec" id="normal">
-    <h2>¿Qué es normal en este río?</h2>
-    <p class="mp-intro">"Normal" quiere decir los valores que el Mapocho alto suele tener en esta zona, según mediciones públicas hechas antes del episodio o en días tranquilos. Normal no es lo mismo que limpio: la cuenca alta del Mapocho está sobre uno de los mayores depósitos de cobre del mundo y tiene drenaje ácido natural de las rocas (en junio de 2025 la DGA midió pH 4,9 en el estero Yerba Loca, un santuario de la naturaleza), además de décadas de actividad minera. En 2024 el Estado declaró la cuenca del Maipo zona latente y saturada, incluido el Mapocho alto por sulfato, conductividad y zinc.</p>
+    <h2>¿Qué es lo habitual en este río?</h2>
+    <p class="mp-intro">Esta página usa dos referencias distintas. "Lo habitual del río" son los valores que el Mapocho alto suele tener en esta zona, según mediciones públicas hechas antes del episodio o en días tranquilos; es la franja verde de los gráficos. "La norma" es lo que permite la norma secundaria de calidad del Mapocho alto; son las líneas rojas punteadas. La norma es más amplia: un valor puede ser distinto de lo habitual y cumplir la norma. En los colores de la página, verde es habitual, amarillo es distinto de lo habitual pero dentro de la norma, y rojo es fuera de la norma.</p>
+    <p class="mp-intro">Lo habitual no es lo mismo que limpio: la cuenca alta del Mapocho está sobre uno de los mayores depósitos de cobre del mundo y tiene drenaje ácido natural de las rocas (en junio de 2025 la DGA midió pH 4,9 en el estero Yerba Loca, un santuario de la naturaleza), además de décadas de actividad minera. En 2024 el Estado declaró la cuenca del Maipo zona latente y saturada, incluido el Mapocho alto por sulfato, conductividad y zinc.</p>
     <div class="mp-card" id="card-normal" data-embeddable>
       <div class="mp-table-wrap">
         <table class="mp-table fichas" data-source="normales" data-row-key="id">
           <thead><tr>
             <th data-field="parametro">Medida</th>
-            <th data-field="normal">Normal en el río (Mapocho alto)</th>
+            <th data-field="normal">Habitual en el río (Mapocho alto)</th>
             <th data-field="detalle">De dónde sale</th>
-            <th data-field="referencia">Límite o referencia</th>
+            <th data-field="referencia">Lo que permite la norma u otra referencia</th>
             <th data-field="fuente">Fuente</th>
           </tr></thead>
           <tbody data-draw="tabla-normal"></tbody>
@@ -594,7 +604,7 @@ a { color: #e8a46a; }
   <section class="mp-sec" id="eventos-sec">
     <h2>Momentos en que el agua cambió</h2>
     <div class="mp-card" id="card-eventos" data-embeddable>
-      <p class="mp-sub">Son las franjas rojas de los gráficos. La página marca un momento cuando las sales suben a casi el doble de lo normal, el pH baja de 6 o la turbiedad supera los 1.500 NTU. La última columna solo describe qué cambió en el agua; no dice de dónde vino.</p>
+      <p class="mp-sub">Son las franjas rojas de los gráficos. La página marca un momento cuando las sales suben a casi el doble de lo habitual, el pH baja de 6 o la turbiedad supera los 1.500 NTU. La última columna solo describe qué cambió en el agua; no dice de dónde vino.</p>
       <div class="mp-table-wrap">
         <table class="mp-table fichas" data-source="eventos" data-row-key="n">
           <thead><tr>
@@ -659,7 +669,7 @@ a { color: #e8a46a; }
     <ul class="mp-mlist">
       <li>Los gráficos del río usan datos oficiales de la Dirección General de Aguas, del Sistema Hidrométrico en Línea (estación BNA 05722002-3), en hora local. La DGA advierte que los datos en línea son preliminares hasta su validación, así que algún valor puntual podría corregirse. Todas las mediciones de la estación se pueden <a href="data/los-bronces/dga/datos_dga_mapocho.xlsx" download>descargar en Excel</a>, y los archivos originales descargados de la DGA están en el <a href="https://github.com/estepaLabs/mineriatransparente/tree/main/data/los-bronces/dga/originales" rel="noopener">repositorio público</a>.</li>
       <li>Los análisis de laboratorio y los caudales diarios de descarga desde el 2 de diciembre salen de los reportes que Anglo American entrega a la SMA por las medidas urgentes (Res. Ex. N°3291/2026), publicados en el SNIFA en el <a href="https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536" target="_blank" rel="noopener">expediente MP-016-2026</a>. Se cargaron con el script <code>scripts/cargar_reportes_sma.py</code> desde las planillas del formato de la SMA; cada resultado lleva su número de informe de laboratorio y el enlace a su reporte (<a href="data/los-bronces/sma/monitoreo_mut.csv" download>monitoreo_mut.csv</a>, <a href="data/los-bronces/sma/documentos.csv" download>documentos.csv</a>). No hay reportes del 7 ni del 8 de diciembre en el expediente. Los demás datos clave y valores se recopilaron manualmente desde fuentes oficiales y noticias. Cada fila tiene su fuente y se puede descargar.</li>
-      <li>Nivel normal de sales: el valor del medio entre el 8 y el 10 de diciembre, días sin lluvia y sin descargas.</li>
+      <li>Nivel habitual de sales: el valor del medio entre el 8 y el 10 de diciembre, días sin lluvia y sin descargas.</li>
       <li>El cálculo del manganeso: concentración total a la salida de la planta el 5 de diciembre por el caudal medio descargado ese día según la empresa, dividido por el caudal del Mapocho ese día (mediana de la DGA). Supone que todo se mezcla y que el manganeso no se pierde en el camino; se compara con lo medido en Los Almendros ese mismo día.</li>
       <li>El valor de 0,74 mg/L en el San Francisco "antes de la emergencia" lo informó Aguas Andinas en el Senado según El Mostrador, sin fecha ni punto de medición, por lo que no se usa como referencia.</li>
       <li>Salud: valor guía de la OMS citado por <a href="https://www.cnnchile.com/servicios/experto-manganeso-rio-mapocho-efectos-en-la-salud-que-precauciones-tomar/" target="_blank" rel="noopener">CNN Chile</a>; efectos y recomendaciones de toxicólogos en <a href="https://g5noticias.cl/2026/12/09/manganeso-en-el-mapocho-que-efectos-puede-tener-en-la-salud-y-que-precauciones-tomar/" target="_blank" rel="noopener">G5 Noticias</a> y <a href="https://www.emol.com/noticias/Economia/2026/12/09/1219449/contaminacion-rio-mapocho-los-bronces.html" target="_blank" rel="noopener">Emol</a>. Esta página no reemplaza las indicaciones de la Seremi de Salud.</li>
@@ -1197,7 +1207,7 @@ dash.draw('ch-mn', function (el) {
       refs.forEach(function (rv) { lo = Math.min(lo, rv.v); hi = Math.max(hi, rv.v); });
       var nd = dash.data('normales');
       var band = nd.status === 'ok' && nd.data ? nd.data.find(function (r) { return r.campo === opt.field && r.min !== '' && r.max !== ''; }) : null;
-      /* El caudal no tiene rango normal fijo: no se dibuja banda. */
+      /* El caudal no tiene rango habitual fijo: no se dibuja banda. */
       if (opt.field === 'Q') band = null;
       if (band) { lo = Math.min(lo, +band.min); hi = Math.max(hi, +band.max); }
       var y = d3.scaleLinear().domain([lo, hi]).nice();
@@ -1221,7 +1231,7 @@ dash.draw('ch-mn', function (el) {
           .attr('y', y(+band.max)).attr('height', Math.max(1, y(+band.min) - y(+band.max)))
           .style('fill', 'var(--color-ok)').style('opacity', 0.13);
         svg.append('text').attr('class', 'mp-axis-label').attr('x', mg.l + 4).attr('y', y(+band.max) + 12)
-          .text('Rango normal');
+          .text('Habitual del río');
       }
       var evRows = ev.status === 'ok' && ev.data ? ev.data : [];
       svg.append('g').selectAll('rect').data(evRows).join('rect')
@@ -1244,8 +1254,9 @@ dash.draw('ch-mn', function (el) {
           .style('fill', 'var(--cds-chart-muted)');
       }
       refs.forEach(function (rv) {
+        /* Los límites de la norma van en rojo punteado; las demás referencias, en gris. */
         svg.append('line').attr('x1', mg.l).attr('x2', W - mg.r).attr('y1', y(rv.v)).attr('y2', y(rv.v))
-          .style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 3');
+          .style('stroke', rv.norma ? 'var(--cds-chart-status-critical)' : 'var(--cds-chart-reference)').style('stroke-opacity', rv.norma ? 0.8 : 1).style('stroke-dasharray', rv.norma ? '5 4' : '4 3');
         svg.append('text').attr('class', 'mp-axis-label').attr('x', W - mg.r - 2).attr('y', y(rv.v) - 4).attr('text-anchor', 'end').text(rv.label);
       });
       var dom = x.domain();
@@ -1294,12 +1305,12 @@ dash.draw('ch-mn', function (el) {
   }
   chart('ch-ce', {
     field: 'ce', min: 0, aria: 'Conductividad específica del río Mapocho en Los Almendros, desde el 24 de noviembre de 2026',
-    refs: function () { var k = dash.data('kpi'); return k.status === 'ok' && k.data && k.data.length ? [{v: k.data[0].base, label: 'Nivel base'}] : []; },
+    refs: function () { var k = dash.data('kpi'); return [{v: 400, label: 'Norma 400', norma: true}].concat(k.status === 'ok' && k.data && k.data.length ? [{v: k.data[0].base, label: 'Nivel base'}] : []); },
     tip: function (r) { return F.i(r.ce) + ' µS/cm'; }
   });
   chart('ch-ph', {
     field: 'ph', aria: 'pH del río Mapocho en Los Almendros, desde el 24 de noviembre de 2026', yfmt: F.d1,
-    refs: [{v: 8.5, label: 'Norma 8,5'}, {v: 6.5, label: 'Norma 6,5'}, {v: 5.5, label: 'Riego 5,5'}],
+    refs: [{v: 8.5, label: 'Norma 8,5', norma: true}, {v: 6.5, label: 'Norma 6,5', norma: true}, {v: 5.5, label: 'Riego 5,5'}],
     tip: function (r) { return 'pH ' + F.d2(r.ph); }
   });
   chart('ch-turb', {
@@ -1754,8 +1765,8 @@ dash.draw('ch-mn', function (el) {
 <script src="conteo.js" defer></script>
 <script>
 // Contador calculado con los datos de la DGA (mapocho.csv), no con noticias.
-// Fuera de lo normal: conductividad sobre 350 µS/cm o pH bajo 7,2 (los rangos normales de esta página).
-// El contador se detiene en la primera medición dentro de lo normal (conductividad y pH en rango).
+// Fuera de lo habitual: conductividad sobre 350 µS/cm o pH bajo 7,2 (lo habitual del río en esta página, no la norma).
+// El contador se detiene en la primera medición dentro de lo habitual (conductividad y pH en rango).
 // Si el agua vuelve a salir de rango antes de 6 horas, se considera el mismo episodio y el contador sigue desde el mismo inicio.
 (function () {
   var CE_MAX = 350, PH_MIN = 7.2, CIERRE_H = 6;
@@ -1794,13 +1805,13 @@ dash.draw('ch-mn', function (el) {
       (NOTAS[ini.t.slice(0, 10)] || '') +
       'Máximo: ' + n(peorCe, 0) + ' µS/cm; pH mínimo: ' + n(peorPh, 2) + '. ';
     if (sigue) {
-      est.textContent = 'Sigue fuera de lo normal'; est.className = 'cd-estado mp-bad';
+      est.textContent = 'Sigue fuera de lo habitual'; est.className = 'cd-estado mp-bad';
       p.textContent = base + 'Valor actual: ' + n(ult.ce, 0) + ' µS/cm, pH ' + n(ult.ph, 2) + '. ' +
-        'Se detiene en la primera medición dentro del rango normal.';
+        'Se detiene en la primera medición dentro del rango habitual.';
       var t0 = fecha(ini.t); reloj(el, Date.now() - t0); setInterval(function () { reloj(el, Date.now() - t0); }, 1000);
     } else {
-      est.textContent = 'Volvió a lo normal'; est.className = 'cd-estado mp-ok';
-      p.textContent = base + 'Primera medición dentro del rango normal: ' + txt(vuelta.t) + ' (' + n(vuelta.ce, 0) + ' µS/cm, pH ' + n(vuelta.ph, 2) + ').';
+      est.textContent = 'Volvió a lo habitual'; est.className = 'cd-estado mp-ok';
+      p.textContent = base + 'Primera medición dentro del rango habitual: ' + txt(vuelta.t) + ' (' + n(vuelta.ce, 0) + ' µS/cm, pH ' + n(vuelta.ph, 2) + ').';
       reloj(el, fecha(vuelta.t) - fecha(ini.t));
     }
   }).catch(function () { document.getElementById('cd-texto').textContent = 'No se pudieron cargar los datos de la DGA.'; });

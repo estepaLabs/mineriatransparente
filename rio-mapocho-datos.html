@@ -94,7 +94,7 @@
     <div class="tip" id="tip" role="status" aria-live="polite"></div>
   </div>
   <ul class="notas">
-    <li id="nota-vista">Por separado: cada indicador con sus valores reales. La franja verde marca el rango normal del río.</li>
+    <li id="nota-vista">Por separado: cada indicador con sus valores reales. La franja verde marca lo habitual del río (no es el límite de la norma).</li>
     <li id="nota-juntos">Superpuestos: como cada indicador tiene una unidad distinta, cada línea va de su mínimo (abajo) a su máximo (arriba) dentro del período elegido. Sirve para comparar en qué momento cambia cada uno; los valores reales aparecen al pasar el cursor.</li>
     <li>Los datos en línea de la DGA son preliminares hasta que los valida. La estación no mide metales. Un tramo recto en una línea indica que en ese lapso no hay mediciones de ese indicador.</li>
     <li>Fuente: DGA, Sistema Hidrométrico en Línea. <a href="data/los-bronces/dga/datos_dga_mapocho.xlsx" download>Descargar todas las mediciones en Excel</a>. Licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license noopener">CC BY 4.0</a>: cita "Minería Transparente, con datos de la DGA".</li>
@@ -274,7 +274,7 @@
         if (s.k === 'ce' || s.k === 'turb') lo = Math.max(0, lo);
         escala.push({ s: s, lo: lo, hi: hi });
         g.appendChild(sv('text', { x: m.l, y: p.y0 - 18, class: 'ptit' }, s.nom + (s.u ? ',' + s.u : '')));
-        g.appendChild(sv('text', { x: m.l, y: p.y0 - 4, class: 'pnota' }, n ? 'Rango normal: ' + num(n.mi, s.k === 'ph' ? 1 : 0) + ' a ' + num(n.ma, s.k === 'ph' ? 1 : 0) + s.u : (s.barras ? 'Milímetros cada 30 minutos' : '')));
+        g.appendChild(sv('text', { x: m.l, y: p.y0 - 4, class: 'pnota' }, n ? 'Habitual del río: ' + num(n.mi, s.k === 'ph' ? 1 : 0) + ' a ' + num(n.ma, s.k === 'ph' ? 1 : 0) + s.u : (s.barras ? 'Milímetros cada 30 minutos' : '')));
         function yv(v) { return yb - (v - lo) / (hi - lo) * p.alto; }
         if (n && !s.barras) g.appendChild(sv('rect', { x: m.l, y: yv(n.ma), width: W - m.l - m.r, height: Math.max(0, yv(n.mi) - yv(n.ma)), fill: '#7fb77e', 'fill-opacity': .14 }));
         var pasoY = (hi - lo) / 4, mag = Math.pow(10, Math.floor(Math.log10(pasoY))); pasoY = Math.ceil(pasoY / mag) * mag;

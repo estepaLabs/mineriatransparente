@@ -1,5 +1,5 @@
 /* Sección "Datos relevantes del día" del caso piloto Los Bronces.
-   Se arma sola con los archivos de datos: DGA (mapocho.csv), rangos normales,
+   Se arma sola con los archivos de datos: DGA (mapocho.csv), lo habitual del río y la norma (normales.csv),
    mediciones de manganeso, cronología y noticias. */
 (function () {
   var B = 'data/los-bronces/';
@@ -11,6 +11,28 @@
     { campo: 'ph', nombre: 'pH (acidez)', unidad: '', dec: 2 },
     { campo: 'ce', nombre: 'Conductividad (sales)', unidad: 'µS/cm', dec: 0 }
   ];
+
+  /* Dos referencias distintas, siempre con el mismo nombre en toda la página:
+     "habitual del río" (min y max de normales.csv: lo que el río suele marcar en Los Almendros) y
+     "norma" (norma_min y norma_max: lo que permite la norma secundaria del Mapocho alto).
+     Verde: dentro de lo habitual. Amarillo: distinto de lo habitual, pero dentro de la norma
+     (o sin norma). Rojo: fuera de la norma. En turbiedad y conductividad, un valor bajo lo habitual
+     no es una alerta y se muestra sin color. */
+  var COLORES = { ok: '#7fb77e', dist: '#e0b04f', fuera: '#ec8467' };
+  function nf(x) { var v = parseFloat(x); return isNaN(v) ? null : v; }
+  function clasificar(v, n, campo, dec) {
+    if (!n || campo === 'Q') return null;
+    var mi = nf(n.min), ma = nf(n.max), nmi = nf(n.norma_min), nma = nf(n.norma_max);
+    dec = Math.min(dec, 1); /* Los rangos se escriben con un decimal como máximo (7,2 a 7,5). */
+    var hab = mi != null && ma != null ? ' (habitual: ' + num(mi, dec) + ' a ' + num(ma, dec) + ')' : '';
+    var nor = nmi != null && nma != null ? 'la norma (' + num(nmi, dec) + ' a ' + num(nma, dec) + ')' :
+      nma != null ? 'la norma (hasta ' + num(nma, dec) + ')' : nmi != null ? 'la norma (desde ' + num(nmi, dec) + ')' : '';
+    if ((nmi != null && v < nmi) || (nma != null && v > nma)) return { c: 'fuera', cls: 'dd-alto', txt: 'fuera de ' + nor + hab };
+    if (mi == null || ma == null) return null;
+    if (v >= mi && v <= ma) return { c: 'ok', cls: 'dd-ok', txt: 'dentro de lo habitual del río' };
+    if (v < mi && (campo === 'turb' || campo === 'ce')) return { c: 'neutro', cls: 'dd-neutro', txt: 'bajo lo habitual del río' + hab };
+    return { c: 'dist', cls: 'dd-bajo', txt: (v > ma ? 'sobre' : 'bajo') + ' lo habitual del río' + hab + (nor ? ', dentro de ' + nor : '; no tiene norma') };
+  }
 
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
   function num(v, dec) { return Number(v).toLocaleString('es-CL', { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
@@ -67,7 +89,7 @@
     var a = el('a', null, texto); a.href = url; a.target = '_blank'; a.rel = 'noopener'; return a;
   }
 
-  /* 1. El río según la DGA: último dato, comparado con lo normal y con 24 horas antes. */
+  /* 1. El río según la DGA: último dato, comparado con lo habitual del río, con la norma y con 24 horas antes. */
   function rio(filas, normales) {
     var c = tarjeta('Estado actual del río según la DGA');
     if (!filas || !filas.length) { c.appendChild(el('p', 'mp-sub', 'No se pudieron cargar los datos de la estación.')); return c; }
@@ -87,19 +109,10 @@
       var val = el('span', 'dd-val mp-num', num(v, p.dec) + (p.unidad ? ' ' + p.unidad : ''));
       li.appendChild(izq); li.appendChild(val);
       var notas = [];
-      var n = norm[p.campo], est = null;
-      /* El caudal cambia con la temporada y la DGA revisó la serie de diciembre: no se califica como normal o fuera de lo normal. */
-      if (p.campo === 'Q') notas.push('la DGA revisó el caudal de diciembre; no se compara con un rango normal');
-      else if (n && n.min !== '' && n.max !== '') {
-        var mi = parseFloat(n.min), ma = parseFloat(n.max);
-        var rango = ' (normal: ' + num(mi, p.dec) + ' a ' + num(ma, p.dec) + ')';
-        /* Fuera del rango por menos de 5 %: se marca como leve, para no alarmar por diferencias mínimas. */
-        var leve = (v > ma && v - ma < 0.05 * ma) || (v < mi && mi - v < 0.05 * mi);
-        if (v > ma) est = leve ? ['dd-bajo', 'levemente sobre lo normal' + rango] : ['dd-alto', 'sobre lo normal' + rango];
-        /* En turbiedad y conductividad, un valor bajo no es una alerta: se muestra sin color. */
-        else if (v < mi) est = (p.campo === 'turb' || p.campo === 'ce') ? ['dd-neutro', 'bajo el rango habitual' + rango] : (leve ? ['dd-bajo', 'levemente bajo lo normal' + rango] : ['dd-alto', 'bajo lo normal' + rango]);
-        else est = ['dd-ok', 'dentro de lo normal'];
-      }
+      var est = null;
+      /* El caudal cambia con la temporada y la DGA revisó la serie de diciembre: no se compara con lo habitual ni tiene norma. */
+      if (p.campo === 'Q') notas.push('la DGA revisó el caudal de diciembre; no se compara con lo habitual del río');
+      else { var k = clasificar(v, norm[p.campo], p.campo, p.dec); if (k) est = [k.cls, k.txt]; }
       if (antes && !isNaN(parseFloat(antes[p.campo]))) {
         var d = v - parseFloat(antes[p.campo]);
         var rel = Math.abs(d) / Math.max(Math.abs(parseFloat(antes[p.campo])), 1e-9);
@@ -131,7 +144,7 @@
     return c;
   }
 
-  /* 1a. Ventana con dos gráficos de las últimas 24 horas (pH y conductividad), con el rango normal. */
+  /* 1a. Ventana con dos gráficos de las últimas 24 horas (pH y conductividad), con lo habitual del río y la norma. */
   var SVGNS = 'http://www.w3.org/2000/svg';
   function sv(tag, at, txt) {
     var e = document.createElementNS(SVGNS, tag);
@@ -148,8 +161,11 @@
     caja.appendChild(el('h3', null, cfg.titulo));
     if (!pts.length) { caja.appendChild(el('p', 'mp-sub', 'Sin datos en las últimas ' + hh + ' horas.')); return caja; }
     var mi = normal ? parseFloat(normal.min) : NaN, ma = normal ? parseFloat(normal.max) : NaN;
+    var nmi = normal ? nf(normal.norma_min) : null, nma = normal ? nf(normal.norma_max) : null;
     var vals = pts.map(function (p) { return p.v; });
-    var y0 = Math.min.apply(null, vals.concat(isNaN(mi) ? [] : [mi])), y1 = Math.max.apply(null, vals.concat(isNaN(ma) ? [] : [ma]));
+    /* La escala incluye lo habitual y los límites de la norma, para que se vea a qué distancia está cada medición. */
+    var refs = [mi, ma, nmi, nma].filter(function (r) { return r != null && !isNaN(r); });
+    var y0 = Math.min.apply(null, vals.concat(refs)), y1 = Math.max.apply(null, vals.concat(refs));
     if (cfg.cero) y0 = 0;
     var pad = (y1 - y0) * 0.08 || 1; y1 += pad; if (!cfg.cero) y0 -= pad;
     var t0 = pts[0].t.getTime(), t1 = pts[pts.length - 1].t.getTime(); if (t1 === t0) t1 = t0 + 36e5;
@@ -176,14 +192,18 @@
       h = new Date(h.getTime() + 36e5);
     }
     svg.appendChild(sv('line', { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: 'rgba(255,255,255,.28)' }));
+    [nmi, nma].forEach(function (r) {
+      if (r == null) return;
+      svg.appendChild(sv('line', { x1: m.l, x2: W - m.r, y1: y(r), y2: y(r), stroke: '#ec8467', 'stroke-opacity': .7, 'stroke-dasharray': '5 4' }));
+      svg.appendChild(sv('text', { x: W - m.r - 2, y: y(r) - 4, 'text-anchor': 'end', class: 'dd-g24-ax' }, 'Norma ' + num(r, cfg.decEje)));
+    });
     var d = pts.map(function (p, i) { return (i ? 'L' : 'M') + x(p.t.getTime()).toFixed(1) + ',' + y(p.v).toFixed(1); }).join('');
     svg.appendChild(sv('path', { d: d, fill: 'none', stroke: '#b5aba1', 'stroke-width': 1.6, 'stroke-linejoin': 'round' }));
     pts.forEach(function (p) {
-      /* Igual que en la tarjeta: fuera del rango por menos de 5 % cuenta como leve. */
-      var sobre = !isNaN(ma) && p.v > ma, bajo = !isNaN(mi) && p.v < mi && !cfg.cero;
-      var leve = (sobre && p.v - ma < 0.05 * ma) || (bajo && mi - p.v < 0.05 * mi);
-      var col = !(sobre || bajo) ? '#7fb77e' : leve ? '#e0b04f' : '#ec8467';
-      var cc = sv('circle', { cx: x(p.t.getTime()), cy: y(p.v), r: (col === '#ec8467' ? 3.2 : 2.6) * (hh > 24 ? 0.8 : 1), fill: col });
+      /* Mismos colores que la tarjeta del río: verde habitual, amarillo distinto de lo habitual dentro de la norma, rojo fuera de la norma. */
+      var k = clasificar(p.v, normal, campo, cfg.dec);
+      var col = !k || k.c === 'ok' || k.c === 'neutro' ? COLORES.ok : COLORES[k.c];
+      var cc = sv('circle', { cx: x(p.t.getTime()), cy: y(p.v), r: (col === COLORES.fuera ? 3.2 : 2.6) * (hh > 24 ? 0.8 : 1), fill: col });
       cc.appendChild(sv('title', {}, diaTxt(p.t.getFullYear() + '-' + (p.t.getMonth() + 1) + '-' + p.t.getDate()) + ', ' + p.t.toTimeString().slice(0, 5) + ': ' + num(p.v, cfg.dec) + (cfg.unidad ? ' ' + cfg.unidad : '')));
       svg.appendChild(cc);
     });
@@ -194,7 +214,9 @@
     var cuando = function (t) { return (hh > 24 ? 'el ' + diaTxt(t.getFullYear() + '-' + (t.getMonth() + 1) + '-' + t.getDate()) + ' ' : '') + 'a las ' + t.toTimeString().slice(0, 5); };
     caja.appendChild(el('p', 'mp-sub', 'Último dato: ' + num(ult.v, cfg.dec) + (cfg.unidad ? ' ' + cfg.unidad : '') + ' ' + cuando(ult.t) +
       '. ' + (cfg.peorEsMin ? 'Mínimo' : 'Máximo') + ' en estas ' + hh + ' horas: ' + num(pe.v, cfg.dec) + (cfg.unidad ? ' ' + cfg.unidad : '') + ' ' + cuando(pe.t) +
-      '. ' + (normal ? 'La franja verde es el rango normal: ' + normal.normal.charAt(0).toLowerCase() + normal.normal.slice(1) + '.' : '')));
+      '. ' + (normal ? 'La franja verde es lo habitual del río: ' + normal.normal.charAt(0).toLowerCase() + normal.normal.slice(1) + '.' : '') +
+      (nmi != null && nma != null ? ' Las líneas rojas punteadas son los límites de la norma secundaria: ' + num(nmi, cfg.decEje) + ' a ' + num(nma, cfg.decEje) + '.' :
+        nma != null ? ' La línea roja punteada es el máximo de la norma secundaria: ' + num(nma, cfg.decEje) + (cfg.unidad ? ' ' + cfg.unidad : '') + '.' : '')));
     return caja;
   }
   function descargar(blob, nombre) {
@@ -286,13 +308,13 @@
       cx.fillText('Río Mapocho en Los Almendros (DGA)', pad, 112);
       cx.fillText('Hasta el ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + '.', pad, 134);
     } else cx.fillText('Río Mapocho en Los Almendros (DGA), hasta el ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + '.', pad, 64);
-    /* Leyenda: la franja verde es el rango normal del río; los puntos indican si cada medición está dentro o fuera. */
+    /* Leyenda: la franja verde es lo habitual del río, las líneas rojas la norma; los puntos indican dónde queda cada medición. */
     function leyenda(x0, y0) {
       cx.font = '13px system-ui, sans-serif';
       cx.fillStyle = 'rgba(127,183,126,.35)'; cx.fillRect(x0, y0 - 10, 22, 12);
-      cx.fillStyle = '#a39a90'; cx.fillText('Franja verde: rango normal del río', x0 + 30, y0);
+      cx.fillStyle = '#a39a90'; cx.fillText('Franja verde: habitual del río. Línea roja: límite de la norma', x0 + 30, y0);
       var xs = x0, yp = y0 + 22;
-      [['#7fb77e', 'dentro de lo normal'], ['#e0b04f', 'levemente fuera'], ['#ec8467', 'fuera de lo normal']].forEach(function (c) {
+      [[COLORES.ok, 'habitual'], [COLORES.dist, 'distinto, dentro de la norma'], [COLORES.fuera, 'fuera de la norma']].forEach(function (c) {
         cx.fillStyle = c[0]; cx.beginPath(); cx.arc(xs + 5, yp - 4, 4, 0, 2 * Math.PI); cx.fill();
         cx.fillStyle = '#a39a90'; cx.fillText(c[1], xs + 14, yp); xs += 14 + cx.measureText(c[1]).width + 18;
       });
@@ -342,7 +364,7 @@
     var tit = el('h2', null, 'El río en las últimas ' + hh + ' horas'); tit.id = 'dd-modal-tit';
     var x = el('button', 'dd-modal-x', '×'); x.type = 'button'; x.setAttribute('aria-label', 'Cerrar');
     cab.appendChild(tit); cab.appendChild(x); dlg.appendChild(cab);
-    dlg.appendChild(el('p', 'mp-sub', 'Estación Río Mapocho en Los Almendros (DGA), una medición cada 30 minutos, hasta el ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + '. La franja verde marca el rango normal del río. Puntos verdes: dentro de lo normal; amarillos: levemente fuera; rojos: fuera de lo normal. Datos preliminares de la DGA.'));
+    dlg.appendChild(el('p', 'mp-sub', 'Estación Río Mapocho en Los Almendros (DGA), una medición cada 30 minutos, hasta el ' + diaTxt(ult.fecha) + ' a las ' + ult.fecha.slice(11, 16) + '. La franja verde es lo habitual del río y las líneas rojas punteadas, los límites de la norma secundaria del Mapocho alto. Puntos verdes: dentro de lo habitual; amarillos: distinto de lo habitual, pero dentro de la norma; rojos: fuera de la norma. Datos preliminares de la DGA.'));
     dlg.appendChild(grafico24(datos, 'ph', { titulo: 'pH (acidez)', aria: 'Gráfico del pH del río en las últimas ' + hh + ' horas', dec: 2, decEje: 1, unidad: '', peorEsMin: true }, norm.ph, hh));
     dlg.appendChild(grafico24(datos, 'ce', { titulo: 'Conductividad (sales)', aria: 'Gráfico de la conductividad del río en las últimas ' + hh + ' horas', dec: 0, decEje: 0, unidad: 'µS/cm', cero: true }, norm.ce, hh));
     dlg.appendChild(el('p', 'mp-sub', 'Un pH más bajo es agua más ácida. Más conductividad es más sales disueltas en el agua. La estación no mide metales.'));
@@ -359,13 +381,13 @@
   }
 
   /* 1b. Señales de mejora: el peor valor del episodio frente a las últimas 24 horas,
-     con los mismos datos de la DGA y los mismos rangos normales. Se calcula solo. */
+     con los mismos datos de la DGA y lo habitual del río. Se calcula solo. */
   var PARAMS_MEJORA = [
     { campo: 'ph', nombre: 'pH (acidez)', dec: 2, peor: 'min' },
     { campo: 'ce', nombre: 'Conductividad (sales)', unidad: 'µS/cm', dec: 0, peor: 'max' },
     { campo: 'turb', nombre: 'Turbiedad', unidad: 'NTU', dec: 0, peor: 'max' }
   ];
-  /* Misma tolerancia de 5 % que la tarjeta del río. En sales y turbiedad, un valor bajo lo normal no es una alerta: solo cuenta el máximo. */
+  /* Tolerancia de 5 % sobre lo habitual del río. En sales y turbiedad, un valor bajo lo habitual no es una alerta: solo cuenta el máximo. */
   function dentro(v, mi, ma, p) { return v <= ma * 1.05 && (p.peor === 'max' || v >= mi * 0.95); }
   function mejoras(filas, normales) {
     var c = tarjeta('Lo que ha mejorado', 'Compara el peor valor registrado por la DGA desde el ' + diaTxt(INICIO_EVENTO) + ' con las últimas 24 horas, en la misma estación de Los Almendros.');
@@ -399,15 +421,15 @@
       li.appendChild(el('span', 'dd-val mp-num', (esHoy ? rango : num(vPeor, p.dec) + ' → ' + rango) + u));
       var det = el('span', 'dd-det');
       det.appendChild(document.createTextNode((esHoy ? 'El valor más desfavorable desde el ' + diaTxt(INICIO_EVENTO) + ' es de las últimas 24 horas: ' + num(vPeor, p.dec) + u + ', el ' + diaTxt(peor.fecha) + ' a las ' + peor.fecha.slice(11, 16) : 'Peor valor: ' + diaTxt(peor.fecha) + ' a las ' + peor.fecha.slice(11, 16)) + '. Últimas 24 horas: '));
-      det.appendChild(el('span', ok ? 'dd-ok' : 'dd-bajo', ok ? 'dentro de lo normal' : 'todavía fuera de lo normal'));
-      det.appendChild(document.createTextNode((p.peor === 'max' ? ' (normal: hasta ' + num(n.ma, p.dec) + u + ').' : ' (normal: ' + num(n.mi, p.dec) + ' a ' + num(n.ma, p.dec) + u + ').')));
+      det.appendChild(el('span', ok ? 'dd-ok' : 'dd-bajo', ok ? 'dentro de lo habitual del río' : 'todavía distinto de lo habitual del río'));
+      det.appendChild(document.createTextNode((p.peor === 'max' ? ' (habitual: hasta ' + num(n.ma, p.dec) + u + ').' : ' (habitual: ' + num(n.mi, p.dec) + ' a ' + num(n.ma, p.dec) + u + ').')));
       li.appendChild(det);
       ul.appendChild(li);
       if (ok) hayMejora = true; else fuera.push({ ph: 'el pH', ce: 'la conductividad', turb: 'la turbiedad' }[p.campo] || p.nombre);
     });
     if (!ul.children.length) { c.appendChild(el('p', 'mp-sub', 'Sin datos suficientes para comparar.')); return c; }
 
-    /* Días completos seguidos con los tres indicadores dentro de lo normal (sin contar el día en curso). */
+    /* Días completos seguidos con los tres indicadores dentro de lo habitual (sin contar el día en curso). */
     var porDia = {};
     evento.forEach(function (f) { (porDia[f.fecha.slice(0, 10)] = porDia[f.fecha.slice(0, 10)] || []).push(f); });
     var dias = Object.keys(porDia).sort(), hoyDato = filas[filas.length - 1].fecha.slice(0, 10), racha = 0;
@@ -424,19 +446,19 @@
     if (racha > 0) {
       var big = el('p', 'dd-big');
       big.appendChild(el('span', 'dd-ok', racha === 1 ? 'El último día completo' : 'Los últimos ' + racha + ' días completos'));
-      big.appendChild(document.createTextNode(' tuvieron el pH, la conductividad y la turbiedad dentro de lo normal todo el día' + (fuera.length ? ', antes de los cambios de las últimas 24 horas.' : '.')));
+      big.appendChild(document.createTextNode(' tuvieron el pH, la conductividad y la turbiedad dentro de lo habitual del río todo el día' + (fuera.length ? ', antes de los cambios de las últimas 24 horas.' : '.')));
       c.appendChild(big);
     } else if (hayMejora) {
-      c.appendChild(el('p', 'dd-big', 'Hay indicadores que volvieron a lo normal, pero todavía no un día completo con los tres dentro de lo normal.'));
+      c.appendChild(el('p', 'dd-big', 'Hay indicadores que volvieron a lo habitual del río, pero todavía no un día completo con los tres dentro de lo habitual.'));
     }
     c.appendChild(ul);
-    /* El cierre depende del último dato: no afirma que todo volvió a lo normal si algo sigue fuera. */
+    /* El cierre depende del último dato: no afirma que todo volvió a lo habitual si algo sigue fuera. */
     var nota = 'no miden metales: no dicen si el manganeso bajó del límite. La DGA no mide manganeso en esta estación.';
-    if (!fuera.length) nota = 'Estos indicadores volvieron a valores normales, pero ' + nota;
+    if (!fuera.length) nota = 'Estos indicadores volvieron a lo habitual del río, pero ' + nota;
     else {
       var nombres = fuera.length === 1 ? fuera[0] : fuera.slice(0, -1).join(', ') + ' y ' + fuera[fuera.length - 1];
       nota = (fuera.length === 1 ? 'En las últimas 24 horas, ' + nombres + ' estuvo' : 'En las últimas 24 horas, ' + nombres + ' estuvieron') +
-        ' fuera de lo normal en al menos una medición. Además, estos indicadores ' + nota;
+        ' distinto de lo habitual del río en al menos una medición. Además, estos indicadores ' + nota;
     }
     if (peorHoy.length) nota = 'En las últimas 24 horas ' + (peorHoy.length === 1 ? peorHoy[0] + ' llegó a su valor' : peorHoy.slice(0, -1).join(', ') + ' y ' + peorHoy[peorHoy.length - 1] + ' llegaron a sus valores') + ' más desfavorables desde el ' + diaTxt(INICIO_EVENTO) + '. ' + nota.charAt(0).toUpperCase() + nota.slice(1);
     c.appendChild(el('p', 'mp-sub', nota));
