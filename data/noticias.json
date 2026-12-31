@@ -1,9 +1,53 @@
 {
- "actualizado": "2026-12-31T17:50:35.090922+00:00",
+ "actualizado": "2026-12-31T18:30:41.583793+00:00",
  "ultima_ronda_completa": "2026-12-31T17:50:35.090922+00:00",
- "total": 3934,
+ "total": 3940,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Superintendente a cargo de indagar los derrames de Los Bronces representó a una minera vinculada a Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWjI5cDd5aHA2YzhndVZjaFllSzdWcHE4QWtEbVRqSHJjd1JrQTlmY3FEX0dabXBxdkNhSFNlLTZSaXgxZ0dRaHJGRFhEYUxSRm5ITmdINmtvT3ZEOHdRblE1YmVIRWVIUkJLaFg1N2swLU9CNklVU25KVG90LUh2eXF1X1JSMWhteVVQSzBWNTZaYVRRMXNPQjh3cVN5ODBBSUt2WDdrUmxIVE1OMXJqbDVoRVhjRGJJdVFEYXhOXzRWQTNuOGZrdDVFc3drTG9DMldOM3lQcw?oc=5",
+   "fecha": "2026-12-31T18:09:33+00:00",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "id": "8df473b99e3261b0",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-31T18:30:41.583793+00:00",
+   "grupo": "5212e63971f31f01"
+  },
+  {
+   "titulo": "Los Bronces: el reporte de Anglo American que muestra que tardaron casi 45 horas en informar del derrame",
+   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYkxXQkdJeURVdEhGcWZ1VFpzVmtTZGNKSVJLSnNZT3J6cG9OY0ZYclhwVW4wazlEWWxEMHZzNlkzd0t6dXRONTdrRFlMNlROMF9JaDhrZWoxellTeTRoajhsLUpqc0d0S0drZ2ZtNDRWcXp0TVluS1pkSkhsVkYwSQ?oc=5",
+   "fecha": "2026-12-31T17:56:48+00:00",
+   "medio": "Ex-ante",
+   "id": "ee64cdd6f795a524",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-31T18:30:41.583793+00:00",
+   "grupo": "ee64cdd6f795a524"
+  },
   {
    "titulo": "Nueva mesa técnica: autoridades descartan eventuales desbordes en Los Bronces por deshielos tras ola de calor",
    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUXFIWUY2bFdjbWRrM0pxdXE0eHhBTjZKMVQ3MlAzNTBsd3lqb3JNNUN3czJhLWJSWFE2blM0eFc4bGxfR0lwLV9rRnBVTE9rRUhfV0piYUdZTUEwSkJSRVVIUndVSlljMGt0eFgtdEoxY3pXZkpUYlo0T3dKMnpVNWNJZ0RYWDdtd29ZQl9RNHdzS2oyNGhna3Y0T1duNXhVdk52cVM4bE1yQ2Z1NV9LakxfWXY4Z1BqbHRvN0NNbksxNEoweFdaaVZ4MXhCXzlGQ0VZRVBSVzJLRU5ZZnRpRzNYVzFjYXPSAYgCQVVfeXFMTkl6OUxpblhEdFltQ3dOOVlHN1N0UHM0ZlB4Wm5tRE1rZXNEdVd3VGFocFlMUS1JcGVvQ2g1ajNudjNKX2s3bWJ1Y1pva25YSTF2WERQRHNtbXBQcWZXRG5xVkJlT3ZXSnVpd3B1dDBFdk05YlRzX0t2dm51Q0pkc1B4ZG5GcDRGeE5aYmJyOXRfUmYya2tOd2YtODY2R0hVN3FVNjR4eTJTdlNGTlM5S0J2V0pjRDdjQ1lScGdhaFZjUzhjY0tNQmdKdjRJbXBnR201Um5KbnV2bmlINXBqTnNNMjNRa3FSejZMbGZwSGxzNjVWdUFvTWV3NUJhZm1YTnRpNW9MbFBy?oc=5",
@@ -442,6 +486,28 @@
    "grupo": "d497665432421775"
   },
   {
+   "titulo": "Salud acotó a un predio la restricción de venta de lechugas tras las descargas de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONG5HRG5Jd3VmSlpFWkR5bGs3THNzVWxLOXdFdHRyWG9NMjJES3VHM18tRmdhaU84U0ZMVmZRbWFyMWdKdGxYOFNKckRDTlozSE1pbzFDYWR5Ym9LWlU5R2EwLWE0WExTb1JNbnF3N0p0NFU0RnlxZkRFYWVHOF81bzVFY3BBM005SW9jeWlJY1lJS3lfQldKZXN0OG55b3dYQlAtRDdIOU0yQU80SWNZb0NGYmNzbG8?oc=5",
+   "fecha": "2026-12-31T14:53:08+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "2db60e6d9b9b8191",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-31T18:30:41.583793+00:00",
+   "grupo": "2db60e6d9b9b8191"
+  },
+  {
    "titulo": "¿Está preparada la minería chilena para operar bajo nuevas condiciones climáticas?",
    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR3pyeW4wcXc2dmQwYTQ3bXJuSkJIbnVUSzgySm50SDJwenFwRFZ6WFR1OGFBYVMzZFNoSGVlMkxyUGpDdmlEUGY4dWdpZDVLeHJDTmVITzBhNHVTcTJOcjgwUG9BOWoxbHhOaFJIUzlLa1JnRjlsc1BsTlB5cm9vRzA1LVNDS083Um9rR3VOdEtqVE9nTzFNb0FCazJuelFCR1JCMHZ2TE5HZmdVSGZVLUlQcUpfUnVJa1pNX2FxU1FMaUxGOHhlRU13Y9IB7AFBVV95cUxQWEVkZUpPWGJTYUJTcVNFbkFEM0laVHJUcUk3VjlOM19yWkljaHRZN2NMeGNiUlJsNHNGMmNJeEwwR2hUc09nQzlFdlRGNEtxa21BS0ZzeWxXOUhuemdodm9ja3E4MFVPRHlXaE1DalI5aVJNNXdoWjJoaktBcjR6VUhiQnpYZmlzckV5WERtd1ZwS2NWZE5rUjdsczNESEhZVkc1cmRCOU0yaDQtWUJuMDlDZWlJWEpZQU5qSVEwdnVHaWhKa29KbVJJUFZOeGc1Ni1lN3RxNExEb0RvRkRGSWtQTTZQZFIzOXVzWA?oc=5",
    "fecha": "2026-12-31T14:49:12+00:00",
@@ -476,6 +542,29 @@
    ],
    "recolectada": "2026-12-31T17:50:35.090922+00:00",
    "grupo": "e7d77eaa038f3b83"
+  },
+  {
+   "titulo": "Gobierno descarta nuevas filtraciones en Los Bronces y afirma que aún no se determina causa de muerte de aves en laguna de club de golf",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOXU1TkpPSFFVTWFYY2FWdTE2aVBYTklFTlY2aWtkMVZ0czRyZWlYZ0kwZzVfVzhZNDFZSUZ5YkN3MDd6WU11QUpaMDhmeHU0WHF4SUpzWFlTSGJoUWVLTkNFTDhmekI2ajJULUZJel9vWU02OVVKRnVQTk13VHNiVWhpWlhDMm8wWm54c1RvcFc3TFk4US1OOENoVEpUTjFWTzlVdk5rZWlhVGhBNVQ4OTRCZlkyVG5yQmwzTUJPbmdkZFFObGpNZF9yZmZnS1RFV1NFcC16UWxfVDUxMmtWY3lMSjZtcHBuQ3ZqRTU5dUQxMUJ0Z1ozUklQc3hTdEY0TURvWVNjUXZmWEXSAawCQVVfeXFMTVVIRFFiSnFJZzRyYzl1ZnRtRW9zay1DY3FSRmZtWGFVbFBzU1A1SUk3RWRRWDRIcFczUXhjOGtQQmJUeFA0andFVVJHNENBSzhpeHNLVldDa0w5WDZWX3R0Q21fVnRGaXBXejV1dmxwRUhGRWRMWk5JQVhvWjJvdmJ2MnB1dXU2U2FyU2c5X0R0eVRfUTFpU29CUkFaYTZycEkxaDNWSGF1TWFSdGNEa1pPMHFMMUo2NUhudndPY0FxWi1pdWlYX2RpTHVkRnBTQ2NXVF9ZR3RMVzBNZkVsdG1EVkF3MDZqazVzczl1OVlVQUtCc1o2OG5xcEp5NTlLR3pwUVAxYTZQamxOM2pUWUZRQ3diQnpyUXBzS0QzYkRaMTlQWEJhcWFKT3Bj?oc=5",
+   "fecha": "2026-12-31T14:30:06+00:00",
+   "medio": "La Tercera",
+   "id": "1786e4ff91b175d1",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua",
+    "accidente"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-31T18:30:41.583793+00:00",
+   "grupo": "1786e4ff91b175d1"
   },
   {
    "titulo": "BHP obtiene histórica aprobación para extender vida útil de Minera Escondida",
@@ -1814,6 +1903,26 @@
     "Metropolitana"
    ],
    "recolectada": "2026-12-31T00:50:41.839969+00:00",
+   "grupo": "ee0d2de988f19a07"
+  },
+  {
+   "titulo": "Los Bronces: diputados indagarán episodio de contaminación del Mapocho durante gobierno de Boric",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRmtVZEFEYUFNNVhrS0tUTnJIVFNKZWh6NklUQUVVRE56Z0MxUWg1T1dLU3NGa2N2R2dvYXV5aV9XVl9tZ19RS0VkT1dZbTBxc28yc3lJMTlKWklKTVFZN2ZxY2NlWkg3cS1FOF90Y2JUZ1ZYTXMzTThvTm1SSnQzRW1aRFgxNkdQQ3QxZEpNaHNoazAtNmJkME9CajBGR3JFRzF6M2I5M2Q4Zy1YS2VIeGo0QV9RS0gyVjZvaTkwTXMyRmRMSTF2WWZjRjFMdkQ2aWFBdA?oc=5",
+   "fecha": "2026-12-30T21:21:40+00:00",
+   "medio": "Atacama Noticias",
+   "id": "53811557b96072d9",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-31T18:30:41.583793+00:00",
    "grupo": "ee0d2de988f19a07"
   },
   {
@@ -6595,6 +6704,26 @@
    ],
    "recolectada": "2026-12-30T00:50:41.985533+00:00",
    "grupo": "8682f5ef8f41c5c2"
+  },
+  {
+   "titulo": "Chile amplía cierre de la mina Los Bronces en medio de crisis por la contaminación de un río",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR3ZoOEUyWE9INGFLSnE2UEotRUc4eEs0UHhmbTI4TVJRcVE4WVF4Uk9NY3Q3TUdBdEFQdXZ1R0stc21IaHJHQmZPcXZmazB2OVI5SFNnb2xTclJtcmc4bXotSGxpaDlBcWpWeDNqNXlRWUh0dUUzMHFhc2k3TXB4bmRfU0NRRE5PR1R0WlZGLTZIa1IwZUZ6V3k5ck5CTHd2NmNSTkotZTZWZTNyVUM0eFg3YTlReXNLWVgzZFNpU0xlTDNRM0tLUUxPWlJLZw?oc=5",
+   "fecha": "2026-12-29T16:10:00+00:00",
+   "medio": "AP News",
+   "id": "533091f0037f193e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2026-12-31T18:30:41.583793+00:00",
+   "grupo": "533091f0037f193e"
   },
   {
    "titulo": "Anuncian Plan de Monitoreo y Recuperación Ambiental para la cuenca Mapocho-Maipo tras derrames de Los Bronces",
