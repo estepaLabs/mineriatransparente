@@ -44,7 +44,7 @@ id,grupo,medio,fecha,tema,url
 43,Comunicados de la empresa,Reporte Minero,,Declaración de Anglo American del 8 de diciembre,https://reporteminero.cl/noticia/noticias/2026/12/anglo-american-mejora-calidad-agua-rio-mapocho-los-bronces
 44,Comunicados de la empresa,Portal Innova,,Declaración de Anglo American del 10 de diciembre,https://portalinnova.cl/los-bronces-implementa-medidas-adicionales-ante-condiciones-meteorologicas-previstas-para-este-fin-de-semana/
 45,Comunicados de la empresa,Reporte Minero,,Declaración de Anglo American del 12 de diciembre,https://reporteminero.cl/noticia/noticias/2026/12/anglo-american-refuerza-contingencia-los-bronces-liderazgo-asesor
-46,Análisis satelital,Copernicus (Agencia Espacial Europea y Unión Europea),,"Imágenes del satélite Sentinel-2, usadas para medir la superficie de agua del embalse San Francisco",https://dataspace.copernicus.eu/
+46,Análisis satelital,Copernicus (Agencia Espacial Europea y Unión Europea),,"Imágenes del satélite Sentinel-2, usadas para medir la superficie de agua del tranque Pérez Caldera",https://dataspace.copernicus.eu/
 47,Análisis satelital,Google Earth Engine,,Catálogo: Sentinel-2 nivel 2A armonizado (COPERNICUS/S2_SR_HARMONIZED),https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_SR_HARMONIZED
 48,Análisis satelital,Google Earth Engine,,Catálogo: máscara de nubes Cloud Score+ para Sentinel-2,https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_CLOUD_SCORE_PLUS_V1_S2_HARMONIZED
 49,Análisis satelital,Google,,"Google Earth Engine, plataforma usada para procesar las imágenes",https://earthengine.google.com/
