@@ -200,6 +200,8 @@ a { color: #e8a46a; }
 .emb-grupo { display: flex; flex-wrap: wrap; gap: 6px; }
 .emb-grupo button { font: inherit; font-size: .85rem; padding: 4px 11px; border-radius: 999px; border: 1px solid var(--color-border-line); background: transparent; color: var(--color-fg-muted); cursor: pointer; }
 .emb-grupo button:hover { color: var(--color-fg); }
+#emb-fondos::before { content: 'Fondo:'; font-size: .85rem; color: var(--color-fg-muted); align-self: center; margin-right: 2px; }
+.emb-nota-fondo { color: #e8a46a; }
 .emb-grupo button.activo { border-color: rgba(200,118,58,.7); color: #e8a46a; background: rgba(200,118,58,.14); }
 .emb-fila { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 18px; }
 @media (max-width: 760px) { .emb-fila { grid-template-columns: 1fr; } }
@@ -482,6 +484,7 @@ a { color: #e8a46a; }
         <div class="emb-grupo" id="emb-anios" aria-label="Año"></div>
         <div class="emb-grupo" id="emb-fechas" aria-label="Fecha con imagen"></div>
         <div class="emb-grupo" id="emb-capas" aria-label="Período" hidden></div>
+        <div class="emb-grupo" id="emb-fondos" aria-label="Fondo del mapa"></div>
       </div>
       <div class="emb-fila">
         <div id="emb-mapa" role="img" aria-label="Mapa de relieve del tranque Pérez Caldera en la faena Los Bronces con la superficie de agua detectada por satélite en la fecha elegida"></div>
@@ -490,6 +493,7 @@ a { color: #e8a46a; }
           <p id="emb-dato" class="emb-dato"></p>
           <div id="emb-leyenda" class="emb-leyenda"></div>
           <p class="mp-sub" id="emb-explica"></p>
+          <p class="mp-sub emb-nota-fondo" id="emb-nota-fondo" hidden></p>
         </div>
       </div>
       <h3 class="emb-h3">Superficie de agua, año por año</h3>
@@ -508,7 +512,7 @@ a { color: #e8a46a; }
         <li>Volumen: se estima con la fórmula V = 0,104 × A^1,42 (Huggel y otros, 2002), donde A es la superficie en m². Esa fórmula se hizo para lagos glaciares, no para tranques mineros, así que el volumen es solo una referencia de orden de magnitud.</li>
         <li>Comparaciones: el promedio de cada año es la media de sus fechas; la frecuencia es el porcentaje de fechas en que cada píxel tuvo agua; el mapa de cambio compara dónde hubo agua en 2025 y en 2026 en el mismo período. El promedio 2020-2026 incluye a 2026.</li>
       </ul>
-      <p class="mp-sub">Límites: el agua turbia, lechosa o turquesa de una faena minera puede no reconocerse completa; la nieve, el hielo o las sombras pueden confundirse; de 2026 hay solo dos fechas despejadas; y la superficie no dice la profundidad ni el nivel del agua. El fondo del mapa es un sombreado del relieve (Esri World Hillshade), sin agua dibujada: lo único azul es el agua detectada en cada fecha. Las fuentes con enlace están en la lista de fuentes, al final de la página.</p>
+      <p class="mp-sub">Límites: el agua turbia, lechosa o turquesa de una faena minera puede no reconocerse completa; la nieve, el hielo o las sombras pueden confundirse; de 2026 hay solo dos fechas despejadas; y la superficie no dice la profundidad ni el nivel del agua. El fondo del mapa es, por defecto, un sombreado del relieve (Esri World Hillshade), sin agua dibujada: lo único azul es el agua detectada en cada fecha. También se puede elegir una foto satelital (Esri World Imagery) o un mapa topográfico (Esri World Topo Map); ambos son de otra fecha y no sirven para medir el agua. Las fuentes con enlace están en la lista de fuentes, al final de la página.</p>
     </div>
   </section>
 
@@ -1571,9 +1575,34 @@ dash.draw('ch-mn', function (el) {
   var fmt = d3.formatLocale({ decimal: ',', thousands: '.', grouping: [3], currency: ['$', ''] });
   var f1 = fmt.format(',.1f'), f2 = fmt.format(',.2f'), f0 = fmt.format(',.0f');
   var map = L.map('emb-mapa', { scrollWheelZoom: false, attributionControl: true });
-  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Elevation/World_Hillshade_Dark/MapServer/tile/{z}/{y}/{x}', {
-    maxZoom: 18, maxNativeZoom: 16, attribution: 'Relieve: Esri, USGS'
-  }).addTo(map);
+  /* Fondos del mapa. El relieve no tiene agua dibujada; la foto satelital y el mapa topográfico son de otra fecha
+     y pueden mostrar agua distinta a la medida, por eso se avisa al elegirlos. */
+  var ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
+  var FONDOS = [
+    { id: 'relieve', txt: 'Relieve', capa: L.tileLayer(ESRI + 'Elevation/World_Hillshade_Dark/MapServer/tile/{z}/{y}/{x}', { maxZoom: 18, maxNativeZoom: 16, attribution: 'Relieve: Esri, USGS' }), nota: '' },
+    { id: 'satelite', txt: 'Satélite', capa: L.tileLayer(ESRI + 'World_Imagery/MapServer/tile/{z}/{y}/{x}', { maxZoom: 18, maxNativeZoom: 17, attribution: 'Imagen: Esri, Maxar, Earthstar Geographics' }),
+      nota: 'La foto de fondo es de otra fecha, que Esri no informa para este lugar. El agua que se ve en la foto no es la medida: lo medido es solo la zona azul.' },
+    { id: 'topo', txt: 'Topográfico', capa: L.tileLayer(ESRI + 'World_Topo_Map/MapServer/tile/{z}/{y}/{x}', { maxZoom: 18, attribution: 'Topografía: Esri, HERE, Garmin, USGS, &copy; colaboradores de OpenStreetMap' }),
+      nota: 'El mapa topográfico puede dibujar cuerpos de agua de otra fecha. Lo medido es solo la zona azul.' }
+  ];
+  var fondo = FONDOS[0]; fondo.capa.addTo(map);
+  function botonesFondo() {
+    var g = document.getElementById('emb-fondos'); if (!g) return;
+    g.replaceChildren();
+    FONDOS.forEach(function (f) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = f.txt;
+      if (f === fondo) b.className = 'activo';
+      b.setAttribute('aria-pressed', f === fondo ? 'true' : 'false');
+      b.onclick = function () {
+        if (f === fondo) return;
+        map.removeLayer(fondo.capa); fondo = f; fondo.capa.addTo(map); fondo.capa.bringToBack();
+        var n = document.getElementById('emb-nota-fondo'); if (n) { n.textContent = f.nota; n.hidden = !f.nota; }
+        botonesFondo();
+      };
+      g.appendChild(b);
+    });
+  }
+  botonesFondo();
   var capa = null, base = L.layerGroup().addTo(map);
   var st = { modo: 'fecha', anio: '2026', fecha: null, per: '2026' };
   var D = {};
