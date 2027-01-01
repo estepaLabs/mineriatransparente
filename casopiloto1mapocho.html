@@ -470,8 +470,8 @@ a { color: #e8a46a; }
   </section>
 
   <section class="mp-sec" id="embalse">
-    <h2>La faena vista desde satélite</h2>
-    <p class="mp-intro">La empresa atribuye las descargas a una acumulación extraordinaria de agua en la faena por el deshielo. Con imágenes del satélite Sentinel-2 se puede medir cuánta superficie de agua tuvo el embalse San Francisco, dentro de la faena y junto al río del mismo nombre, en cada fecha con imagen despejada entre mediados de noviembre y mediados de diciembre de cada año desde 2020. <span id="emb-resumen"></span></p>
+    <h2>El tranque Pérez Caldera visto desde satélite</h2>
+    <p class="mp-intro">La empresa atribuye las descargas a una acumulación extraordinaria de agua en la faena por el deshielo. Según la SMA, la empresa desvió solución PLS al tranque de relaves Pérez Caldera, dentro de la faena y junto al río San Francisco, durante 24 horas el 17 de noviembre y sin interrupción desde el 24. Con imágenes del satélite Sentinel-2 se puede medir cuánta superficie de agua tuvo el tranque en cada fecha con imagen despejada entre mediados de noviembre y mediados de diciembre de cada año desde 2020. <span id="emb-resumen"></span></p>
     <div class="mp-card" id="card-embalse" data-embeddable>
       <div class="emb-controles">
         <div class="emb-grupo" role="tablist" aria-label="Qué mostrar en el mapa">
@@ -484,7 +484,7 @@ a { color: #e8a46a; }
         <div class="emb-grupo" id="emb-capas" aria-label="Período" hidden></div>
       </div>
       <div class="emb-fila">
-        <div id="emb-mapa" role="img" aria-label="Mapa de relieve del embalse San Francisco en la faena Los Bronces con la superficie de agua detectada por satélite en la fecha elegida"></div>
+        <div id="emb-mapa" role="img" aria-label="Mapa de relieve del tranque Pérez Caldera en la faena Los Bronces con la superficie de agua detectada por satélite en la fecha elegida"></div>
         <div class="emb-panel">
           <h4 id="emb-titulo">Superficie de agua</h4>
           <p id="emb-dato" class="emb-dato"></p>
@@ -493,19 +493,19 @@ a { color: #e8a46a; }
         </div>
       </div>
       <h3 class="emb-h3">Superficie de agua, año por año</h3>
-      <p class="mp-sub">Hectáreas de agua del embalse San Francisco, en la faena Los Bronces, en cada fecha con imagen despejada, del 15 de noviembre al 15 de diciembre. Al posar el cursor sobre un punto se muestra su valor.</p>
+      <p class="mp-sub">Hectáreas de agua del tranque Pérez Caldera, en la faena Los Bronces, en cada fecha con imagen despejada, del 15 de noviembre al 15 de diciembre. Al posar el cursor sobre un punto se muestra su valor.</p>
       <div class="mp-chart" id="emb-grafico"></div>
       <div class="mp-legend" id="emb-grafico-ley"></div>
       <h3 class="emb-h3">Fuentes y metodología del análisis satelital</h3>
-      <p class="mp-p">Resumen del método: el satélite capta una imagen de la zona cada pocos días. En cada imagen sin nubes, un algoritmo identifica las superficies de agua por la forma en que reflejan la luz y calcula su extensión. Así se puede comparar la variación de la superficie del embalse entre años.</p>
+      <p class="mp-p">Resumen del método: el satélite capta una imagen de la zona cada pocos días. En cada imagen sin nubes, un algoritmo identifica las superficies de agua por la forma en que reflejan la luz y calcula su extensión. Así se puede comparar la variación de la superficie de agua del tranque entre años.</p>
       <ul class="mp-mlist">
         <li>Imágenes: Sentinel-2, nivel 2A (reflectancia de superficie, colección armonizada), del programa Copernicus de la Agencia Espacial Europea y la Unión Europea. Resolución de 10 metros. Se procesaron en Google Earth Engine.</li>
         <li>Nubes: se usó la máscara Cloud Score+ de Google. Se descartan los píxeles con un puntaje de cielo despejado menor a 0,60 y solo se usan las fechas en que al menos el 80 % del área está despejada.</li>
-        <li>Área analizada: un círculo de 1,5 km de radio alrededor del embalse San Francisco (33°13'05,9"S, 70°20'33,2"W), dentro de la faena Los Bronces. Es la línea punteada del mapa.</li>
+        <li>Área analizada: un círculo de 1,5 km de radio alrededor del tranque Pérez Caldera (33°13'05,9"S, 70°20'33,2"W), dentro de la faena Los Bronces. Es la línea punteada del mapa.</li>
         <li>Fechas: todas las imágenes despejadas entre el 15 de noviembre y el 15 de diciembre de cada año, de 2020 a 2026.</li>
         <li>Qué cuenta como agua: un píxel es agua si su índice MNDWI (verde frente a infrarrojo de onda corta) es mayor a 0,20, su índice NDWI (verde frente a infrarrojo cercano) es mayor a 0 y su reflectancia en el azul es menor a 0,30, para no confundir agua con nieve.</li>
         <li>Superficie: se suman los píxeles de agua de cada fecha y se expresa en hectáreas (1 ha = 10.000 m²).</li>
-        <li>Volumen: se estima con la fórmula V = 0,104 × A^1,42 (Huggel y otros, 2002), donde A es la superficie en m². Esa fórmula se hizo para lagos glaciares, no para embalses mineros, así que el volumen es solo una referencia de orden de magnitud.</li>
+        <li>Volumen: se estima con la fórmula V = 0,104 × A^1,42 (Huggel y otros, 2002), donde A es la superficie en m². Esa fórmula se hizo para lagos glaciares, no para tranques mineros, así que el volumen es solo una referencia de orden de magnitud.</li>
         <li>Comparaciones: el promedio de cada año es la media de sus fechas; la frecuencia es el porcentaje de fechas en que cada píxel tuvo agua; el mapa de cambio compara dónde hubo agua en 2025 y en 2026 en el mismo período. El promedio 2020-2026 incluye a 2026.</li>
       </ul>
       <p class="mp-sub">Límites: el agua turbia, lechosa o turquesa de una faena minera puede no reconocerse completa; la nieve, el hielo o las sombras pueden confundirse; de 2026 hay solo dos fechas despejadas; y la superficie no dice la profundidad ni el nivel del agua. El fondo del mapa es un sombreado del relieve (Esri World Hillshade), sin agua dibujada: lo único azul es el agua detectada en cada fecha. Las fuentes con enlace están en la lista de fuentes, al final de la página.</p>
@@ -1594,7 +1594,7 @@ dash.draw('ch-mn', function (el) {
   function resumen() {
     var c = D.comp && D.comp[0]; var el = document.getElementById('emb-resumen');
     if (!c || !el) return;
-    el.textContent = 'Entre el 15 de noviembre y el 15 de diciembre de ' + c.anio_actual + ', el embalse tuvo en promedio ' + f1(+c.area_media_actual_m2 / 1e4) + ' hectáreas de agua: ' +
+    el.textContent = 'Entre el 15 de noviembre y el 15 de diciembre de ' + c.anio_actual + ', el tranque tuvo en promedio ' + f1(+c.area_media_actual_m2 / 1e4) + ' hectáreas de agua: ' +
       f0(+c.dif_vs_comparacion_pct) + ' % más que en el mismo período de ' + c.anio_comparacion + ' y ' + f0(+c.dif_vs_promedio_pct) + ' % más que el promedio 2020-2026 (' + f1(+c.area_media_promedio_m2 / 1e4) + ' ha).';
   }
   function boton(cont, txt, act, fn) { var b = document.createElement('button'); b.textContent = txt; if (act) b.className = 'activo'; b.onclick = fn; cont.appendChild(b); }
@@ -1633,14 +1633,14 @@ dash.draw('ch-mn', function (el) {
       dato.appendChild(document.createTextNode(o ? f2(+o.area_ha) + ' ha' : 's/d'));
       var sm = document.createElement('small'); sm.textContent = o ? 'Volumen estimado: ' + f2(+o.volumen_hm3) + ' millones de m³' : ''; dato.appendChild(sm);
       leyenda([['#4fb3ff', 'Agua detectada en esa fecha'], ['transparent', 'Línea punteada: área analizada']]);
-      ex.textContent = 'Elige un año y una fecha. Solo aparecen las fechas con imagen sin nubes sobre el embalse.';
+      ex.textContent = 'Elige un año y una fecha. Solo aparecen las fechas con imagen sin nubes sobre el tranque.';
     } else if (st.modo === 'cambio') {
       var col = { 'Agua en ambos años': '#7f8c99', 'Agua nueva en 2026': '#4fb3ff', 'Agua que había en 2025 y ya no': '#ec8467' };
       capa = L.geoJSON(D.cambio, { style: function (x) { var c = col[x.properties.descripcion] || '#888'; return { color: c, weight: .5, fillColor: c, fillOpacity: .6 }; } }).addTo(map);
       tit.textContent = 'Cambio 2026 frente a 2025';
       dato.textContent = 'Del 15 de noviembre al 15 de diciembre';
       leyenda([['#7f8c99', 'Agua en ambos años'], ['#4fb3ff', 'Agua nueva en 2026'], ['#ec8467', 'Agua que había en 2025 y ya no']]);
-      ex.textContent = 'Compara dónde hubo agua en el mismo período de 2025 y de 2026. El azul muestra hacia dónde creció el embalse este año.';
+      ex.textContent = 'Compara dónde hubo agua en el mismo período de 2025 y de 2026. El azul muestra hacia dónde creció el agua del tranque este año.';
     } else {
       var cf = { '0': '#d6ecff', '25': '#8cc9ff', '50': '#3d9be0', '75': '#0b5ea8' };
       var fs2 = D.frec.features.filter(function (x) { return x.properties.capa === st.per; });
@@ -1648,7 +1648,7 @@ dash.draw('ch-mn', function (el) {
       tit.textContent = 'Frecuencia de agua: ' + st.per;
       dato.textContent = 'Porcentaje de fechas con agua';
       leyenda([['#d6ecff', 'Hasta 25 % de las fechas'], ['#8cc9ff', '25 a 50 %'], ['#3d9be0', '50 a 75 %'], ['#0b5ea8', 'Más de 75 %: agua casi siempre']]);
-      ex.textContent = 'Muestra qué partes del embalse tienen agua casi siempre y cuáles solo a veces, en el período elegido.';
+      ex.textContent = 'Muestra qué partes del tranque tienen agua casi siempre y cuáles solo a veces, en el período elegido.';
     }
   }
   function grafico() {
@@ -1659,7 +1659,7 @@ dash.draw('ch-mn', function (el) {
       var pts = D.obs.map(function (o) { var p = o.fecha.split('-'); return { anio: o.anio, fecha: o.fecha, x: new Date(Date.UTC(2000, +p[1] - 1, +p[2])), y: +o.area_ha }; });
       var x = d3.scaleUtc().domain([new Date(Date.UTC(2000, 10, 14)), new Date(Date.UTC(2000, 11, 16))]).range([mg.l, W - mg.r]);
       var y = d3.scaleLinear().domain([0, d3.max(pts, function (p) { return p.y; }) * 1.1]).nice().range([H - mg.b, mg.t]);
-      var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('role', 'img').attr('aria-label', 'Superficie de agua del embalse San Francisco por fecha, de 2020 a 2026');
+      var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('role', 'img').attr('aria-label', 'Superficie de agua del tranque Pérez Caldera por fecha, de 2020 a 2026');
       svg.append('g').attr('transform', 'translate(0,' + (H - mg.b) + ')').call(d3.axisBottom(x).ticks(d3.utcDay.every(W < 420 ? 10 : 5)).tickFormat(d3.utcFormat('%-d/%m')).tickSizeOuter(0));
       svg.append('g').attr('transform', 'translate(' + mg.l + ',0)').call(d3.axisLeft(y).ticks(5).tickFormat(f0).tickSize(-(W - mg.l - mg.r))).call(function (g) { g.select('.domain').remove(); });
       svg.append('text').attr('class', 'mp-axis-label').attr('x', mg.l).attr('y', mg.t - 2).text('ha');
@@ -1737,7 +1737,7 @@ dash.draw('ch-mn', function (el) {
     var puntos = [
       { ll: [-33.142, -70.287], c: MINA, t: 'Mina Los Bronces', d: 'Rajo y planta de procesos, a unos 3.500 m de altura.' },
       { ll: [-33.1706, -70.339], c: NAR, t: 'Vertido al estero Dolores, 13 de diciembre (aproximado)', d: 'Según reportes de la empresa, una tubería rota vertió 216 m³ en unas tres horas. El estero desemboca en el San Francisco.' },
-      { ll: [-33.21829, -70.34255], c: AZ, t: 'Embalse San Francisco', d: 'El embalse que medimos con imágenes satelitales más abajo en esta página.' },
+      { ll: [-33.21829, -70.34255], c: AZ, t: 'Tranque Pérez Caldera', d: 'Tranque de relaves de la faena, junto al río San Francisco. Lo medimos con imágenes satelitales más abajo en esta página.' },
       { ll: [-33.370554, -70.451111], c: '#f4f1ea', t: 'Estación DGA Río Mapocho en Los Almendros', d: 'Mide el río cada 30 minutos. Sus datos son los gráficos de esta página.' }
     ];
     L.circle([-33.205, -70.325], { radius: 3200, color: NAR, weight: 1.5, dashArray: '5 4', fillColor: NAR, fillOpacity: 0.12 })
