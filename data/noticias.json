@@ -1,9 +1,29 @@
 {
- "actualizado": "2027-01-01T17:50:29.700517+00:00",
- "ultima_ronda_completa": "2027-01-01T17:50:29.700517+00:00",
- "total": 3970,
+ "actualizado": "2027-01-01T18:45:58.779640+00:00",
+ "ultima_ronda_completa": "2027-01-01T18:45:58.779640+00:00",
+ "total": 3971,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Seremi de Salud mantiene cuatro sumarios sanitarios contra Los Bronces por contingencia ambiental",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU3E3ZVlxWkFOTEIzNnFyYTNraTBONjZTVHNHMFdILUZWcHIwa3cwdFRMRUt6Q2xrSUVtVHVVT3lEcGpVSDNYcE9BWm03aUxPb3VlWFdvNVBYeTJkUlVsc1NNeENSRnV1TEZWWWMzRzZadGVmWXQxb1ZnRGVIU1JWOS1UU1NfQXpKaFo3RVBxQmpFdm9JNTFGc1ZpZEVWRkoyN3doM0E0b1VwQmZJYWlRQjBxQmp6eTB5UTFhVTFNZ0JmSURnV24zSi11bWdWcnJLcG1NLVpqdw?oc=5",
+   "fecha": "2027-01-01T18:15:35+00:00",
+   "medio": "Epicentro Chile",
+   "id": "6d3c548ff848a6e9",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T18:45:58.779640+00:00",
+   "grupo": "6d3c548ff848a6e9"
+  },
   {
    "titulo": "Entra en vigor el arancel estadounidense al cobre refinado y Chile evalúa su impacto",
    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbnd0VmJBWUN6UlU5d2J4b2xjNm41emNnYzNuYXcwV0REMkREMDdVVVF3bUFLNkJuYklQNkZIbkN1NkpVQ3ZKVWJSLXk4U1pJWUFZQW5xelBsREdiTVJnNi10WTY0VE1YLXBFclZBcTVkZDM2aWRtQWxQTzlTSGd6TWFUZ1VvY1kxQ0tueGRvRWxVbUhnRW13U1UxRDJWd0NBREdHOVEwSExjNmtaeEljOFpyakQ0OUJNdWhmRzhn?oc=5",
@@ -17897,6 +17917,28 @@
    "grupo": "ffa0ba8214126f74"
   },
   {
+   "titulo": "Anglo American confirman estabilidad física del tranque Pérez Caldera",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONWV2amxobHY0alVMbmsyUTlWeG1Yazh4dWhHRkpZTy0ySnMxMFlvd003Y2h5R2RhU0tZNVBPd2dtS1dxNmdwNFBKbGJJSEVOM2JjQ2xRQmd1a3UxLVhQUFo1TF8tR3VfTHJobHJHX1BWZXExU0cySkpqaldVRDlEQXlVMVpJSUcxZE9LNnZ5NGx3RlVtRHB6cFZMekQwR0F2dmd3U0M3ZnFGdEtJMEhpNzh0UloyZjBlRF8zWkRTcFRENEFSLTJhZA?oc=5",
+   "fecha": "2026-12-26T18:06:40+00:00",
+   "medio": "Radio Agricultura",
+   "id": "fc5b27f086a7653d",
+   "tipo": "prensa",
+   "faenas": [
+    "perez-caldera"
+   ],
+   "tipos": [
+    "relaves"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T18:45:58.779640+00:00",
+   "grupo": "2eb60e1dc6a36e1c"
+  },
+  {
    "titulo": "Familia de Coquimbo demanda a minera Kinross por presunta exposición de su hija de tres años a 13 metales pesados",
    "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkRrSE9MYjF2QjVoSzc5R2JyLXVJZUNVOXdPMzdCTWlwZDZGWVhjeEVUMkFQNzEzQmpRb3R3cm9NX0hKajNPYzRJSTJCb1JIbjNBMGhCdThXNGVVMHlWNi0zckR3NFpSQWlSTmhLTThQQzFiaWRFU1J6bzdpdVMxUE5VSG9PVi1PS3dYVmdlOWdqTTVHNmc1eUFkTdIBoAFBVV95cUxPMzYxQ1VYMUJiTExINFpoYVlsMkMyLXJ5OFNmV2RkM1RoakhkU1ZPNnhMNFAzOTRpTmYyQ3NQRXpTSE9EaFgzTGVGWURDY3RScnFpSzUyT0NGdmZNWlRfTDVhUVREZmdMY3JFT2VZX1ZCWjNJVERDREU5ZER5X3lFUTRsN2JhNWFBcnJ2ckFLY1lmemdtMEQ2SUJzNF93TVd2?oc=5",
    "fecha": "2026-12-26T17:56:00+00:00",
@@ -26253,6 +26295,24 @@
    ],
    "recolectada": "2026-12-24T05:23:20.982974+00:00",
    "grupo": "b44fb669272f3201"
+  },
+  {
+   "titulo": "Sernageomin dispone clausura temporal de la función productiva de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ25jX2E3SGwweGxpYnJELVN0ZTBTdjVMRVpIUHFFR0Z6c0tmZDgxYXlMQ1o4RXB3QnlWLWRpcUlpdW9xZFRhMVBjbjFlZ0NFbE85Ymx3aXV6OHlCanlWVURYREdZQnktTnJvY2VzNGYtOFdmMHRCcDJsM2hfTWhFcUFqWDk1UzgxVlJQdmIwNFE0eTZlVUpqWXA0SmEydw?oc=5",
+   "fecha": "2026-12-24T00:29:20+00:00",
+   "medio": "Minería Chilena",
+   "id": "b1a49b222d1d5eda",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2027-01-01T18:45:58.779640+00:00",
+   "grupo": "ba9a13af5ccf82b7"
   },
   {
    "titulo": "“Es un problema muy grave”: Diputado Araya (PRep) presidirá comisión investigadora por vertimiento desde minera Los Bronces al Mapocho",
@@ -75570,7 +75630,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-24T15:41:00.325431+00:00",
-   "grupo": "2fb1ac4709f7d29a"
+   "grupo": "5cfbae8a5210bdc3"
   },
   {
    "titulo": "Chile: Collahuasi recupera permiso ambiental para su planta desaladora y proyecto de expansión minera",
@@ -75590,7 +75650,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "2fb1ac4709f7d29a"
+   "grupo": "5cfbae8a5210bdc3"
   },
   {
    "titulo": "Atacama da la bienvenida a la final del Copec RallyMobil 2026, con tres pasadas por el interior de Mina Candelaria",
@@ -75718,7 +75778,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "2fb1ac4709f7d29a"
+   "grupo": "5cfbae8a5210bdc3"
   },
   {
    "titulo": "Codelco abre 4 ofertas laborales en El Teniente hasta el 9 de diciembre: estos son los cargos en O’Higgins",
@@ -76125,7 +76185,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-20T20:10:34.020360+00:00",
-   "grupo": "2fb1ac4709f7d29a"
+   "grupo": "5cfbae8a5210bdc3"
   },
   {
    "titulo": "Resilmin: ciencia y tecnología buscan nuevas respuestas al desafío de los relaves mineros en Antofagasta",
@@ -76758,7 +76818,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-29T11:50:48.216985+00:00",
-   "grupo": "2fb1ac4709f7d29a"
+   "grupo": "5cfbae8a5210bdc3"
   },
   {
    "titulo": "Collahuasi obtiene nueva RCA para C20+ tras una revisión que reabrió su evaluación",
@@ -76941,7 +77001,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "2fb1ac4709f7d29a"
+   "grupo": "5cfbae8a5210bdc3"
   },
   {
    "titulo": "CON ENTREGA DE PREMIOS LA CÁMARA MINERA DE CHILE CERRÓ UN EXITOSO AÑO 2026",
@@ -77000,44 +77060,6 @@
    ],
    "recolectada": "2026-12-20T20:10:34.020360+00:00",
    "grupo": "d968911160331566"
-  },
-  {
-   "titulo": "SEA RATIFICÓ LA APROBACIÓN AMBIENTAL DE PLANTA DESALADORA DE MINERA COLLAHUASI CON UNA INVERSIÖN DE US$ 3.500 MILLONES",
-   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTUNxajd0czhtRU5ObzF5My1NWVVkc21ObVgwbzh3ZUR1UUxsX21fRXVPY1UyUlRoQzBRMzBJUmk5R0w3UGVvSmVJRXFQYXZjbVRJNmtCREp3bXRWM0htZzlkcnE4ODN6Vnc0Q3d3c3ZpdnI5UTdYUG9OeXVSa1Vhb19jMlJLSUZIWDhnSTdRZE9mclZBY0R2bzR5c2dnT0lDX3BFelhZVEhJNEFDblY2UEVXVlkzUjA4OVgwNGdwUlF5ZVg4cXZSQXd6Q1RuSlFqMkxSR0FleDRYTDQ?oc=5",
-   "fecha": "2026-12-03T22:59:12+00:00",
-   "medio": "Revista Minera Crisol",
-   "id": "2fb1ac4709f7d29a",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi"
-   ],
-   "tipos": [
-    "agua-uso"
-   ],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-22T17:50:47.885087+00:00",
-   "grupo": "2fb1ac4709f7d29a"
-  },
-  {
-   "titulo": "Antes de que una contingencia minera llegue al Mapocho",
-   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeEtqZWxFRkRzUm45VkNKeTVBeDBCODBzWFpCOXRxQUFWci1xbXk2U2RrZ3BPTEprNk4wWUN5blI0LURvampDaWZaZVBmZ09yM3BRUU9KYThBZXFmRHEtZXoxX1JKQnRaZEVXcFhraGxvdjBDYXNLbGU5X196Zm0wSlVDVnlVU0hiV3dJ?oc=5",
-   "fecha": "2026-12-03T22:53:35+00:00",
-   "medio": "Chile País Minero",
-   "id": "00567cb553765fc8",
-   "tipo": "prensa",
-   "faenas": [
-    "general-nacional"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Nacional"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "00567cb553765fc8"
   },
   {
    "titulo": "Los Bronces bajo la lupa ambiental: qué arriesga el cobre de Anglo American en Chile",
