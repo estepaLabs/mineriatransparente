@@ -1,15 +1,250 @@
 {
- "actualizado": "2026-12-31T18:30:41.583793+00:00",
- "ultima_ronda_completa": "2026-12-31T17:50:35.090922+00:00",
- "total": 3940,
+ "actualizado": "2027-01-01T00:50:33.945280+00:00",
+ "ultima_ronda_completa": "2027-01-01T00:50:33.945280+00:00",
+ "total": 3959,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
   {
-   "titulo": "Superintendente a cargo de indagar los derrames de Los Bronces representó a una minera vinculada a Anglo American",
-   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWjI5cDd5aHA2YzhndVZjaFllSzdWcHE4QWtEbVRqSHJjd1JrQTlmY3FEX0dabXBxdkNhSFNlLTZSaXgxZ0dRaHJGRFhEYUxSRm5ITmdINmtvT3ZEOHdRblE1YmVIRWVIUkJLaFg1N2swLU9CNklVU25KVG90LUh2eXF1X1JSMWhteVVQSzBWNTZaYVRRMXNPQjh3cVN5ODBBSUt2WDdrUmxIVE1OMXJqbDVoRVhjRGJJdVFEYXhOXzRWQTNuOGZrdDVFc3drTG9DMldOM3lQcw?oc=5",
-   "fecha": "2026-12-31T18:09:33+00:00",
+   "titulo": "Anglo American refuerza su gestión de recuperación con visita a Los Bronces y reunión con el ministro de Minería",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS0RxSHFPdFl2UTV2Zk1CMk9Wb1QtbUpYclZvd0tkTFpMTW1NcVpVQXRhRlZXdEpmYkpMUVRDYUl3THA4XzVkOEtCRWtnYzBOTktpLTc3eXFiSldGNnJFNTNtTi1QMF9zM0c2UXBLam1aeXd5OXJlclZjbC0wSTlKaEV2VHJ3WVczQW5NRXhLUmhpdU52UFJUcldBTEljdFBSQlV1UDZ0c1VpRjhKREE5elhVNkszSFZEclBMUlJQWVR6VFVRZXJnX3JMMmZKaUJ6?oc=5",
+   "fecha": "2027-01-01T00:24:08+00:00",
+   "medio": "Revista Digital Minera REDIMIN",
+   "id": "17b7b04f6626f7ba",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "7ff776b3d4d72009"
+  },
+  {
+   "titulo": "Anglo American refuerza su gestión de recuperación con visita a Los Bronces y reunión con el ministro de Minería",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQmVuVHNtS0d3MTF1aU1hWnkta0NXQW1mTEJFVWhVeGFDY1JtaHRZVk9Mc2pRd0w2dEJpRlRtS1R3OGdjenpjakoxZ0I1SGhYNDQtVk55Y1NKS0lNa1lwS2N6UEhITUw2VDRnLXBDZWlHMnYzTHduVGk0TkZVZVk3NWZLeThWa0dJeFVfNHFJY2VfREh6aDJjaDB1TlBueVJaUGNCVjl0dWZwdVladWt1SkpMRTk4NTdwWkdkbXhMbmVmQVhqbi03SVlaUXRyUQ?oc=5",
+   "fecha": "2026-12-31T23:27:14+00:00",
+   "medio": "AdPrensa",
+   "id": "7ff776b3d4d72009",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "7ff776b3d4d72009"
+  },
+  {
+   "titulo": "Minera Los Pelambres es citada al Senado por crisis ambiental en Cuncumén: mediciones de cobre superan más de tres veces el límite informado",
+   "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTjBYNGtXdWhXUkROMHhVSGdGZGRjUXFYWmhiLVY2cTVhVFQ1bWRBR2dRVVE2U2l6X3JoNEFKV3dYdS1BYWpZNXRJY0tXcEhQRkZ4bThRMDdGS3pIQ3dja1FaV001aGUzVmdpR2VRdElaeG00WWVlMjJ6V0RsNFRVMHhmVHRpMFg2cGhHRUV4cGRKRnRaMHlUMEV3enJuZzFqVEFvY2RaTFNGazJvRDAxNWVLYjZyOUctUDBNMXRkNFJOZzVURG9VeTJUczNJTTdzUlNEZ1A2VFQ2UnRsWG82NzZPT3BnaVIyRkVaeVpuclQydkp6VXh4NWxjN2E1LU55VGpkamc2aw?oc=5",
+   "fecha": "2026-12-31T23:08:06+00:00",
+   "medio": "Radio Riquelme",
+   "id": "0530feb9d2711c98",
+   "tipo": "prensa",
+   "faenas": [
+    "los-pelambres",
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "0530feb9d2711c98"
+  },
+  {
+   "titulo": "Sonami suspende participación de Anglo American Sur en el gremio en medio de crisis ambiental por Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQVlWLWdQVlY2VzRwMVdUcUJ0TXhyamJVMUg4UWV3WXQ1ZmFsX09oM2NnbjE2LURROTcwMG1Bem1tS201NlJIQzBwY3VSRTNaelNlTE5mM2xxZ1FYWklGZHpQWTB1MThXNzNLUXU2RVpuSmVrbTZlcTlsVFRDaEhHYkJrQmQ1UElCMGFwRmt6ck1DZ09mYTRBcUR2S1dhRXBLUWd2V1B3dzVtUWhsSXc?oc=5",
+   "fecha": "2026-12-31T23:00:00+00:00",
+   "medio": "Puranoticia",
+   "id": "13c591ae05b0607d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "bf21adbbfa1a519e"
+  },
+  {
+   "titulo": "Los Bronces: Anglo American anuncia fondo de US$100 millones",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS0RudkZYS0N2dUE4ZW1yT2Q5UnpHYTRFYzYtRW02emxyQW5DY0Q5ZkRSd3BNYVVPUGthUllTSjdhY283OTNVYXFIcF9NWjNIUVRQM3I4Mmh4RFR1WXlFTER4ak9sdzJKV3dHR1MxaWVDbkh2SU5ZM2lNenVmeHJ6ZlVUeDQyZ1BC?oc=5",
+   "fecha": "2026-12-31T22:59:21+00:00",
+   "medio": "veredictum.cl",
+   "id": "e6a77561930dcae0",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "1c308105d4def3e9"
+  },
+  {
+   "titulo": "El arancel de Trump al cobre puede costarle a Chile dos décimas del PIB",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUzRzYkxLa2liZnZCdkJJQWZUOVFvQVBib2M0SlhfQkZGajVJWE5aQTZnUHNvRkxFSkJrOGNEV2NmUFI0c0xFOVlFc1lVVFAyRGI3TXpuSVZ2YXBYcGJGNVlwTnZQaVBOeGUya3dGbF9WV3Ytc2JvU2Z4cksxbXJualB0eUNYaUVDbjhscGkwLTlJNk9ZOHpiM0ZZeHdxRXBMWkE?oc=5",
+   "fecha": "2026-12-31T22:53:58+00:00",
+   "medio": "Chile País Minero",
+   "id": "c80cb2fdf18c0784",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "58c7fae1dd93af7e"
+  },
+  {
+   "titulo": "Sonami suspende la participación de Anglo American en el gremio en medio de emergencia ambiental en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSjhYbzAwRlQzMWR3QUJnS1U1ZmRXdS1GZ21vUklheDFXempMdTRYVnQ1clQ2NVBtZk12QkJibXBtMVhLVVEyNnlaemdPTjZzZkFzN3ZMYzB6b3VzS0I3bEM0SFJ4X19idUNkTVJjQVRvZXNzczJydXotZFhud1ZwQXRrcVF4UlZwaVdibTdjbTVmNmswbVluazVKLXNDNkM0SjhXLWlBVTBoVW0yR2lV?oc=5",
+   "fecha": "2026-12-31T22:30:00+00:00",
+   "medio": "Diario Financiero",
+   "id": "070dbbee39449f14",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "bf21adbbfa1a519e"
+  },
+  {
+   "titulo": "Capstone Copper Mantoverde lleva la magia del circo a las familias de El Salado y Flamenco en la Región de Atacama",
+   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQUFrZWhXclNXajRJd05FQjhUZGFoazhXTXIyUGJzYmhyZ3daQ2pZQ3BQcExHTFZSeUxXbl9zdGRTdy05X3ZJZEZ5SGg0RGlhRmE5RkE1aS0xTG8xNVQ4UWNiVmppOTlneFhtYTNCbkJiNmU1c1VTMFVweUJQYU9lSTFxY0F2aHFpWTJoMmdjaFJaOEJrcmJwTkpjX1pTVU5fb1NJeFpmclU5TXF2VG9xSlhLdjFkMThsOVIwNEthLXA2Y2JOUThJV2psS0RNNS04dEpHYnNMSjUyWlFSbFltOWtlZU5vR2oySEYxazln?oc=5",
+   "fecha": "2026-12-31T22:11:39+00:00",
+   "medio": "Atacama Noticias",
+   "id": "ea54a9de902095e1",
+   "tipo": "prensa",
+   "faenas": [
+    "mantoverde"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Atacama"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "ea54a9de902095e1"
+  },
+  {
+   "titulo": "Anglo American designa responsable para liderar la recuperación socioambiental tras crisis de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRFNaaGFwQkQxZmNjMm5HQzFyVXJQTGU3aVFtS3VDRTVoMnc5WDIyamJibUU2bGh6WEF6VjR4R3RzVTlkZDhNdTJNTjNGczZnbjVNR3d0RFZOYWxJUUtwbERaWm5BOEZnVmZuRlg3bDNmSDRsUkNYT3FKdE1FYXlNdFRFdElveHJoQ19FWmhuaGg1Y2V6VUdBaUwyY0V1d2w4ZzdObUtRWW9NNEVfelJDbDZjSk5TMTdkd3pZOVZJZTJybW9XUjVVcHB4WXJyWW5lZTVnM2poR3FidXl0NFE?oc=5",
+   "fecha": "2026-12-31T21:55:21+00:00",
    "medio": "Canal 9 Bío Bío Televisión",
-   "id": "8df473b99e3261b0",
+   "id": "22687635ac8c4c16",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "22687635ac8c4c16"
+  },
+  {
+   "titulo": "Los Bronces y las tres tensiones del último día del año: bombeo insuficiente, choque por denuncias y presión agrícola",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMFFJWGVBTXNMZEdOUHFfOUJndkpnV3hPcWdYYjI3aUgzVGx0SlcyWWlLUTg1SXF0dkJPakhScjlaRkRMLV9QdXNtMXJkSHhGcXRvN1plSnU3Ny04eGhUZWYzajFsZUYtTDRSNnF2TnIyTkVhZUF5UnBNQzY5bjREXzZXNklBT1M1aGRiU2FhSlhld1RKM1c1MXN0WkJKMHgzMjVGYTdWRXAyRVlMNmFzdFVHeEJyVmhuZThGdDBHc2w1by1fM0VGd3FjVTkyRG85NFh0YXV1NzJmNnJJbDFiMGF3U1hQZ9IB-gFBVV95cUxQNUg1dU9xR3N2TDJpejJxM0xPZ0psbnB2Qm56a3hULUZRcE5ZSXRkdExuVTZ4WndyTmJrWmNPY0lMSUJGNm9wTXRNUGpQZ0F5TllWa2p5a3NjWkxUUUtjMk4xclpGSWg0ZVFVQnI0WmJfdkItY1hjTnlRLXFkNGN5T2F2eHZCQUZJZUJYX0dfdXlKWWtUU2Y2SmY3b0pHTzhneWExa0x6ZXJpQjN5eGc2bGJEcUM4UmNOdXpONnpPeW0yU2FyT00ySzd2UXNNY252VmhKOEZ1amhOU0o3a3JULTlkR0xxZHZyeEJGTWowQS1Fc0V5M3VHSzRR?oc=5",
+   "fecha": "2026-12-31T21:42:19+00:00",
+   "medio": "ADN Radio",
+   "id": "ce2e775f67d2f2a8",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "ce2e775f67d2f2a8"
+  },
+  {
+   "titulo": "Anglo American nombra a encargado de liderar recuperación ambiental y social por crisis de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOOWZvakdUOVA1d193cEk4c2tQLV9UT2d5OTE4aWdRRW1RbmRRdUhWNGUtQnpGR1FOdlZ2OG5TSkxyYk4xc2tQWDlkQkoyUGt3ZVpCREJpanA3YWlKeVlxcm9nRks4RlRFUVoyX3FNNWt6aEVqNzZjb2piSGhuOVkxbDgxMXlDb0VUUlpPa1QtTWVLOEhkelBBVEhzZ2x3OUJjaUhlWjlnQTlFSDJteUtVLURvbWZTUzdNQXl5VFBfZHZ6YldEVE5LWGpfdUF2c0MyNms1WUpfdWFNeUlGVWFSNk9VSUQ3THF3MXpyUHNzbkM0ZFlmZE0tQ2lIV0gwOUxtTmduSjdmdU5Vc2hTWS1tN0dfQQ?oc=5",
+   "fecha": "2026-12-31T21:32:12+00:00",
+   "medio": "BioBioChile",
+   "id": "d5f789e4775cdd94",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "8de5e7a19e1225e6"
+  },
+  {
+   "titulo": "Sonami suspende la participación de Anglo American Sur en el gremio minero por crisis ambiental que generó Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaDNYTDJfYmdQUUhIbDZEb1l4Zm1yVTZhTTljcllrU1lLcEZmQ3RHbHpiSkxydS0zT1JnSEx3LWFTYklyb3hEdmhjcmE0MFQtVjQxV00tMy1UXzFaWWh5YTNqQkhxaEVJM0ZEYU1vY0wtbE1lbHJtNFkwZ2NyY0VHYVoycFBVOWxKckxrWV9TdEM1UWpEX3JRcGtjbGZQS2t0Vk1mbG5nVnlOV0F6Z2Y0MzlWOFl2c19mSXVYUGRWZ0RNcUJtcTBVU1F2VXNfUHRkdTZCUjVQcTR0cmEtRWFLRDlaNlgxalg5amhDNE83R1U?oc=5",
+   "fecha": "2026-12-31T21:05:43+00:00",
+   "medio": "La Tercera",
+   "id": "bf21adbbfa1a519e",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "bf21adbbfa1a519e"
+  },
+  {
+   "titulo": "Bioensayos en el río Mapocho: la ciencia clave para medir el daño real tras el vertimiento minero de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZFVTY2xtaU0xaks2cjE0V210by1zaHIyNmpmMzFacnV4bGZHUmdVTENVd2lxSnZHNFJURFhSVVFxZTNPa0lnZ3FjdjdLRW8xdXg5UXFLLWpJLWw5cG5CSnpPVm53RkQzTTFsVGhab0N6eUwtSURaMGJjYUtqaUo5UWlucDZSRkwzcW96QUwwNUpIZzhRZUg1VVphNV8zeVRZdXlVTW5vTTZMVGJ2Y1dZb1UzZGwtLWdIa1ltMGFkX2NJb2Vqc2N3MWNZYTk1ZzFtcnVoLXdRSQ?oc=5",
+   "fecha": "2026-12-31T20:45:00+00:00",
+   "medio": "El Desconcierto",
+   "id": "713e5e014594bb2e",
    "tipo": "prensa",
    "faenas": [
     "los-bronces"
@@ -23,8 +258,359 @@
    "regiones": [
     "Metropolitana"
    ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "713e5e014594bb2e"
+  },
+  {
+   "titulo": "Familia demanda a minera en Atacama por problemas de salud de menor: Empresa descarta vínculo",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTnF0QjM0Tk45MS1ROTBOM1JGV3liTFFINkgxU2tZMUxNdjRrYm90Sm5lb0hLcDlnUUtCZHFlcWNnaFUxTlR5Y1B2XzdkbUR4UkJrVENKOHZDSnMxOTRxdnZzYTBUZnFiRFo2NVJBcnIwUEdKUDRMb05icldmalBoNHNremNycEJWWWd5OURQMVk1cnZQSmd3WTJ3TFFUQ2dEckFnWGtha2JPcHJOOFMyWDhtbUFRNmlpblFiQlRiTFgyLTIzeVRpRThpRzU?oc=5",
+   "fecha": "2026-12-31T20:43:55+00:00",
+   "medio": "El Quehaydecierto",
+   "id": "40f0150654947ff6",
+   "tipo": "prensa",
+   "faenas": [
+    "general-atacama"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Atacama"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "40f0150654947ff6"
+  },
+  {
+   "titulo": "Mesa técnica del Gobierno descarta nuevos desbordes en Los Bronces ante ola de calor",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQR2h4NlBEeFZGRU5La01nTmpIcWpXeXB4aVNQaXlPUlhzMTNBbUl0d2FmdjUxQ2lRQTVUblF3djlNTGR2NDJDZ25nanNCTk9GUS1iX190T1ZQdHg0cGtIam50NFRPTjBFRVJPTF9zZ3p2b3g2LS01elotVWhGbEMzM0dRNXpKcFF0cVcxZFhxbFQ3U29DSFZEak1sUk8tUENZaHNQeDlXcVdDVHV0d2xoaXN1UjcyLU1RMTBHZS1KRXZUY1dQcTMyMEJ5M3lkMHF3ekZv?oc=5",
+   "fecha": "2026-12-31T20:14:12+00:00",
+   "medio": "El Mostrador",
+   "id": "89e097ad284403cf",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "628a48c93afa5a58"
+  },
+  {
+   "titulo": "Caso Los Bronces: Fiscalía suma apoyo científico de la Universidad de Chile para investigar contaminación",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ2pwMjlkQWxDcWdMSzl4d21TVjBTRVFYRG9hUnEwVUhyVWw2X0RLU2RQYTEtTWE4SmhCVjhDbVhEaC1TeTVTSU9pcGdGRVZLNUh6NEg4N2U1WnIydy1icG95Q0ZyN05OaUdVcUNnMTRJMnNobEdmZEJwNUJaY3JjY2ZBaTdUV0QxY1Q5ZW1xdGYxa3JkZXc4U1NjVjk3SThVWjkyanU4TkRoQW03bEE3eDIzRV9lSktCemwzN0xUd0FxamNESm9GaTlFZDdEVlpIUHZCTlFaaGhVN2ZxWmc?oc=5",
+   "fecha": "2026-12-31T20:12:39+00:00",
+   "medio": "El Dínamo",
+   "id": "005a955e14a656b4",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "d3ab58079edfa910"
+  },
+  {
+   "titulo": "Solastalgia, el impacto emocional del desastre de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbEpEM24yc1ZUN0tnQ1M1UnJBX2ZseF9mQVFzMGVreUZPOWFYdnpjbFF0Y01Kak5jYmFKSEpyZWNmSDlaZTVQRms4UlI5Y01zWjdYNDIzcE8wM3FienBvbXd2R3FoaXBtUzREblNCSjNmUDlWcmVIaTVlUEhnczJ6SGNQeWZVdEtCZFdRSHZVc2p3MUN4Y3RMbWlQeHhpbS04OGZLT01HTF9hUWtpd1FpNHFR?oc=5",
+   "fecha": "2026-12-31T20:11:47+00:00",
+   "medio": "Cooperativa Ciencia",
+   "id": "ccb595664bff61f2",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "ccb595664bff61f2"
+  },
+  {
+   "titulo": "Kaiser cuestiona la imparcialidad del superintendente de Medio Ambiente por sus vínculos con Collahuasi",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQemdlOEE1WjVWek1IUnhNeXFDbWpXTUpyU3BJUlZ4Nkd2R0EyYzlFSEtmNXRPMXhKeEtwQWRDZnVvQk1vMlQwU1NyYi1zeEh0bVNuRW1jcXZTbVdRbHlGN2xZVmlZYVpFdU45OFlpVUhOTHJDeW9MeGZNYTdDV1JsaWZscV9md0ZvRTBBVTRPMDZ3T2dnMFRvQ0V6bGhfSHBpdmtDUzVZZ2QydDkyYTl5bTR2MDZJN0RoVWU0czBpVVlvdkFFUHdFejlSYlNfcThkdWZodnk3RS1CYWs0?oc=5",
+   "fecha": "2026-12-31T20:06:43+00:00",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "id": "4041b21ad85c71c0",
+   "tipo": "prensa",
+   "faenas": [
+    "collahuasi"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Tarapacá"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "58da34a01e8ebb2c"
+  },
+  {
+   "titulo": "Cobre cierra 2026 con alza de 34,6% en su precio promedio anual y perspectivas marcadas por aranceles de EE.UU.",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTTdLTlp6MElzd0pSVmt5QTVDcFJKODZTMVFEWUtEdU9NbDVJeWNUODJTT0Z5SDN4dDVlNEE0aTVwa0ZuU0lZQlhxbVRUWmg1ODNmSkx2RlVwTlp3Q3hqeXpDVFI4SjZYVnRpWUhRVEl3R2wtMXBRNDBzU3c1NnZLeURkWFI2b1p6V3pPMkV0SQ?oc=5",
+   "fecha": "2026-12-31T20:03:45+00:00",
+   "medio": "Electrominería",
+   "id": "119a51fd0bf72e39",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "119a51fd0bf72e39"
+  },
+  {
+   "titulo": "Los Bronces: ingenieros en alimentos piden monitorear suelos y napas por al menos dos años",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdnpENk5TNHJ2UkhiT0ptSlBZQ0h3bkN1X1BVM1daaFgyTEI0M0p5bFpyY1l3am02bXltaHZ2bmI4bl9vWDhhU1JmR3hGdnQ5TXdSQXc0ZUJHTzlTV2RHTWp2b0dzeWY5Ulp2eHlTbDF5Y2VwNnN2WmVqUHlNelp3MnBaYU0zWjVqLTJuZ2hTX3MxNS1tZ0djbk5xMFZzaVhydzFCTHJiTjRWaE1ZNlpuOFJvTWw5bmJtZEdsellNcHpQZUtfUy04WEhaWF9hanFpamZybXlxMUY?oc=5",
+   "fecha": "2026-12-31T19:56:44+00:00",
+   "medio": "Cooperativa Ciencia",
+   "id": "5b18710815bfd25b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "5b18710815bfd25b"
+  },
+  {
+   "titulo": "PNL pide la salida del superintendente del Medio Ambiente por lobby a Collahuasi: \"No da garantías de imparcialidad\"",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbEh5blc5bkNtNnB2V2V3eENJZ0pad0F5WmFXT3NjdHRxUWNDU0p4aGUzanI2MURHUnhhUGVidHBiU2Z1VGNKNkF1WTE2SVZfa01Xb1ZOS0lYRFI2RVAyTUZ6bExrWTRwNVpkWG92ZjRSM1J1NHJtMmxLaW9GU0Y3Und6Y25tLURqdVQycGVXTVlMdlNfcVdsYm5yMFE1UEVLM1otVk5qSkIxREcxR1czVkJmazhoLTdyd2JGdXphQy0zQVE?oc=5",
+   "fecha": "2026-12-31T19:54:00+00:00",
+   "medio": "Teletrece",
+   "id": "72a36c600a6ff4cb",
+   "tipo": "prensa",
+   "faenas": [
+    "collahuasi"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Tarapacá"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "58da34a01e8ebb2c"
+  },
+  {
+   "titulo": "Los Bronces: las responsabilidades ambientales, penales y civiles tras derrame en el Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZEZsdTVVVTRuNUc1UlMwbzBVbUNZVDd5d2J1b2o4cHY5aS1vd3d4RC1xRDF0RmMxNEwzZWpMM3NvNHpreTZGRS1zUVZJZ3lKbnZ3X3FBQ2FjZG5xb0N1MDFxTHFEclZlOVBFNzloZHc3UXZEN3lCZnFUVndiOTdKdE81djNuUG43T2ZvLUFpMFpsZ3FrbFpHbktIa2Z0YVloSGFrd1hkdGNsb0hVVExJRFJOLUt5RXdGandBUE9yZUVIOG9sSlBRN2xDd3Q3Z0JKdjZnN1dCOER1N2NjWGl2eUt3VQ?oc=5",
+   "fecha": "2026-12-31T19:52:15+00:00",
+   "medio": "Cooperativa Ciencia",
+   "id": "510869b286dbe2f3",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "510869b286dbe2f3"
+  },
+  {
+   "titulo": "Anglo American nombra a René Aguilar para liderar la respuesta ambiental y social al incidente en Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObWNJMW9sUlJCd1lTNURTMnE0bEFxSDIzQi1aazVPYWNHRldDTE1BbWV3VW1BRzA5YkFmMG1BaTV1RVVHMTk1RnNVTWpxZjF2RDRUTHhzZ2ZrSmxNeHV5RE5xZXpTX2V5SExqT0VvSTFvT3Z0MFhKVnBERW5tWVRNNVMyWnlOZDJlTGRxNWpBcnVRdm14dS1tRmcxdFY1VUl0MnVxbmtFRjhzR0lhY3MySVFxaFJTZEdyU0N3QXVJQkZMSUktQUwzTElyNGo0Qml6RXlETUUxYUl1dVdxSHZEYw?oc=5",
+   "fecha": "2026-12-31T19:48:27+00:00",
+   "medio": "Revista Nueva Minería",
+   "id": "8b26792c30574e57",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "8de5e7a19e1225e6"
+  },
+  {
+   "titulo": "De mal en peor. Superintendente de la SMA representó a Collahuasi antes de asumir el cargo y hoy encabeza investigación contra Anglo American por contaminación del río Mapocho",
+   "enlace": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPSFV0bHVpeks4Z1lBMXBabzJLblBUdlY4dXNKVFUxandVUWpvVEVybkZnTUotRVNVdHlWS0VzY1RrdkRVaUZQYnd0Zm5KUGlPa09FRFQ2dllzSERxOTJIY0x1STJCS3RLU0xWQXNJLVJ6V0wzR2ZkYVpVZHFDd3E4X3RkTVdHVzVSbHE1MkloVm5kTG9qMXBscFBfSzZmTl9jUHhrbmFVYktEYmNpbk9FQWgtTXVHZXU1cmwwbllYMHlXZ1ZURFdvY1M1aDhnaGljOUY3TWp4TzZXRnlrUElJWC1jUVF4X1BqcjUzbU1mYWVDWUlpQVk0R3lLMzdvbm9DRGt2bjRMM21tWW5MMnVqaW40NzJNREZ2OWJTRGh4NENQS0dXOFVqVzBndjJneEI5UUxmUkRR?oc=5",
+   "fecha": "2026-12-31T19:45:04+00:00",
+   "medio": "https://tropicalisima.cl/",
+   "id": "5e5f4fc2e6d732d4",
+   "tipo": "prensa",
+   "faenas": [
+    "collahuasi"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Tarapacá"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "5e5f4fc2e6d732d4"
+  },
+  {
+   "titulo": "Presentan recurso de protección contra Anglo American por descargas de Los Bronces y contaminación del Río Maipo",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQUpVT28xTnpfZllKUmFIcFB5YWRWcFh1Y0RHUnFZQ243RTA1WDJsMTVnLTY4aEkyQ2dUWjdBRG10NDBFNFlhMXNaVkJtTFRHVkNMa3VoUU9oVHNaM1QtYzlRZ2U5TDMzOUxqX0U1am95NlNtRHhEaDBZMG83bzhRLU5GS0ROYnl5T2c4WXVIQkpURENCcjZ0dS1xeTl1WDZUcURfWWdhODdBRExRWXUtSmMwTmJRNWRrM1lFaTdKa1NacGxVdmllZ3pmYVRXTEc1b1FCYzZHMA?oc=5",
+   "fecha": "2026-12-31T19:41:15+00:00",
+   "medio": "San Antonio Fotos",
+   "id": "ccdcecb609900ba7",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "ccdcecb609900ba7"
+  },
+  {
+   "titulo": "\"Tenía un agua verde turquesa\": Artista recorrió el río Mapocho y sus afluentes 10 años antes de la crisis de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWENYa0ZpV0NER2VYSVRiaVpkVVpURHJ4LXQwbjlQaVZ2dVJKQjAtd2h6dFEzTUJMallHRTBNa2RMREhGSmRnd0Yyb0ZNaWEtTlpYNkN2LUdnWGZhLWFZNGR6NDVhSjEybTBEajhxeUNUYjd4ZHVXY2R2LXgyaEVybnZyNVh5ZktCejRab2pCYktfUWx1ekoyNm9vT0dJeG1QOG5pRjNOdnRDbUYyQWxuX2t4ci1jaEQwcTdCcjhPMUtkeTVVLUdZcVpES1Byb1RIX3pmbXJER0Nha0J4Y3p3Q0U2cDVpcFpMcnprM3laSEk?oc=5",
+   "fecha": "2026-12-31T19:36:07+00:00",
+   "medio": "elciudadano.com",
+   "id": "67d15c9f6b9b6e8b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "67d15c9f6b9b6e8b"
+  },
+  {
+   "titulo": "\"Had turquoise green water\": Artist Revisited the Mapocho River and Its Tributaries 10 Years Before the Los Bronces Crisis",
+   "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdmx2NjJvTnFrM2lmY01VVjBMRnVBRVl3N0dDNWVPd1R6ZnhDXzRNU2YwTXJMYnpkRWxUQXFYN0dhZTJ0dVp1MDFLZkI3dkhGYnNRblVWTzZFRVdSYUZtaE9GWklXeWxKTkJJeVotbllheFE0c19jNnkyak5UV0dmMFFWWmZHWktDSVlYVHFxNkFLTDNKOFUyWnFOWXdlUEdmdjNOVVh0WjVLMFBYZ3NLTU9CTm5DTUMwcXk1WkFIazZlaVdla2hxVnBwN3pad1JnRDZLY0M3SzRheTJMVV94S1FGZGM4UFJFakhDNTZ3SF9ZS2JXYk1YMg?oc=5",
+   "fecha": "2026-12-31T19:36:07+00:00",
+   "medio": "elciudadano.com",
+   "id": "9ffa83876cd0e46b",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "9ffa83876cd0e46b"
+  },
+  {
+   "titulo": "Producción de cobre en Chile registró tres meses consecutivos de crecimiento, aunque mantiene balance negativo",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbVpnX2kxMzM5dVlrSE9UaUo5OVB2cENPNkIzOFU0T1V6WGo4eExGVVFTVDhkUER6ZjJNVmplcjNBQ01KNlljejZLcGtGaU1kN2FZTWVFMkUzYmQ0RGc5Tm9jWVcwSTFMNXctdDhZZTZWMF92U280d0hMUVFNT1p4VDd3LUp5MHhtU2lObFNacXBQWnhPNzFQTWV1TVNvZ2JkbUVnamdWQWFzUzNfa29SdUdfTkhHY05hRENqRl8yWWhFTzVxZGk0a3l5YUE2SDZHR29FUkV4QmxEaEUtSXNRUA?oc=5",
+   "fecha": "2026-12-31T18:34:34+00:00",
+   "medio": "Revista Nueva Minería",
+   "id": "061de11492cb2ce3",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "98b9a181f8b131ef"
+  },
+  {
+   "titulo": "Kaiser dice que superintendente de Medio Ambiente no garantiza imparcialidad por nexos con Collahuasi",
+   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdExMb2lpd25EWVNpdVVMc3pBTXlMSXA3b3VPMGVHaW05YjQ0X3lqVTA5cGRNamdyTG1TaUtBZnhJeml4VnNaVUJIeXBIb0FMWjUzZ0VraG9pTWxIaGdBc3dHM1pzaXg5RVFsbTB6TjRCeFcweW51dlB0ZWNzQndINDZSc2lpVG81SzVFRC1saDNaMkM2UW9GeE5CMnFQZk1tTjk0VWZZcWRkYlJITkZJNUM0VUdmcURmVkNIV2d2UGE3Qmx3a1lYNWdyTWJjdFFJSVI3ZHZ6US1SOHgxQjNmbUVuekFCaFNZN3pxTkFkUzdNRncwQ0ZGelphbm81UQ?oc=5",
+   "fecha": "2026-12-31T18:17:57+00:00",
+   "medio": "BioBioChile",
+   "id": "58da34a01e8ebb2c",
+   "tipo": "prensa",
+   "faenas": [
+    "collahuasi"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Tarapacá"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "58da34a01e8ebb2c"
+  },
+  {
+   "titulo": "Superintendente a cargo de indagar los derrames de Los Bronces representó a una minera vinculada a Anglo American",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWjI5cDd5aHA2YzhndVZjaFllSzdWcHE4QWtEbVRqSHJjd1JrQTlmY3FEX0dabXBxdkNhSFNlLTZSaXgxZ0dRaHJGRFhEYUxSRm5ITmdINmtvT3ZEOHdRblE1YmVIRWVIUkJLaFg1N2swLU9CNklVU25KVG90LUh2eXF1X1JSMWhteVVQSzBWNTZaYVRRMXNPQjh3cVN5ODBBSUt2WDdrUmxIVE1OMXJqbDVoRVhjRGJJdVFEYXhOXzRWQTNuOGZrdDVFc3drTG9DMldOM3lQcw?oc=5",
+   "fecha": "2026-12-31T18:09:33+00:00",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "id": "8df473b99e3261b0",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces",
+    "general-nacional"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
    "recolectada": "2026-12-31T18:30:41.583793+00:00",
    "grupo": "5212e63971f31f01"
+  },
+  {
+   "titulo": "Atacama conformará comité de emergencia minera ante proyecciones climáticas similares al período 2015-2017",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZzVOZVJVOU9vSmpnNFNpc3Y0WHZLeEVDb1k2RWdXWWRKcFFiZmVnYUMteFJwVTZoQ2x3UDBrREx2Wm1MZk1mMUI5RjFSVS1GMHd6UUVxM1dsZ1FydHk5czFPTmhucEFSWEpqZHlCUzZmOXB6eDQ4MU9SU0E1elJRNnpiQlM0bmZzT05uNnVLVzdoTDJzdmlzS0lqakt2S0JmUVlETXZzYjVtUWdWZ2x4M0ZvOXdUcEhJNllvYUtJRVdfb00?oc=5",
+   "fecha": "2026-12-31T18:00:45+00:00",
+   "medio": "Madero CL",
+   "id": "7e83c2002ee94467",
+   "tipo": "prensa",
+   "faenas": [
+    "general-atacama"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Atacama"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "7e83c2002ee94467"
   },
   {
    "titulo": "Los Bronces: el reporte de Anglo American que muestra que tardaron casi 45 horas en informar del derrame",
@@ -47,6 +633,24 @@
    ],
    "recolectada": "2026-12-31T18:30:41.583793+00:00",
    "grupo": "ee64cdd6f795a524"
+  },
+  {
+   "titulo": "«Trump hace chillar el corazón minero de Chile: aranceles al cobre refinado y el bloqueo a la refinación nacional necesario para el desarrollo» Por: Nicolás Romero Reeves",
+   "enlace": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQM1dEdzhZQWdYU3pEZFktNm9jeFBzTUZ0aWpNS1Nnbm13TG1DWGdIY3MyM0k2bU1mUTRYRFA5ZVUtaURNME1KdDJzcU1fRUFnckloSm5RdnRVMklXZ2Y5c3kwQjV6MjF0cnptV05HZjJqOHQ1QlE5em5qOGR1R2RxeFBvLW5haXJhb1NNMmRaTjJiRnpNcDlVME5haENiZUQzeHJ4UU5ZdjFZWG9ZdWhhUjZ5N1pramNPdDd1ZWFDWUJxcVVpUU9mdS1jak1aNmtSVTk4eGZNZnY5NHNBVmlLcmV0VjNNNGhUN2lBdFhkRUVkOE94S2wwaVlTcjRUcVpqUE44RmlxS3hsaWNLTTZWbnlyVVE3aE1KRXdSRC0xRHhqNVNW?oc=5",
+   "fecha": "2026-12-31T17:41:44+00:00",
+   "medio": "Revista De Frente",
+   "id": "34902b175513dd16",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "34902b175513dd16"
   },
   {
    "titulo": "Nueva mesa técnica: autoridades descartan eventuales desbordes en Los Bronces por deshielos tras ola de calor",
@@ -169,6 +773,24 @@
    ],
    "recolectada": "2026-12-31T17:50:35.090922+00:00",
    "grupo": "c93cd5d3c86fa3b6"
+  },
+  {
+   "titulo": "Temporada estival 2027: Con cine, astronomía y naturaleza, Minera Los Pelambres se suma al verano en Los Vilos",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZTFCZFQzNDVPZEZJalFEVjJsWC13Mk41cUlBVndCVEtad3k3QWJWTjB4TDNGa3JvaVhjNDVKUDdTcUdPWG9BY3VZYmM3S3VWUkpxcTlnc3Z0M0xoZDItdmIxMF8xbVhUVi1pd0tZV0hYNTV0X0dLd1ZXekRvQzNDNl80TnROTFRMeW1CSjNfc3Q2MG5LQWt5QkxSMGtWZjZWTDllS2xLVExNYTdnME1sTE05WVF3dUJoWTFMUjVPU3Q1THFyWFE4aDF6UnhGa3BuM2p4TlpKVm92aEstRmN3?oc=5",
+   "fecha": "2026-12-31T16:44:58+00:00",
+   "medio": "El Diario de Los Vilos",
+   "id": "f829e0972aa201ca",
+   "tipo": "prensa",
+   "faenas": [
+    "los-pelambres"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "f829e0972aa201ca"
   },
   {
    "titulo": "Descargas de Los Bronces al Mapocho: Fiscalía suscribe convenio con U. de Chile para apoyo científico en investigaciones",
@@ -336,12 +958,14 @@
    "id": "e13b168a8be49c00",
    "tipo": "prensa",
    "faenas": [
-    "general-antofagasta"
+    "general-antofagasta",
+    "general-atacama"
    ],
    "tipos": [],
    "subcuencas": [],
    "regiones": [
-    "Antofagasta"
+    "Antofagasta",
+    "Atacama"
    ],
    "recolectada": "2026-12-31T17:50:35.090922+00:00",
    "grupo": "9f96e11e2a6d2359"
@@ -641,6 +1265,24 @@
    "grupo": "472c8508904c84b5"
   },
   {
+   "titulo": "Gobierno defiende presupuesto de organismos ambientales ante cuestionamientos por capacidad de fiscalización minera",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeTNuWDBnYmZXUEc0OXNFVmJqNFZVR244bjRvOGJmZ19PcHBlb2JXMC1kUG5xX2dTYWJFbFdVd1FqUWVBdUtHdzZWdk43UEFjNEJacFJLSE5NQjhMb2Q0bE82bG5kQzdtcEVFcXBuSjRiMjk3LVFHQTBMVlUzZmM2MWZFY0M3OUM0eUE1RjFJel96MURWT2ZTNFFNQmpmUUFyMDRZSmsxY2NsV19lZ183OGRYeVcwN2RBWnd0NFBYaGhsQlVrZlZxS2JfLTVzaFc3WXRFZg?oc=5",
+   "fecha": "2026-12-31T13:07:18+00:00",
+   "medio": "Publimicro",
+   "id": "2d7a39f65f7ab36e",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "2d7a39f65f7ab36e"
+  },
+  {
    "titulo": "BHP obtiene autorización para millonaria inversión de US$5.150 millones en minera Escondida",
    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUUdLUWdhVEFld3JYVzBZZXNBQWpNd0RoNkFRWVFUZnQ5VEVQT3U3S0NuQVYzeUtsMUt5SjVzeXdXV1hYUVptVVM3NW9OQlFKRzVEMGgwUHNtT2ZLdjJwSmNNM3ctaVk2bmJhaWlxSjdqS016SlZkYVQxTGk0Y0hENGdRRnZOZ013bHlHNFYzLXB1VVlzdldFTWhKS0tPcGhZRDVSSkoxQU5lRGpDeVoyV0ZGNA?oc=5",
    "fecha": "2026-12-31T13:06:26+00:00",
@@ -657,6 +1299,24 @@
    ],
    "recolectada": "2026-12-31T17:50:35.090922+00:00",
    "grupo": "989763b0005dce2e"
+  },
+  {
+   "titulo": "Lundin Mining Candelaria invita a la comunidad a disfrutar un Año Nuevo seguro en Atacama",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObE1CN1phZmFDelpuY1k1d3RrSGxDbTVDVHlveXliUGN5cncybEJ5c3dPZ3FuSDJWREFFMTRxb3ZuYkZ1dnlPQzJFU05xQUJnNndyLXZ2V1dWVUVNNkZJbncySnBwNzdVVzJ2eUZhdVBndWJHaWdoNjg4RTQxQzFDbS1RV3A1elFmdWhNc0xjNjFNdEJOanJYdzEwZ0s0ZWJwV2hkbzNpTjhJUUxWZ0IyTXU1RGluZHZTOUVTbk0tbTdLMlJ1YV9V?oc=5",
+   "fecha": "2026-12-31T13:03:27+00:00",
+   "medio": "Tierramarillano",
+   "id": "03a1a0b44cf3d95f",
+   "tipo": "prensa",
+   "faenas": [
+    "candelaria"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Atacama"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "ca7fa3964bef33c2"
   },
   {
    "titulo": "Anglo American anuncia fondo de US$100 millones para agricultores y empresas afectados por crisis de Los Bronces",
@@ -715,6 +1375,24 @@
    ],
    "recolectada": "2026-12-31T17:50:35.090922+00:00",
    "grupo": "81c16c2bb949408e"
+  },
+  {
+   "titulo": "Producción chilena de cobre suma tercera alza mensual consecutiva en noviembre",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUt5d1dNbm03cXZVOUVhV2hsOG5iaHpYRU8tV1FCU2J5S1IxNXBYTkxCLTRkbUw1NnFSRGNXdFFSVzZUU28tVHRNRnBEeW1OdjgtRkJhOEROX0pNb2Vxcy0tcXhHdGhPc192VnAyS2FsanVmZ2xaV0NQZmlyYlotVE9VbHZaUVBaZElsTHdKRVhWdzROMDIwUGVDaW40eTR2TVVoUWtn?oc=5",
+   "fecha": "2026-12-31T12:45:39+00:00",
+   "medio": "Portal Innova",
+   "id": "e160e532afaeea1a",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "902b7b755d751b74"
   },
   {
    "titulo": "BHP obtiene aprobación ambiental para invertir US$5.150 millones en una nueva planta concentradora de Escondida",
@@ -4704,6 +5382,24 @@
    "grupo": "057de036d2395818"
   },
   {
+   "titulo": "Lundin Mining Candelaria fue reconocida como “Líder en Gestión Sostenible” en los Premios Energía Inteligente 2026 de Copec-Emoac",
+   "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVnBMZUpvcmszX2NfM2QtVVlobjJMR0h1M2JnQ1haN3FZTXpFS1VrUTZYcjFsNGRreHRwU1lPRFVDRTRPTWlnVUZKV2xDMUI0UUJSN1dvMldtd21yb3VBR3Y0eFhfZHJHeTdMSjZjMmVtaTJCZmVGWW5WNnk3ZWJnWTVnZ09HVnVEdDVFS3FtZEZLemNJV0xFd3QzTzEwdXJlYnhYSkw5Vm82MlR3c004aGRFeWVmVXNPcmhheE5hbUlmX1pyZHdHaUw3dTA3c1hsLUNSNjI1UGQzRlJvZVhVbkxRTWlwc0ZQQkI0TlFqODBLUmlfdFlwQVVBVzBWek0?oc=5",
+   "fecha": "2026-12-30T10:29:32+00:00",
+   "medio": "Atacama Noticias",
+   "id": "3dcd3375fdb95b9a",
+   "tipo": "prensa",
+   "faenas": [
+    "candelaria"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Atacama"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "2e885f3e7dabc702"
+  },
+  {
    "titulo": "INDH solicita antecedentes sobre riesgos para la salud tras derrames de Los Bronces",
    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXZ6ZTBkNnNBZHFzSmlnOUJIb3lsaWRuRjlfdWtqQWdpa0VLOEc5YnozWWkxR0tDanFZck0xUy1Jb1drSFNmMTVLcmRPdWpKeWRpSHNjemFoM1N2RV9uZXN3OXZ2OENrSUdPOER6YTZjV1BwekI2cGVwNllQNklmbGRGblUwSHYyS2dqTURhbTZ6c0VDQ25RVUtQaWpOd1RVbk5DajFDcUZTNHRXak9XRUhQM3RGU2xPb0cyR1Qzd0bSAbgBQVVfeXFMTU1yYUJtelNrSFpzYTd6OFo2QzBoWjl5VGNNWE8yOFp6ZmpRMEF1LV9iQkpMQURVNHJNU21hV1h2ejh5Zjg0SndoZGVITUpINHg4S0FrUm5fNFZUN2kwdGIyTV9wUk9tY19lY1JmOHlpYjZpenhuaWloY1ZTOFpnUWFOT3RJUWlRRHBjSHJkTHVvRHN6X1NTd2lzR0pSMXlxZjh1NFhTQnNoal9wR1EzanB3WGlHbjlHQg?oc=5",
    "fecha": "2026-12-30T10:13:00+00:00",
@@ -4818,6 +5514,24 @@
    ],
    "recolectada": "2026-12-31T17:50:35.090922+00:00",
    "grupo": "9a8e0a86d735df9b"
+  },
+  {
+   "titulo": "Minera Los Pelambres capacita a mil personas en el Choapa para fortalecer empleabilidad",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHg4V1A2SThSZk1MSW4zX0FFVkJWMlhfT2d4NzRqa1NyTlpDRlRETGRtQm9aMDVNUjB0SWF4THcydmRnRkhwdUlBZHdsbVoxa180SFFIUUlkVEZ6dE5CSGFsazFmSURTX2FkYURzbkxQZkxRTUlBUktkc25HeGUtQTMyX2wySUJFQ0pEWGRDMms1WVRlM3ZSTnZRWXlucnhhRFJkdGF6dkdqNmgwc19sM3JDeFh3Rlh4VVF3?oc=5",
+   "fecha": "2026-12-30T04:15:00+00:00",
+   "medio": "Reporte Minero",
+   "id": "f41299558bc5032d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-pelambres"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "f41299558bc5032d"
   },
   {
    "titulo": "Delegación Presidencial constituye mesa técnica permanente para prevenir derrames mineros en O’Higgins",
@@ -22414,6 +23128,24 @@
    "grupo": "126301842475ae86"
   },
   {
+   "titulo": "Minera Lomas Bayas suma vacantes para profesionales y técnicos: hay 8 puestos disponibles hasta el 22 de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTUlyWmlYLVloeVFSbGgzMTFpOTNEVFRmbWFhMWg1QjBEbjR6anBLUlc0b1pJMmh0SUVrWVVmLUtJUWdVb1gwV0g4RUJFQU9nN0VONmNIcVltempaQ0paS2oyMlNNTFFmQTJYa3liRFBvbTNBNlh5S2YzV3J1Rm1RczNteklqMUtldmkyaWNLYmNFaUtucGNYWEJhSmkxeEhOOEV3bDdBcHRQZGgtaW50OFpkZmJCUmh3NE56WFJTbXRDdw?oc=5",
+   "fecha": "2026-12-24T13:59:57+00:00",
+   "medio": "elamaule.cl",
+   "id": "895c0f15d51239f5",
+   "tipo": "prensa",
+   "faenas": [
+    "lomas-bayas"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "0abc7626ce38dba3"
+  },
+  {
    "titulo": "Anglo American confirma suspensión de las operaciones de Los Bronces por 15 días hábiles",
    "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObFpWSlhGdzROZUloSExqQ2JzZjMyYUlxMXJJWXZUNDhqcm1LMWMxdGNIcU9LalB6c0pRS1F3S092QnIzUTJiWjFDYkZ6YXFseDVBLUl3Y0hUTDhLNndSaW5ma1lYcmk3cHJDZmQ3OEUyOEU1ekJQeWtYYXFtNkRZYVhEOW5HYUI1MzF2QTZNODdKQTE5YlFQYjVEdG96TjE0LVVaSklWNk9yOUx5QkRRV013cEV3MEFIcF9oQ0RNSGtDdU51VU5wd1NDcTNtQ3RsT0luVTd4dkFzcnA5eTQ0STF0Wm41SjNnYVR1SVVtczRTT3FpVk92bGRHSkFzOGJH?oc=5",
    "fecha": "2026-12-24T13:56:13+00:00",
@@ -22605,11 +23337,13 @@
    "tipo": "prensa",
    "faenas": [
     "los-pelambres",
-    "general-coquimbo"
+    "general-coquimbo",
+    "general-antofagasta"
    ],
    "tipos": [],
    "subcuencas": [],
    "regiones": [
+    "Antofagasta",
     "Coquimbo"
    ],
    "recolectada": "2026-12-28T11:50:34.174050+00:00",
@@ -23444,6 +24178,26 @@
    ],
    "recolectada": "2026-12-24T15:41:00.325431+00:00",
    "grupo": "45f3671a0615139d"
+  },
+  {
+   "titulo": "Antofagasta y Coquimbo: Antofagasta Minerals suma ofertas laborales en Minera Centinela, Zaldívar y Los Pelambres",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONUtXSV9UUUVIanZLaVhha1A5U2ktRDl2M3RTZ2x5VkRPdkU4UG1xdkN2UnZDV0FEQ2hQYk0wMFZDSVV5RXFicUtIc1hvTE9iNnFoMUZLWTl5Z1NrNkROajRFd3NoWG1FbTVuVVZTZUNrRUFhLTVQX3AtSUNFYThtTWtoYUpfNTlsRzZBd2xmdC03NEZWdFhNUFlFQTNFTzNfR1FEMkNCLXhJM2ZYRnpYaW9GVTBib2doSmJFWnQ4M055dWE2ZFh3?oc=5",
+   "fecha": "2026-12-24T11:54:17+00:00",
+   "medio": "elrepuertero.cl",
+   "id": "704e55517705e796",
+   "tipo": "prensa",
+   "faenas": [
+    "centinela",
+    "los-pelambres"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta",
+    "Coquimbo"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "704e55517705e796"
   },
   {
    "titulo": "La crisis ambiental de Los Bronces pone bajo presión la fusión entre Anglo American y Teck",
@@ -27996,6 +28750,24 @@
     "Atacama"
    ],
    "recolectada": "2026-12-23T17:36:00.370041+00:00",
+   "grupo": "5e7daa8fcded7017"
+  },
+  {
+   "titulo": "Minera Caserones busca profesionales y técnicos en Atacama: tiene 5 procesos abiertos",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFd1TUUxUjFJRVJWWWFMZzJnQWJoMVluUW1KNmJvUENid0tVVG9DeThZbWRwbUtzdWtzMXExbGNvTVYyWTdRbUxXYldwNnJydTZRY2liRzh6a2Y1YnRXaEM0MG02Nmo0SjFrRUNiUG4zdHRld2NoQXlwTzdGb3B0YXMxZUI2N0RPam1pVmx4TXdzUmhBM3dKRWdqdnRXcXV5cnZQZllickJsN1BtWG1FMDQ0Yy00OUMweGhQMXpSbmpFYWMtbHhNag?oc=5",
+   "fecha": "2026-12-23T14:43:07+00:00",
+   "medio": "elobservatodo.cl",
+   "id": "63f051c9922e6fd3",
+   "tipo": "prensa",
+   "faenas": [
+    "caserones"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Atacama"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
    "grupo": "5e7daa8fcded7017"
   },
   {
@@ -56932,6 +57704,26 @@
    ]
   },
   {
+   "titulo": "Presidente Kast en primera descarga de mineral en chancador primario de Nueva Centinela",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcHdXenYwVzlJb3BQYnYyNmNLLXI5YjdSVUl2MGdYcU5vaU5PWktjY3A0X0pRaGZ4dzhVeC1aNDdrQV9uQmFmRTREd0xlUmxFYXBnWi1YTGVmT1ZLaUo3NkYxRkdMa3lDTVZxakpfLWVDZy1DN0FNUFpGS0NTZjEtekhFMlA0ZG1hLVd5WW9ERXlOQ3Zh?oc=5",
+   "fecha": "2026-12-17T08:07:11+00:00",
+   "medio": "soy-chile.cl",
+   "id": "aa7a62bbed60e148",
+   "tipo": "prensa",
+   "faenas": [
+    "centinela"
+   ],
+   "tipos": [
+    "derrame-agua"
+   ],
+   "subcuencas": [],
+   "regiones": [
+    "Antofagasta"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "1e8a48e4ff886f96"
+  },
+  {
    "titulo": "Denuncian similitudes en contaminación de minera Anglo American en Chile y Brasil",
    "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTMGRfbVVha1JYcXJBS3BnX2hvRENvSDdxM3NPUnM2VjBTT1AwZzI2VVVyWnJCT0ZWNEcxU0g1ejZXMWRwekl1TExGWXl3SnFiSFRKM3NaR1F5SUhOZ3dnaEd3YUlJTlI2OVNZa195M3A5dFAzUmhV?oc=5",
    "fecha": "2026-12-17T08:00:00+00:00",
@@ -59646,6 +60438,24 @@
    ],
    "recolectada": "2026-12-30T00:50:41.985533+00:00",
    "grupo": "cc6fcbd125e61cde"
+  },
+  {
+   "titulo": "Diagnóstico de 2026 y proyecciones a futuro de la minería chilena Cobre a seis dólares y un país en rojo",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTmVSZzNObjdBZzJiTGJsRUtqaUpoaHFSQzdSNWd0alBTblhHT28telZrX1FhWG93TUVvZFFzcnRzd2Y2MTNhcy1NV08zTllwWEEzeG1uZVRkaU5uOFkzUldLTzlORWJMc0o2NGpxUGxNT0ZBMzY5a005dmpseWcxaFhjMkVKdzI5bERZeXVRVFNFS0dKdDFlNmdMLXhNUjRUMGtfN0lEUDlsNDZVT1ZmU05sWXkzWGR5Qm9xc2g4Wjk1NG5nVnJ1a2lKSkdjVm43dVBOYzF2b1VWUQ?oc=5",
+   "fecha": "2026-12-16T08:00:00+00:00",
+   "medio": "Revista Nueva Minería",
+   "id": "deb6d46cf7902ece",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "b2b2ef58a4da7bad"
   },
   {
    "titulo": "La derrota del gigante minero en la Sierra Norte de Puebla y la lucha de los pueblos en Chile contra la minería de tierras raras",
@@ -73601,7 +74411,7 @@
     "Atacama"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "c658491dcafb409a"
+   "grupo": "279e387a20aed8af"
   },
   {
    "titulo": "BHP Ventures abre oficina en Chile para startups mineras",
@@ -73745,7 +74555,7 @@
     "Nacional"
    ],
    "recolectada": "2026-12-22T05:56:57.115955+00:00",
-   "grupo": "473fa5070c4bcb09"
+   "grupo": "06cd75233143863c"
   },
   {
    "titulo": "China comienza diciembre con escasez de cobre: descubre cómo esto podría beneficiar a la economía chilena",
@@ -73799,7 +74609,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-20T20:10:34.020360+00:00",
-   "grupo": "cf8d1bfe36ac1886"
+   "grupo": "e9e2ca3ccd512816"
   },
   {
    "titulo": "SMA formula cinco cargos contra Minera Cerro Colorado por incumplimientos ambientales en Tarapacá",
@@ -73876,7 +74686,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-24T15:41:00.325431+00:00",
-   "grupo": "291a0ae27eaf2a9f"
+   "grupo": "78fd92a787ed7184"
   },
   {
    "titulo": "Chile: Collahuasi recupera permiso ambiental para su planta desaladora y proyecto de expansión minera",
@@ -73896,7 +74706,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "8fea4b7d24f07540"
+   "grupo": "78fd92a787ed7184"
   },
   {
    "titulo": "Atacama da la bienvenida a la final del Copec RallyMobil 2026, con tres pasadas por el interior de Mina Candelaria",
@@ -73914,7 +74724,7 @@
     "Atacama"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "c658491dcafb409a"
+   "grupo": "279e387a20aed8af"
   },
   {
    "titulo": "IA y automatización definen el futuro de tronaduras en minería chilena",
@@ -74024,7 +74834,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "291a0ae27eaf2a9f"
+   "grupo": "78fd92a787ed7184"
   },
   {
    "titulo": "Codelco abre 4 ofertas laborales en El Teniente hasta el 9 de diciembre: estos son los cargos en O’Higgins",
@@ -74431,7 +75241,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-20T20:10:34.020360+00:00",
-   "grupo": "291a0ae27eaf2a9f"
+   "grupo": "78fd92a787ed7184"
   },
   {
    "titulo": "Resilmin: ciencia y tecnología buscan nuevas respuestas al desafío de los relaves mineros en Antofagasta",
@@ -74583,7 +75393,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "cf8d1bfe36ac1886"
+   "grupo": "e9e2ca3ccd512816"
   },
   {
    "titulo": "Es falso que Codelco haya anunciado el cierre de la minera Chuquicamata",
@@ -74637,7 +75447,7 @@
     "Antofagasta"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "b4fdfff241c64912"
+   "grupo": "c9e639f4b78b90b9"
   },
   {
    "titulo": "Mujeres líderes de la minería de Chile y Bolivia fortalecen vínculos comerciales en Atacama",
@@ -75064,7 +75874,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-29T11:50:48.216985+00:00",
-   "grupo": "291a0ae27eaf2a9f"
+   "grupo": "78fd92a787ed7184"
   },
   {
    "titulo": "Collahuasi obtiene nueva RCA para C20+ tras una revisión que reabrió su evaluación",
@@ -75229,7 +76039,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "291a0ae27eaf2a9f"
+   "grupo": "78fd92a787ed7184"
   },
   {
    "titulo": "CON ENTREGA DE PREMIOS LA CÁMARA MINERA DE CHILE CERRÓ UN EXITOSO AÑO 2026",
@@ -75287,7 +76097,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-20T20:10:34.020360+00:00",
-   "grupo": "cf8d1bfe36ac1886"
+   "grupo": "e9e2ca3ccd512816"
   },
   {
    "titulo": "SEA RATIFICÓ LA APROBACIÓN AMBIENTAL DE PLANTA DESALADORA DE MINERA COLLAHUASI CON UNA INVERSIÖN DE US$ 3.500 MILLONES",
@@ -75307,7 +76117,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-22T17:50:47.885087+00:00",
-   "grupo": "291a0ae27eaf2a9f"
+   "grupo": "78fd92a787ed7184"
   },
   {
    "titulo": "Antes de que una contingencia minera llegue al Mapocho",
@@ -75345,7 +76155,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "291a0ae27eaf2a9f"
+   "grupo": "78fd92a787ed7184"
   },
   {
    "titulo": "\"Los trabajadores somos parte de la solución\": Sindicato Chuquicamata llega al Senado a defender continuidad de la faena tras anuncio de cierre para 2028",
@@ -75382,7 +76192,7 @@
     "Antofagasta"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "68cd1bf5d42c666a"
+   "grupo": "5b6130834d12a429"
   },
   {
    "titulo": "Collahuasi, UC y LER presentan Cuarto Estudio Longitudinal de Tarapacá que revela menor percepción de inseguridad y avances en cobertura educacional",
@@ -75400,7 +76210,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-19T19:38:55.792869+00:00",
-   "grupo": "cf8d1bfe36ac1886"
+   "grupo": "e9e2ca3ccd512816"
   },
   {
    "titulo": "Los Bronces bajo la lupa ambiental: qué arriesga el cobre de Anglo American en Chile",
@@ -75586,7 +76396,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-19T19:38:55.792869+00:00",
-   "grupo": "1f35b8d0470ea478"
+   "grupo": "cec78d8f3d51691a"
   },
   {
    "titulo": "Gobierno Regional Atacama y SONAMI fortalecen la formación técnico-profesional minera con miras al desarrollo de Atacama al 2030",
@@ -75622,7 +76432,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-19T19:38:55.792869+00:00",
-   "grupo": "cf8d1bfe36ac1886"
+   "grupo": "e9e2ca3ccd512816"
   },
   {
    "titulo": "T13 C36: Chile avanza en producción minera",
@@ -75658,7 +76468,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "cf8d1bfe36ac1886"
+   "grupo": "e9e2ca3ccd512816"
   },
   {
    "titulo": "Encuentro SICEP 2026 reúne 500 proveedores mineros para fortalecer competitividad en Antofagasta",
@@ -75900,7 +76710,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-20T20:10:34.020360+00:00",
-   "grupo": "cf8d1bfe36ac1886"
+   "grupo": "e9e2ca3ccd512816"
   },
   {
    "titulo": "Minera Lomas Bayas reúne 8 ofertas laborales en Antofagasta: conoce los cargos disponibles",
@@ -76033,78 +76843,22 @@
    "grupo": "99c30bd93b42e192"
   },
   {
-   "titulo": "Cámara Minera premia a Amondaca, MI Robotics y periodistas",
-   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcUZQYUFfSTlTMXN4eXE2VHVLeEdjS2JrWlZLb3dkRW42SFh6a1BxNUdxTktwVHdYN0hTdnBNREVrN3o0SkpBcy1iT3dlckk2VFlpY3lvMWIxQUdKRERsUmFRVi1DcGdybmNuS0ZvQTN4SGxLTVViQTJxbnd5Z3dDc3A5Y2pLck9UMldpUG1B?oc=5",
-   "fecha": "2026-12-03T14:42:25+00:00",
-   "medio": "Chile País Minero",
-   "id": "8bf0625c305f9416",
+   "titulo": "Minera Lomas Bayas reúne 8 ofertas laborales en Antofagasta: conoce los cargos disponibles",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYW5UazdibWtWOUp4Z1AzU0ZFM3JqZ0g3dlU3TTc5dlU0S0VaYk1qNW9LOTAxSWgxWUNOZzJwTGVXaV9kdFVodFJKTHFRNjZXaFRfekRrMmxleEVYbEtveU9xVllkUXFJWjhJai1sRTBUS1FhQ0lSTm5wZV9RVTVnby15SnFFdnR4RXlFNFByWS1hQ0J0cmFpeEhRVE5hTHVlY3lHWHNOOGdSQVRQb1NPeHZCRUw4cWVkUnBZdjVGTUM5WU5Wa2c?oc=5",
+   "fecha": "2026-12-03T14:45:24+00:00",
+   "medio": "elmartutino.cl",
+   "id": "b4b02e4e1db7128d",
    "tipo": "prensa",
    "faenas": [
-    "general-nacional"
+    "lomas-bayas"
    ],
    "tipos": [],
    "subcuencas": [],
    "regiones": [
-    "Nacional"
+    "Antofagasta"
    ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "8bf0625c305f9416"
-  },
-  {
-   "titulo": "Collahuasi, UC y LER presentan Cuarto Estudio Longitudinal de Tarapacá que revela menor percepción de inseguridad y avances en cobertura educacional",
-   "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOM3RtbjJVei1lRG1SSGE0c0ZMQmRpWl9XTDJKQ2tCNW4xejdxT0VQd1d2TjNjbGF2R0JvM2ZUS3FoTlJnVlEzNlVsRmZhNEJXT0NWS3dKRUw2elFNZFIxYW15MHZTWEdhTnRobktrM0hlS1E0ZkVGOVZWNEhORnp4ZTl2MXN6MGFJWDhUUXJSUlJ4T0hoVWxQUy1kRG4zWnpncEI2bnlDdDdwNjVIVUNBUDRhdHZiRzdtSlh2eXhrYlh1WDA2bXplUVRQWHRESkhIMS1TRTZkV3ZjeGhKTUhIWHhsZ0NZVGhUd0VGREU0a1FPWE9IY3RmamJUSGVNWDRr?oc=5",
-   "fecha": "2026-12-03T14:29:10+00:00",
-   "medio": "CEI Noticias",
-   "id": "cf8d1bfe36ac1886",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-28T17:51:02.016984+00:00",
-   "grupo": "cf8d1bfe36ac1886"
-  },
-  {
-   "titulo": "Mina chilena de cobre Collahuasi recupera permiso ambiental para planta desalinizadora",
-   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSGNoUHVWS2JXYm5CeURuVUFNX3BCRW9IQURYNnRucjR4b1Y2elRobFFqRUJ6NTY2TGlhRUF0YU9NQldudXZ2TGhlWUNDUHRTZFFMR3J6R2Vxak9KYXo0N01feG5fTl9CUlhMMUprbTF1bzd2azRBLW9KSEw3cElQRA?oc=5",
-   "fecha": "2026-12-03T14:13:15+00:00",
-   "medio": "El Nuevo Herald",
-   "id": "63cf99c89dbb9f4e",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-20T20:10:34.020360+00:00",
-   "grupo": "8fea4b7d24f07540"
-  },
-  {
-   "titulo": "SEA Ratifica La Aprobación Ambiental De Planta Desaladora De Collahuasi",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ1V1aTJLOGtKMDNvaTBlM1d2a1BDUzItYnVFSzBlUEQwS3hxR1hVUGktbUZnNlNFRXgxc3VBcGhSb3JfQWNnUnFtZGZLZ2tKbWpJaWxwV1dRUlh3c2R1V25PM2ZjZHVDSzh1MlJBcGo1cGlHMHNwWVBHMWpSS00yVTNVR0gyQ3EtUDk4UmxFTmxKVWpLNElwN3plaXlYMmc?oc=5",
-   "fecha": "2026-12-03T14:05:30+00:00",
-   "medio": "El Sol de Iquique",
-   "id": "7090f8d805432704",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi"
-   ],
-   "tipos": [
-    "agua-uso"
-   ],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-20T20:10:34.020360+00:00",
-   "grupo": "291a0ae27eaf2a9f"
+   "recolectada": "2027-01-01T00:50:33.945280+00:00",
+   "grupo": "99c30bd93b42e192"
   },
   {
    "titulo": "[CodexVerde] Contingencia en Los Bronces: SMA ordena reducir descargas al río San Francisco y cita a tres ejecutivos",
@@ -76129,26 +76883,6 @@
    ]
   },
   {
-   "titulo": "Collahuasi recupera el permiso ambiental para su planta desaladora",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dDYmVvUDgtZDd6dWV6bjBtZFJlblgwS2hiUWRRMk9HY2o0MnlYVlFhRUxpb0FfeWZCTzJwSVdZZ0VMSEMtMTgyaDZ4d3FzeWxUUWZ6aVBpMGxfZ1JLakpfb0I2YTMyVk5tUFVEQk5pOFNhOXZrUllhMlNJTWJzWUEyNkpjRk9NS3NSYkRvN3BET193TDFrQm5OLUxzV2ZkT2JvSXVzOGk3MDFqSk5EZkdqRQ?oc=5",
-   "fecha": "2026-12-03T13:45:19+00:00",
-   "medio": "Rumbo Minero",
-   "id": "47fa49717ea757bd",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi"
-   ],
-   "tipos": [
-    "agua-uso"
-   ],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "8fea4b7d24f07540"
-  },
-  {
    "titulo": "Los Bronces deberá reducir sus descargas al estero San Francisco",
    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWElxUVEyNE9FTHRYcmlOa3ZEUXMxRlU2MFFvZzZxQmpMa3RkSEJRc1EyOWRSMERXZ3lrWHd6bWExcnB4MExxVTh1VmJlYkU2NkdmRFdsSGt5d3JnZkRGUEYwa2d5RUJ3b0Y4UDVlZzRxb3NrZ1NTRzE1b1FuRzJiRHBQYllkSnhLencxUjdhOHN2M05aZjJhQTZBM01UR09vMmRDMmdRaGdQcUVNMWxSODNQeGNYNVFzZVc1cWlsR2Y?oc=5",
    "fecha": "2026-12-03T13:31:47+00:00",
@@ -76171,194 +76905,6 @@
    ]
   },
   {
-   "titulo": "Cobre se estabiliza en US$ 5,57 la libra mientras inventarios en Londres caen 4.850 toneladas",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUmpDZHdYNG5HZlVVc1dwbGxRUWMxRlNZR0dNNVp5cm5kZmNsc3FuUFp6dFZIN3hsMUxjRC1DR0J0c1dyX01EWnVFZ0NMNnVtMm9qOURaWTBSa18tdkdrbUw4bDVCRkZ5Z3FRcUpHU2pCYkxkWnRPSFh5NUxtU0NadzhJdmhVcWk2X19nN1E3eFZvUzFfMkU3WXdrYW56Rzh0cGVwa3l0Q2ZDbWVEdURxbUxETENEQnVBVTZadnF3?oc=5",
-   "fecha": "2026-12-03T13:31:00+00:00",
-   "medio": "Reporte Minero",
-   "id": "c22f6ef12d14de0d",
-   "tipo": "prensa",
-   "faenas": [
-    "general-nacional"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Nacional"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "c22f6ef12d14de0d"
-  },
-  {
-   "titulo": "SEA ratifica aprobación ambiental a desaladora de Collahuasi, que había sido impugnada por el Tribunal Ambiental",
-   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeFc5dXVUUGpOakJUVWdlNk9QUm1jNzBHTlJNdE5tM0szVERpZEF4Nl9nLVFqME9qRUttbWd6OFpKR1FDS2hubjU2SmNPcndLbHctNkhzbExWSmhlRjJFVjRtYTZISnRESkhSbHg5SFFVanlNYXBvb3BjQXpjZm82WW1QczRpZTJBWUxpUVR4bFdYdDlLVk4yaHpNa2U1RFZ1dERPbXUxMHVUelZoZWJpYjNweERZbkVjNmN1Uk5JT2FJc3ZiRnlpRjJsc2hOSWdZa2FTT2JJdnFFaGlYSXJEaTFB?oc=5",
-   "fecha": "2026-12-03T13:28:20+00:00",
-   "medio": "The Clinic",
-   "id": "a715a596c5b88262",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi"
-   ],
-   "tipos": [
-    "agua-uso"
-   ],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "291a0ae27eaf2a9f"
-  },
-  {
-   "titulo": "Collahuasi recibe luz verde para avanzar con su planta desaladora",
-   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV3h2cS1iOVloVF9IMDdXZnpldWFQeTBpRFF5NDBuR1lmTmRReHRiSWR3RDVySVhtaVpWSVBsYXlYN1NrSkNqVEVzRENxSTdXdHhxV2VnYTIyaGthQmtRS1ZWdURmM202eUJ5ZVBpUUNCVVhqYldkMXlhRFlGZHRnY3RyMTU2ODM3Ynh0ZzFR?oc=5",
-   "fecha": "2026-12-03T12:54:41+00:00",
-   "medio": "Minería Chilena",
-   "id": "601dc14731a4aa86",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi"
-   ],
-   "tipos": [
-    "agua-uso"
-   ],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "291a0ae27eaf2a9f"
-  },
-  {
-   "titulo": "El Abra capacita a sindicatos pesqueros de Tocopilla",
-   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZEI5OVpYZ1lIR3NGS3hEazFkejZaLS0zb1Q4dkRBeUgxUUxKeUt6X1EyWFdPMHFzX1VyRDJST2w3Zkc3YXREOS1MN0ZvZW5SNUFJZFVJLWxNcVpwNTNWeThNTURHbGpiUDBJbFJtOVBKdFdMeXQ0bjJKVDNnR09oazZ6MzVNd2Zk?oc=5",
-   "fecha": "2026-12-03T12:52:49+00:00",
-   "medio": "Chile País Minero",
-   "id": "b4fdfff241c64912",
-   "tipo": "prensa",
-   "faenas": [
-    "el-abra"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Antofagasta"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "b4fdfff241c64912"
-  },
-  {
-   "titulo": "SEA ratifica la aprobación ambiental de planta desaladora de Collahuasi",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFJsbDBHNmZrUW12Nk5PSFk0NVFWbGdlMC1Lano4ZEN2Rktoa2dwNW1NODhsZ2RLWXZkRUdHTlY1VzRRTlY2elcwenN2dGlLbUZNckFqT0hoV1FUbU8zdHJXN3kwb3ZpMVZhNkFzUkxSZ3hPb0dIalJRSC03NVg0SlBXdHdvV21wNUNObUItVElFUUtDeWNEUTNPLTB3aW9SdksyQzBDRmhLOWNjMHc5ZnM1eVNEczNaOEJJbEQ0OUJnWEtDVWJaaVNlcw?oc=5",
-   "fecha": "2026-12-03T12:30:41+00:00",
-   "medio": "Radio Agricultura",
-   "id": "29558b8834f3b62e",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi"
-   ],
-   "tipos": [
-    "agua-uso"
-   ],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-20T04:38:57.399305+00:00",
-   "grupo": "291a0ae27eaf2a9f"
-  },
-  {
-   "titulo": "Mina chilena de cobre Collahuasi recupera permiso ambiental para planta desalinizadora",
-   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNU0tYWU1DaW9FOHhmX1YtcHY2RG40NUNwN3U0RmF4UklNS01kV1ZrUHVsY0g4TWl4cVVaQWdwb19KbEtGZC1qTXpKdHo1TUgweUVpSU40UldVdllRTElGVS1UZ1lKemxVSGZ1UVlXb3o5ZGZ3RkpCN0xIcjBHM0hRdU1WZmtFdFNGOENwYjI1Ynd2WVdxcHlEemI4YjFzbzFJWFIwMl95b2Z5ZkF6RG5HTmdka1Q2dDhFUlA4SFNjbEdienh3dmU2aWh1bWZFdmU4VTFvdnVWSllQOGNudDFCd2pyQ0JqZ1U?oc=5",
-   "fecha": "2026-12-03T12:13:43+00:00",
-   "medio": "MarketScreener España",
-   "id": "8fea4b7d24f07540",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-20T20:10:34.020360+00:00",
-   "grupo": "8fea4b7d24f07540"
-  },
-  {
-   "titulo": "Programa de Minera Los Pelambres impulsa más de 400 emprendimientos en la Provincia de Choapa durante 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT242bUN5R000a3BrSDc4OE1MdERUeEtobHFicTZjd3BoYV9FYl9oc216U0xJUk9seS1nNFk1ZGItdHR6OGNvRHA3Y1JoOXJjb3lIYkFjZkVKVWcybGVYU09RRVZPa3pKWGtVbFQ3N21ZMlExWno2eXNZRGlJMDZ5Yk1LR3ItNjNoLVBJZEhNdDQtSTIxZ0R2STRENE9aYVk0M09STEJHX1hvQWdXTG5KVE1pcWRCbVl2dk9ZSzdkdnQzZ0pFeU1STnZtTkJNM3E1U0o4OVd2N3VmZm8?oc=5",
-   "fecha": "2026-12-03T11:59:22+00:00",
-   "medio": "El Diario de Salamanca",
-   "id": "21a0c1754e224d68",
-   "tipo": "prensa",
-   "faenas": [
-    "los-pelambres"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Coquimbo"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "21a0c1754e224d68"
-  },
-  {
-   "titulo": "SEA ratifica aprobación ambiental de planta desaladora de Collahuasi",
-   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTGFtREV1bXN3eG5LNlZXX0J3OEhOa05xOEV3YUFEdzhSeGNPVTJfSFo3MGhSSGdqS2xpNnBKZHJkYXo2YjJ4TEVKTnVYeW4xV3pzRldpSjY4WDRRTl9PYU40cVV2RmRBeDduNU5QTGlNeG5RQXRibG95cFJFeE1ua3NiNWdKN3RMelZMT2gwZjZ4SkJvZlpZYTBZZUtzVDNsMUE2VkVfN1NrajVoTFE?oc=5",
-   "fecha": "2026-12-03T11:57:00+00:00",
-   "medio": "Reporte Minero",
-   "id": "e4df969cf92f95a8",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi"
-   ],
-   "tipos": [
-    "agua-uso"
-   ],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "291a0ae27eaf2a9f"
-  },
-  {
-   "titulo": "ENAMI y Alta Ley convocan a memoristas a desarrollar soluciones innovadoras para la pequeña minería",
-   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPXzNhUlBVUDAyUUF4SkZJTW9SeS1FYXdrMGJHakQyS1JlZk1jU2JFdU5xMTZRbXlQcDFsSWtjZ1RqNzE3YUJUOW0xc2I1VFZtRnZtbmxDSFdxR3d5WjlLS3dzeTRiWmVuMVZEYjQtUS12MXJ6LTJhNTJGay1wd25VMDNkTHRMaHJzeGlqbVFHc05MVGg5bzZpbmFzVTVjcmdZMWdyaVRzd05uYWQ1VmNDaDYycjY2UlNoTGptd2o5amZuNUVDaTNKeWEyUWFhMXpwR180SEVOcFZrX3FfdVpz?oc=5",
-   "fecha": "2026-12-03T11:44:06+00:00",
-   "medio": "Diario Estrategia",
-   "id": "d8a4ee627ab08745",
-   "tipo": "prensa",
-   "faenas": [
-    "general-nacional"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Nacional"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "d8a4ee627ab08745"
-  },
-  {
-   "titulo": "El futuro del cobre en Chile se construye hoy",
-   "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3elV2SWRwMDAtWHNYSXMzM0xsS3lPMkRFRUJDRzhKZUVWNTN2Mkgwa09Dcjd1SEl3NVhMSUVTaTZJYkRaV01SSGRYd2FOYVd2bXQ5VkYwUlVpT1ZEajJJLWxRY1RYWW5wcjB3WjJrNTg2eUNWVGxRUDV0dXQ1b2s?oc=5",
-   "fecha": "2026-12-03T11:19:13+00:00",
-   "medio": "Portal Minero",
-   "id": "473fa5070c4bcb09",
-   "tipo": "prensa",
-   "faenas": [
-    "general-nacional"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Nacional"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "473fa5070c4bcb09"
-  },
-  {
    "titulo": "Chile ordena a Anglo American reducir los vertidos de su mina Los Bronces tras la parada de seis potabilizadoras en Santiago",
    "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSHBtSVZDMnZpSHhHaTB1T0xHTWNDbzlCOE94YmFfTXJGWUd5ZGdvbnFnUlFMU0xJSFhUNGZXVm4yNWwzdnEtNklobUZIQlpjcnllSFZKWWJ5eFpPWFhlZ3ZWV0U5VEp6M056MTlrN3BsNGZURmdSQ19EcXEzN1hTS0ViQkJLQU9UeFdoUXUtQjVsdlBWTVZrMEdJYkFaWXBmaXcweElvLWNxSWRucUFDRGQxLTRaTm0tUkJqcjdqR0NlSHVfNFZWY1NYeWFXdFBnMzNuTkNLX1Q0cWZrYS1oeVdLRnduSHZUYkhBRERiSGlSdnRFSkdN?oc=5",
    "fecha": "2026-12-03T11:16:02+00:00",
@@ -76379,26 +76925,6 @@
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
    "grupo": "0c6142f580b02d82"
-  },
-  {
-   "titulo": "SEA ratifica la aprobación ambiental de planta desaladora de Collahuasi que fue parada por judicialización",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZGkyb3ptSEFERnhHLWFIWWZxamRYeEFwU3hIN1psLWlFVlhhSnRJT19JVlR0cWRTS3poZXNHZVVMSjRUSGVVdzJWcS11UHlrc09wdEhUeHRQWldPZkQxQ3FmZ3kzV1VLVnloZldMdGNmVHBBRzZHMHUwZ3AwaDJtQzhUVFRheUloSGJ4ZlVPa0NTZGlmLUlLV1g3dVQ4QnU2TGhkczJjRkxMN0EzT01z?oc=5",
-   "fecha": "2026-12-03T11:10:00+00:00",
-   "medio": "Diario Financiero",
-   "id": "291a0ae27eaf2a9f",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi"
-   ],
-   "tipos": [
-    "agua-uso"
-   ],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "291a0ae27eaf2a9f"
   },
   {
    "titulo": "Los Bronces: Orrego exige investigar a Anglo American tras paralización de seis plantas de agua potable",
@@ -76526,156 +77052,6 @@
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
    "grupo": "edcac4ebfc8517d1"
-  },
-  {
-   "titulo": "Chile: SEA vuelve a aprobar desaladora de Collahuasi y minera alista puesta en marcha en 1S27",
-   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZWZsbVVKX3RqS0taWnJmVlFxdE9QaWI1bGVYbmRwY1JVeW5YYThweTRfWFd6T2N2bHk1TG80cnRET3dMVmdndC1OUEpraU9rbDMzV2dRTENGSWpHaFJhT1YwYW5BakxBQkk1ZDV3OWFvY1RadWpJY3doQXdiaTJva0NsNjV2bGI3aVZLQ1Nvc2ZsdndFc0hQdC1nTFFZaGJHT2x3ckVqdEtkeksyX1RFamlBSkd3UGVEM3h5aWF6OWcwNVE0dzdSWGZlYXFUQQ?oc=5",
-   "fecha": "2026-12-03T08:00:00+00:00",
-   "medio": "BNamericas",
-   "id": "f102114896a6580c",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi",
-    "general-nacional"
-   ],
-   "tipos": [
-    "agua-uso"
-   ],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "f102114896a6580c"
-  },
-  {
-   "titulo": "El SEA vuelve a aprobar la planta desaladora, parte del proyecto de US$3.500 millones de Collahuasi",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLWpxWHo3THBFdFRoRWJwRlpFamZzU3JfUUxnVHMtNjhCTHhDSUJpWGN2S1ZlSUMxdzlodm9vZlFkalRhWGxyajZrNUJrdExBTnU2UWNEelJhNUkxNlpWRjluUm1yUWszZUNOUVcxcFFBY2s1VHdfamVrRGRhbXQyazRmZF9xZnJRaE9pU2UxZHFaWHpOaVFqcDYtOFc5UnFZbUJCSG5EckU5OVl5S0EyUWp2RDJ0Q1J3RmlYSl9pZnpCeU9SQl9ZRU9DdlVEOUljLWRr?oc=5",
-   "fecha": "2026-12-03T08:00:00+00:00",
-   "medio": "La Tercera",
-   "id": "8e49ca039dc5bfed",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi"
-   ],
-   "tipos": [
-    "agua-uso"
-   ],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "f102114896a6580c"
-  },
-  {
-   "titulo": "Tarapacá se siente más segura: temor a caminar de noche por el barrio baja de 63,6% a 39,4%, según estudio de Collahuasi y la UC",
-   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNc2l4TGVWaDJmckxWX2F6ekFwa1FiODJHQ1hRRExNVmFPWGFHTWVOSGdSOFRaVVlSU0dPREdjUFpuQ3Q1ZFJFNVhaUDctQ0dwUWwwdW5BaDNlNFFGalpzSmVPQ09Ta082cU5QMWRHdERJcHZwcm9IR3Q2VTlzUXUwbHFLMExrelpoQ1BubTlzSTU0eTVGWEI4TG1razlLNzJjRzRHNDVHQ1NXX0k1U3FYWUtvYS15aUdacFNZOExjOUxwbHota1lzRlVyb281UHlxX21Rcmh0cUZqVFdpa0RGNWVtQ0MtVkRfRWtGUWROcw?oc=5",
-   "fecha": "2026-12-03T08:00:00+00:00",
-   "medio": "Radio Paulina",
-   "id": "33c8232a419fc974",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "33c8232a419fc974"
-  },
-  {
-   "titulo": "Trabajadores De Teck Quebrada Blanca Son Reconocidos Por Su Compromiso Y Aporte A La Seguridad Minera",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbW1jaXJHOXlSbXJObVpkdE5vZzFjeTF1WExnN1hQd2diaENKczFJZjJZTW9jWkhYcWh5bUZTWEt3RzJPY2M2Skx2VThMS1p2N2p3aXZZLXBHN3pOeUN5bmhKV1R1X2pjZGx2UHVOZUNpdUh0VVZueE5PRjJKLWRlUHB6Zzh5U1B6NEV5dDlySFRhODFCNmhPVDM5VlVzREVBS0x4ZERRbml4cElfYU9ZdUZ5NGd1V0RsaFdXYUp1Wm81NVpEN0tF?oc=5",
-   "fecha": "2026-12-03T08:00:00+00:00",
-   "medio": "El Sol de Iquique",
-   "id": "1f35b8d0470ea478",
-   "tipo": "prensa",
-   "faenas": [
-    "quebrada-blanca"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "1f35b8d0470ea478"
-  },
-  {
-   "titulo": "Las 1.000 empresas que más facturan en Chile emplean a más de 1,6 millones de personas y las lideran Copec, Codelco y Escondida",
-   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXZtNU5HcXJLUVZualV2ZTdyV254SWU1YVZSOURMMWc2SVlHYndHOG1MUmRRaHh0ekxBM3QyZGJhaU1Jb1hPdjFicFhBTzR6MEZ3VE8wWEVGZi1YcHZKOV9IWXNsX1I1UHYtZHFhTkVlMUc2XzJOWnJFYXMxTE15dE9DTTBJVTVSQ0UwRlg1WGwzUURvWjJTNk9hcmFCa3FYZ0NHVHJXbjk0SmtuNGxmSktB?oc=5",
-   "fecha": "2026-12-03T08:00:00+00:00",
-   "medio": "La Tercera",
-   "id": "68cd1bf5d42c666a",
-   "tipo": "prensa",
-   "faenas": [
-    "escondida"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Antofagasta"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "68cd1bf5d42c666a"
-  },
-  {
-   "titulo": "Minera Centinela inaugura centro cultural y comunitario en Sierra Gorda",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeDF3QjVUNDJjZTJYdlgtYWU0TU0zVHJhTVM3NnpXSHZnZFdIamRGNlAwVEJ4TVRmLWFTSUFSU0l3VzlHVnlPSmxRbzBpOTRyVjlySk5fcHFTM3gtNldweWRLX1hLX2luMUZZYU1xLUp4SThvZkZBeHRVWFJVWDUwbFp3czB4TjhyaG9FbS1rNmlITjFrZ2p6ek81em41NjZOUUNv?oc=5",
-   "fecha": "2026-12-03T08:00:00+00:00",
-   "medio": "Minart | Portal de Noticias ✓",
-   "id": "05858a2ecee8f2cf",
-   "tipo": "prensa",
-   "faenas": [
-    "centinela"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Antofagasta"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "05858a2ecee8f2cf"
-  },
-  {
-   "titulo": "Presidente de Polonia visitó Sierra Gorda SCM y valoró el desempeño de la cuprífera y sus planes de crecimiento",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQazVHa0RzaEFtSDNBLWhCaFFiRlRZUlJ2YzhicF9jb2xfOE0teGN1TG5OVWdQS3RJckJmNTZCQ0NtYzE2V0NtbUFOMjQ0UEFCdExPVm9PVENweG1DYTVsaFVBR1BuV01RbVJuejloVi00OXcyV25GME40dV9vanIyR0xpZ0NWYW1yQ0E4RnNVWklTVW1JNW9ZTTZiTnVQQ21mdnNjWEpPWGhWdjRaM2tRRWFrcFQ5NFk4TWgtU3ZmVUh2X2lWNHVxRVF1RENDYjRDRkIw?oc=5",
-   "fecha": "2026-12-03T08:00:00+00:00",
-   "medio": "enlalinea.cl",
-   "id": "183e5cd474682c70",
-   "tipo": "prensa",
-   "faenas": [
-    "sierra-gorda"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Antofagasta"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "183e5cd474682c70"
-  },
-  {
-   "titulo": "Todo listo para la gran final del Copec RallyMobil en Atacama con un recorrido por Minera Candelaria",
-   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZUdibzdQY1BIWS1pc3I0X0h3Z2xSZWtlalItd2Q2aGVQMksxMEoxSkNhd3NOdXpZTDV0Q05rSGJNRDBiQ2dUazlSaWRnTHZURXpVbk5yR3RsVHVndUJLMHVSRGNTZEtkZnh3ZmlHWVFqcEpHUTdFN1ZOQi1jeHJETV8xX3hIdjVZRjdhNHFnc2R6aDJwZjJJNjB5WlIxY2d2UElGUU44MVpNdmFRUWs5MXBUYXNKSlVvQm9PTFBQWHdOMGVJb3c?oc=5",
-   "fecha": "2026-12-03T08:00:00+00:00",
-   "medio": "NOSTÁLGICA cl",
-   "id": "c658491dcafb409a",
-   "tipo": "prensa",
-   "faenas": [
-    "candelaria",
-    "general-atacama"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Atacama"
-   ],
-   "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "c658491dcafb409a"
   },
   {
    "titulo": "SMA interviene por descargas de Los Bronces y cita a ejecutivos de Anglo American",
