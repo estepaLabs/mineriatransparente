@@ -202,8 +202,9 @@ a { color: #e8a46a; }
 .emb-grupo button:hover { color: var(--color-fg); }
 #emb-fondos::before { content: 'Fondo:'; font-size: .85rem; color: var(--color-fg-muted); align-self: center; margin-right: 2px; }
 .emb-nota-fondo { color: #e8a46a; }
-.emb-fotos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--cds-gap-sm, 10px); margin: var(--cds-gap-sm, 10px) 0; }
-@media (max-width: 820px) { .emb-fotos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.emb-fotos { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--cds-gap-sm, 10px); margin: var(--cds-gap-sm, 10px) 0; }
+@media (max-width: 980px) { .emb-fotos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .emb-fotos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .emb-foto { margin: 0; }
 .emb-foto img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 6px; border: 1px solid var(--color-border-line); }
 .emb-foto figcaption { font-size: .82rem; color: var(--color-fg-muted); margin-top: 4px; line-height: 1.35; }
@@ -502,23 +503,27 @@ a { color: #e8a46a; }
         </div>
       </div>
       <h3 class="emb-h3">El tranque en imágenes de color natural</h3>
-      <p class="mp-sub">Imágenes del satélite Sentinel-2 en color natural, de la misma zona y en orden de fecha. La laguna del tranque es la mancha de agua alargada del centro; al sur está el muro y, bajo él, la superficie gris del depósito de relaves. El color del agua en una imagen satelital depende de la luz, la bruma y el procesamiento, y no indica por sí solo qué contiene. Solo las fechas del 28 de noviembre y del 3 de diciembre están en la medición de superficie de esta sección. Al hacer clic en una imagen se abre en tamaño completo.</p>
+      <p class="mp-sub">Imágenes del satélite Sentinel-2 en color natural, de la misma zona y en orden de fecha. La laguna del tranque es la mancha de agua alargada del centro; al sur está el muro y, bajo él, la superficie gris del depósito de relaves. El color del agua en una imagen satelital depende de la luz, la bruma y el procesamiento, y no indica por sí solo qué contiene. Bajo cada imagen va la superficie de agua medida ese día con el método de esta sección, cuando la imagen estaba despejada. Al hacer clic en una imagen se abre en tamaño completo.</p>
       <div class="emb-fotos">
         <figure class="emb-foto">
           <a href="img/tranque/sentinel2-perez-caldera-2026-11-28.jpg" target="_blank" rel="noopener"><img src="img/tranque/sentinel2-perez-caldera-2026-11-28.jpg" alt="Imagen satelital en color natural del tranque Pérez Caldera el 28 de noviembre de 2026" loading="lazy" width="1200" height="1202"></a>
-          <figcaption>28 de noviembre de 2026. Tres días después del derrame del 25 de noviembre.</figcaption>
+          <figcaption>28 de noviembre de 2026: 20,0 ha de agua. Tres días después del derrame del 25 de noviembre.</figcaption>
         </figure>
         <figure class="emb-foto">
           <a href="img/tranque/sentinel2-perez-caldera-2026-12-03.jpg" target="_blank" rel="noopener"><img src="img/tranque/sentinel2-perez-caldera-2026-12-03.jpg" alt="Imagen satelital en color natural del tranque Pérez Caldera el 3 de diciembre de 2026" loading="lazy" width="1200" height="1202"></a>
-          <figcaption>3 de diciembre de 2026.</figcaption>
+          <figcaption>3 de diciembre de 2026: 23,3 ha de agua.</figcaption>
         </figure>
         <figure class="emb-foto">
           <a href="img/tranque/sentinel2-perez-caldera-2026-12-08.jpg" target="_blank" rel="noopener"><img src="img/tranque/sentinel2-perez-caldera-2026-12-08.jpg" alt="Imagen satelital en color natural del tranque Pérez Caldera el 8 de diciembre de 2026, con bruma y nubes" loading="lazy" width="1200" height="1202"></a>
-          <figcaption>8 de diciembre de 2026. Con bruma y nubes sobre parte de la imagen.</figcaption>
+          <figcaption>8 de diciembre de 2026. Con bruma y nubes sobre parte de la imagen; no se midió la superficie.</figcaption>
         </figure>
         <figure class="emb-foto">
           <a href="img/tranque/sentinel2-perez-caldera-2026-12-28.jpg" target="_blank" rel="noopener"><img src="img/tranque/sentinel2-perez-caldera-2026-12-28.jpg" alt="Imagen satelital en color natural del tranque Pérez Caldera el 28 de diciembre de 2026" loading="lazy" width="1200" height="1202"></a>
-          <figcaption>28 de diciembre de 2026. Un día después de que empezó el bombeo de la solución acumulada en el tranque.</figcaption>
+          <figcaption>28 de diciembre de 2026: 30,3 ha de agua. Un día después de que empezó el bombeo de la solución acumulada en el tranque.</figcaption>
+        </figure>
+        <figure class="emb-foto">
+          <a href="img/tranque/sentinel2-perez-caldera-2026-12-30.jpg" target="_blank" rel="noopener"><img src="img/tranque/sentinel2-perez-caldera-2026-12-30.jpg" alt="Imagen satelital en color natural del tranque Pérez Caldera el 30 de diciembre de 2026" loading="lazy" width="1200" height="1202"></a>
+          <figcaption>30 de diciembre de 2026: 30,0 ha de agua.</figcaption>
         </figure>
       </div>
       <p class="mp-sub">Fuente: contiene datos modificados de Copernicus Sentinel (2026), del programa Copernicus de la Agencia Espacial Europea y la Unión Europea.</p>
@@ -526,6 +531,9 @@ a { color: #e8a46a; }
       <p class="mp-sub">Hectáreas de agua del tranque Pérez Caldera, en la faena Los Bronces, en cada fecha con imagen despejada, del 15 de noviembre al 15 de diciembre. Al posar el cursor sobre un punto se muestra su valor.</p>
       <div class="mp-chart" id="emb-grafico"></div>
       <div class="mp-legend" id="emb-grafico-ley"></div>
+      <h3 class="emb-h3">Superficie de agua en 2026, de octubre a fin de diciembre</h3>
+      <p class="mp-sub" id="emb-serie-txt">Hectáreas de agua del tranque en cada fecha despejada de 2026, con el mismo método. Las líneas verticales son hechos de la cronología. Al posar el cursor sobre un punto se muestra su valor.</p>
+      <div class="mp-chart" id="emb-serie"></div>
       <h3 class="emb-h3">Fuentes y metodología del análisis satelital</h3>
       <p class="mp-p">Resumen del método: el satélite capta una imagen de la zona cada pocos días. En cada imagen sin nubes, un algoritmo identifica las superficies de agua por la forma en que reflejan la luz y calcula su extensión. Así se puede comparar la variación de la superficie de agua del tranque entre años.</p>
       <ul class="mp-mlist">
@@ -538,7 +546,7 @@ a { color: #e8a46a; }
         <li>Volumen: se estima con la fórmula V = 0,104 × A^1,42 (Huggel y otros, 2002), donde A es la superficie en m². Esa fórmula se hizo para lagos glaciares, no para tranques mineros, así que el volumen es solo una referencia de orden de magnitud.</li>
         <li>Comparaciones: el promedio de cada año es la media de sus fechas; la frecuencia es el porcentaje de fechas en que cada píxel tuvo agua; el mapa de cambio compara dónde hubo agua en 2025 y en 2026 en el mismo período. El promedio 2020-2026 incluye a 2026.</li>
       </ul>
-      <p class="mp-sub">Límites: el agua turbia, lechosa o turquesa de una faena minera puede no reconocerse completa; la nieve, el hielo o las sombras pueden confundirse; de 2026 hay solo dos fechas despejadas; y la superficie no dice la profundidad ni el nivel del agua. El fondo del mapa es, por defecto, un sombreado del relieve (Esri World Hillshade), sin agua dibujada: lo único azul es el agua detectada en cada fecha. También se puede elegir una foto satelital (Esri World Imagery) o un mapa topográfico (Esri World Topo Map); ambos son de otra fecha y no sirven para medir el agua. Las fuentes con enlace están en la lista de fuentes, al final de la página.</p>
+      <p class="mp-sub">Límites: el agua turbia, lechosa o turquesa de una faena minera puede no reconocerse completa; la nieve, el hielo o las sombras pueden confundirse; entre el 15 de noviembre y el 15 de diciembre de 2026 hay solo dos fechas despejadas; y la superficie no dice la profundidad ni el nivel del agua. El fondo del mapa es, por defecto, un sombreado del relieve (Esri World Hillshade), sin agua dibujada: lo único azul es el agua detectada en cada fecha. También se puede elegir una foto satelital (Esri World Imagery) o un mapa topográfico (Esri World Topo Map); ambos son de otra fecha y no sirven para medir el agua. Las fuentes con enlace están en la lista de fuentes, al final de la página.</p>
     </div>
   </section>
 
@@ -1633,16 +1641,16 @@ dash.draw('ch-mn', function (el) {
   var st = { modo: 'fecha', anio: '2026', fecha: null, per: '2026' };
   var D = {};
   function cargar(n) { return fetch(B + n, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(n); return n.slice(-4) === '.csv' ? r.text().then(d3.csvParse) : r.json(); }); }
-  Promise.all(['limites.geojson', 'agua_diaria.geojson', 'cambio.geojson', 'frecuencia.geojson', 'observaciones.csv', 'comparacion.csv'].map(cargar))
+  Promise.all(['limites.geojson', 'agua_diaria.geojson', 'cambio.geojson', 'frecuencia.geojson', 'observaciones.csv', 'comparacion.csv', 'serie_2026.csv'].map(cargar))
     .then(function (r) {
-      D.lim = r[0]; D.agua = r[1]; D.cambio = r[2]; D.frec = r[3]; D.obs = r[4]; D.comp = r[5];
+      D.lim = r[0]; D.agua = r[1]; D.cambio = r[2]; D.frec = r[3]; D.obs = r[4]; D.comp = r[5]; D.serie = r[6];
       var reg = D.lim.features.find(function (f) { return f.properties.tipo === 'region_medida'; });
       if (reg) { var rl = L.geoJSON(reg, { style: { color: '#e8a46a', weight: 1.5, fill: false, dashArray: '4 3' } }).addTo(base); map.fitBounds(rl.getBounds(), { padding: [10, 10] }); }
       var pt = D.lim.features.find(function (f) { return f.properties.tipo === 'punto_interes'; });
       if (pt) L.circleMarker([pt.geometry.coordinates[1], pt.geometry.coordinates[0]], { radius: 5, color: '#fff', weight: 2, fillColor: '#c8763a', fillOpacity: 1 }).bindTooltip('Punto de interés del análisis').addTo(base);
       var fechas = D.obs.map(function (o) { return o.fecha; }).sort();
       st.fecha = fechas[fechas.length - 1]; st.anio = st.fecha.slice(0, 4);
-      resumen(); botones(); dibujar(); grafico();
+      resumen(); botones(); dibujar(); grafico(); serie();
     })
     .catch(function () { document.getElementById('emb-dato').textContent = 'No se pudieron cargar los datos del mapa.'; });
 
@@ -1732,6 +1740,51 @@ dash.draw('ch-mn', function (el) {
       var ley = document.getElementById('emb-grafico-ley');
       ley.replaceChildren();
       [['#e8a46a', '2026'], ['#7fb7d6', '2025'], ['rgba(200,190,180,.45)', '2020 a 2024']].forEach(function (z) { var s = document.createElement('span'); var i = document.createElement('i'); i.className = 'mp-sw'; i.style.background = z[0]; s.appendChild(i); s.appendChild(document.createTextNode(z[1])); ley.appendChild(s); });
+    };
+    dibuja();
+    var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(dibuja, 200); });
+  }
+
+  /* Serie de 2026 fuera del período de comparación (serie_2026.csv). Un valor que supera en más del doble
+     a sus dos vecinos se marca aparte como posible error (nieve, sombras o nubes, según los límites del método). */
+  function serie() {
+    var el = document.getElementById('emb-serie'); if (!el || !D.serie || !D.serie.length) return;
+    var pts = D.serie.map(function (r) { var p = r.fecha.split('-'); return { fecha: r.fecha, x: new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])), y: +r.agua_ha }; })
+      .filter(function (p) { return isFinite(p.y); }).sort(function (a, b) { return a.x - b.x; });
+    pts.forEach(function (p, i) {
+      var a = pts[i - 1], b = pts[i + 1];
+      p.raro = !!(a && b && p.y > 2 * a.y && p.y > 2 * b.y);
+    });
+    var buenos = pts.filter(function (p) { return !p.raro; });
+    var HITOS = [['2026-11-17', 'Primer envío de PLS al tranque (SMA)'], ['2026-11-25', 'Derrame'], ['2026-12-27', 'Empieza el bombeo']];
+    var txt = document.getElementById('emb-serie-txt');
+    var antes = buenos.filter(function (p) { return p.fecha < '2026-11-17'; }), ult = buenos[buenos.length - 1];
+    var raros = pts.filter(function (p) { return p.raro; });
+    if (txt && antes.length && ult) {
+      txt.textContent = 'Hectáreas de agua del tranque en cada fecha despejada de 2026, con el mismo método. Hasta el ' + dia(antes[antes.length - 1].fecha).replace(' de 2026', '') +
+        ' estuvo entre ' + f1(d3.min(antes, function (p) { return p.y; })) + ' y ' + f1(d3.max(antes, function (p) { return p.y; })) + ' ha; el ' + dia(ult.fecha).replace(' de 2026', '') +
+        ' tuvo ' + f1(ult.y) + ' ha.' + (raros.length ? ' El valor del ' + raros.map(function (p) { return dia(p.fecha).replace(' de 2026', '') + ' (' + f1(p.y) + ' ha)'; }).join(' y del ') +
+        ' se muestra en gris: es más del doble que las fechas vecinas y puede ser un error del método.' : '') + ' Las líneas verticales son hechos de la cronología.';
+    }
+    var dibuja = function () {
+      el.replaceChildren();
+      var W = Math.max(280, el.clientWidth), H = 250, mg = { t: 38, r: 14, b: 26, l: 40 };
+      var x = d3.scaleUtc().domain([new Date(Date.UTC(2026, 9, 1)), new Date(Date.UTC(2026, 11, 31))]).range([mg.l, W - mg.r]);
+      var y = d3.scaleLinear().domain([0, d3.max(pts, function (p) { return p.y; }) * 1.08]).nice().range([H - mg.b, mg.t]);
+      var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('role', 'img').attr('aria-label', 'Superficie de agua del tranque Pérez Caldera en 2026, de octubre a diciembre');
+      svg.append('g').attr('transform', 'translate(0,' + (H - mg.b) + ')').call(d3.axisBottom(x).tickValues([[9, 1], [9, 15], [10, 1], [10, 15], [11, 1], [11, 15], [11, 31]].filter(function (m, i) { return W >= 420 || i % 2 === 0; }).map(function (m) { return new Date(Date.UTC(2026, m[0], m[1])); })).tickFormat(d3.utcFormat('%-d/%m')).tickSizeOuter(0));
+      svg.append('g').attr('transform', 'translate(' + mg.l + ',0)').call(d3.axisLeft(y).ticks(5).tickFormat(f0).tickSize(-(W - mg.l - mg.r))).call(function (g) { g.select('.domain').remove(); });
+      svg.append('text').attr('class', 'mp-axis-label').attr('x', mg.l).attr('y', 10).text('ha');
+      HITOS.forEach(function (h, i) {
+        var p = h[0].split('-'), xx = x(new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])));
+        svg.append('line').attr('x1', xx).attr('x2', xx).attr('y1', mg.t).attr('y2', H - mg.b).style('stroke', 'var(--cds-chart-axis)').style('stroke-dasharray', '2 2');
+        svg.append('text').attr('class', 'mp-axis-label').attr('x', xx + (i === 2 ? -4 : 4)).attr('y', mg.t - 20 + (i === 1 ? 14 : 0)).attr('text-anchor', i === 2 ? 'end' : 'start').text(h[1]);
+      });
+      svg.append('path').datum(buenos).attr('d', d3.line().x(function (p) { return x(p.x); }).y(function (p) { return y(p.y); }))
+        .style('fill', 'none').style('stroke', '#e8a46a').style('stroke-width', 2.2);
+      svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', function (p) { return x(p.x); }).attr('cy', function (p) { return y(p.y); }).attr('r', 3.4)
+        .style('fill', function (p) { return p.raro ? 'rgba(200,190,180,.55)' : '#e8a46a'; })
+        .append('title').text(function (p) { return dia(p.fecha) + ': ' + f2(p.y) + ' ha' + (p.raro ? ' (posible error del método)' : ''); });
     };
     dibuja();
     var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(dibuja, 200); });
