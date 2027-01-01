@@ -1644,11 +1644,23 @@ dash.draw('ch-mn', function (el) {
   Promise.all(['limites.geojson', 'agua_diaria.geojson', 'cambio.geojson', 'frecuencia.geojson', 'observaciones.csv', 'comparacion.csv', 'serie_2026.csv'].map(cargar))
     .then(function (r) {
       D.lim = r[0]; D.agua = r[1]; D.cambio = r[2]; D.frec = r[3]; D.obs = r[4]; D.comp = r[5]; D.serie = r[6];
+      /* Fechas de 2026 posteriores al período de comparación (serie_2026.csv): se agregan a los botones del mapa con su
+         superficie y el volumen estimado con la misma fórmula (V = 0,104 × A^1,42). Si aún no hay contorno del agua
+         para esa fecha en agua_diaria.geojson, el mapa lo avisa. No entran en el gráfico año por año. */
+      var ultObs = D.obs.filter(function (o) { return o.anio === '2026'; }).map(function (o) { return o.fecha; }).sort().pop() || '';
+      (D.serie || []).forEach(function (r) {
+        if (r.fecha > ultObs && !D.obs.some(function (o) { return o.fecha === r.fecha; })) {
+          var m2 = +r.agua_ha * 1e4;
+          D.obs.push({ fecha: r.fecha, anio: r.fecha.slice(0, 4), area_m2: m2, area_ha: +r.agua_ha, volumen_hm3: 0.104 * Math.pow(m2, 1.42) / 1e6, fraccion_clara: r.claro, extra: true });
+        }
+      });
+      D.obs.sort(function (a, b) { return a.fecha < b.fecha ? -1 : 1; });
+      D.obsVentana = D.obs.filter(function (o) { return !o.extra; });
       var reg = D.lim.features.find(function (f) { return f.properties.tipo === 'region_medida'; });
       if (reg) { var rl = L.geoJSON(reg, { style: { color: '#e8a46a', weight: 1.5, fill: false, dashArray: '4 3' } }).addTo(base); map.fitBounds(rl.getBounds(), { padding: [10, 10] }); }
       var pt = D.lim.features.find(function (f) { return f.properties.tipo === 'punto_interes'; });
       if (pt) L.circleMarker([pt.geometry.coordinates[1], pt.geometry.coordinates[0]], { radius: 5, color: '#fff', weight: 2, fillColor: '#c8763a', fillOpacity: 1 }).bindTooltip('Punto de interés del análisis').addTo(base);
-      var fechas = D.obs.map(function (o) { return o.fecha; }).sort();
+      var fechas = D.obs.filter(function (o) { return D.agua.features.some(function (f) { return f.properties.fecha === o.fecha; }); }).map(function (o) { return o.fecha; }).sort();
       st.fecha = fechas[fechas.length - 1]; st.anio = st.fecha.slice(0, 4);
       resumen(); botones(); dibujar(); grafico(); serie();
     })
@@ -1696,7 +1708,9 @@ dash.draw('ch-mn', function (el) {
       dato.appendChild(document.createTextNode(o ? f2(+o.area_ha) + ' ha' : 's/d'));
       var sm = document.createElement('small'); sm.textContent = o ? 'Volumen estimado: ' + f2(+o.volumen_hm3) + ' millones de m³' : ''; dato.appendChild(sm);
       leyenda([['#4fb3ff', 'Agua detectada en esa fecha'], ['transparent', 'Línea punteada: área analizada']]);
-      ex.textContent = 'Elige un año y una fecha. Solo aparecen las fechas con imagen sin nubes sobre el tranque.';
+      ex.textContent = 'Elige un año y una fecha. Solo aparecen las fechas con imagen sin nubes sobre el tranque.' +
+        (!f.length && o ? ' Para esta fecha está medida la superficie, pero todavía no está publicado el contorno del agua, así que el mapa no lo dibuja. La imagen en color natural de ese día está más abajo.' : '') +
+        (o && o.extra ? ' Esta fecha es posterior al período que se compara entre años (15 de noviembre al 15 de diciembre).' : '');
     } else if (st.modo === 'cambio') {
       var col = { 'Agua en ambos años': '#7f8c99', 'Agua nueva en 2026': '#4fb3ff', 'Agua que había en 2025 y ya no': '#ec8467' };
       capa = L.geoJSON(D.cambio, { style: function (x) { var c = col[x.properties.descripcion] || '#888'; return { color: c, weight: .5, fillColor: c, fillOpacity: .6 }; } }).addTo(map);
@@ -1719,7 +1733,7 @@ dash.draw('ch-mn', function (el) {
     var dibuja = function () {
       el.replaceChildren();
       var W = Math.max(280, el.clientWidth), H = 240, mg = { t: 12, r: 14, b: 26, l: 40 };
-      var pts = D.obs.map(function (o) { var p = o.fecha.split('-'); return { anio: o.anio, fecha: o.fecha, x: new Date(Date.UTC(2000, +p[1] - 1, +p[2])), y: +o.area_ha }; });
+      var pts = D.obsVentana.map(function (o) { var p = o.fecha.split('-'); return { anio: o.anio, fecha: o.fecha, x: new Date(Date.UTC(2000, +p[1] - 1, +p[2])), y: +o.area_ha }; });
       var x = d3.scaleUtc().domain([new Date(Date.UTC(2000, 10, 14)), new Date(Date.UTC(2000, 11, 16))]).range([mg.l, W - mg.r]);
       var y = d3.scaleLinear().domain([0, d3.max(pts, function (p) { return p.y; }) * 1.1]).nice().range([H - mg.b, mg.t]);
       var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('role', 'img').attr('aria-label', 'Superficie de agua del tranque Pérez Caldera por fecha, de 2020 a 2026');
