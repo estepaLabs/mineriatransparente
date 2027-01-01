@@ -11,6 +11,11 @@ y contratada por la empresa.
 
 Uso:
     python scripts/cargar_reportes_sma.py CARPETA_CON_LOS_ZIP_DESCOMPRIMIDOS
+    python scripts/cargar_reportes_sma.py --agregar CARPETA_CON_ZIP_NUEVOS
+
+Con --agregar se conservan las filas que ya están en monitoreo_mut.csv y solo se suman las muestras nuevas
+(por ejemplo, al cargar los reportes de uno o dos días). Sin --agregar, el archivo se rehace con lo que haya
+en la carpeta.
 
 Escribe data/los-bronces/sma/monitoreo_mut.csv. Cada fila lleva el enlace al adjunto del SNIFA de donde sale.
 Si una misma muestra aparece en más de un reporte, se guarda una sola vez (la del reporte más antiguo).
@@ -68,13 +73,19 @@ def dia_reporte(ruta):
     return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else ""
 
 
-def main(carpeta):
+def main(carpeta, agregar=False):
     adjuntos = {}
     with open(DOCS, encoding="utf-8") as f:
         for d in csv.DictReader(f):
             if d["tipo"] == "Adjunto del reporte diario" and d["reporte_de"]:
                 adjuntos[d["reporte_de"]] = d
     filas, vistos = [], set()
+    if agregar and SALIDA.exists():
+        with open(SALIDA, encoding="utf-8") as f:
+            for x in csv.DictReader(f):
+                filas.append(x)
+                vistos.add((x["punto"], x["fecha"], x["hora"], x["parametro"], x["grupo"]))
+    previas = len(filas)
     planillas = sorted(glob.glob(str(Path(carpeta) / "**" / "3.[23]*.xlsx"), recursive=True), key=dia_reporte)
     for ruta in planillas:
         rep = dia_reporte(ruta)
@@ -87,13 +98,14 @@ def main(carpeta):
             if not r[0] or r[5] is None or r[5] == "":
                 continue
             fe = fecha(r[7])
-            clave = (r[0], fe, r[3], r[8])
+            hora = fe.strftime("%H:%M") if fe.hour or fe.minute else (HORAS_3_DIC.get(r[0], "") if fe.strftime("%Y-%m-%d") == "2026-12-03" else "")
+            clave = (r[0], fe.strftime("%Y-%m-%d"), hora, r[3], r[8])
             if clave in vistos:
                 continue
             vistos.add(clave)
             filas.append({
                 "fecha": fe.strftime("%Y-%m-%d"),
-                "hora": fe.strftime("%H:%M") if fe.hour or fe.minute else (HORAS_3_DIC.get(r[0], "") if fe.strftime("%Y-%m-%d") == "2026-12-03" else ""),
+                "hora": hora,
                 "punto": r[0],
                 "lugar": NOMBRES.get(r[0], r[0]),
                 "parametro": r[3],
@@ -113,8 +125,9 @@ def main(carpeta):
         w = csv.DictWriter(f, fieldnames=list(filas[0].keys()), lineterminator="\n")
         w.writeheader()
         w.writerows(filas)
-    print(len(filas), "resultados en", SALIDA.relative_to(RAIZ))
+    print(len(filas), "resultados en", SALIDA.relative_to(RAIZ), f"({len(filas) - previas} nuevos)")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else ".")
+    args = [a for a in sys.argv[1:] if a != "--agregar"]
+    main(args[0] if args else ".", agregar="--agregar" in sys.argv[1:])
