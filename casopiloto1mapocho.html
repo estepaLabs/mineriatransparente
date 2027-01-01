@@ -202,6 +202,11 @@ a { color: #e8a46a; }
 .emb-grupo button:hover { color: var(--color-fg); }
 #emb-fondos::before { content: 'Fondo:'; font-size: .85rem; color: var(--color-fg-muted); align-self: center; margin-right: 2px; }
 .emb-nota-fondo { color: #e8a46a; }
+.emb-fotos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--cds-gap-sm, 10px); margin: var(--cds-gap-sm, 10px) 0; }
+@media (max-width: 820px) { .emb-fotos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.emb-foto { margin: 0; }
+.emb-foto img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 6px; border: 1px solid var(--color-border-line); }
+.emb-foto figcaption { font-size: .82rem; color: var(--color-fg-muted); margin-top: 4px; line-height: 1.35; }
 .emb-grupo button.activo { border-color: rgba(200,118,58,.7); color: #e8a46a; background: rgba(200,118,58,.14); }
 .emb-fila { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 18px; }
 @media (max-width: 760px) { .emb-fila { grid-template-columns: 1fr; } }
@@ -496,6 +501,27 @@ a { color: #e8a46a; }
           <p class="mp-sub emb-nota-fondo" id="emb-nota-fondo" hidden></p>
         </div>
       </div>
+      <h3 class="emb-h3">El tranque en imágenes de color natural</h3>
+      <p class="mp-sub">Imágenes del satélite Sentinel-2 en color natural, de la misma zona y en orden de fecha. La laguna del tranque es la mancha de agua alargada del centro; al sur está el muro y, bajo él, la superficie gris del depósito de relaves. El color del agua en una imagen satelital depende de la luz, la bruma y el procesamiento, y no indica por sí solo qué contiene. Solo las fechas del 28 de noviembre y del 3 de diciembre están en la medición de superficie de esta sección. Al hacer clic en una imagen se abre en tamaño completo.</p>
+      <div class="emb-fotos">
+        <figure class="emb-foto">
+          <a href="img/tranque/sentinel2-perez-caldera-2026-11-28.jpg" target="_blank" rel="noopener"><img src="img/tranque/sentinel2-perez-caldera-2026-11-28.jpg" alt="Imagen satelital en color natural del tranque Pérez Caldera el 28 de noviembre de 2026" loading="lazy" width="1200" height="1202"></a>
+          <figcaption>28 de noviembre de 2026. Tres días después del derrame del 25 de noviembre.</figcaption>
+        </figure>
+        <figure class="emb-foto">
+          <a href="img/tranque/sentinel2-perez-caldera-2026-12-03.jpg" target="_blank" rel="noopener"><img src="img/tranque/sentinel2-perez-caldera-2026-12-03.jpg" alt="Imagen satelital en color natural del tranque Pérez Caldera el 3 de diciembre de 2026" loading="lazy" width="1200" height="1202"></a>
+          <figcaption>3 de diciembre de 2026.</figcaption>
+        </figure>
+        <figure class="emb-foto">
+          <a href="img/tranque/sentinel2-perez-caldera-2026-12-08.jpg" target="_blank" rel="noopener"><img src="img/tranque/sentinel2-perez-caldera-2026-12-08.jpg" alt="Imagen satelital en color natural del tranque Pérez Caldera el 8 de diciembre de 2026, con bruma y nubes" loading="lazy" width="1200" height="1202"></a>
+          <figcaption>8 de diciembre de 2026. Con bruma y nubes sobre parte de la imagen.</figcaption>
+        </figure>
+        <figure class="emb-foto">
+          <a href="img/tranque/sentinel2-perez-caldera-2026-12-28.jpg" target="_blank" rel="noopener"><img src="img/tranque/sentinel2-perez-caldera-2026-12-28.jpg" alt="Imagen satelital en color natural del tranque Pérez Caldera el 28 de diciembre de 2026" loading="lazy" width="1200" height="1202"></a>
+          <figcaption>28 de diciembre de 2026. Un día después de que empezó el bombeo de la solución acumulada en el tranque.</figcaption>
+        </figure>
+      </div>
+      <p class="mp-sub">Fuente: contiene datos modificados de Copernicus Sentinel (2026), del programa Copernicus de la Agencia Espacial Europea y la Unión Europea.</p>
       <h3 class="emb-h3">Superficie de agua, año por año</h3>
       <p class="mp-sub">Hectáreas de agua del tranque Pérez Caldera, en la faena Los Bronces, en cada fecha con imagen despejada, del 15 de noviembre al 15 de diciembre. Al posar el cursor sobre un punto se muestra su valor.</p>
       <div class="mp-chart" id="emb-grafico"></div>
