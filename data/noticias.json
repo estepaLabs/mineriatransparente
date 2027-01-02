@@ -1,9 +1,85 @@
 {
- "actualizado": "2027-01-02T00:50:25.040883+00:00",
- "ultima_ronda_completa": "2027-01-02T00:50:25.040883+00:00",
- "total": 3980,
+ "actualizado": "2027-01-02T05:22:10.213432+00:00",
+ "ultima_ronda_completa": "2027-01-02T05:22:10.213432+00:00",
+ "total": 3984,
  "fuente": "Google News y Bing News (RSS). Se guardan solo título, medio, fecha y enlace.",
  "noticias": [
+  {
+   "titulo": "Mina Los Bronces: cuarto sumario y suspensión gremial",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOEp5Y3dUVWNpSk1GRjlaQXRWMnJsRDNTdzh5TENLTzZZXy1ka3Fvay1fOTZEMzR4WDFQdEpvaUhfQjVqZXFnYUJrNUhaTkQzcVg0aDk4UWs4V3laR2dtcEhtY2ZBZG1rcGZuZDZkdm1WelprdE5fRVliako2UzF0ZVNlRFFGaDRCQ29xQWFrUWFBQmVYQllDWFFMUlJIYmVy?oc=5",
+   "fecha": "2027-01-02T03:33:45+00:00",
+   "medio": "Acero y Roca | Magazine Minero",
+   "id": "7d23f68bf7e2c71d",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-02T05:22:10.213432+00:00",
+   "grupo": "7d23f68bf7e2c71d"
+  },
+  {
+   "titulo": "Trabajadores heridos tras explosión en mina de oro en Andacollo presentan demandas por $100 millones",
+   "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVVNGVkRKOW04UXlfZzFzSVVfUjI4WWJFVUJGNnc0M1FpczNhcHBlVUhIdXZjbU95SVhDYzdjMUplSWFpcDBlZVFzcGN0bWZfOXlOdHk4VTRNZDk1RFJRX05ScHZmdWhJcnIzTXFYdkxzWGN0Ty1aaklwSENQR2QtSlhKbVFNY3N3YzNOaEZBYk1qTHpqdjhQNG9iVXV5TUJnTHhxTEt2YmlLbTh5dlVjZi1EVHFJSTFYVGxUYXV4SjlhYm1JR1dWblZ6RVNNdElPSDdhSGlqbW5zY0JwNllZcEg2blNZQUttdnMxdkpEeGdIUW4zMk1UTEtSNA?oc=5",
+   "fecha": "2027-01-02T03:22:57+00:00",
+   "medio": "BioBioChile",
+   "id": "840b250e44e31bf3",
+   "tipo": "prensa",
+   "faenas": [
+    "carmen-de-andacollo"
+   ],
+   "tipos": [
+    "accidente"
+   ],
+   "subcuencas": [],
+   "regiones": [
+    "Coquimbo"
+   ],
+   "recolectada": "2027-01-02T05:22:10.213432+00:00",
+   "grupo": "840b250e44e31bf3"
+  },
+  {
+   "titulo": "Chile anuncia probable negociación con EE.UU. sobre arancel del 15% al cobre",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFpsZ2VuMHZTc00tb3FIYWVsTTJsVEY1dk5ucGhxSU5MVWE1eWt4UEh0QmdsRWliYkh1Z3VENWRHTnVVUUl1Z3ZUNm1EZmZaa0ROcDA4RjFTb1NLLWZ0OFg0d2dPc2EyYkppQklnQVdUVV83SGY2SEdSRFc1TWVDemRscXdLY1MxZ3dFbWFWSkFUMWFjMkF4MUtWMDY3WVpSM2VhSnRFTdIBpwFBVV95cUxQTzFxUFprU0tXTzlsUzh2RTBBcndfaG42ZDlMLU02djNWRTNKeERNcHNhMG9kcERvbHVBUGVzSmw4LWJaM2NSY1ZSeG5WamtFcUFFMHZlVkJZNWdDUkNGVTA4MnpVV2lkOVVzOGNsNXdjZjExQy13YWJUZ1BmRnNjY1Q5ZFBoY2hHNVltQ09uQ043dXhMajJMRWxLQzRDaDU1eGNaaG9aSQ?oc=5",
+   "fecha": "2027-01-02T02:00:39+00:00",
+   "medio": "DW.com",
+   "id": "0cba7108a6ac7681",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2027-01-02T05:22:10.213432+00:00",
+   "grupo": "2f9ccc20f9f33619"
+  },
+  {
+   "titulo": "Capstone Copper Mantoverde lleva la magia del circo a las familias de El Salado y Flamenco en la Región de Atacama",
+   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdi1hZjVZVGJReHZ5X2Z0Z3lqbE16aUkwdzBqRDNWU29GYUJHSGVqMnZtdDBFc0c0V0UzXzk2SU1LWS03T2pyUFFnQnozeXhsWUI2UlVfRFdoblNOYjVMRkEyMTFoOVdqLXhyRVh2OTZ3VXRpdWV3cTNLQzdhbkhnSFZCVHdMR3J2dDhUZmhkZ1hlUFcxWmJlWnhLLWdFZ2hGZUZsNE5kOVFLREtKLUNWR0ZtcURPcnVyX2RRTVVGTlcyQmNpOTlQRjRBTlJTRkZjQjRJMzFWZHE5dE0xa1h5MHlNdkRIdWZ2UHgw?oc=5",
+   "fecha": "2027-01-02T01:12:47+00:00",
+   "medio": "RadioGennesis",
+   "id": "39627c3ba68357f2",
+   "tipo": "prensa",
+   "faenas": [
+    "mantoverde"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Atacama"
+   ],
+   "recolectada": "2027-01-02T05:22:10.213432+00:00",
+   "grupo": "ea54a9de902095e1"
+  },
   {
    "titulo": "Los Bronces y el sentido de la catástrofe",
    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV1A4WHJvMDhEWW4yMFBjN1FUUnAtWDIteFE2N3BZcVdkaEJHV2hiSjNKbDVFY3pEb3J4ekhNZmhzZ2dXSGFCNVZ2VmhCNUszSm1kcXdiZ0ZkYzhmRi1wNnlhSEctcWFUV2xZZ3JWZjlSU2g5SFB5ZWRlWWJKTjNaXzJyYnBJbVJZTVdPZmJIcTI4R1RWd0xSUmZCMDY?oc=5",
@@ -63,6 +139,24 @@
    ],
    "recolectada": "2027-01-02T00:50:25.040883+00:00",
    "grupo": "0fe8beb95ab25d5b"
+  },
+  {
+   "titulo": "El papel clave que juega una mayor fiscalización en el desarrollo minero",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTXE1QWNTdnBMdzBia3lqaGdmY1hzOVQ0YXlHZE9CczNXd2R6bzlSV00xNHNqNmpkX2F1aDF1MzJvb3kzcVJ0dnJoQWJuZVJsX3VXZ1dSSy16WFhVMU5NcjNyUjQ1a0d2b0hTVWRwSWxLWXpJU0N4TVVLWkJfQ3J4WWV1MjJ3cnZZdFF4X2xBSndZaGFjRERIWmpMT1VZVzN5ckU1dDF1SXh2Q0lSdFY2WXNjYTRJaWd10gHaAUFVX3lxTE5TLUZUUE9nOXBNVHBfWTVHd09hMzQtR1QwSldJSmlYRXBteW11ZkNhZWxKUW1HTjcyOHRRXzdvTmRxd3Y3X0VfS3EtdXVZdnc2MFVQQUFsUUF0VXpNUW9qZElvRW01Qms5SmZWSGZ4aFp5X3NKaDd4VlNENWlWay05bF9yQmRmSV9YVF9OTnZWcG4zdjJBV3BOSTdKVTlYbDJiVm5ic3FKQkNVb0lrRFE3MmhVM05lOS1oUUNaQnpnVWZfME1kZUlyTEQ5b2Jrb2tORXZ1VFdwWUZn?oc=5",
+   "fecha": "2027-01-01T23:30:00+00:00",
+   "medio": "La Tercera",
+   "id": "70cb5c739e845cf1",
+   "tipo": "prensa",
+   "faenas": [
+    "general-nacional"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Nacional"
+   ],
+   "recolectada": "2027-01-02T05:22:10.213432+00:00",
+   "grupo": "70cb5c739e845cf1"
   },
   {
    "titulo": "Seremi de Salud abre cuatro sumarios sanitarios contra Los Bronces por emergencia en el río Mapocho",
@@ -159,6 +253,26 @@
    ],
    "recolectada": "2027-01-02T00:50:25.040883+00:00",
    "grupo": "a2a233e06937a5e5"
+  },
+  {
+   "titulo": "Gobierno afirma que deshielos en Los Bronces están bajo control",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUJOZ1lyTlpYZFFxNEpPM0F1M0VvM1AxWFlyY3lLaGU0ZkktS3lxZjh5WUdNcXUyQmNNQV9FSDFUSmxlVml5VHJqMjJtalJmZ1RWOUE0dEJ3ZHVPaVA5LW1zNmlxeWJMS1ZRWmMtdERYb3NsWXlGVDZIWUUyTWRpWjdMX3YxbjZIMUl2Y1dKMFhqeWxCQ3dPUHF0Y0k?oc=5",
+   "fecha": "2027-01-01T19:20:27+00:00",
+   "medio": "https://estapasando.cl/",
+   "id": "85b25d55b9ab2769",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-02T05:22:10.213432+00:00",
+   "grupo": "16f4a6744680fb6f"
   },
   {
    "titulo": "El litio pierde la mitad de su valor máximo de 2026 y Cochilco anticipa presión sobre los precios en 2027",
@@ -390,6 +504,26 @@
    ],
    "recolectada": "2027-01-01T17:50:29.700517+00:00",
    "grupo": "58c7fae1dd93af7e"
+  },
+  {
+   "titulo": "La Sociedad Nacional de Minería de Chile suspendió a Anglo American y podría expulsarla por la crisis de Los Bronces",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVGxRcnRTTmVxY2RYeHk1WjdnMGVKZnBiZ094QU5YS0Eycll1MkdpZG1YVzN1OVUzMkd3NXZjQ1VNUlhZUWxqMjA5MU5Tc3hQUDFwUVd4a1lhREpPREF0ZUZ5elpVaC1PdjVQSVBEVVlFbWtmSFpMNDA2Q3p1bU1pd2R5cnFaVWN5WGNBSzhObXFNRU83a1dyeDZ4eUQyUlZNdWhlNW1HaHk2YUdfTExJR2dmM0Z0NFBsNVg2MDA4bGk5N1FZTUVrdy02YWl1ZWxmTzJCbGU0a1UwX0s5WUo4WExFTFBldi13RTFPdU9xX2RleHlXMWdsRllfQVhkVGJZVllxV29xYzfSAY4CQVVfeXFMUHNuOEwwRXROU3ZfR3dsWkhTWjVYb2VCWElDX3QybXRVWWtxbWV6UUozbU5ZeU95QW9VSnoxN1oySlJXNVNIdXlMUFlwdTAxdmJBUk42SDYxZlZmSUNJRTN6cWRYY2J4SWNDc3BfWWZvRGVGT2N4aEo4ODJwUENSMnNDa3VwY01ETjE0SDhLNjFEWF80eVlNQ1ppOEVndTFnNFFRYzBRdXp3WnBYYjNfSnlDY2lUNW1KTDdzWk44bVFiU2FOQTdfd2wwNVh6NjhiT1ZRWlJDSVd2emRnSWxOUFk5anlKWUM5RFRqT3dUemVzYnJDSWJGUWtlTkhUUXpEYnVzSVhsNlBiUkMwcDZ3?oc=5",
+   "fecha": "2027-01-01T12:21:08+00:00",
+   "medio": "Minería & Desarrollo",
+   "id": "72395841bafa0a68",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-02T05:22:10.213432+00:00",
+   "grupo": "72395841bafa0a68"
   },
   {
    "titulo": "Trabajo Minería: Finning abre 30 vacantes en el norte",
@@ -14262,6 +14396,26 @@
    ],
    "recolectada": "2026-12-28T17:51:02.016984+00:00",
    "grupo": "e4f17170e30eed85"
+  },
+  {
+   "titulo": "Anglo American dice no retomará operaciones en mina chilena Los Bronces hasta completar reparaciones",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNEUzNmREUjBUUDV3OEpmbnBpR3F0RUFJZjFwSGZrTmhzZ1dlV216ZWZhTFBzREtTYlhSU0R6Z1JJTE5UbDlsMUd1Z2JOWHpfN1pWdzBuV2tSalkwUGs5REQ3SmlZSjl3ZUxIOGk2WjZ6elhnaVRpV1JLN2hCNTN3VjIwYUdibjZYN1F5bk9aZGpzNS1RQWtqeWhTMkRrM2g4S0p6NA?oc=5",
+   "fecha": "2026-12-28T12:42:12+00:00",
+   "medio": "Yahoo Finanzas",
+   "id": "8b1e297fd1fad1c5",
+   "tipo": "prensa",
+   "faenas": [
+    "los-bronces"
+   ],
+   "tipos": [],
+   "subcuencas": [
+    "Mapocho alto (río San Francisco)"
+   ],
+   "regiones": [
+    "Metropolitana"
+   ],
+   "recolectada": "2027-01-02T05:22:10.213432+00:00",
+   "grupo": "31ead006037ca43c"
   },
   {
    "titulo": "Anglo American dice no retomará operaciones en mina chilena Los Bronces hasta completar reparaciones",
@@ -53326,6 +53480,24 @@
    "grupo": "656a22661b2ae571"
   },
   {
+   "titulo": "Lundin Mining Candelaria reforzó el sentido de alerta y el compromiso con la Seguridad en una nueva jornada de Pausa por la Vida",
+   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZklieHhXV1Q5UURabWVxN0I4UlZHcmYzdURrNEU2OGRoUXFBV1NRZlE3NXB1UU9MSDdJa1E1ZS0wS2hQV25LYktLSndlRE9ObGs1ZlBSTnJ6Z255MnNCTVRoRVpfY2wwbUNGMkdRaU1sT1lNMGJGRzRHc010MjU4QWtpMXozbE5SbmlaMU9kb2tHdjNlSkVtYXJieUEtMTdnck1LcVVjX05TSndRenF3SXl2VmNtcXRoOF96NEF5TFlxWFN6czZwWVBIVFZrcm0wZXByU1UtMVNHUmsxXzUteFJOQVplYkFqZjAySDRR?oc=5",
+   "fecha": "2026-12-18T15:32:46+00:00",
+   "medio": "Portal Minero",
+   "id": "2e583470735b3e31",
+   "tipo": "prensa",
+   "faenas": [
+    "candelaria"
+   ],
+   "tipos": [],
+   "subcuencas": [],
+   "regiones": [
+    "Atacama"
+   ],
+   "recolectada": "2027-01-02T05:22:10.213432+00:00",
+   "grupo": "f7b28e217dcf8e08"
+  },
+  {
    "titulo": "PDI y Fiscalía realizan peritajes en mina Los Bronces por descargas al estero San Francisco",
    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTGVoT2I0cmdKenE1bFFMODRpV2I0dXA4ZE9qakEwNU9iRDZuT2FfUlQ3UFFmcG0tWlZ2dXBhcUJqX3Mza0UzYjJ2WHFCVUdIZ1JyVnhGcmpNak10R3QwdDJlUWQ1R3dYUDA0VkhJMEtyaFRTYTYtdUhsU282bmh6VF9jOHFsd3l5N0p4Y1QtT0FWMWh3OEZqNUFxTzg4RXh0SXUwMkROME9GM1EwWndETzlpQmJaaWpYWS1RZ0k1bFJpa19IZFHSAdoBQVVfeXFMUEhtN08xVExQdnVRcmFBS01PTXZkNGQ3ZkhzR0wtdnZfanc0b1dfS3lRV3djV201WVlDdFNvY1EySW5BcDRmS0Zsb0dLaXE4bXZnR0xoeU1XZWxoOUJzaVZYcjJLM1NYTjhUZy1QaVkzQXdzT3l2R256RU5LR3ljVXVzaEFfVUJWLTlvbGVoZ19ERWtabEl1d1kzN1RVcC1RUzVzcTV6YWllZzMwMVFKQUVEMnExRHJ6amtESi05WVVlbm1rN0NJOVp6dHRZLU1zaUFFOVJyS1JNVnc?oc=5",
    "fecha": "2026-12-18T15:32:23+00:00",
@@ -75996,7 +76168,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-24T15:41:00.325431+00:00",
-   "grupo": "cbcd3608f5077c73"
+   "grupo": "dbf3039a798084c2"
   },
   {
    "titulo": "Chile: Collahuasi recupera permiso ambiental para su planta desaladora y proyecto de expansión minera",
@@ -76016,7 +76188,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "cbcd3608f5077c73"
+   "grupo": "dbf3039a798084c2"
   },
   {
    "titulo": "Atacama da la bienvenida a la final del Copec RallyMobil 2026, con tres pasadas por el interior de Mina Candelaria",
@@ -76144,7 +76316,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "cbcd3608f5077c73"
+   "grupo": "dbf3039a798084c2"
   },
   {
    "titulo": "Codelco abre 4 ofertas laborales en El Teniente hasta el 9 de diciembre: estos son los cargos en O’Higgins",
@@ -76163,7 +76335,7 @@
     "O'Higgins"
    ],
    "recolectada": "2026-12-19T18:12:35.625778+00:00",
-   "grupo": "7a570f8f9f37cf9f"
+   "grupo": "fc166cd8dc8540a3"
   },
   {
    "titulo": "Operadores, eléctricos y electromecánicos: Minera San Gerónimo busca trabajadores en Coquimbo",
@@ -76272,7 +76444,7 @@
     "O'Higgins"
    ],
    "recolectada": "2026-12-28T17:51:02.016984+00:00",
-   "grupo": "7a570f8f9f37cf9f"
+   "grupo": "fc166cd8dc8540a3"
   },
   {
    "titulo": "Codelco abre 4 ofertas laborales en El Teniente hasta el 9 de diciembre: estos son los cargos en O’Higgins",
@@ -76291,7 +76463,7 @@
     "O'Higgins"
    ],
    "recolectada": "2026-12-19T20:39:01.221394+00:00",
-   "grupo": "7a570f8f9f37cf9f"
+   "grupo": "fc166cd8dc8540a3"
   },
   {
    "titulo": "Codelco abre 4 ofertas laborales en El Teniente hasta el 9 de diciembre: estos son los cargos en O’Higgins",
@@ -76309,7 +76481,7 @@
     "O'Higgins"
    ],
    "recolectada": "2026-12-19T20:39:01.221394+00:00",
-   "grupo": "7a570f8f9f37cf9f"
+   "grupo": "96c494f892b05eba"
   },
   {
    "titulo": "Codelco abre 4 ofertas laborales en El Teniente hasta el 9 de diciembre: estos son los cargos en O’Higgins",
@@ -76327,7 +76499,7 @@
     "O'Higgins"
    ],
    "recolectada": "2026-12-20T02:38:44.719072+00:00",
-   "grupo": "7a570f8f9f37cf9f"
+   "grupo": "96c494f892b05eba"
   },
   {
    "titulo": "Codelco abre 4 ofertas laborales en El Teniente hasta el 9 de diciembre: estos son los cargos en O’Higgins",
@@ -76551,7 +76723,7 @@
     "Tarapacá"
    ],
    "recolectada": "2026-12-20T20:10:34.020360+00:00",
-   "grupo": "cbcd3608f5077c73"
+   "grupo": "dbf3039a798084c2"
   },
   {
    "titulo": "Resilmin: ciencia y tecnología buscan nuevas respuestas al desafío de los relaves mineros en Antofagasta",
@@ -77129,98 +77301,6 @@
    ],
    "recolectada": "2026-12-20T23:41:28.445595+00:00",
    "grupo": "825128668b44841c"
-  },
-  {
-   "titulo": "Atacama necesitará cerca de 6.000 nuevos trabajadores para la gran minería al 2034",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVG94c1lzWFlDTFA3cml5SW9vTHpubTdvWTFESGM3LVNUNXFIcVp4SWJwSnJqZ0lTaFlMRklSX3hrNm5jc3lWYWwxdGg2czZ4VkticWViXzVZNWk5WVFhZW5DeDY4dU9nX3VuZDVZYlhEdFM2NW9mMEx5SEhIN3JpUzFrbDk2a3BNQUhabWhwUzVueDJBbzRoTGZJVldSZThxN09uTE5iQ19GNXZGMWhnUUV5Y2tfQlBRQ1M1ZQ?oc=5",
-   "fecha": "2026-12-04T08:00:00+00:00",
-   "medio": "Portal Minero",
-   "id": "2c711f32f2378544",
-   "tipo": "prensa",
-   "faenas": [
-    "general-atacama"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Atacama"
-   ],
-   "recolectada": "2026-12-25T11:50:36.790645+00:00",
-   "grupo": "e5bf938424853f59"
-  },
-  {
-   "titulo": "Codelco abre 4 ofertas laborales en El Teniente hasta el 9 de diciembre: estos son los cargos en O’Higgins",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdncwTlRMZ3V0aWZUMWsxZjFsV1o5NUVJbnFMRDBfUksyX19aaWg5aUpUcTMzNzU0dG0wV19NTDFvY3FsMDNISGVHVGNVTnlLRGtaenlfMlplRUVONTZTUkJSN05pWWZHU01uWmNSc2d1OEZZUmtZeGN1TS0zMlFuWXJCTlhjOWVuRW1JN1l5NFJGdmE1b25va0lhM2E4V2dlSFY4dF9Ed0tsQjRaYnBaOWJkYVJkNGRQQ2RXMWNxeEZ5b0U?oc=5",
-   "fecha": "2026-12-04T08:00:00+00:00",
-   "medio": "elnortero.cl",
-   "id": "7a570f8f9f37cf9f",
-   "tipo": "prensa",
-   "faenas": [
-    "general-ohiggins"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "O'Higgins"
-   ],
-   "recolectada": "2026-12-29T06:24:53.973774+00:00",
-   "grupo": "7a570f8f9f37cf9f"
-  },
-  {
-   "titulo": "[The Clinic] SEA ratifica aprobación ambiental a desaladora de Collahuasi, que había sido impugnada por el Tribunal Ambiental – Fundación Terram",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYUJQQWozWDZ0YWQxdTlJaVNFbVkzdmhHM0ViNVl5WUpZX2xxZlU5T1J3TkNGeXZRMC1NTzAtb2F0THd6OUtlRDdPWXd0c1BNZkFtMEpfdDlpRWlWd2NubjRyQWFWTktwOS13RTVSbFFRV3NhUHR6dkpIYzVQZjlaSnpPQWwtcTd3dFlUSVE1RnJha2VGWjhITXZNVF9fdzVMT1lqUEJDWHh1Rm1ZWEU0alBWUEJvRU1VenJNajdGel9SeHBoSFBpZ2Y4QjNOQXo3X3huNE5Ob0RlOVllblE?oc=5",
-   "fecha": "2026-12-04T08:00:00+00:00",
-   "medio": "Fundación Terram",
-   "id": "cbcd3608f5077c73",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi"
-   ],
-   "tipos": [
-    "agua-uso"
-   ],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-29T11:50:48.216985+00:00",
-   "grupo": "cbcd3608f5077c73"
-  },
-  {
-   "titulo": "Collahuasi obtiene nueva RCA para C20+ tras una revisión que reabrió su evaluación",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWNiVUdNaUpyQzJZb2ZPMkZhcElQUkRqMndGQ1lqZVEyYU5EcTZYcnJjTGdfMmpqSHdGY1BzeUtFbFJ3c0dKdzREYnJKZmRCcEpNcDl6N3B4Vm5tcHpZQlY0MHBsVmdiOWxIZXlNbnVDZW0xVWU0Qms0MGY5eTBKQ2ZGSlMzYUk3Z2V4UGVFNzA0cUlaNFlKc2FHaHpaQVlyVjBOYklXSQ?oc=5",
-   "fecha": "2026-12-04T08:00:00+00:00",
-   "medio": "Revista Digital Minera REDIMIN",
-   "id": "4f0ba5544676a96e",
-   "tipo": "prensa",
-   "faenas": [
-    "collahuasi"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Tarapacá"
-   ],
-   "recolectada": "2026-12-29T11:50:48.216985+00:00",
-   "grupo": "4f0ba5544676a96e"
-  },
-  {
-   "titulo": "Atacama necesitará casi 6 mil trabajadores para la minería hacia 2034: ¿Por qué urge preparar el relevo?",
-   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVUZpVHZYY2JYRElHM2dUZ195dkdxeG5WWlRVT0dtd1BpMFFpRWl4VHFuYUs0OXVzQndvcmxoSHhtb3ZaRWpBMXpKdDNLZDZ1VXJLTGdiZkV5aG12LW50X3loLXFHdldpclY5dV9BM0poVE1Bd2pPdUFrUl9ZZTFZQl95RFNiM1Q0d1ZXLXFBLXhJOFlaN1ZqZzlLNkp5R2ZMd3BhRnFBYzVTc3YxRUxPbXU2S2o5T3V6ZTBOeWR5V2ctNm1vcGdHWE5JLTI?oc=5",
-   "fecha": "2026-12-04T08:00:00+00:00",
-   "medio": "El Quehaydecierto",
-   "id": "f0781487086acfe4",
-   "tipo": "prensa",
-   "faenas": [
-    "general-atacama"
-   ],
-   "tipos": [],
-   "subcuencas": [],
-   "regiones": [
-    "Atacama"
-   ],
-   "recolectada": "2026-12-29T17:50:32.018564+00:00",
-   "grupo": "e5bf938424853f59"
   },
   {
    "titulo": "Anglo American refuerza infraestructura de Los Bronces para evitar descargas al Mapocho",
